@@ -1,0 +1,347 @@
+{
+  "id": "d.b2.31",
+  "day": 31,
+  "title_ru": "Гёбеклитепе и загадки",
+  "title_tr": "Göbeklitepe ve bilinmezler",
+  "place_ru": "Музей анатолийских цивилизаций, временная выставка",
+  "place_tr": "Anadolu Medeniyetleri Müzesi",
+  "can_do": "Я могу обсуждать гипотезы, не выдавая их за факт.",
+  "design": { "name": "b2-gobekli", "accent": "#4f5d2f" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "В Музее анатолийских цивилизаций — временная выставка о Гёбеклитепе. Ты привёл Арду: в полутёмном зале стоит копия Т-образной колонны с лисой на камне. Арда шепчет: «Bunu uzaylılar yapmış!» Пора научиться отделять факт от догадки.",
+      "can_do": "Я могу рассказать, что известно точно, а что лишь предполагают.",
+      "opener": {
+        "skills": ["Отделить факт от гипотезы", "Пересказать то, что узнал от других", "Сказать «как будто»"],
+        "grammar": ["-mIş: так говорят учёные", "olduğu düşünülmektedir", "sanki … gibi: как будто"],
+        "words": ["раскопки и находки", "гипотеза", "охотники-собиратели"]
+      },
+      "prep": { "q": "Что ты знаешь о древних памятниках? Нажми на знакомые слова.", "chips": ["tapınak", "taş", "kazı", "arkeolog", "müze", "piramit"] },
+      "culture": "Гёбеклитепе — холм под Шанлыурфой на юго-востоке Турции. Его каменным кругам около 11 600 лет: они примерно на семь тысяч лет старше пирамид Гизы. Оригиналы колонн — в Шанлыурфе, а в 2018 году памятник включили в список Всемирного наследия ЮНЕСКО.",
+      "chapters": [
+        {
+          "time": "Pazar 14:00 · Geçici sergi salonu",
+          "title": "Колонна с лисой",
+          "caption": "Музейный педагог Волкан-бей подходит к вам.",
+          "blocks": [
+            { "b": { "who": "Volkan Bey", "ava": "VB", "tr": "Bu, Göbeklitepe'deki T biçimli dikilitaşlardan birinin kopyası; orijinalleri Şanlıurfa'da. Yaklaşık on bir bin altı yüz yıl önce dikilmiş. Yani Mısır piramitlerinden yedi bin yıl kadar daha eski.", "ru": "Это копия одной из Т-образных колонн Гёбеклитепе; оригиналы — в Шанлыурфе. Её поставили примерно одиннадцать тысяч шестьсот лет назад. То есть она примерно на семь тысяч лет старше египетских пирамид." } },
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Sanki uzaylılar yapmış gibi! O zaman insanlar taşı nasıl kesmiş?", "ru": "Как будто инопланетяне сделали! Как тогда люди резали камень?" } },
+            { "choice": {
+                "q": "Как ответить Арде, отделив факт от фантазии?",
+                "opts": [
+                  { "tr": "Gerçekten öyle görünüyor! Ama bilim insanlarına göre bunu avcı-toplayıcılar yapmış: taşları kireçtaşından kesmişler. Uzaylılar fikri sadece bir fantezi.", "ru": "Правда так выглядит! Но, по мнению учёных, это сделали охотники-собиратели: они вырезали камни из известняка. Идея с инопланетянами — просто фантазия.", "ok": true, "then": "Волкан-бей улыбается: «Çok güzel açıkladın.» Ты признал впечатление Арды, но разделил: что говорят учёные (*-mIş*) и что — фантазия." },
+                  { "tr": "Evet, belki gerçekten uzaylılar yaptı.", "ru": "Да, может, правда инопланетяне сделали.", "ok": false, "then": "Так фантазия превращается в версию. Опирайся на науку: *bilim insanlarına göre avcı-toplayıcılar yapmış*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Сколько лет назад построили", "unit": "лет", "total": false, "hint": "Гёбеклитепе старше Стоунхенджа больше чем вдвое, а пирамид — примерно на семь тысяч лет. Цифры округлены.", "items": [["Гёбеклитепе", 11600, "Каменные круги на холме."], ["Чатал-Хёюк", 9000, "Поселение в Конье — его находки есть в этом музее."], ["Стоунхендж", 5000, "Первые этапы."], ["Пирамиды Гизы", 4500, "Великая пирамида."]] } },
+            { "note": { "h": "так говорят учёные: -mIş", "text": "[[dikilmiş|(как установили) поставили]] — *-mIş* показывает, что ты знаешь это не как очевидец, а из чужих слов или выводов. Идеально для истории и археологии.", "ex": [["Avcı-toplayıcılar burada toplanmış.", "Охотники-собиратели (как считается) собирались здесь."], ["Taşlar kireçtaşından kesilmiş.", "Камни (как установили) вырезаны из известняка."]] } },
+            { "quirk": "*Dikilitaş* — стоящий камень, обелиск: от *dikmek* «ставить вертикально» и *taş* «камень»." }
+          ]
+        },
+        {
+          "time": "14:20 · Ekran önünde",
+          "title": "Храм или деревня?",
+          "caption": "На экране — карта раскопок разных лет.",
+          "blocks": [
+            { "b": { "who": "Volkan Bey", "ava": "VB", "tr": "Kazıyı uzun yıllar yöneten arkeolog Klaus Schmidt, burasının bir tapınak olduğunu düşünüyordu: insanlar burada yaşamamış, sadece tören için toplanmış.", "ru": "Археолог Клаус Шмидт, много лет руководивший раскопками, считал, что здесь был храм: люди здесь не жили, а только собирались на обряды." } },
+            { "b": { "who": "Volkan Bey", "ava": "VB", "tr": "Artık yeni kazılarda ev kalıntıları ve su toplama yapıları da bulundu. Bu yüzden bugün burada insanların yaşamış olabileceği düşünülmektedir.", "ru": "Теперь же на новых раскопках нашли остатки домов и сооружения для сбора воды. Поэтому сегодня считается, что люди здесь, возможно, жили." } },
+            { "choice": {
+                "q": "Как кратко пересказать обе версии?",
+                "opts": [
+                  { "tr": "Eskiden burasının sadece bir tapınak olduğu düşünülüyordu; artık insanların burada yaşamış olabileceği düşünülmektedir. İkisi de kesin değil.", "ru": "Раньше считалось, что здесь был только храм; теперь считается, что люди здесь, возможно, жили. Ни то, ни другое не доказано.", "ok": true, "then": "Волкан-бей: «Tam bir arkeolog gibi konuştun.» *Artık* показало смену взгляда, а *düşünülmektedir* — что это всё ещё версия." },
+                  { "tr": "Burası bir köymüş, tapınak değilmiş, kesin.", "ru": "Здесь была деревня, а не храм, точно.", "ok": false, "then": "Слишком уверенно: новая версия тоже гипотеза. Скажи осторожно: *yaşamış olabileceği düşünülmektedir*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Насколько уверенно", "left": "факт", "right": "фантазия",
+                "items": [
+                  { "tr": "Yapılar 11 bin yıldan eski.", "ru": "сооружениям больше 11 тысяч лет", "pos": 6, "note": "Датировки подтверждают." },
+                  { "tr": "Avcı-toplayıcılar yapmış.", "ru": "построили охотники-собиратели", "pos": 24, "note": "Общепринятый вывод." },
+                  { "tr": "İnsanların burada yaşamış olabileceği düşünülmektedir.", "ru": "считается, что здесь, возможно, жили", "pos": 52, "note": "Гипотеза." },
+                  { "tr": "Sanki uzaylılar yapmış gibi.", "ru": "как будто инопланетяне сделали", "pos": 96, "note": "Впечатление, не версия." }
+                ]
+            } },
+            { "note": { "h": "осторожно: olduğu düşünülmektedir", "text": "[[olduğu düşünülmektedir|считается, что…]] — безличный оборот научного текста. *Artık* рядом показывает, что взгляд изменился: «теперь же».", "ex": [["Burasının bir tapınak olduğu düşünülüyordu.", "Считалось, что здесь был храм."], ["Artık bu görüş pek savunulmuyor.", "Теперь эту точку зрения почти не защищают."]] } },
+            { "quirk": "*Artık* с отрицанием — «больше не»: *artık oraya gitmiyorum*. С утверждением — «теперь уже»: *artık biliyoruz*." }
+          ]
+        },
+        {
+          "time": "14:40 · Çıkışa doğru",
+          "title": "Зачем засыпали?",
+          "caption": "Арда не отстаёт от Волкана-бея.",
+          "blocks": [
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Peki neden toprağın altında kalmış? Biri bilerek mi gömmüş?", "ru": "А почему оно оказалось под землёй? Кто-то специально закопал?" } },
+            { "b": { "who": "Volkan Bey", "ava": "VB", "tr": "Güzel soru. Yapıların bilerek mi gömüldüğü, yoksa zamanla yamaçtan kayan toprakla mı örtüldüğü hâlâ tartışılıyor.", "ru": "Хороший вопрос. До сих пор спорят, засыпали ли сооружения нарочно или их со временем покрыла земля, сползшая со склона." } },
+            { "choice": {
+                "q": "Ты подводишь итог для Арды. Как сказать, что известно и что нет?",
+                "opts": [
+                  { "tr": "Kimlerin ve ne zaman yaptığını aşağı yukarı biliyoruz; ama neden yaptıklarını ve neden gömüldüğünü tam bilmiyoruz.", "ru": "Кто и когда это построил, мы примерно знаем; но зачем построили и почему оно оказалось под землёй, точно не знаем.", "ok": true, "then": "Арда серьёзно кивает: «Yani bilinmezler hâlâ var.» — «Aynen, en güzel kısmı da bu.» Ты разложил известное и неизвестное через косвенные вопросы." },
+                  { "tr": "Bilmiyoruz.", "ru": "Не знаем.", "ok": false, "then": "Слишком мало: кое-что мы знаем. Раздели: *kimlerin yaptığını biliyoruz; ama neden yaptıklarını bilmiyoruz*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "gömüldüğünü", "ru": "то, что оно было засыпано", "parts": [["göm", "закапывать", "корень"], ["ül", "было", "страдательный"], ["düğ", "то, что", "причастие"], ["ü", "его", "принадлежность"], ["nü", "кого/что", "винительный"]] } },
+            { "note": { "h": "косвенный вопрос", "text": "[[neden gömüldüğünü bilmiyoruz|не знаем, почему засыпали]] — вопросительное слово + причастие *-DIk*. Для «ли … или»: *gömülüp gömülmediği* или *bilerek mi gömüldüğü*.", "ex": [["Kimin yaptığını biliyoruz.", "Мы знаем, кто это сделал."], ["Burada insanların yaşayıp yaşamadığı tartışılıyor.", "Спорят, жили здесь люди или нет."]] } },
+            { "quirk": "*Aşağı yukarı* — «примерно», дословно «вниз-вверх»." }
+          ]
+        }
+      ],
+      "end": "Ты отделил впечатление Арды от науки через *-mIş*, пересказал две версии — храм и поселение — с *artık* и *düşünülmektedir* и разложил известное и неизвестное косвенными вопросами. Во второй части — музейная игра «факт или догадка» и план текста.",
+      "goals": [
+        ["Yaklaşık on bir bin altı yüz yıl önce dikilmiş.", "Поставлено примерно 11 600 лет назад."],
+        ["Bilim insanlarına göre avcı-toplayıcılar yapmış.", "По мнению учёных, построили охотники-собиратели."],
+        ["Sanki uzaylılar yapmış gibi!", "Как будто инопланетяне сделали!"],
+        ["Artık insanların burada yaşamış olabileceği düşünülmektedir.", "Теперь считается, что здесь, возможно, жили."],
+        ["Neden gömüldüğü hâlâ tartışılıyor.", "Почему засыпано, до сих пор спорят."],
+        ["Neden yaptıklarını tam bilmiyoruz.", "Зачем построили, точно не знаем."]
+      ],
+      "words": [
+        ["kazı", "раскопки"],
+        ["kalıntı", "остатки"],
+        ["dikilitaş", "стоящий камень"],
+        ["kireçtaşı", "известняк"],
+        ["kabartma", "рельеф"],
+        ["avcı-toplayıcı", "охотник-собиратель"],
+        ["tapınak", "храм"],
+        ["tören", "обряд"],
+        ["hipotez", "гипотеза"],
+        ["kanıtlanmak", "быть доказанным"],
+        ["tartışılmak", "обсуждаться, оспариваться"],
+        ["gömmek", "закапывать"],
+        ["bilinmez", "загадка, неизвестное"],
+        ["aşağı yukarı", "примерно"]
+      ],
+      "yasiz": {
+        "tr": "Seni en çok meraklandıran tarihî bir bilinmez var mı?",
+        "ru": "Есть ли историческая загадка, которая интригует тебя больше всего?",
+        "model": "Piramitlerin nasıl yapıldığı beni hep meraklandırmıştır. Artık çoğunu biliyoruz, ama bazı detaylar hâlâ tartışılıyor; sanki her cevap yeni bir soru doğuruyor."
+      },
+      "grammar": {
+        "title": "Факт, версия, впечатление",
+        "viz": [
+          { "type": "steps", "title": "Шкала уверенности в речи", "steps": [
+            { "label": "Факт", "tr": "Yapılar 11 bin yıldan eski.", "hl": "eski", "ru": "Сооружениям больше 11 тысяч лет.", "note": "Без оговорок." },
+            { "label": "Вывод учёных", "tr": "Avcı-toplayıcılar yapmış.", "hl": "yapmış", "ru": "Построили охотники-собиратели.", "note": "-mIş." },
+            { "label": "Гипотеза", "tr": "Burada yaşamış olabilecekleri düşünülmektedir.", "hl": "düşünülmektedir", "ru": "Считается, что здесь, возможно, жили.", "note": "Безличный оборот." },
+            { "label": "Впечатление", "tr": "Sanki uzaylılar yapmış gibi.", "hl": "Sanki", "ru": "Как будто инопланетяне сделали.", "note": "sanki … gibi." }
+          ] },
+          { "type": "flow", "title": "Как это сказать?", "start": "q", "nodes": {
+            "q": { "q": "Насколько ты уверен?", "opts": [{ "label": "Знаю от учёных", "to": "mis" }, { "label": "Это версия", "to": "hipotez" }, { "label": "Взгляд изменился", "to": "artik" }, { "label": "Не знаем", "to": "dolayli" }] },
+            "mis": { "tr": "Taşlar kireçtaşından kesilmiş.", "ru": "Камни вырезаны из известняка.", "note": "-mIş." },
+            "hipotez": { "tr": "Bir tapınak olduğu düşünülmektedir.", "ru": "Считается, что это был храм.", "note": "olduğu düşünülmektedir." },
+            "artik": { "tr": "Artık burada yaşandığı biliniyor.", "ru": "Теперь уже известно, что здесь жили.", "note": "artık." },
+            "dolayli": { "tr": "Neden gömüldüğünü bilmiyoruz.", "ru": "Почему засыпали, мы не знаем.", "note": "Косвенный вопрос." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Müze kafesi", "seconds": 60,
+        "situation": "Дениз не была на выставке и спрашивает, что вы узнали.",
+        "goal": "Рассказать о Гёбеклитепе, отделяя факт от гипотезы.",
+        "steps": ["Назови факт о возрасте.", "Скажи, кто построил, через -mIş.", "Перескажи две версии.", "Назови то, чего не знаем."],
+        "model": [
+          ["Deniz", "Eee, ne öğrendiniz?", "Ну, что узнали?"],
+          ["Sen", "Göbeklitepe piramitlerden yaklaşık yedi bin yıl daha eski.", "Гёбеклитепе примерно на семь тысяч лет старше пирамид."],
+          ["Sen", "Bilim insanlarına göre avcı-toplayıcılar yapmış.", "По мнению учёных, построили охотники-собиратели."],
+          ["Sen", "Eskiden tapınak olduğu düşünülüyordu; artık insanların orada yaşamış olabileceği düşünülüyor.", "Раньше считалось, что это храм; теперь — что там, возможно, жили."],
+          ["Arda", "Ama neden gömüldüğünü kimse bilmiyor!", "Но почему засыпали, никто не знает!"],
+          ["Sen", "Evet, o hâlâ tartışılıyor.", "Да, об этом до сих пор спорят."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Осторожная речь", "items": [["… yapmış, dikilmiş", "так говорят учёные"], ["… olduğu düşünülmektedir", "гипотеза"], ["Artık …", "взгляд изменился"], ["Sanki … gibi", "впечатление"]] }
+      ],
+      "practice": [
+        {
+          "kit": "complete", "rubric": "Cümleyi tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Дополни предложение подходящей формой.",
+          "items": [
+            { "id": "1", "text": "Bilim insanlarına göre bunu avcı-toplayıcılar ___.", "answers": [["yapmış"]], "options": [["yapmış", "yaptım", "yapacak"]], "explanation": "Знание из чужих выводов: -mIş." },
+            { "id": "2", "text": "Burada insanların yaşamış olabileceği ___.", "answers": [["düşünülmektedir"]], "options": [["düşünülmektedir", "düşünüyorum ki", "düşünmek"]], "explanation": "Безличный научный оборот." },
+            { "id": "3", "text": "___ uzaylılar yapmış gibi!", "answers": [["Sanki"]], "options": [["Sanki", "Artık", "Çünkü"]], "explanation": "sanki … gibi — как будто." },
+            { "id": "4", "text": "Neden ___ hâlâ bilmiyoruz.", "answers": [["gömüldüğünü"]], "options": [["gömüldüğünü", "gömüldü", "gömülmek"]], "explanation": "Косвенный вопрос: -DIğInI." }
+          ]
+        },
+        {
+          "kit": "answer", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Ответь на вопросы 1–2 предложениями, отделяя факт от гипотезы.",
+          "items": [
+            { "id": "1", "task": "Göbeklitepe ne kadar eski?", "model": "Göbeklitepe yaklaşık on bir bin altı yüz yıllık; yani Mısır piramitlerinden yaklaşık yedi bin yıl daha eski.", "answer": "Göbeklitepe yaklaşık on bir bin altı yüz yıllık; yani Mısır piramitlerinden yaklaşık yedi bin yıl daha eski.", "explanation": "Факт: без оговорок." },
+            { "id": "2", "task": "Göbeklitepe bir tapınak mıydı?", "model": "Uzun süre bir tapınak olduğu düşünüldü; artık insanların orada yaşamış olabileceği de düşünülmektedir. Kesin cevap yok.", "answer": "Uzun süre bir tapınak olduğu düşünüldü; artık insanların orada yaşamış olabileceği de düşünülmektedir. Kesin cevap yok.", "explanation": "Две версии, обе — гипотезы." },
+            { "id": "3", "task": "Göbeklitepe hakkında neyi bilmiyoruz?", "model": "Yapıların neden yapıldığını ve bilerek mi gömüldüğünü tam olarak bilmiyoruz.", "answer": "Yapıların neden yapıldığını ve bilerek mi gömüldüğünü tam olarak bilmiyoruz.", "explanation": "Косвенные вопросы: -DIğInI, mi … -DIğInI." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "В образовательном уголке музея Волкан-бей предлагает игру «Факт или догадка?». Арда в восторге, ты — в одной команде с ним. А вечером Арда просит помочь с докладом для школы: 250 слов, две гипотезы.",
+      "can_do": "Я могу сортировать утверждения на факты и догадки и спланировать текст о двух гипотезах.",
+      "opener": {
+        "skills": ["Отличить факт от догадки в игре", "Поправить «как будто» на «считается»", "Спланировать текст на 250 слов"],
+        "grammar": ["sanki в разговоре", "artık: смена взгляда", "косвенный вопрос в тексте"],
+        "words": ["доказательство", "предположение", "вывод"]
+      },
+      "prep": { "q": "Какие слова помогают говорить осторожно? Нажми на знакомые.", "chips": ["belki", "muhtemelen", "kesin", "galiba", "kanıt", "tahmin"] },
+      "culture": "В турецких научно-популярных текстах осторожность — признак серьёзности: *muhtemelen* «вероятно», *olduğu sanılıyor* «полагают», *kesin olarak bilinmiyor* «точно неизвестно». Категоричное «точно» о древности сразу вызывает недоверие.",
+      "chapters": [
+        {
+          "time": "Pazar 15:00 · Eğitim köşesi",
+          "title": "Факт или догадка?",
+          "caption": "Волкан-бей раздаёт карточки: положи в нужную коробку.",
+          "blocks": [
+            { "b": { "who": "Volkan Bey", "ava": "VB", "tr": "Kural şu: her kartı okuyun, \"gerçek\" ya da \"varsayım\" kutusuna koyun ve nedenini söyleyin. İlk kart: \"Dikilitaşların üzerinde tilki, yaban domuzu ve yılan kabartmaları var.\"", "ru": "Правило такое: читаете карточку, кладёте в коробку «факт» или «догадка» и объясняете почему. Первая карточка: «На колоннах есть рельефы лис, кабанов и змей»." } },
+            { "choice": {
+                "q": "Куда положить первую карточку?",
+                "opts": [
+                  { "tr": "Gerçek kutusuna: kabartmaları herkes görebiliyor, bu kanıtlanmış bir şey.", "ru": "В коробку «факт»: рельефы может увидеть каждый, это доказано.", "ok": true, "then": "«Doğru, bir puan!» То, что можно увидеть своими глазами, — факт." },
+                  { "tr": "Varsayım kutusuna, çünkü çok eski.", "ru": "В «догадку», потому что очень старое.", "ok": false, "then": "Возраст не делает факт догадкой: рельефы видны на камне. Это *gerçek*." }
+                ]
+            } },
+            { "b": { "who": "Volkan Bey", "ava": "VB", "tr": "İkinci kart: \"Hayvan figürleri, o dönemin insanlarının inançlarını anlatıyordu.\"", "ru": "Вторая карточка: «Фигуры животных рассказывали о верованиях людей того времени»." } },
+            { "choice": {
+                "q": "А эта?",
+                "opts": [
+                  { "tr": "Varsayım kutusuna: figürlerin inançlarla ilgili olduğu düşünülüyor, ama ne anlattıklarını kesin olarak bilmiyoruz.", "ru": "В «догадку»: считается, что фигуры связаны с верованиями, но что именно они рассказывают, точно не знаем.", "ok": true, "then": "«Mükemmel, iki puan!» Ты не только выбрал коробку, но и переформулировал утверждение осторожно." },
+                  { "tr": "Gerçek kutusuna, rehber öyle söyledi.", "ru": "В «факт», гид так сказал.", "ok": false, "then": "Даже от гида это интерпретация, а не наблюдение. Осторожно: *inançlarla ilgili olduğu düşünülüyor*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Итог игры: 12 карточек", "unit": "карт.", "hint": "Догадок оказалось почти столько же, сколько фактов: о древности мы знаем меньше, чем кажется.", "items": [["Факт", 5, "Возраст, материал, рельефы, место, находки."], ["Догадка", 4, "Назначение, верования, причина засыпки, число строителей."], ["Фантазия", 3, "Инопланетяне, «затерянная цивилизация», магия."]] } },
+            { "quirk": "*Varsayım* — допущение, гипотеза; от *var saymak* «считать существующим»." }
+          ]
+        },
+        {
+          "time": "15:30 · Kafede",
+          "title": "Арда и «как будто»",
+          "caption": "За лимонадом Арда репетирует доклад.",
+          "blocks": [
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Sunuma şöyle başlayacağım: \"Göbeklitepe'yi sanki dev insanlar yapmış.\"", "ru": "Начну доклад так: «Гёбеклитепе как будто построили великаны»." } },
+            { "choice": {
+                "q": "Как помочь Арде сделать начало интересным, но честным?",
+                "opts": [
+                  { "tr": "Güzel bir başlangıç, ama \"sanki\" bir izlenim, bilgi değil. Şöyle desen: \"Taşlar o kadar büyük ki sanki devler yapmış gibi; oysa bilim insanlarına göre avcı-toplayıcılar yapmış.\"", "ru": "Хорошее начало, но «как будто» — впечатление, а не информация. Скажи так: «Камни такие огромные, будто их построили великаны; а между тем, по мнению учёных, это сделали охотники-собиратели».", "ok": true, "then": "Арда записывает: «Vay, böyle daha havalı.» Впечатление осталось крючком, а факт — содержанием." },
+                  { "tr": "Olmaz, sanki kullanma.", "ru": "Нельзя, не используй «как будто».", "ok": false, "then": "*Sanki* можно — как яркое впечатление. Главное — сразу добавить факт: *oysa bilim insanlarına göre…*" }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Как звучит фраза", "left": "научно", "right": "сказочно",
+                "items": [
+                  { "tr": "Kesin olarak bilinmiyor.", "ru": "точно неизвестно", "pos": 8, "note": "Честно и точно." },
+                  { "tr": "Muhtemelen tören için toplanmışlar.", "ru": "вероятно, собирались на обряды", "pos": 34, "note": "Осторожная гипотеза." },
+                  { "tr": "Sanki devler yapmış gibi.", "ru": "будто великаны построили", "pos": 72, "note": "Образ, не утверждение." },
+                  { "tr": "Devler yapmış.", "ru": "построили великаны", "pos": 96, "note": "Сказка, поданная как факт." }
+                ]
+            } },
+            { "quirk": "*Havalı* — «круто, эффектно» в речи подростков; дословно «с воздухом»." }
+          ]
+        },
+        {
+          "time": "Akşam · Ödev planı",
+          "title": "План на 250 слов",
+          "caption": "Вы с Ардой раскладываете доклад по частям.",
+          "blocks": [
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Öğretmen iki hipotez istiyor ve hangisinin gerçek, hangisinin tahmin olduğunu ayırmamızı istiyor.", "ru": "Учительница хочет две гипотезы и чтобы мы разделили, что факт, а что предположение." } },
+            { "viz": { "type": "bars", "title": "250 слов по частям", "unit": "сл.", "hint": "Факты идут до гипотез: читатель сначала получает опору, а потом — версии.", "items": [["Введение", 40, "Крючок с sanki и вопрос."], ["Что известно точно", 60, "Возраст, место, рельефы."], ["Гипотеза 1: храм", 60, "… olduğu düşünülüyordu."], ["Гипотеза 2: поселение", 60, "Artık … düşünülmektedir."], ["Вывод", 30, "Что до сих пор неизвестно."]] } },
+            { "choice": {
+                "q": "Какое предложение лучше подойдёт для вывода?",
+                "opts": [
+                  { "tr": "Sonuç olarak, Göbeklitepe'yi kimlerin yaptığını biliyoruz; ama neden yaptıklarını ve neden gömüldüğünü hâlâ tartışıyoruz.", "ru": "В итоге мы знаем, кто построил Гёбеклитепе; но зачем и почему оно оказалось под землёй, мы до сих пор обсуждаем.", "ok": true, "then": "Арда ставит точку: «Bitti!» Вывод возвращает к разделению: известное и открытые вопросы." },
+                  { "tr": "Sonuç olarak, Göbeklitepe bir tapınaktı.", "ru": "В итоге Гёбеклитепе был храмом.", "ok": false, "then": "Вывод не может превращать гипотезу в факт. Закончи открытым вопросом: *neden yaptıklarını hâlâ tartışıyoruz*." }
+                ]
+            } },
+            { "quirk": "*Sonuç olarak* — «в итоге», стандартное начало вывода в школьном и научном тексте." }
+          ]
+        }
+      ],
+      "end": "Ты разложил карточки на факты, догадки и фантазии, помог Арде превратить «как будто» в честный крючок и спланировал текст на 250 слов: факты, две гипотезы, открытый вывод.",
+      "goals": [
+        ["Bu kanıtlanmış bir şey.", "Это доказано."],
+        ["Ne anlattıklarını kesin olarak bilmiyoruz.", "Что они рассказывают, точно не знаем."],
+        ["Sanki devler yapmış gibi; oysa …", "Будто великаны построили; а между тем…"],
+        ["Muhtemelen tören için toplanmışlar.", "Вероятно, собирались на обряды."],
+        ["Artık … düşünülmektedir.", "Теперь считается, что…"],
+        ["Neden yaptıklarını hâlâ tartışıyoruz.", "Зачем построили, мы до сих пор обсуждаем."]
+      ],
+      "words": [
+        ["gerçek", "факт"],
+        ["varsayım", "допущение"],
+        ["tahmin", "предположение"],
+        ["kanıt", "доказательство"],
+        ["izlenim", "впечатление"],
+        ["muhtemelen", "вероятно"],
+        ["kesin olarak", "точно"],
+        ["figür", "фигура"],
+        ["inanç", "верование"],
+        ["yaban domuzu", "кабан"],
+        ["dev", "великан"],
+        ["sunum", "доклад, презентация"],
+        ["sonuç olarak", "в итоге"],
+        ["havalı", "круто, эффектно"]
+      ],
+      "yasiz": {
+        "tr": "Bir efsaneye ya da komplo teorisine inandığın oldu mu?",
+        "ru": "Бывало ли, что ты верил в легенду или теорию заговора?",
+        "model": "Çocukken piramitleri uzaylıların yaptığına inanırdım. Artık bunun bir fantezi olduğunu biliyorum; ama sanki o hikâye beni tarihe meraklandırdı."
+      },
+      "grammar": {
+        "title": "Честный научный текст",
+        "viz": [
+          { "type": "steps", "title": "Доклад в четыре хода", "steps": [
+            { "label": "Крючок", "tr": "Taşlar o kadar büyük ki sanki devler yapmış gibi.", "hl": "sanki", "ru": "Камни такие огромные, будто их построили великаны.", "note": "Впечатление." },
+            { "label": "Факт", "tr": "Oysa bilim insanlarına göre avcı-toplayıcılar yapmış.", "hl": "yapmış", "ru": "А по мнению учёных, построили охотники-собиратели.", "note": "-mIş." },
+            { "label": "Гипотезы", "tr": "Artık burada yaşanmış olabileceği düşünülmektedir.", "hl": "Artık", "ru": "Теперь считается, что здесь, возможно, жили.", "note": "Смена взгляда." },
+            { "label": "Открытый вопрос", "tr": "Neden gömüldüğü hâlâ tartışılıyor.", "hl": "gömüldüğü", "ru": "Почему засыпали, до сих пор спорят.", "note": "Косвенный вопрос." }
+          ] },
+          { "type": "flow", "title": "Куда положить карточку?", "start": "q", "nodes": {
+            "q": { "q": "Что это за утверждение?", "opts": [{ "label": "Видно своими глазами", "to": "gercek" }, { "label": "Толкование", "to": "varsayim" }, { "label": "Без опоры", "to": "fantezi" }, { "label": "Неизвестно", "to": "bilinmez" }] },
+            "gercek": { "tr": "Dikilitaşlarda tilki kabartmaları var.", "ru": "На колоннах есть рельефы лис.", "note": "Факт." },
+            "varsayim": { "tr": "Figürlerin inançlarla ilgili olduğu düşünülüyor.", "ru": "Считается, что фигуры связаны с верованиями.", "note": "Догадка." },
+            "fantezi": { "tr": "Sanki uzaylılar yapmış gibi.", "ru": "Будто инопланетяне построили.", "note": "Фантазия." },
+            "bilinmez": { "tr": "Kaç kişinin çalıştığı bilinmiyor.", "ru": "Сколько людей работало, неизвестно.", "note": "Открытый вопрос." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Ev, çalışma masası", "seconds": 60,
+        "situation": "Арда репетирует доклад, ты играешь учительницу и задаёшь вопросы.",
+        "goal": "Помочь Арде отделять факты от догадок.",
+        "steps": ["Спроси, что известно точно.", "Спроси про гипотезы.", "Поправь «sanki».", "Помоги с выводом."],
+        "model": [
+          ["Sen", "Göbeklitepe hakkında kesin olarak ne biliyoruz?", "Что мы точно знаем о Гёбеклитепе?"],
+          ["Arda", "On bir bin yıldan eski ve taşlarda hayvan kabartmaları var.", "Ему больше одиннадцати тысяч лет, и на камнях рельефы животных."],
+          ["Sen", "Peki hipotezler neler?", "А какие гипотезы?"],
+          ["Arda", "Eskiden tapınak olduğu düşünülüyordu; artık orada yaşanmış olabileceği düşünülüyor.", "Раньше считали храмом; теперь — что там, возможно, жили."],
+          ["Sen", "\"Sanki devler yapmış\" bir bilgi mi?", "«Будто великаны построили» — это информация?"],
+          ["Arda", "Hayır, sadece bir izlenim! Sonuç olarak, neden yapıldığı hâlâ tartışılıyor.", "Нет, просто впечатление! В итоге, зачем построили, до сих пор спорят."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Факт и догадка", "items": [["gerçek / varsayım / fantezi", "три коробки"], ["Sanki …; oysa …", "крючок + факт"], ["Artık … düşünülmektedir", "новая версия"], ["Sonuç olarak …", "открытый вывод"]] }
+      ],
+      "practice": [
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь нужное слово.",
+          "items": [
+            { "id": "1", "text": "Eskiden tapınak olduğu düşünülüyordu; ___ yaşanmış olabileceği düşünülüyor.", "answers": [["artık"]], "options": [["artık", "sanki", "çünkü"]], "explanation": "Смена взгляда: artık." },
+            { "id": "2", "text": "Taşlar o kadar büyük ki ___ devler yapmış gibi.", "answers": [["sanki"]], "options": [["sanki", "artık", "kesin"]], "explanation": "Впечатление: sanki … gibi." },
+            { "id": "3", "text": "Figürlerin ne anlattığı kesin olarak ___.", "answers": [["bilinmiyor"]], "options": [["bilinmiyor", "biliniyor", "bildi"]], "explanation": "Честно: точно неизвестно." },
+            { "id": "4", "text": "Bilim insanlarına göre taşlar kireçtaşından ___.", "answers": [["kesilmiş"]], "options": [["kesilmiş", "kesildim", "kesilecek"]], "explanation": "Вывод учёных: -mIş." }
+          ]
+        },
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини утверждение с тем, что это такое.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "Dikilitaşlarda tilki kabartmaları var.", "right": "gerçek" },
+              { "left": "Burasının bir tapınak olduğu düşünülüyordu.", "right": "eski hipotez" },
+              { "left": "Artık orada yaşanmış olabileceği düşünülüyor.", "right": "yeni hipotez" },
+              { "left": "Sanki uzaylılar yapmış gibi.", "right": "izlenim" }
+            ], "explanation": "Факт — без оговорок, гипотеза — с düşünülüyor, впечатление — с sanki." }
+          ]
+        }
+      ]
+    }
+  ]
+}

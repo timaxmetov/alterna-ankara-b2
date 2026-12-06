@@ -1,0 +1,727 @@
+{
+  "topic": "d.b2.31",
+  "exercises": [
+    {
+      "id": "d.b2.31.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Дополни предложение подходящей формой.",
+      "description": "Cümleyi tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Bilim insanlarına göre bunu avcı-toplayıcılar ___.",
+          "answers": [
+            [
+              "yapmış"
+            ]
+          ],
+          "options": [
+            [
+              "yapmış",
+              "yaptım",
+              "yapacak"
+            ]
+          ],
+          "explanation": "Знание из чужих выводов: -mIş."
+        },
+        {
+          "id": "2",
+          "text": "Burada insanların yaşamış olabileceği ___.",
+          "answers": [
+            [
+              "düşünülmektedir"
+            ]
+          ],
+          "options": [
+            [
+              "düşünülmektedir",
+              "düşünüyorum ki",
+              "düşünmek"
+            ]
+          ],
+          "explanation": "Безличный научный оборот."
+        },
+        {
+          "id": "3",
+          "text": "___ uzaylılar yapmış gibi!",
+          "answers": [
+            [
+              "Sanki"
+            ]
+          ],
+          "options": [
+            [
+              "Sanki",
+              "Artık",
+              "Çünkü"
+            ]
+          ],
+          "explanation": "sanki … gibi — как будто."
+        },
+        {
+          "id": "4",
+          "text": "Neden ___ hâlâ bilmiyoruz.",
+          "answers": [
+            [
+              "gömüldüğünü"
+            ]
+          ],
+          "options": [
+            [
+              "gömüldüğünü",
+              "gömüldü",
+              "gömülmek"
+            ]
+          ],
+          "explanation": "Косвенный вопрос: -DIğInI."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.31.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Ответь на вопросы 1–2 предложениями, отделяя факт от гипотезы.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Göbeklitepe ne kadar eski?",
+          "model": "Göbeklitepe yaklaşık on bir bin altı yüz yıllık; yani Mısır piramitlerinden yaklaşık yedi bin yıl daha eski.",
+          "answer": "Göbeklitepe yaklaşık on bir bin altı yüz yıllık; yani Mısır piramitlerinden yaklaşık yedi bin yıl daha eski.",
+          "explanation": "Факт: без оговорок."
+        },
+        {
+          "id": "2",
+          "task": "Göbeklitepe bir tapınak mıydı?",
+          "model": "Uzun süre bir tapınak olduğu düşünüldü; artık insanların orada yaşamış olabileceği de düşünülmektedir. Kesin cevap yok.",
+          "answer": "Uzun süre bir tapınak olduğu düşünüldü; artık insanların orada yaşamış olabileceği de düşünülmektedir. Kesin cevap yok.",
+          "explanation": "Две версии, обе — гипотезы."
+        },
+        {
+          "id": "3",
+          "task": "Göbeklitepe hakkında neyi bilmiyoruz?",
+          "model": "Yapıların neden yapıldığını ve bilerek mi gömüldüğünü tam olarak bilmiyoruz.",
+          "answer": "Yapıların neden yapıldığını ve bilerek mi gömüldüğünü tam olarak bilmiyoruz.",
+          "explanation": "Косвенные вопросы: -DIğInI, mi … -DIğInI."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.31.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "aşağı yukarı",
+          "options": [
+            "Теперь считается, что здесь, возможно, жили.",
+            "По мнению учёных, построили охотники-собиратели.",
+            "рельеф",
+            "примерно"
+          ],
+          "answer": 3,
+          "explanation": "aşağı yukarı — примерно"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Artık insanların burada yaşamış olabileceği düşünülmektedir.",
+          "options": [
+            "Теперь считается, что здесь, возможно, жили.",
+            "остатки",
+            "охотник-собиратель",
+            "По мнению учёных, построили охотники-собиратели."
+          ],
+          "answer": 0,
+          "explanation": "Artık insanların burada yaşamış olabileceği düşünülmektedir. — Теперь считается, что здесь, возможно, жили."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "kabartma",
+          "options": [
+            "Поставлено примерно 11 600 лет назад.",
+            "примерно",
+            "Зачем построили, точно не знаем.",
+            "рельеф"
+          ],
+          "answer": 3,
+          "explanation": "kabartma — рельеф"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "tapınak",
+          "options": [
+            "охотник-собиратель",
+            "Зачем построили, точно не знаем.",
+            "обряд",
+            "храм"
+          ],
+          "answer": 3,
+          "explanation": "tapınak — храм"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "kazı",
+          "options": [
+            "Зачем построили, точно не знаем.",
+            "рельеф",
+            "По мнению учёных, построили охотники-собиратели.",
+            "раскопки"
+          ],
+          "answer": 3,
+          "explanation": "kazı — раскопки"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.31.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Göbeklitepe ve bilinmezler",
+      "description": "Музей анатолийских цивилизаций, временная выставка",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Sanki uzaylılar yapmış gibi! O zaman insanlar taşı nasıl kesmiş?",
+            "ru": "Как будто инопланетяне сделали! Как тогда люди резали камень?"
+          },
+          "options": [
+            {
+              "tr": "Gerçekten öyle görünüyor! Ama bilim insanlarına göre bunu avcı-toplayıcılar yapmış: taşları kireçtaşından kesmişler. Uzaylılar fikri sadece bir fantezi.",
+              "ru": "Правда так выглядит! Но, по мнению учёных, это сделали охотники-собиратели: они вырезали камни из известняка. Идея с инопланетянами — просто фантазия."
+            },
+            {
+              "tr": "Evet, belki gerçekten uzaylılar yaptı.",
+              "ru": "Да, может, правда инопланетяне сделали.",
+              "hint": "Так фантазия превращается в версию. Опирайся на науку: bilim insanlarına göre avcı-toplayıcılar yapmış."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Gerçekten öyle görünüyor! Ama bilim insanlarına göre bunu avcı-toplayıcılar yapmış: taşları kireçtaşından kesmişler. Uzaylılar fikri sadece bir fantezi. — Правда так выглядит! Но, по мнению учёных, это сделали охотники-собиратели: они вырезали камни из известняка. Идея с инопланетянами — просто фантазия."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Artık yeni kazılarda ev kalıntıları ve su toplama yapıları da bulundu. Bu yüzden bugün burada insanların yaşamış olabileceği düşünülmektedir.",
+            "ru": "Теперь же на новых раскопках нашли остатки домов и сооружения для сбора воды. Поэтому сегодня считается, что люди здесь, возможно, жили."
+          },
+          "options": [
+            {
+              "tr": "Eskiden burasının sadece bir tapınak olduğu düşünülüyordu; artık insanların burada yaşamış olabileceği düşünülmektedir. İkisi de kesin değil.",
+              "ru": "Раньше считалось, что здесь был только храм; теперь считается, что люди здесь, возможно, жили. Ни то, ни другое не доказано."
+            },
+            {
+              "tr": "Burası bir köymüş, tapınak değilmiş, kesin.",
+              "ru": "Здесь была деревня, а не храм, точно.",
+              "hint": "Слишком уверенно: новая версия тоже гипотеза. Скажи осторожно: yaşamış olabileceği düşünülmektedir."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Eskiden burasının sadece bir tapınak olduğu düşünülüyordu; artık insanların burada yaşamış olabileceği düşünülmektedir. İkisi de kesin değil. — Раньше считалось, что здесь был только храм; теперь считается, что люди здесь, возможно, жили. Ни то, ни другое не доказано."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Güzel soru. Yapıların bilerek mi gömüldüğü, yoksa zamanla yamaçtan kayan toprakla mı örtüldüğü hâlâ tartışılıyor.",
+            "ru": "Хороший вопрос. До сих пор спорят, засыпали ли сооружения нарочно или их со временем покрыла земля, сползшая со склона."
+          },
+          "options": [
+            {
+              "tr": "Kimlerin ve ne zaman yaptığını aşağı yukarı biliyoruz; ama neden yaptıklarını ve neden gömüldüğünü tam bilmiyoruz.",
+              "ru": "Кто и когда это построил, мы примерно знаем; но зачем построили и почему оно оказалось под землёй, точно не знаем."
+            },
+            {
+              "tr": "Bilmiyoruz.",
+              "ru": "Не знаем.",
+              "hint": "Слишком мало: кое-что мы знаем. Раздели: kimlerin yaptığını biliyoruz; ama neden yaptıklarını bilmiyoruz."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kimlerin ve ne zaman yaptığını aşağı yukarı biliyoruz; ama neden yaptıklarını ve neden gömüldüğünü tam bilmiyoruz. — Кто и когда это построил, мы примерно знаем; но зачем построили и почему оно оказалось под землёй, точно не знаем."
+        }
+      ],
+      "final": {
+        "tr": "Güzel soru. Yapıların bilerek mi gömüldüğü, yoksa zamanla yamaçtan kayan toprakla mı örtüldüğü hâlâ tartışılıyor.",
+        "ru": "Хороший вопрос. До сих пор спорят, засыпали ли сооружения нарочно или их со временем покрыла земля, сползшая со склона."
+      },
+      "character": {
+        "name": "Anadolu Medeniyetleri Müzesi",
+        "role": "Музей анатолийских цивилизаций, временная выставка"
+      }
+    },
+    {
+      "id": "d.b2.31.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«gömmek» — это…",
+          "options": [
+            "раскопки",
+            "закапывать",
+            "Зачем построили, точно не знаем.",
+            "остатки"
+          ],
+          "answer": 1,
+          "explanation": "gömmek — закапывать"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «обряд»?",
+          "options": [
+            "tören",
+            "Sanki uzaylılar yapmış gibi!",
+            "kalıntı",
+            "kanıtlanmak"
+          ],
+          "answer": 0,
+          "explanation": "tören — обряд"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Sanki uzaylılar yapmış gibi!» — это…",
+          "options": [
+            "Зачем построили, точно не знаем.",
+            "обсуждаться, оспариваться",
+            "Как будто инопланетяне сделали!",
+            "Почему засыпано, до сих пор спорят."
+          ],
+          "answer": 2,
+          "explanation": "Sanki uzaylılar yapmış gibi! — Как будто инопланетяне сделали!"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «остатки»?",
+          "options": [
+            "tartışılmak",
+            "dikilitaş",
+            "kanıtlanmak",
+            "kalıntı"
+          ],
+          "answer": 3,
+          "explanation": "kalıntı — остатки"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«hipotez» — это…",
+          "options": [
+            "Поставлено примерно 11 600 лет назад.",
+            "гипотеза",
+            "известняк",
+            "охотник-собиратель"
+          ],
+          "answer": 1,
+          "explanation": "hipotez — гипотеза"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.31.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь нужное слово.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Eskiden tapınak olduğu düşünülüyordu; ___ yaşanmış olabileceği düşünülüyor.",
+          "answers": [
+            [
+              "artık"
+            ]
+          ],
+          "options": [
+            [
+              "artık",
+              "sanki",
+              "çünkü"
+            ]
+          ],
+          "explanation": "Смена взгляда: artık."
+        },
+        {
+          "id": "2",
+          "text": "Taşlar o kadar büyük ki ___ devler yapmış gibi.",
+          "answers": [
+            [
+              "sanki"
+            ]
+          ],
+          "options": [
+            [
+              "sanki",
+              "artık",
+              "kesin"
+            ]
+          ],
+          "explanation": "Впечатление: sanki … gibi."
+        },
+        {
+          "id": "3",
+          "text": "Figürlerin ne anlattığı kesin olarak ___.",
+          "answers": [
+            [
+              "bilinmiyor"
+            ]
+          ],
+          "options": [
+            [
+              "bilinmiyor",
+              "biliniyor",
+              "bildi"
+            ]
+          ],
+          "explanation": "Честно: точно неизвестно."
+        },
+        {
+          "id": "4",
+          "text": "Bilim insanlarına göre taşlar kireçtaşından ___.",
+          "answers": [
+            [
+              "kesilmiş"
+            ]
+          ],
+          "options": [
+            [
+              "kesilmiş",
+              "kesildim",
+              "kesilecek"
+            ]
+          ],
+          "explanation": "Вывод учёных: -mIş."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.31.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини утверждение с тем, что это такое.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Dikilitaşlarda tilki kabartmaları var.",
+              "right": "gerçek"
+            },
+            {
+              "left": "Burasının bir tapınak olduğu düşünülüyordu.",
+              "right": "eski hipotez"
+            },
+            {
+              "left": "Artık orada yaşanmış olabileceği düşünülüyor.",
+              "right": "yeni hipotez"
+            },
+            {
+              "left": "Sanki uzaylılar yapmış gibi.",
+              "right": "izlenim"
+            }
+          ],
+          "explanation": "Факт — без оговорок, гипотеза — с düşünülüyor, впечатление — с sanki."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.31.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "varsayım",
+          "options": [
+            "доказательство",
+            "верование",
+            "допущение",
+            "доклад, презентация"
+          ],
+          "answer": 2,
+          "explanation": "varsayım — допущение"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Neden yaptıklarını hâlâ tartışıyoruz.",
+          "options": [
+            "вероятно",
+            "Зачем построили, мы до сих пор обсуждаем.",
+            "великан",
+            "доказательство"
+          ],
+          "answer": 1,
+          "explanation": "Neden yaptıklarını hâlâ tartışıyoruz. — Зачем построили, мы до сих пор обсуждаем."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "dev",
+          "options": [
+            "в итоге",
+            "допущение",
+            "великан",
+            "Теперь считается, что…"
+          ],
+          "answer": 2,
+          "explanation": "dev — великан"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "izlenim",
+          "options": [
+            "факт",
+            "впечатление",
+            "доказательство",
+            "Зачем построили, мы до сих пор обсуждаем."
+          ],
+          "answer": 1,
+          "explanation": "izlenim — впечатление"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Sanki devler yapmış gibi; oysa …",
+          "options": [
+            "Будто великаны построили; а между тем…",
+            "Теперь считается, что…",
+            "великан",
+            "впечатление"
+          ],
+          "answer": 0,
+          "explanation": "Sanki devler yapmış gibi; oysa … — Будто великаны построили; а между тем…"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.31.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Göbeklitepe ve bilinmezler",
+      "description": "Музей анатолийских цивилизаций, временная выставка",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Kural şu: her kartı okuyun, \"gerçek\" ya da \"varsayım\" kutusuna koyun ve nedenini söyleyin. İlk kart: \"Dikilitaşların üzerinde tilki, yaban domuzu ve yılan kabartmaları var.\"",
+            "ru": "Правило такое: читаете карточку, кладёте в коробку «факт» или «догадка» и объясняете почему. Первая карточка: «На колоннах есть рельефы лис, кабанов и змей»."
+          },
+          "options": [
+            {
+              "tr": "Gerçek kutusuna: kabartmaları herkes görebiliyor, bu kanıtlanmış bir şey.",
+              "ru": "В коробку «факт»: рельефы может увидеть каждый, это доказано."
+            },
+            {
+              "tr": "Varsayım kutusuna, çünkü çok eski.",
+              "ru": "В «догадку», потому что очень старое.",
+              "hint": "Возраст не делает факт догадкой: рельефы видны на камне. Это gerçek."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Gerçek kutusuna: kabartmaları herkes görebiliyor, bu kanıtlanmış bir şey. — В коробку «факт»: рельефы может увидеть каждый, это доказано."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "İkinci kart: \"Hayvan figürleri, o dönemin insanlarının inançlarını anlatıyordu.\"",
+            "ru": "Вторая карточка: «Фигуры животных рассказывали о верованиях людей того времени»."
+          },
+          "options": [
+            {
+              "tr": "Varsayım kutusuna: figürlerin inançlarla ilgili olduğu düşünülüyor, ama ne anlattıklarını kesin olarak bilmiyoruz.",
+              "ru": "В «догадку»: считается, что фигуры связаны с верованиями, но что именно они рассказывают, точно не знаем."
+            },
+            {
+              "tr": "Gerçek kutusuna, rehber öyle söyledi.",
+              "ru": "В «факт», гид так сказал.",
+              "hint": "Даже от гида это интерпретация, а не наблюдение. Осторожно: inançlarla ilgili olduğu düşünülüyor."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Varsayım kutusuna: figürlerin inançlarla ilgili olduğu düşünülüyor, ama ne anlattıklarını kesin olarak bilmiyoruz. — В «догадку»: считается, что фигуры связаны с верованиями, но что именно они рассказывают, точно не знаем."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Sunuma şöyle başlayacağım: \"Göbeklitepe'yi sanki dev insanlar yapmış.\"",
+            "ru": "Начну доклад так: «Гёбеклитепе как будто построили великаны»."
+          },
+          "options": [
+            {
+              "tr": "Güzel bir başlangıç, ama \"sanki\" bir izlenim, bilgi değil. Şöyle desen: \"Taşlar o kadar büyük ki sanki devler yapmış gibi; oysa bilim insanlarına göre avcı-toplayıcılar yapmış.\"",
+              "ru": "Хорошее начало, но «как будто» — впечатление, а не информация. Скажи так: «Камни такие огромные, будто их построили великаны; а между тем, по мнению учёных, это сделали охотники-собиратели»."
+            },
+            {
+              "tr": "Olmaz, sanki kullanma.",
+              "ru": "Нельзя, не используй «как будто».",
+              "hint": "Sanki можно — как яркое впечатление. Главное — сразу добавить факт: oysa bilim insanlarına göre…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Güzel bir başlangıç, ama \"sanki\" bir izlenim, bilgi değil. Şöyle desen: \"Taşlar o kadar büyük ki sanki devler yapmış gibi; oysa bilim insanlarına göre avcı-toplayıcılar yapmış.\" — Хорошее начало, но «как будто» — впечатление, а не информация. Скажи так: «Камни такие огромные, будто их построили великаны; а между тем, по мнению учёных, это сделали охотники-собиратели»."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Öğretmen iki hipotez istiyor ve hangisinin gerçek, hangisinin tahmin olduğunu ayırmamızı istiyor.",
+            "ru": "Учительница хочет две гипотезы и чтобы мы разделили, что факт, а что предположение."
+          },
+          "options": [
+            {
+              "tr": "Sonuç olarak, Göbeklitepe'yi kimlerin yaptığını biliyoruz; ama neden yaptıklarını ve neden gömüldüğünü hâlâ tartışıyoruz.",
+              "ru": "В итоге мы знаем, кто построил Гёбеклитепе; но зачем и почему оно оказалось под землёй, мы до сих пор обсуждаем."
+            },
+            {
+              "tr": "Sonuç olarak, Göbeklitepe bir tapınaktı.",
+              "ru": "В итоге Гёбеклитепе был храмом.",
+              "hint": "Вывод не может превращать гипотезу в факт. Закончи открытым вопросом: neden yaptıklarını hâlâ tartışıyoruz."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sonuç olarak, Göbeklitepe'yi kimlerin yaptığını biliyoruz; ama neden yaptıklarını ve neden gömüldüğünü hâlâ tartışıyoruz. — В итоге мы знаем, кто построил Гёбеклитепе; но зачем и почему оно оказалось под землёй, мы до сих пор обсуждаем."
+        }
+      ],
+      "final": {
+        "tr": "Öğretmen iki hipotez istiyor ve hangisinin gerçek, hangisinin tahmin olduğunu ayırmamızı istiyor.",
+        "ru": "Учительница хочет две гипотезы и чтобы мы разделили, что факт, а что предположение."
+      },
+      "character": {
+        "name": "Anadolu Medeniyetleri Müzesi",
+        "role": "Музей анатолийских цивилизаций, временная выставка"
+      }
+    },
+    {
+      "id": "d.b2.31.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Neden yaptıklarını hâlâ tartışıyoruz.» — это…",
+          "options": [
+            "допущение",
+            "Зачем построили, мы до сих пор обсуждаем.",
+            "Теперь считается, что…",
+            "предположение"
+          ],
+          "answer": 1,
+          "explanation": "Neden yaptıklarını hâlâ tartışıyoruz. — Зачем построили, мы до сих пор обсуждаем."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Muhtemelen tören için toplanmışlar.» — это…",
+          "options": [
+            "Вероятно, собирались на обряды.",
+            "великан",
+            "Это доказано.",
+            "предположение"
+          ],
+          "answer": 0,
+          "explanation": "Muhtemelen tören için toplanmışlar. — Вероятно, собирались на обряды."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Ne anlattıklarını kesin olarak bilmiyoruz.» — это…",
+          "options": [
+            "допущение",
+            "Что они рассказывают, точно не знаем.",
+            "предположение",
+            "в итоге"
+          ],
+          "answer": 1,
+          "explanation": "Ne anlattıklarını kesin olarak bilmiyoruz. — Что они рассказывают, точно не знаем."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «доклад, презентация»?",
+          "options": [
+            "varsayım",
+            "kanıt",
+            "yaban domuzu",
+            "sunum"
+          ],
+          "answer": 3,
+          "explanation": "sunum — доклад, презентация"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«kanıt» — это…",
+          "options": [
+            "Будто великаны построили; а между тем…",
+            "доказательство",
+            "Это доказано.",
+            "великан"
+          ],
+          "answer": 1,
+          "explanation": "kanıt — доказательство"
+        }
+      ]
+    }
+  ]
+}
