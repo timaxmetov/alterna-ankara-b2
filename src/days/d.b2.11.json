@@ -1,0 +1,1336 @@
+{
+  "id": "d.b2.11",
+  "day": 11,
+  "title_ru": "Изложить дело устно",
+  "title_tr": "Olayı sözlü anlatmak",
+  "place_ru": "Арбитражная комиссия по делам потребителей",
+  "place_tr": "Tüketici Hakem Heyeti, Çankaya",
+  "can_do": "Я могу структурированно изложить события и свою позицию.",
+  "design": {
+    "name": "b2-heyet",
+    "accent": "#2e6a3a"
+  },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "На страховую выплату ты купил новый ноутбук — и на третий день экран замигал. Сервис держал его 25 рабочих дней и вернул неисправным. Теперь комиссия: три человека напротив и две минуты, чтобы изложить дело.",
+      "can_do": "Я могу изложить события по порядку: факты, ущерб, требование.",
+      "opener": {
+        "skills": [
+          "Объявить план рассказа",
+          "Изложить события по порядку",
+          "Сказать, чего требуешь"
+        ],
+        "grammar": [
+          "номинализация в рассказе",
+          "залоги: onartılamadı",
+          "artık: уже не"
+        ],
+        "words": [
+          "комиссия и заседание",
+          "неисправный товар",
+          "сроки и требование"
+        ]
+      },
+      "prep": {
+        "q": "Что спросит комиссия? Нажми на знакомые слова.",
+        "chips": [
+          "tarih",
+          "fatura",
+          "servis",
+          "arıza",
+          "gün",
+          "talep"
+        ]
+      },
+      "culture": "*Tüketici Hakem Heyeti* — бесплатная комиссия при районной администрации. Обычно она решает по бумагам, но может пригласить стороны. Начни с плана: [[Üç noktada anlatacağım|я расскажу в трёх пунктах]] — комиссия это ценит.",
+      "chapters": [
+        {
+          "time": "10:00 · Heyet salonu",
+          "title": "Две минуты",
+          "caption": "Длинный стол, три члена комиссии, у двери — представитель магазина.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Heyet Başkanı",
+                "ava": "HB",
+                "tr": "Başvurunuzu okuduk. Olayı kısaca, sırasıyla anlatır mısınız?",
+                "ru": "Мы прочитали ваше заявление. Изложите, пожалуйста, коротко и по порядку, что произошло."
+              }
+            },
+            {
+              "choice": {
+                "q": "С чего начать?",
+                "opts": [
+                  {
+                    "tr": "Üç noktada anlatacağım: olaylar, uğradığım zarar ve talebim.",
+                    "ru": "Я расскажу в трёх пунктах: события, понесённый ущерб и моё требование.",
+                    "ok": true,
+                    "then": "Председатель кивает и делает пометку. План в первой фразе показывает, что ты займёшь ровно две минуты."
+                  },
+                  {
+                    "tr": "Çok sinirliyim, mağaza beni kandırdı!",
+                    "ru": "Я очень зол, магазин меня обманул!",
+                    "ok": false,
+                    "then": "Эмоцию комиссия не может проверить. Начни с плана: *üç noktada anlatacağım: olaylar, zarar, talep*."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Bilgisayarı 18 Aralık'ta 28.000 TL'ye satın aldım. Üç gün sonra ekranda titreme başladı.",
+                "ru": "Я купил ноутбук 18 декабря за 28 000 лир. Через три дня экран начал мигать."
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "40 дней с покупки",
+                "unit": "дней",
+                "hint": "Из 40 дней ноутбук работал только три.",
+                "items": [
+                  [
+                    "Работал",
+                    3,
+                    "18–21 декабря."
+                  ],
+                  [
+                    "Ждал приёма в сервис",
+                    12,
+                    "Магазин тянул с направлением."
+                  ],
+                  [
+                    "Был в сервисе",
+                    25,
+                    "Законный срок ремонта — 20 рабочих дней."
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "план в первой фразе",
+                "text": "[[Üç noktada anlatacağım|расскажу в трёх пунктах]] — и дальше слова-вехи: *ilk olarak*, *ardından*, *son olarak*. Слушатель всегда знает, где он.",
+                "ex": [
+                  [
+                    "İlk olarak olayları anlatacağım.",
+                    "Сначала изложу события."
+                  ],
+                  [
+                    "Son olarak talebimi belirteceğim.",
+                    "В конце скажу, чего требую."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Sırasıyla* — «по порядку». Если комиссия просит *sırasıyla anlatın*, держись хронологии: даты важнее оценок."
+            }
+          ]
+        },
+        {
+          "time": "10:03 · Olaylar",
+          "title": "События по порядку",
+          "caption": "Ты держишь папку: чек, акт сервиса, переписка с магазином.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Üye Aylin",
+                "ava": "ÜA",
+                "tr": "Arızayı fark edince mağaza ne yaptı?",
+                "ru": "Что сделал магазин, когда вы заметили неисправность?"
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Mağaza sanki benim hatammış gibi davrandı. Cihaz ancak on iki gün sonra servise gönderildi.",
+                "ru": "Магазин повёл себя так, будто это моя вина. Ноутбук отправили в сервис только через двенадцать дней."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как сказать, чем кончился ремонт?",
+                "opts": [
+                  {
+                    "tr": "Cihaz 25 iş günü serviste kaldı; buna rağmen arıza giderilemedi.",
+                    "ru": "Ноутбук пробыл в сервисе 25 рабочих дней; несмотря на это, неисправность не устранили.",
+                    "ok": true,
+                    "then": "Аылин-ханым записывает «25 iş günü». *Giderilemedi* — «не смогли устранить»: пассив и невозможность в одном слове."
+                  },
+                  {
+                    "tr": "Servis hiçbir şey yapmadı, berbat.",
+                    "ru": "Сервис ничего не сделал, ужасно.",
+                    "ok": false,
+                    "then": "«Ничего не сделал» — оценка. Нужен факт: *25 iş günü serviste kaldı; arıza giderilemedi*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "map",
+                "title": "Путь ноутбука",
+                "hint": "нажми на точку",
+                "points": [
+                  {
+                    "id": "magaza",
+                    "tr": "Mağaza",
+                    "ru": "Магазин на Кызылае",
+                    "x": 70,
+                    "y": 300,
+                    "note": "18 декабря: покупка за 28 000 лир."
+                  },
+                  {
+                    "id": "ev",
+                    "tr": "Ev",
+                    "ru": "Дом",
+                    "x": 220,
+                    "y": 90,
+                    "note": "21 декабря: экран мигает."
+                  },
+                  {
+                    "id": "servis",
+                    "tr": "Servis",
+                    "ru": "Сервис в Остиме",
+                    "x": 400,
+                    "y": 290,
+                    "note": "2 января: приём. 25 рабочих дней, неисправность не устранена."
+                  },
+                  {
+                    "id": "heyet",
+                    "tr": "Heyet",
+                    "ru": "Комиссия",
+                    "x": 600,
+                    "y": 100,
+                    "note": "Сегодня: заявление и заседание."
+                  }
+                ],
+                "route": [
+                  "magaza",
+                  "ev",
+                  "servis",
+                  "heyet"
+                ],
+                "legs": [
+                  "3 gün",
+                  "12 gün",
+                  "25 iş günü"
+                ],
+                "streets": [],
+                "areas": []
+              }
+            },
+            {
+              "note": {
+                "h": "будто: sanki … -mIş gibi",
+                "text": "[[sanki benim hatammış gibi|будто это моя вина]]: *sanki* в начале, *-mIş gibi* в конце. Так передают чужое поведение, не обвиняя напрямую.",
+                "ex": [
+                  [
+                    "Sanki arıza benim yüzümdenmiş gibi davrandılar.",
+                    "Вели себя так, будто неисправность из-за меня."
+                  ],
+                  [
+                    "Sanki hiçbir şey olmamış gibi cevap verdiler.",
+                    "Ответили так, будто ничего не случилось."
+                  ]
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "giderilemedi",
+                "ru": "не смогли устранить",
+                "parts": [
+                  [
+                    "gider",
+                    "устранять",
+                    "корень"
+                  ],
+                  [
+                    "il",
+                    "кем-то",
+                    "пассив"
+                  ],
+                  [
+                    "e",
+                    "смочь",
+                    "возможность"
+                  ],
+                  [
+                    "me",
+                    "не",
+                    "отрицание"
+                  ],
+                  [
+                    "di",
+                    "было",
+                    "прошедшее"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "time": "10:08 · Talep",
+          "title": "Уже не ремонт",
+          "caption": "Представитель магазина Бурак поднимает руку.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Mağaza temsilcisi Burak",
+                "ava": "MB",
+                "tr": "Cihaz kullanıcı hatası nedeniyle arızalanmış olabilir.",
+                "ru": "Устройство могло выйти из строя по вине пользователя."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Servis raporunda «üretim kaynaklı arıza» yazıyor. Rapor ektedir.",
+                "ru": "В акте сервиса написано: «заводской брак». Акт приложен."
+              }
+            },
+            {
+              "choice": {
+                "q": "Комиссия спрашивает, чего ты требуешь.",
+                "opts": [
+                  {
+                    "tr": "Artık onarım değil, bedel iadesi talep ediyorum: 28.000 TL.",
+                    "ru": "Теперь я требую уже не ремонта, а возврата стоимости: 28 000 лир.",
+                    "ok": true,
+                    "then": "Председатель: «Talebiniz anlaşıldı.» *Artık … değil* — «уже не»: ремонт был, не помог, требование изменилось."
+                  },
+                  {
+                    "tr": "Ne yaparsanız yapın.",
+                    "ru": "Делайте что хотите.",
+                    "ok": false,
+                    "then": "Комиссия решает только то, о чём просят. Назови требование и сумму: *artık onarım değil, bedel iadesi talep ediyorum*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Что можно требовать за брак",
+                "left": "мягче",
+                "right": "жёстче",
+                "items": [
+                  {
+                    "tr": "ücretsiz onarım",
+                    "ru": "бесплатный ремонт",
+                    "pos": 10,
+                    "note": "Уже пробовали: не помогло."
+                  },
+                  {
+                    "tr": "ayıp oranında indirim",
+                    "ru": "скидка соразмерно браку",
+                    "pos": 38,
+                    "note": "Если готов оставить вещь себе."
+                  },
+                  {
+                    "tr": "ayıpsız misliyle değişim",
+                    "ru": "замена на исправный",
+                    "pos": 66,
+                    "note": "Новый такой же ноутбук."
+                  },
+                  {
+                    "tr": "bedel iadesi",
+                    "ru": "возврат стоимости",
+                    "pos": 94,
+                    "note": "Вернуть товар и получить деньги."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "уже не: artık … değil",
+                "text": "[[artık onarım değil|уже не ремонт]]: *artık* с отрицанием — «больше не». С утверждением — «теперь уже»: *artık yeter*, «хватит».",
+                "ex": [
+                  [
+                    "Artık onarım istemiyorum.",
+                    "Ремонта я больше не хочу."
+                  ],
+                  [
+                    "Artık bedel iadesi talep ediyorum.",
+                    "Теперь я требую возврата стоимости."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Ayıplı mal* — товар с браком. По турецкому закону у покупателя четыре права: ремонт, скидка, замена или возврат денег. Выбирает покупатель."
+            }
+          ]
+        }
+      ],
+      "end": "План в первой фразе, события по датам, требование с суммой. Во второй части — вопросы комиссии, доводы магазина и решение.",
+      "goals": [
+        [
+          "Üç noktada anlatacağım: olaylar, zarar ve talebim.",
+          "Расскажу в трёх пунктах: события, ущерб, требование."
+        ],
+        [
+          "Bilgisayarı aldıktan üç gün sonra ekranda titreme başladı.",
+          "Через три дня после покупки экран начал мигать."
+        ],
+        [
+          "Mağaza sanki benim hatammış gibi davrandı.",
+          "Магазин повёл себя так, будто это моя вина."
+        ],
+        [
+          "Cihaz 25 iş günü serviste kaldı; buna rağmen arıza giderilemedi.",
+          "Ноутбук был в сервисе 25 рабочих дней, но неисправность не устранили."
+        ],
+        [
+          "Servis raporunda «üretim kaynaklı arıza» yazıyor.",
+          "В акте сервиса написано: «заводской брак»."
+        ],
+        [
+          "Artık onarım değil, bedel iadesi talep ediyorum.",
+          "Теперь я требую уже не ремонта, а возврата стоимости."
+        ]
+      ],
+      "words": [
+        [
+          "heyet",
+          "комиссия"
+        ],
+        [
+          "başvuru",
+          "заявление"
+        ],
+        [
+          "sırasıyla",
+          "по порядку"
+        ],
+        [
+          "arıza",
+          "неисправность"
+        ],
+        [
+          "arızalanmak",
+          "сломаться"
+        ],
+        [
+          "titreme",
+          "мигание, дрожание"
+        ],
+        [
+          "iş günü",
+          "рабочий день"
+        ],
+        [
+          "arızayı gidermek",
+          "устранить неисправность"
+        ],
+        [
+          "üretim kaynaklı",
+          "заводской, производственный"
+        ],
+        [
+          "ayıplı mal",
+          "товар с браком"
+        ],
+        [
+          "bedel iadesi",
+          "возврат стоимости"
+        ],
+        [
+          "sanki",
+          "будто"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Bozuk bir ürünü hiç iade ettin mi? Nasıl anlattın?",
+        "ru": "Ты когда-нибудь возвращал бракованный товар? Как ты объяснял?",
+        "model": "Bir kez kulaklık iade ettim. İlk olarak ne zaman aldığımı, ardından arızayı anlattım. Satıcı sanki ilk kez duyuyormuş gibi davrandı ama sonunda değiştirdi."
+      },
+      "grammar": {
+        "title": "Рассказ для комиссии",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Из разговора — в изложение",
+            "steps": [
+              {
+                "label": "Разговорно",
+                "tr": "Bilgisayarı aldım. Üç gün sonra ekran titredi.",
+                "hl": "titredi",
+                "ru": "Я купил ноутбук. Через три дня экран замигал.",
+                "note": "Две короткие фразы."
+              },
+              {
+                "label": "-DIktAn sonra",
+                "tr": "Bilgisayarı aldıktan üç gün sonra ekran titremeye başladı.",
+                "hl": "aldıktan … sonra",
+                "ru": "Через три дня после покупки экран начал мигать.",
+                "note": "Связываем события во времени."
+              },
+              {
+                "label": "Номинализация",
+                "tr": "Bilgisayarın satın alınmasından üç gün sonra arıza ortaya çıktı.",
+                "hl": "satın alınmasından",
+                "ru": "Через три дня после покупки ноутбука проявилась неисправность.",
+                "note": "-mA + принадлежность + исходный падеж: официальный стиль."
+              },
+              {
+                "label": "Залоги вместе",
+                "tr": "Cihazın servise gönderilmesine rağmen arıza giderilemedi.",
+                "hl": "giderilemedi",
+                "ru": "Хотя устройство отправили в сервис, неисправность не смогли устранить.",
+                "note": "Пассив + невозможность: -il-e-me."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Один глагол — четыре залога",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Кто действует?",
+                "opts": [
+                  {
+                    "label": "Я сам",
+                    "to": "act"
+                  },
+                  {
+                    "label": "Кто-то, неважно кто",
+                    "to": "pas"
+                  },
+                  {
+                    "label": "Я поручил другому",
+                    "to": "caus"
+                  },
+                  {
+                    "label": "Поручили, но не смогли",
+                    "to": "both"
+                  }
+                ]
+              },
+              "act": {
+                "tr": "Bilgisayarı onardım.",
+                "ru": "Я починил ноутбук.",
+                "note": "Действительный залог."
+              },
+              "pas": {
+                "tr": "Bilgisayar onarıldı.",
+                "ru": "Ноутбук починили.",
+                "note": "-Il: пассив, исполнитель неважен."
+              },
+              "caus": {
+                "tr": "Bilgisayarı servise onarttım.",
+                "ru": "Я отдал ноутбук в ремонт.",
+                "note": "-t/-DIr: понудительный, сделал чужими руками."
+              },
+              "both": {
+                "tr": "Bilgisayar onartılamadı.",
+                "ru": "Ноутбук так и не смогли отремонтировать.",
+                "note": "-t-Il-A-mA: понудительный + пассив + невозможность."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Tüketici Hakem Heyeti",
+        "seconds": 120,
+        "situation": "Председатель комиссии просит изложить дело. У тебя две минуты.",
+        "goal": "Изложить дело в трёх частях: события, ущерб, требование.",
+        "steps": [
+          "Объяви план в одной фразе.",
+          "Расскажи события с датами.",
+          "Скажи, что ремонт не помог, и сошлись на акт.",
+          "Назови требование и сумму."
+        ],
+        "model": [
+          [
+            "Heyet Başkanı",
+            "Olayı kısaca anlatır mısınız?",
+            "Изложите коротко, что произошло."
+          ],
+          [
+            "Sen",
+            "Üç noktada anlatacağım: olaylar, zarar ve talebim.",
+            "Расскажу в трёх пунктах: события, ущерб, требование."
+          ],
+          [
+            "Sen",
+            "Bilgisayarı 18 Aralık'ta aldım; üç gün sonra ekranda titreme başladı.",
+            "Я купил ноутбук 18 декабря; через три дня экран начал мигать."
+          ],
+          [
+            "Sen",
+            "Cihaz 25 iş günü serviste kaldı; buna rağmen arıza giderilemedi.",
+            "Ноутбук был в сервисе 25 рабочих дней, но неисправность не устранили."
+          ],
+          [
+            "Sen",
+            "Servis raporunda «üretim kaynaklı arıza» yazıyor.",
+            "В акте сервиса написано: «заводской брак»."
+          ],
+          [
+            "Sen",
+            "Artık onarım değil, 28.000 TL bedel iadesi talep ediyorum.",
+            "Теперь требую не ремонта, а возврата 28 000 лир."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Две минуты перед комиссией",
+          "items": [
+            [
+              "Üç noktada anlatacağım…",
+              "объявить план"
+            ],
+            [
+              "… aldıktan üç gün sonra…",
+              "события с датами"
+            ],
+            [
+              "… arıza giderilemedi.",
+              "результат ремонта"
+            ],
+            [
+              "Artık onarım değil, bedel iadesi talep ediyorum.",
+              "требование"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "gap",
+          "rubric": "Boşlukları dolduralım.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Заполни пропуски.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Üç ___ anlatacağım: olaylar, zarar ve talebim.",
+              "answers": [
+                [
+                  "noktada"
+                ]
+              ],
+              "explanation": "Üç noktada anlatacağım."
+            },
+            {
+              "id": "2",
+              "text": "Bilgisayarı ___ üç gün sonra ekran titremeye başladı.",
+              "answers": [
+                [
+                  "aldıktan"
+                ]
+              ],
+              "explanation": "Bilgisayarı aldıktan üç gün sonra…"
+            },
+            {
+              "id": "3",
+              "text": "Mağaza ___ benim hatammış gibi davrandı.",
+              "answers": [
+                [
+                  "sanki"
+                ]
+              ],
+              "explanation": "Sanki benim hatammış gibi."
+            },
+            {
+              "id": "4",
+              "text": "___ onarım değil, bedel iadesi talep ediyorum.",
+              "answers": [
+                [
+                  "Artık",
+                  "artık"
+                ]
+              ],
+              "explanation": "Artık onarım değil — уже не ремонт."
+            }
+          ]
+        },
+        {
+          "kit": "bank",
+          "rubric": "Kelime bankasından seçelim.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Выбери нужную форму глагола.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Cihaz 25 iş günü serviste kaldı; buna rağmen arıza ___.",
+              "answers": [
+                [
+                  "giderilemedi"
+                ]
+              ],
+              "options": [
+                [
+                  "giderdi",
+                  "giderildi",
+                  "giderilemedi",
+                  "gidermedi"
+                ]
+              ],
+              "explanation": "Giderilemedi — не смогли устранить (пассив + невозможность)."
+            },
+            {
+              "id": "2",
+              "text": "Bilgisayarı yetkili servise ___.",
+              "answers": [
+                [
+                  "onarttım"
+                ]
+              ],
+              "options": [
+                [
+                  "onardım",
+                  "onarttım",
+                  "onarıldım",
+                  "onarılamadım"
+                ]
+              ],
+              "explanation": "Onarttım — отдал в ремонт (понудительный залог)."
+            },
+            {
+              "id": "3",
+              "text": "Bilgisayarın satın ___ üç gün sonra arıza çıktı.",
+              "answers": [
+                [
+                  "alınmasından"
+                ]
+              ],
+              "options": [
+                [
+                  "aldı",
+                  "alınmasından",
+                  "alınca",
+                  "almasına"
+                ]
+              ],
+              "explanation": "Satın alınmasından üç gün sonra — через три дня после покупки."
+            },
+            {
+              "id": "4",
+              "text": "Cihaz servise ___ ama tamir edilmedi.",
+              "answers": [
+                [
+                  "gönderildi"
+                ]
+              ],
+              "options": [
+                [
+                  "gönderdi",
+                  "gönderildi",
+                  "gönderttirdi",
+                  "gönderilemedi"
+                ]
+              ],
+              "explanation": "Gönderildi — отправили (пассив)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "После рассказа — вопросы. Комиссия проверяет даты, магазин ищет твою ошибку. Отвечай коротко, по одному факту за раз, и держи требование.",
+      "can_do": "Я могу отвечать на вопросы комиссии и возражения другой стороны, не теряя позиции.",
+      "opener": {
+        "skills": [
+          "Отвечать коротко и точно",
+          "Отвести довод другой стороны",
+          "Повторить требование в конце"
+        ],
+        "grammar": [
+          "sanki: будто",
+          "artık: уже, больше не",
+          "залоги в ответах"
+        ],
+        "words": [
+          "вопросы и ответы",
+          "довод и возражение",
+          "решение комиссии"
+        ]
+      },
+      "prep": {
+        "q": "Что может спросить магазин? Нажми на знакомые слова.",
+        "chips": [
+          "kutu",
+          "garanti",
+          "düşürmek",
+          "su",
+          "tarih",
+          "servis"
+        ]
+      },
+      "culture": "На заседании говорят по очереди и только через председателя. Перебивать нельзя — дождись: [[Söz alabilir miyim?|можно мне слово?]] Это показывает уважение к комиссии.",
+      "chapters": [
+        {
+          "time": "10:12 · Sorular",
+          "title": "Вопросы комиссии",
+          "caption": "Члены комиссии листают твои документы.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Üye Aylin",
+                "ava": "ÜA",
+                "tr": "Arızayı ilk ne zaman bildirdiniz?",
+                "ru": "Когда вы впервые сообщили о неисправности?"
+              }
+            },
+            {
+              "choice": {
+                "q": "Как ответить?",
+                "opts": [
+                  {
+                    "tr": "21 Aralık'ta, arızayı fark ettiğim gün. Mağazaya yazdığım e-posta Ek 2'de.",
+                    "ru": "21 декабря, в день, когда заметил неисправность. Моё письмо магазину — приложение 2.",
+                    "ok": true,
+                    "then": "Коротко: дата и ссылка на документ. Аылин-ханым находит приложение 2 и кивает."
+                  },
+                  {
+                    "tr": "Hemen bildirdim, çok kez aradım, kimse ilgilenmedi…",
+                    "ru": "Сразу сообщил, звонил много раз, никто не занимался…",
+                    "ok": false,
+                    "then": "«Много раз» не проверить. Назови дату и документ: *21 Aralık'ta; e-posta Ek 2'de*."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Heyet Başkanı",
+                "ava": "HB",
+                "tr": "Servis cihazı size ne zaman iade etti?",
+                "ru": "Когда сервис вернул вам устройство?"
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "6 Şubat'ta. Cihaz bana onarılmadan iade edildi.",
+                "ru": "6 февраля. Мне вернули устройство неотремонтированным."
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Как отвечать комиссии",
+                "left": "размыто",
+                "right": "точно",
+                "items": [
+                  {
+                    "tr": "Bilmem, bir ara…",
+                    "ru": "Не знаю, как-то…",
+                    "pos": 5,
+                    "note": "Комиссия запишет «не помнит»."
+                  },
+                  {
+                    "tr": "Aralık sonunda.",
+                    "ru": "В конце декабря.",
+                    "pos": 34,
+                    "note": "Близко, но не точно."
+                  },
+                  {
+                    "tr": "21 Aralık'ta.",
+                    "ru": "21 декабря.",
+                    "pos": 66,
+                    "note": "Точная дата."
+                  },
+                  {
+                    "tr": "21 Aralık'ta; e-posta Ek 2'de.",
+                    "ru": "21 декабря; письмо в приложении 2.",
+                    "pos": 96,
+                    "note": "Дата и доказательство."
+                  }
+                ]
+              }
+            },
+            {
+              "quirk": "*Onarılmadan iade edildi* — «вернули, не отремонтировав». *-mAdAn* — «не сделав»: удобно, чтобы сказать, чего не случилось."
+            }
+          ]
+        },
+        {
+          "time": "10:18 · Savunma",
+          "title": "Довод магазина",
+          "caption": "Бурак открывает свою папку.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Mağaza temsilcisi Burak",
+                "ava": "MB",
+                "tr": "Cihazın kasasında küçük bir çizik var. Sanki düşürülmüş gibi.",
+                "ru": "На корпусе есть маленькая царапина. Будто его роняли."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Söz alabilir miyim?",
+                "ru": "Можно мне слово?"
+              }
+            },
+            {
+              "choice": {
+                "q": "Председатель даёт слово. Что ответить?",
+                "opts": [
+                  {
+                    "tr": "Çizik servis teslim formunda yok; cihaz servisten bu çizikle döndü. Üstelik servis raporu arızanın üretim kaynaklı olduğunu söylüyor.",
+                    "ru": "Царапины нет в акте приёма сервиса; ноутбук вернулся из сервиса уже с ней. К тому же в акте сервиса сказано, что брак заводской.",
+                    "ok": true,
+                    "then": "Председатель сверяет акт приёма: царапины там нет. Довод магазина снят твоим же документом."
+                  },
+                  {
+                    "tr": "Yalan söylüyorsunuz, hiç düşürmedim!",
+                    "ru": "Вы врёте, я его не ронял!",
+                    "ok": false,
+                    "then": "Обвинение не доказательство. Укажи на документ: *çizik servis teslim formunda yok* — и добавь акт про заводской брак."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "будто: sanki и -mIş gibi у другой стороны",
+                "text": "Магазин говорит [[sanki düşürülmüş gibi|будто его роняли]]: это предположение, а не факт. Отвечай фактом: *formda yok*, *raporda yazıyor*.",
+                "ex": [
+                  [
+                    "Sanki düşürülmüş gibi görünüyor.",
+                    "Выглядит так, будто его роняли."
+                  ],
+                  [
+                    "Bu bir tahmin; raporda böyle bir şey yok.",
+                    "Это предположение; в акте такого нет."
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "time": "Bir hafta sonra · Karar",
+          "title": "Решение",
+          "caption": "Письмо от комиссии через e-Devlet.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Heyet",
+                "ava": "HB",
+                "tr": "Ayıplı malın iadesi karşılığında 28.000 TL'nin tüketiciye ödenmesine karar verilmiştir.",
+                "ru": "Принято решение выплатить потребителю 28 000 лир при возврате товара с браком."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Mağaza ödemeyi yapmazsa ne olur?",
+                "ru": "А если магазин не заплатит?"
+              }
+            },
+            {
+              "b": {
+                "who": "Heyet",
+                "ava": "HB",
+                "tr": "Karar bağlayıcıdır; ödeme yapılmazsa icra yoluyla tahsil edilebilir.",
+                "ru": "Решение обязательно; если не заплатят, сумму можно взыскать через исполнительную службу."
+              }
+            },
+            {
+              "choice": {
+                "q": "Что сделать с решением?",
+                "opts": [
+                  {
+                    "tr": "Kararı mağazaya iletip ödeme için bir tarih soracağım.",
+                    "ru": "Передам решение магазину и спрошу дату выплаты.",
+                    "ok": true,
+                    "then": "Через два дня магазин присылает: «Ödeme 5 iş günü içinde yapılacaktır». Ноутбук возвращается в магазин, деньги — к тебе."
+                  },
+                  {
+                    "tr": "Bekleyeyim, kendileri arar.",
+                    "ru": "Подожду, сами позвонят.",
+                    "ok": false,
+                    "then": "Сами могут и не позвонить. Решение у тебя — передай его магазину и спроси срок выплаты."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "ödenmesine",
+                "ru": "тому, чтобы выплатили",
+                "parts": [
+                  [
+                    "öde",
+                    "платить",
+                    "корень"
+                  ],
+                  [
+                    "n",
+                    "кем-то",
+                    "пассив"
+                  ],
+                  [
+                    "me",
+                    "-ние",
+                    "имя действия"
+                  ],
+                  [
+                    "si",
+                    "его",
+                    "принадлежность"
+                  ],
+                  [
+                    "n",
+                    "соединитель",
+                    "связка"
+                  ],
+                  [
+                    "e",
+                    "кому? чему?",
+                    "дательный: karar vermek"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "Решения *Tüketici Hakem Heyeti* обязательны для обеих сторон. Их можно обжаловать в суде по делам потребителей в течение 15 дней."
+            }
+          ]
+        }
+      ],
+      "end": "Короткие ответы с датами, довод магазина снят актом приёма, требование выполнено: 28 000 лир при возврате ноутбука.",
+      "goals": [
+        [
+          "21 Aralık'ta; e-posta Ek 2'de.",
+          "21 декабря; письмо в приложении 2."
+        ],
+        [
+          "Cihaz bana onarılmadan iade edildi.",
+          "Мне вернули устройство неотремонтированным."
+        ],
+        [
+          "Söz alabilir miyim?",
+          "Можно мне слово?"
+        ],
+        [
+          "Çizik servis teslim formunda yok.",
+          "Царапины нет в акте приёма сервиса."
+        ],
+        [
+          "Bu bir tahmin; raporda böyle bir şey yok.",
+          "Это предположение; в акте такого нет."
+        ],
+        [
+          "Mağaza ödemeyi yapmazsa ne olur?",
+          "А если магазин не заплатит?"
+        ]
+      ],
+      "words": [
+        [
+          "bildirmek",
+          "сообщить"
+        ],
+        [
+          "onarılmadan",
+          "не отремонтировав"
+        ],
+        [
+          "kasa",
+          "корпус"
+        ],
+        [
+          "düşürmek",
+          "уронить"
+        ],
+        [
+          "söz almak",
+          "взять слово"
+        ],
+        [
+          "savunma",
+          "защита, довод стороны"
+        ],
+        [
+          "tahmin",
+          "предположение"
+        ],
+        [
+          "teslim formu",
+          "акт приёма"
+        ],
+        [
+          "karar vermek",
+          "принять решение"
+        ],
+        [
+          "bağlayıcı",
+          "обязательный"
+        ],
+        [
+          "icra",
+          "исполнительная служба"
+        ],
+        [
+          "tüketici",
+          "потребитель"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Bir tartışmada sakin kalmak için ne yaparsın?",
+        "ru": "Что ты делаешь, чтобы оставаться спокойным в споре?",
+        "model": "Kısa cevap veririm ve belgelere dayanırım. Karşı taraf sanki her şeyi biliyormuş gibi konuşsa da ben tarihleri söylerim."
+      },
+      "grammar": {
+        "title": "sanki и artık",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Будто: от факта к впечатлению",
+            "steps": [
+              {
+                "label": "Факт",
+                "tr": "Cihazı düşürdüm.",
+                "hl": "düşürdüm",
+                "ru": "Я уронил устройство.",
+                "note": "Утверждение."
+              },
+              {
+                "label": "Пассив",
+                "tr": "Cihaz düşürülmüş.",
+                "hl": "düşürülmüş",
+                "ru": "Устройство, говорят, роняли.",
+                "note": "-mIş: не видел сам."
+              },
+              {
+                "label": "sanki … gibi",
+                "tr": "Sanki düşürülmüş gibi.",
+                "hl": "Sanki … gibi",
+                "ru": "Будто его роняли.",
+                "note": "Впечатление, а не факт."
+              },
+              {
+                "label": "Ответ",
+                "tr": "Bu bir tahmin; teslim formunda çizik yok.",
+                "hl": "tahmin",
+                "ru": "Это предположение; в акте приёма царапины нет.",
+                "note": "На «будто» отвечай документом."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Что значит artık?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Какая фраза?",
+                "opts": [
+                  {
+                    "label": "С отрицанием",
+                    "to": "neg"
+                  },
+                  {
+                    "label": "С утверждением",
+                    "to": "pos"
+                  },
+                  {
+                    "label": "artık yeter",
+                    "to": "yeter"
+                  },
+                  {
+                    "label": "sanki",
+                    "to": "sanki"
+                  }
+                ]
+              },
+              "neg": {
+                "tr": "Artık onarım istemiyorum.",
+                "ru": "Ремонта я больше не хочу.",
+                "note": "artık + отрицание: больше не."
+              },
+              "pos": {
+                "tr": "Artık bedel iadesi talep ediyorum.",
+                "ru": "Теперь я уже требую возврата денег.",
+                "note": "artık + утверждение: теперь уже."
+              },
+              "yeter": {
+                "tr": "Artık yeter, karar verin.",
+                "ru": "Хватит, решайте.",
+                "note": "Разговорно и резко: не для комиссии."
+              },
+              "sanki": {
+                "tr": "Sanki hiçbir şey olmamış gibi.",
+                "ru": "Будто ничего не случилось.",
+                "note": "sanki — будто; часто с -mIş gibi."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Tüketici Hakem Heyeti",
+        "seconds": 90,
+        "situation": "Комиссия задаёт вопросы, магазин утверждает, что ноутбук роняли.",
+        "goal": "Ответить коротко с датами, взять слово и снять довод магазина документом.",
+        "steps": [
+          "Назови дату, когда сообщил о неисправности.",
+          "Скажи, как вернули ноутбук из сервиса.",
+          "Возьми слово после довода магазина.",
+          "Ответь документом и повтори требование."
+        ],
+        "model": [
+          [
+            "Üye Aylin",
+            "Arızayı ne zaman bildirdiniz?",
+            "Когда вы сообщили о неисправности?"
+          ],
+          [
+            "Sen",
+            "21 Aralık'ta; e-posta Ek 2'de.",
+            "21 декабря; письмо в приложении 2."
+          ],
+          [
+            "Mağaza temsilcisi Burak",
+            "Sanki cihaz düşürülmüş gibi.",
+            "Будто устройство роняли."
+          ],
+          [
+            "Sen",
+            "Söz alabilir miyim? Çizik servis teslim formunda yok.",
+            "Можно мне слово? В акте приёма сервиса царапины нет."
+          ],
+          [
+            "Sen",
+            "Üstelik raporda arızanın üretim kaynaklı olduğu yazıyor.",
+            "К тому же в акте написано, что брак заводской."
+          ],
+          [
+            "Sen",
+            "Bu nedenle bedel iadesi talebimi koruyorum.",
+            "Поэтому я настаиваю на возврате стоимости."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Вопросы и возражения",
+          "items": [
+            [
+              "21 Aralık'ta; e-posta Ek 2'de.",
+              "дата и документ"
+            ],
+            [
+              "Söz alabilir miyim?",
+              "взять слово"
+            ],
+            [
+              "Bu bir tahmin; formda yok.",
+              "снять довод"
+            ],
+            [
+              "Bedel iadesi talebimi koruyorum.",
+              "держать требование"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "tf",
+          "rubric": "Doğru mu, yanlış mı?",
+          "type": "true_false",
+          "difficulty": 2,
+          "instruction": "Верно или нет по истории?",
+          "items": [
+            {
+              "id": "1",
+              "statement": "Kahraman arızayı fark ettiği gün mağazaya yazdı.",
+              "answer": true,
+              "explanation": "21 Aralık'ta, arızayı fark ettiği gün."
+            },
+            {
+              "id": "2",
+              "statement": "Servis cihazı onararak iade etti.",
+              "answer": false,
+              "explanation": "Cihaz onarılmadan iade edildi."
+            },
+            {
+              "id": "3",
+              "statement": "Çizik servis teslim formunda yazıyordu.",
+              "answer": false,
+              "explanation": "Çizik formda yok; cihaz servisten bu çizikle döndü."
+            },
+            {
+              "id": "4",
+              "statement": "Heyet kararı bağlayıcıdır.",
+              "answer": true,
+              "explanation": "Karar bağlayıcıdır; ödeme yapılmazsa icra yoluyla tahsil edilebilir."
+            }
+          ]
+        },
+        {
+          "kit": "sort",
+          "rubric": "Sıralayalım.",
+          "type": "sort_buckets",
+          "difficulty": 2,
+          "instruction": "Разложи фразы по трём частям выступления.",
+          "items": [
+            {
+              "id": "1",
+              "buckets": [
+                {
+                  "id": "olay",
+                  "label": "События"
+                },
+                {
+                  "id": "zarar",
+                  "label": "Ущерб"
+                },
+                {
+                  "id": "talep",
+                  "label": "Требование"
+                }
+              ],
+              "entries": [
+                {
+                  "text": "Bilgisayarı 18 Aralık'ta aldım.",
+                  "bucket": "olay"
+                },
+                {
+                  "text": "Üç gün sonra ekranda titreme başladı.",
+                  "bucket": "olay"
+                },
+                {
+                  "text": "40 günün yalnızca üçünde cihazı kullanabildim.",
+                  "bucket": "zarar"
+                },
+                {
+                  "text": "28.000 TL ödedim ama çalışan bir cihazım yok.",
+                  "bucket": "zarar"
+                },
+                {
+                  "text": "Artık onarım değil, bedel iadesi talep ediyorum.",
+                  "bucket": "talep"
+                }
+              ],
+              "explanation": "События — даты и факты; ущерб — что ты потерял; требование — чего просишь."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,813 @@
+{
+  "topic": "d.b2.11",
+  "exercises": [
+    {
+      "id": "d.b2.11.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Заполни пропуски.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Üç ___ anlatacağım: olaylar, zarar ve talebim.",
+          "answers": [
+            [
+              "noktada"
+            ]
+          ],
+          "explanation": "Üç noktada anlatacağım."
+        },
+        {
+          "id": "2",
+          "text": "Bilgisayarı ___ üç gün sonra ekran titremeye başladı.",
+          "answers": [
+            [
+              "aldıktan"
+            ]
+          ],
+          "explanation": "Bilgisayarı aldıktan üç gün sonra…"
+        },
+        {
+          "id": "3",
+          "text": "Mağaza ___ benim hatammış gibi davrandı.",
+          "answers": [
+            [
+              "sanki"
+            ]
+          ],
+          "explanation": "Sanki benim hatammış gibi."
+        },
+        {
+          "id": "4",
+          "text": "___ onarım değil, bedel iadesi talep ediyorum.",
+          "answers": [
+            [
+              "Artık",
+              "artık"
+            ]
+          ],
+          "explanation": "Artık onarım değil — уже не ремонт."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.11.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Выбери нужную форму глагола.",
+      "description": "Kelime bankasından seçelim.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Cihaz 25 iş günü serviste kaldı; buna rağmen arıza ___.",
+          "answers": [
+            [
+              "giderilemedi"
+            ]
+          ],
+          "options": [
+            [
+              "giderdi",
+              "giderildi",
+              "giderilemedi",
+              "gidermedi"
+            ]
+          ],
+          "explanation": "Giderilemedi — не смогли устранить (пассив + невозможность)."
+        },
+        {
+          "id": "2",
+          "text": "Bilgisayarı yetkili servise ___.",
+          "answers": [
+            [
+              "onarttım"
+            ]
+          ],
+          "options": [
+            [
+              "onardım",
+              "onarttım",
+              "onarıldım",
+              "onarılamadım"
+            ]
+          ],
+          "explanation": "Onarttım — отдал в ремонт (понудительный залог)."
+        },
+        {
+          "id": "3",
+          "text": "Bilgisayarın satın ___ üç gün sonra arıza çıktı.",
+          "answers": [
+            [
+              "alınmasından"
+            ]
+          ],
+          "options": [
+            [
+              "aldı",
+              "alınmasından",
+              "alınca",
+              "almasına"
+            ]
+          ],
+          "explanation": "Satın alınmasından üç gün sonra — через три дня после покупки."
+        },
+        {
+          "id": "4",
+          "text": "Cihaz servise ___ ama tamir edilmedi.",
+          "answers": [
+            [
+              "gönderildi"
+            ]
+          ],
+          "options": [
+            [
+              "gönderdi",
+              "gönderildi",
+              "gönderttirdi",
+              "gönderilemedi"
+            ]
+          ],
+          "explanation": "Gönderildi — отправили (пассив)."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.11.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "iş günü",
+          "options": [
+            "Ноутбук был в сервисе 25 рабочих дней, но неисправность не устранили.",
+            "рабочий день",
+            "В акте сервиса написано: «заводской брак».",
+            "неисправность"
+          ],
+          "answer": 1,
+          "explanation": "iş günü — рабочий день"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "üretim kaynaklı",
+          "options": [
+            "товар с браком",
+            "неисправность",
+            "комиссия",
+            "заводской, производственный"
+          ],
+          "answer": 3,
+          "explanation": "üretim kaynaklı — заводской, производственный"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "heyet",
+          "options": [
+            "Ноутбук был в сервисе 25 рабочих дней, но неисправность не устранили.",
+            "комиссия",
+            "заводской, производственный",
+            "сломаться"
+          ],
+          "answer": 1,
+          "explanation": "heyet — комиссия"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "titreme",
+          "options": [
+            "мигание, дрожание",
+            "комиссия",
+            "возврат стоимости",
+            "В акте сервиса написано: «заводской брак»."
+          ],
+          "answer": 0,
+          "explanation": "titreme — мигание, дрожание"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "arıza",
+          "options": [
+            "неисправность",
+            "комиссия",
+            "Теперь я требую уже не ремонта, а возврата стоимости.",
+            "устранить неисправность"
+          ],
+          "answer": 0,
+          "explanation": "arıza — неисправность"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.11.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Olayı sözlü anlatmak",
+      "description": "Арбитражная комиссия по делам потребителей",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Başvurunuzu okuduk. Olayı kısaca, sırasıyla anlatır mısınız?",
+            "ru": "Мы прочитали ваше заявление. Изложите, пожалуйста, коротко и по порядку, что произошло."
+          },
+          "options": [
+            {
+              "tr": "Üç noktada anlatacağım: olaylar, uğradığım zarar ve talebim.",
+              "ru": "Я расскажу в трёх пунктах: события, понесённый ущерб и моё требование."
+            },
+            {
+              "tr": "Çok sinirliyim, mağaza beni kandırdı!",
+              "ru": "Я очень зол, магазин меня обманул!",
+              "hint": "Эмоцию комиссия не может проверить. Начни с плана: üç noktada anlatacağım: olaylar, zarar, talep."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Üç noktada anlatacağım: olaylar, uğradığım zarar ve talebim. — Я расскажу в трёх пунктах: события, понесённый ущерб и моё требование."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Arızayı fark edince mağaza ne yaptı?",
+            "ru": "Что сделал магазин, когда вы заметили неисправность?"
+          },
+          "options": [
+            {
+              "tr": "Bilgisayarı 18 Aralık'ta 28.000 TL'ye satın aldım. Üç gün sonra ekranda titreme başladı.",
+              "ru": "Я купил ноутбук 18 декабря за 28 000 лир. Через три дня экран начал мигать.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Servis raporunda «üretim kaynaklı arıza» yazıyor. Rapor ektedir.",
+              "ru": "В акте сервиса написано: «заводской брак». Акт приложен.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Mağaza sanki benim hatammış gibi davrandı. Cihaz ancak on iki gün sonra servise gönderildi.",
+              "ru": "Магазин повёл себя так, будто это моя вина. Ноутбук отправили в сервис только через двенадцать дней."
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Mağaza sanki benim hatammış gibi davrandı. Cihaz ancak on iki gün sonra servise gönderildi. — Магазин повёл себя так, будто это моя вина. Ноутбук отправили в сервис только через двенадцать дней."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Arızayı fark edince mağaza ne yaptı?",
+            "ru": "Что сделал магазин, когда вы заметили неисправность?"
+          },
+          "options": [
+            {
+              "tr": "Cihaz 25 iş günü serviste kaldı; buna rağmen arıza giderilemedi.",
+              "ru": "Ноутбук пробыл в сервисе 25 рабочих дней; несмотря на это, неисправность не устранили."
+            },
+            {
+              "tr": "Servis hiçbir şey yapmadı, berbat.",
+              "ru": "Сервис ничего не сделал, ужасно.",
+              "hint": "Ничего не сделал — оценка. Нужен факт: 25 iş günü serviste kaldı; arıza giderilemedi."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Cihaz 25 iş günü serviste kaldı; buna rağmen arıza giderilemedi. — Ноутбук пробыл в сервисе 25 рабочих дней; несмотря на это, неисправность не устранили."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Cihaz kullanıcı hatası nedeniyle arızalanmış olabilir.",
+            "ru": "Устройство могло выйти из строя по вине пользователя."
+          },
+          "options": [
+            {
+              "tr": "Servis raporunda «üretim kaynaklı arıza» yazıyor. Rapor ektedir.",
+              "ru": "В акте сервиса написано: «заводской брак». Акт приложен."
+            },
+            {
+              "tr": "Bilgisayarı 18 Aralık'ta 28.000 TL'ye satın aldım. Üç gün sonra ekranda titreme başladı.",
+              "ru": "Я купил ноутбук 18 декабря за 28 000 лир. Через три дня экран начал мигать.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Mağaza sanki benim hatammış gibi davrandı. Cihaz ancak on iki gün sonra servise gönderildi.",
+              "ru": "Магазин повёл себя так, будто это моя вина. Ноутбук отправили в сервис только через двенадцать дней.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Servis raporunda «üretim kaynaklı arıza» yazıyor. Rapor ektedir. — В акте сервиса написано: «заводской брак». Акт приложен."
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Cihaz kullanıcı hatası nedeniyle arızalanmış olabilir.",
+            "ru": "Устройство могло выйти из строя по вине пользователя."
+          },
+          "options": [
+            {
+              "tr": "Artık onarım değil, bedel iadesi talep ediyorum: 28.000 TL.",
+              "ru": "Теперь я требую уже не ремонта, а возврата стоимости: 28 000 лир."
+            },
+            {
+              "tr": "Ne yaparsanız yapın.",
+              "ru": "Делайте что хотите.",
+              "hint": "Комиссия решает только то, о чём просят. Назови требование и сумму: artık onarım değil, bedel iadesi talep ediyorum."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Artık onarım değil, bedel iadesi talep ediyorum: 28.000 TL. — Теперь я требую уже не ремонта, а возврата стоимости: 28 000 лир."
+        }
+      ],
+      "final": {
+        "tr": "Cihaz kullanıcı hatası nedeniyle arızalanmış olabilir.",
+        "ru": "Устройство могло выйти из строя по вине пользователя."
+      },
+      "character": {
+        "name": "Tüketici Hakem Heyeti, Çankaya",
+        "role": "Арбитражная комиссия по делам потребителей"
+      }
+    },
+    {
+      "id": "d.b2.11.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«arızalanmak» — это…",
+          "options": [
+            "возврат стоимости",
+            "сломаться",
+            "товар с браком",
+            "Магазин повёл себя так, будто это моя вина."
+          ],
+          "answer": 1,
+          "explanation": "arızalanmak — сломаться"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Cihaz 25 iş günü serviste kaldı; buna rağmen arıza giderilemedi.» — это…",
+          "options": [
+            "Ноутбук был в сервисе 25 рабочих дней, но неисправность не устранили.",
+            "сломаться",
+            "товар с браком",
+            "устранить неисправность"
+          ],
+          "answer": 0,
+          "explanation": "Cihaz 25 iş günü serviste kaldı; buna rağmen arıza giderilemedi. — Ноутбук был в сервисе 25 рабочих дней, но неисправность не устранили."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«üretim kaynaklı» — это…",
+          "options": [
+            "заводской, производственный",
+            "сломаться",
+            "мигание, дрожание",
+            "устранить неисправность"
+          ],
+          "answer": 0,
+          "explanation": "üretim kaynaklı — заводской, производственный"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «мигание, дрожание»?",
+          "options": [
+            "sanki",
+            "Servis raporunda «üretim kaynaklı arıza» yazıyor.",
+            "titreme",
+            "Mağaza sanki benim hatammış gibi davrandı."
+          ],
+          "answer": 2,
+          "explanation": "titreme — мигание, дрожание"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Üç noktada anlatacağım: olaylar, zarar ve talebim.» — это…",
+          "options": [
+            "Расскажу в трёх пунктах: события, ущерб, требование.",
+            "неисправность",
+            "сломаться",
+            "Теперь я требую уже не ремонта, а возврата стоимости."
+          ],
+          "answer": 0,
+          "explanation": "Üç noktada anlatacağım: olaylar, zarar ve talebim. — Расскажу в трёх пунктах: события, ущерб, требование."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.11.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по истории?",
+      "description": "Doğru mu, yanlış mı?",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Kahraman arızayı fark ettiği gün mağazaya yazdı.",
+          "answer": true,
+          "explanation": "21 Aralık'ta, arızayı fark ettiği gün."
+        },
+        {
+          "id": "2",
+          "statement": "Servis cihazı onararak iade etti.",
+          "answer": false,
+          "explanation": "Cihaz onarılmadan iade edildi."
+        },
+        {
+          "id": "3",
+          "statement": "Çizik servis teslim formunda yazıyordu.",
+          "answer": false,
+          "explanation": "Çizik formda yok; cihaz servisten bu çizikle döndü."
+        },
+        {
+          "id": "4",
+          "statement": "Heyet kararı bağlayıcıdır.",
+          "answer": true,
+          "explanation": "Karar bağlayıcıdır; ödeme yapılmazsa icra yoluyla tahsil edilebilir."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.11.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "sort_buckets",
+      "instruction": "Разложи фразы по трём частям выступления.",
+      "description": "Sıralayalım.",
+      "items": [
+        {
+          "id": "1",
+          "buckets": [
+            {
+              "id": "olay",
+              "label": "События"
+            },
+            {
+              "id": "zarar",
+              "label": "Ущерб"
+            },
+            {
+              "id": "talep",
+              "label": "Требование"
+            }
+          ],
+          "entries": [
+            {
+              "text": "Bilgisayarı 18 Aralık'ta aldım.",
+              "bucket": "olay"
+            },
+            {
+              "text": "Üç gün sonra ekranda titreme başladı.",
+              "bucket": "olay"
+            },
+            {
+              "text": "40 günün yalnızca üçünde cihazı kullanabildim.",
+              "bucket": "zarar"
+            },
+            {
+              "text": "28.000 TL ödedim ama çalışan bir cihazım yok.",
+              "bucket": "zarar"
+            },
+            {
+              "text": "Artık onarım değil, bedel iadesi talep ediyorum.",
+              "bucket": "talep"
+            }
+          ],
+          "explanation": "События — даты и факты; ущерб — что ты потерял; требование — чего просишь."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.11.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "tahmin",
+          "options": [
+            "потребитель",
+            "уронить",
+            "предположение",
+            "Царапины нет в акте приёма сервиса."
+          ],
+          "answer": 2,
+          "explanation": "tahmin — предположение"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "bildirmek",
+          "options": [
+            "сообщить",
+            "взять слово",
+            "уронить",
+            "защита, довод стороны"
+          ],
+          "answer": 0,
+          "explanation": "bildirmek — сообщить"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Çizik servis teslim formunda yok.",
+          "options": [
+            "обязательный",
+            "Можно мне слово?",
+            "21 декабря; письмо в приложении 2.",
+            "Царапины нет в акте приёма сервиса."
+          ],
+          "answer": 3,
+          "explanation": "Çizik servis teslim formunda yok. — Царапины нет в акте приёма сервиса."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Mağaza ödemeyi yapmazsa ne olur?",
+          "options": [
+            "корпус",
+            "Мне вернули устройство неотремонтированным.",
+            "А если магазин не заплатит?",
+            "Это предположение; в акте такого нет."
+          ],
+          "answer": 2,
+          "explanation": "Mağaza ödemeyi yapmazsa ne olur? — А если магазин не заплатит?"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Bu bir tahmin; raporda böyle bir şey yok.",
+          "options": [
+            "уронить",
+            "А если магазин не заплатит?",
+            "Это предположение; в акте такого нет.",
+            "акт приёма"
+          ],
+          "answer": 2,
+          "explanation": "Bu bir tahmin; raporda böyle bir şey yok. — Это предположение; в акте такого нет."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.11.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Olayı sözlü anlatmak",
+      "description": "Арбитражная комиссия по делам потребителей",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Arızayı ilk ne zaman bildirdiniz?",
+            "ru": "Когда вы впервые сообщили о неисправности?"
+          },
+          "options": [
+            {
+              "tr": "21 Aralık'ta, arızayı fark ettiğim gün. Mağazaya yazdığım e-posta Ek 2'de.",
+              "ru": "21 декабря, в день, когда заметил неисправность. Моё письмо магазину — приложение 2."
+            },
+            {
+              "tr": "Hemen bildirdim, çok kez aradım, kimse ilgilenmedi…",
+              "ru": "Сразу сообщил, звонил много раз, никто не занимался…",
+              "hint": "Много раз не проверить. Назови дату и документ: 21 Aralık'ta; e-posta Ek 2'de."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: 21 Aralık'ta, arızayı fark ettiğim gün. Mağazaya yazdığım e-posta Ek 2'de. — 21 декабря, в день, когда заметил неисправность. Моё письмо магазину — приложение 2."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Servis cihazı size ne zaman iade etti?",
+            "ru": "Когда сервис вернул вам устройство?"
+          },
+          "options": [
+            {
+              "tr": "Söz alabilir miyim?",
+              "ru": "Можно мне слово?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Mağaza ödemeyi yapmazsa ne olur?",
+              "ru": "А если магазин не заплатит?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "6 Şubat'ta. Cihaz bana onarılmadan iade edildi.",
+              "ru": "6 февраля. Мне вернули устройство неотремонтированным."
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: 6 Şubat'ta. Cihaz bana onarılmadan iade edildi. — 6 февраля. Мне вернули устройство неотремонтированным."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Cihazın kasasında küçük bir çizik var. Sanki düşürülmüş gibi.",
+            "ru": "На корпусе есть маленькая царапина. Будто его роняли."
+          },
+          "options": [
+            {
+              "tr": "Mağaza ödemeyi yapmazsa ne olur?",
+              "ru": "А если магазин не заплатит?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Söz alabilir miyim?",
+              "ru": "Можно мне слово?"
+            },
+            {
+              "tr": "6 Şubat'ta. Cihaz bana onarılmadan iade edildi.",
+              "ru": "6 февраля. Мне вернули устройство неотремонтированным.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Söz alabilir miyim? — Можно мне слово?"
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Cihazın kasasında küçük bir çizik var. Sanki düşürülmüş gibi.",
+            "ru": "На корпусе есть маленькая царапина. Будто его роняли."
+          },
+          "options": [
+            {
+              "tr": "Çizik servis teslim formunda yok; cihaz servisten bu çizikle döndü. Üstelik servis raporu arızanın üretim kaynaklı olduğunu söylüyor.",
+              "ru": "Царапины нет в акте приёма сервиса; ноутбук вернулся из сервиса уже с ней. К тому же в акте сервиса сказано, что брак заводской."
+            },
+            {
+              "tr": "Yalan söylüyorsunuz, hiç düşürmedim!",
+              "ru": "Вы врёте, я его не ронял!",
+              "hint": "Обвинение не доказательство. Укажи на документ: çizik servis teslim formunda yok — и добавь акт про заводской брак."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Çizik servis teslim formunda yok; cihaz servisten bu çizikle döndü. Üstelik servis raporu arızanın üretim kaynaklı olduğunu söylüyor. — Царапины нет в акте приёма сервиса; ноутбук вернулся из сервиса уже с ней. К тому же в акте сервиса сказано, что брак заводской."
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Ayıplı malın iadesi karşılığında 28.000 TL'nin tüketiciye ödenmesine karar verilmiştir.",
+            "ru": "Принято решение выплатить потребителю 28 000 лир при возврате товара с браком."
+          },
+          "options": [
+            {
+              "tr": "6 Şubat'ta. Cihaz bana onarılmadan iade edildi.",
+              "ru": "6 февраля. Мне вернули устройство неотремонтированным.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Söz alabilir miyim?",
+              "ru": "Можно мне слово?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Mağaza ödemeyi yapmazsa ne olur?",
+              "ru": "А если магазин не заплатит?"
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Mağaza ödemeyi yapmazsa ne olur? — А если магазин не заплатит?"
+        }
+      ],
+      "final": {
+        "tr": "Karar bağlayıcıdır; ödeme yapılmazsa icra yoluyla tahsil edilebilir.",
+        "ru": "Решение обязательно; если не заплатят, сумму можно взыскать через исполнительную службу."
+      },
+      "character": {
+        "name": "Tüketici Hakem Heyeti, Çankaya",
+        "role": "Арбитражная комиссия по делам потребителей"
+      }
+    },
+    {
+      "id": "d.b2.11.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«tüketici» — это…",
+          "options": [
+            "акт приёма",
+            "потребитель",
+            "обязательный",
+            "А если магазин не заплатит?"
+          ],
+          "answer": 1,
+          "explanation": "tüketici — потребитель"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Çizik servis teslim formunda yok.» — это…",
+          "options": [
+            "взять слово",
+            "предположение",
+            "Царапины нет в акте приёма сервиса.",
+            "обязательный"
+          ],
+          "answer": 2,
+          "explanation": "Çizik servis teslim formunda yok. — Царапины нет в акте приёма сервиса."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«tahmin» — это…",
+          "options": [
+            "предположение",
+            "не отремонтировав",
+            "21 декабря; письмо в приложении 2.",
+            "Можно мне слово?"
+          ],
+          "answer": 0,
+          "explanation": "tahmin — предположение"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«21 Aralık'ta; e-posta Ek 2'de.» — это…",
+          "options": [
+            "Мне вернули устройство неотремонтированным.",
+            "корпус",
+            "21 декабря; письмо в приложении 2.",
+            "исполнительная служба"
+          ],
+          "answer": 2,
+          "explanation": "21 Aralık'ta; e-posta Ek 2'de. — 21 декабря; письмо в приложении 2."
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«karar vermek» — это…",
+          "options": [
+            "А если магазин не заплатит?",
+            "принять решение",
+            "уронить",
+            "21 декабря; письмо в приложении 2."
+          ],
+          "answer": 1,
+          "explanation": "karar vermek — принять решение"
+        }
+      ]
+    }
+  ]
+}
