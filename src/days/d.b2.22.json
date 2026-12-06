@@ -1,0 +1,336 @@
+{
+  "id": "d.b2.22",
+  "day": 22,
+  "title_ru": "Кызылай и Тунали: ритм столицы",
+  "title_tr": "Kızılay ve Tunalı: başkent ritmi",
+  "place_ru": "Площадь Кызылай и улица Тунали Хильми",
+  "place_tr": "Kızılay Meydanı, Tunalı Hilmi Caddesi",
+  "can_do": "Я могу описать социальную среду города, опираясь на оценки и доли.",
+  "design": { "name": "b2-ritim", "accent": "#5c4d9a" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Задание на курсах турецкого: социальный портрет района, 250 слов, с данными. Дениз предлагает собрать данные самим: полчаса у выхода из метро на Кызылае в шесть вечера, полчаса на Тунали в субботу. Блокнот, ручка, счётчик в телефоне.",
+      "can_do": "Я могу собрать простые данные и описать людей района через доли, а не через стереотипы.",
+      "opener": {
+        "skills": ["Обобщать осторожно", "Говорить долями: половина, треть", "Противопоставлять с oysa"],
+        "grammar": ["-CA: yüzlerce, gençlerce", "oysa: а на деле", "-DAn dolayı: из-за"],
+        "words": ["доли и оценки", "городская среда", "профессии и группы"]
+      },
+      "prep": { "q": "Кого встретишь в центре Анкары вечером? Нажми на знакомые слова.", "chips": ["öğrenci", "memur", "kitapçı", "kafe", "metro", "kalabalık"] },
+      "culture": "Анкару называют городом чиновников: министерства рядом с Кызылаем. А ещё это город студентов: несколько крупных университетов в двух шагах от центра. Поэтому центр днём деловой, а вечером молодой. Говорить о людях лучше долями — [[yarısından fazlası|больше половины]] — а не словами «все» и «никто».",
+      "chapters": [
+        {
+          "time": "Salı 18:00 · Kızılay metro çıkışı",
+          "title": "Двести прохожих",
+          "caption": "Дениз считает, ты записываешь.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Yarım saatte iki yüz kişi saydık. Takım elbiseli, yaka kartlı olanlar seksen; sırt çantalı gençler yetmiş; geri kalanı karışık.", "ru": "За полчаса насчитали двести человек. В костюмах и с бейджами — восемьдесят; молодёжи с рюкзаками — семьдесят; остальные — разные." } },
+            { "b": { "who": "Sen", "tr": "Yani her beş kişiden ikisi ofisten çıkıyor.", "ru": "То есть двое из каждых пяти идут из офиса." } },
+            { "choice": {
+                "q": "Как обобщить в тексте?",
+                "opts": [
+                  { "tr": "Akşam altıda metro çıkışından geçenlerin yaklaşık %40'ı ofis çalışanı, üçte birinden fazlası öğrenci görünümünde.", "ru": "В шесть вечера примерно 40% проходящих через выход метро — офисные работники, больше трети выглядят как студенты.", "ok": true, "then": "Доля, время, место и осторожное *görünümünde* — ты ведь не спрашивал паспорта. Дениз: «İşte veri böyle yazılır.»" },
+                  { "tr": "Kızılay'da herkes memur.", "ru": "На Кызылае все — чиновники.", "ok": false, "then": "Это стереотип, а не данные: студентов почти столько же. Скажи долями: *yaklaşık %40'ı…, üçte birinden fazlası…*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Кызылай, вторник, 18:00", "unit": "чел.", "hint": "Офис и учёба почти поровну — центр в это время работает на две аудитории.", "items": [["Офис: костюм, бейдж", 80, "Около 40%."], ["Студенты: рюкзак", 70, "35%."], ["Остальные", 50, "Пенсионеры, семьи, туристы."]] } },
+            { "note": { "h": "-CA: сотни и «кем»", "text": "[[yüzlerce|сотни]] после числа — множество. В книжном стиле *-CA* называет и исполнителя: [[gençlerce sevilen|любимый молодёжью]].", "ex": [["Her akşam yüzlerce kişi buradan geçiyor.", "Каждый вечер здесь проходят сотни людей."], ["Öğrencilerce tercih edilen kafeler", "кафе, которые выбирают студенты"]] } },
+            { "quirk": "*Görünümünde* — «на вид, выглядит как». Честное слово для наблюдения со стороны: *öğrenci görünümünde*." }
+          ]
+        },
+        {
+          "time": "18:40 · Konur Sokak",
+          "title": "Книжная улица",
+          "caption": "Букинист за прилавком, книги до потолка.",
+          "blocks": [
+            { "b": { "who": "Sahaf Hüseyin Bey", "ava": "HB", "tr": "Müşterilerimin çoğu öğrenci. Yeni kitap pahalı olduğundan dolayı ikinci el ders kitapları çok aranıyor.", "ru": "Большинство моих покупателей — студенты. Из-за того что новые книги дорогие, подержанные учебники очень востребованы." } },
+            { "b": { "who": "Sahaf Hüseyin Bey", "ava": "HB", "tr": "Eskiden bu sokakta yirmiden fazla kitapçı vardı; şimdi yarısı kafe oldu.", "ru": "Раньше на этой улице было больше двадцати книжных; теперь половина стала кафе." } },
+            { "choice": {
+                "q": "Как записать его слова для портрета?",
+                "opts": [
+                  { "tr": "Bir sahafa göre müşterilerin çoğu öğrenci; ikinci el kitaplara ilgi, yeni kitapların pahalılığından dolayı artmış.", "ru": "По словам букиниста, большинство покупателей — студенты; интерес к подержанным книгам вырос из-за дороговизны новых.", "ok": true, "then": "Источник (*bir sahafa göre*), доля (*çoğu*) и причина (*-dAn dolayı*). Одна фраза — и это уже аргумент, а не впечатление." },
+                  { "tr": "Artık kimse kitap okumuyor.", "ru": "Сейчас никто не читает книги.", "ok": false, "then": "Букинист сказал обратное: студенты покупают. Передай его слова с источником: *bir sahafa göre…, -dAn dolayı*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Сколько: от «никто» до «все»", "left": "почти никто", "right": "почти все",
+                "items": [
+                  { "tr": "pek azı", "ru": "очень немногие", "pos": 6, "note": "Меньше 10%." },
+                  { "tr": "bir kısmı", "ru": "часть", "pos": 32, "note": "Неопределённо: лучше с цифрой." },
+                  { "tr": "yarısından fazlası", "ru": "больше половины", "pos": 64, "note": "Точнее, чем «многие»." },
+                  { "tr": "büyük çoğunluğu", "ru": "подавляющее большинство", "pos": 94, "note": "80% и больше." }
+                ]
+            } },
+            { "note": { "h": "из-за: -DIğIndAn dolayı", "text": "[[pahalı olduğundan dolayı|из-за того что дорого]] — причина-факт. С существительным короче: [[pahalılığından dolayı|из-за дороговизны]].", "ex": [["Bakanlıklara yakın olduğundan dolayı kiralar yüksek.", "Из-за близости к министерствам аренда высокая."], ["Kalabalıktan dolayı metroya binemedik.", "Из-за толпы мы не смогли сесть в метро."]] } },
+            { "quirk": "*Sahaf* — букинист, продавец старых книг. Слово арабского происхождения, от «листы, страницы»." }
+          ]
+        },
+        {
+          "time": "Cumartesi 21:00 · Tunalı Hilmi",
+          "title": "Тот же город, другой ритм",
+          "caption": "Субботний вечер, кафе до самого Куглу-парка.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Yine iki yüz kişi. Ama bak: takım elbise neredeyse yok. Çoğu yirmili, otuzlu yaşlarda; aileler de var.", "ru": "Опять двести человек. Но смотри: костюмов почти нет. Большинству двадцать-тридцать с небольшим; есть и семьи." } },
+            { "choice": {
+                "q": "Как сравнить два района одной фразой?",
+                "opts": [
+                  { "tr": "Kızılay hafta içi akşam ofis ve okul trafiğiyle dolu; oysa Tunalı'yı cumartesi gecesi genç çalışanlar dolduruyor.", "ru": "Кызылай в будний вечер полон офисного и студенческого потока; а Тунали в субботу вечером заполняет работающая молодёжь.", "ok": true, "then": "*Oysa* поставил два наблюдения рядом и показал контраст. Это ядро будущего текста." },
+                  { "tr": "Tunalı daha güzel.", "ru": "Тунали красивее.", "ok": false, "then": "Это вкус, а не портрет. Сравни людей и время: *Kızılay … ; oysa Tunalı'yı … dolduruyor*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Тунали, суббота, 21:00", "unit": "чел.", "hint": "Почти половина — работающая молодёжь; студентов меньше, чем на Кызылае.", "items": [["Молодые работающие", 90, "45%."], ["Студенты", 60, "30%."], ["Семьи", 30, "15%."], ["Остальные", 20, "10%."]] } },
+            { "viz": { "type": "anatomy", "word": "gençlerce", "ru": "молодёжью", "parts": [["genç", "молодой", "корень"], ["ler", "-ые", "множественное"], ["ce", "кем, со стороны", "-CA"]] } },
+            { "quirk": "*Yirmili yaşlarda* — «в двадцать с чем-то лет». *Otuzlu, kırklı yaşlar* — тридцать и сорок с лишним." }
+          ]
+        }
+      ],
+      "end": "Два района, два подсчёта по двести человек: Кызылай в будний вечер — офис и учёба почти поровну, Тунали в субботу — работающая молодёжь. Ты говорил долями, ссылался на источник и противопоставлял через *oysa*. Во второй части — радиорепортаж, хозяин кафе и текст на 250 слов.",
+      "goals": [
+        ["Geçenlerin yaklaşık %40'ı ofis çalışanı.", "Примерно 40% прохожих — офисные работники."],
+        ["Üçte birinden fazlası öğrenci görünümünde.", "Больше трети выглядят как студенты."],
+        ["Bir sahafa göre müşterilerin çoğu öğrenci.", "По словам букиниста, большинство покупателей — студенты."],
+        ["Pahalılığından dolayı ikinci el kitaplar aranıyor.", "Из-за дороговизны ищут подержанные книги."],
+        ["Kızılay ofis trafiğiyle dolu; oysa Tunalı'yı gençler dolduruyor.", "Кызылай полон офисного потока; а Тунали заполняет молодёжь."],
+        ["Öğrencilerce tercih edilen kafeler", "кафе, которые выбирают студенты"]
+      ],
+      "words": [
+        ["oran", "доля, процент"],
+        ["yarısından fazlası", "больше половины"],
+        ["üçte biri", "треть"],
+        ["çoğunluk", "большинство"],
+        ["bir kısmı", "часть"],
+        ["pek azı", "очень немногие"],
+        ["memur", "госслужащий"],
+        ["ofis çalışanı", "офисный работник"],
+        ["görünümünde", "на вид, похожий на"],
+        ["sahaf", "букинист"],
+        ["ikinci el", "подержанный"],
+        ["yüzlerce", "сотни"],
+        ["semt", "район"],
+        ["ritim", "ритм"]
+      ],
+      "yasiz": {
+        "tr": "Yaşadığın semtte akşamları sokakta en çok kimleri görürsün?",
+        "ru": "Кого ты чаще всего видишь вечером на улицах своего района?",
+        "model": "Akşamları çoğunlukla köpeğini gezdirenleri görürüm; oysa sabahları sokak öğrencilerle dolu oluyor."
+      },
+      "grammar": {
+        "title": "Говорить о людях долями",
+        "viz": [
+          { "type": "steps", "title": "От наблюдения к тексту", "steps": [
+            { "label": "Подсчёт", "tr": "İki yüz kişiden sekseni ofis çalışanı.", "hl": "İki yüz kişiden sekseni", "ru": "Из двухсот человек восемьдесят — офисные работники.", "note": "-dAn + число + принадлежность." },
+            { "label": "Доля", "tr": "Yani yaklaşık %40'ı.", "hl": "%40'ı", "ru": "То есть примерно 40%.", "note": "Процент читается yüzde kırk." },
+            { "label": "Причина", "tr": "Bakanlıklara yakınlığından dolayı.", "hl": "dolayı", "ru": "Из-за близости к министерствам.", "note": "-DAn dolayı." },
+            { "label": "Контраст", "tr": "Oysa cumartesi akşamı tablo değişiyor.", "hl": "Oysa", "ru": "А в субботу вечером картина меняется.", "note": "oysa — противопоставление." }
+          ] },
+          { "type": "flow", "title": "Как назвать долю?", "start": "q", "nodes": {
+            "q": { "q": "Сколько примерно?", "opts": [{ "label": "Меньше 10%", "to": "az" }, { "label": "Около трети", "to": "ucte" }, { "label": "Больше половины", "to": "yari" }, { "label": "Почти все", "to": "cogu" }] },
+            "az": { "tr": "Takım elbiselilerin oranı çok düşük; pek azı.", "ru": "Людей в костюмах очень мало; единицы.", "note": "pek azı." },
+            "ucte": { "tr": "Geçenlerin üçte biri öğrenci.", "ru": "Треть прохожих — студенты.", "note": "üçte bir(i)." },
+            "yari": { "tr": "Müşterilerin yarısından fazlası öğrenci.", "ru": "Больше половины покупателей — студенты.", "note": "yarısından fazlası." },
+            "cogu": { "tr": "Büyük çoğunluğu yirmili yaşlarda.", "ru": "Подавляющему большинству за двадцать.", "note": "büyük çoğunluğu." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Kızılay metro çıkışı", "seconds": 60,
+        "situation": "Дениз спрашивает, что ты напишешь по итогам подсчёта.",
+        "goal": "Описать людей района долями, с причиной и контрастом.",
+        "steps": ["Назови подсчёт.", "Переведи в доли.", "Объясни причину через dolayı.", "Противопоставь с oysa."],
+        "model": [
+          ["Deniz", "Ne yazacaksın?", "Что напишешь?"],
+          ["Sen", "Yarım saatte iki yüz kişi geçti.", "За полчаса прошло двести человек."],
+          ["Sen", "Yaklaşık %40'ı ofis çalışanı, üçte birinden fazlası öğrenci.", "Примерно 40% — офисные работники, больше трети — студенты."],
+          ["Sen", "Bakanlıklara ve üniversitelere yakınlığından dolayı böyle.", "Так из-за близости к министерствам и университетам."],
+          ["Deniz", "Tunalı'yla karşılaştıracak mısın?", "Сравнишь с Тунали?"],
+          ["Sen", "Evet: oysa Tunalı'da cumartesi gecesi genç çalışanlar çoğunlukta.", "Да: а на Тунали в субботу вечером больше работающей молодёжи."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Портрет района", "items": [["İki yüz kişiden sekseni…", "подсчёт"], ["yarısından fazlası, üçte biri", "доли"], ["… yakınlığından dolayı", "причина"], ["Oysa Tunalı'da…", "контраст"]] }
+      ],
+      "practice": [
+        {
+          "kit": "answer", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 2,
+          "instruction": "Ответь на вопросы по тексту полным предложением с долей или причиной.",
+          "items": [
+            { "id": "1", "task": "Kızılay'da akşam altıda geçenlerin ne kadarı ofis çalışanı?", "model": "Geçenlerin yaklaşık %40'ı ofis çalışanı.", "answer": "Geçenlerin yaklaşık %40'ı ofis çalışanı.", "explanation": "80 из 200 = 40%." },
+            { "id": "2", "task": "İkinci el kitaplar neden çok aranıyor?", "model": "Yeni kitapların pahalılığından dolayı ikinci el kitaplar çok aranıyor.", "answer": "Yeni kitapların pahalılığından dolayı ikinci el kitaplar çok aranıyor.", "explanation": "-DAn dolayı — причина." },
+            { "id": "3", "task": "Tunalı Kızılay'dan nasıl farklı?", "model": "Kızılay'da ofis çalışanları ve öğrenciler çok; oysa Tunalı'da cumartesi gecesi genç çalışanlar çoğunlukta.", "answer": "Kızılay'da ofis çalışanları ve öğrenciler çok; oysa Tunalı'da cumartesi gecesi genç çalışanlar çoğunlukta.", "explanation": "oysa — противопоставление двух фактов." }
+          ]
+        },
+        {
+          "kit": "tf", "rubric": "Doğru mu, yanlış mı?", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по тексту?",
+          "items": [
+            { "id": "1", "statement": "Kızılay'da sayılan kişilerin yarısından fazlası öğrenci.", "answer": false, "explanation": "70 из 200 — это 35%, то есть больше трети, но меньше половины." },
+            { "id": "2", "statement": "Sahafa göre müşterilerin çoğu öğrenci.", "answer": true, "explanation": "«Müşterilerimin çoğu öğrenci.»" },
+            { "id": "3", "statement": "Konur Sokak'taki kitapçıların yarısı kafe olmuş.", "answer": true, "explanation": "«…şimdi yarısı kafe oldu.»" },
+            { "id": "4", "statement": "Tunalı'da cumartesi gecesi takım elbiseliler çoğunlukta.", "answer": false, "explanation": "«…takım elbise neredeyse yok.»" }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Данные есть, но мало. По радио как раз идёт репортаж о ритме столицы, а хозяин кафе на Тунали согласился ответить на три вопроса. Потом — текст на 250 слов, где каждая цифра на своём месте.",
+      "can_do": "Я могу понять данные на слух и написать социальный портрет района на 250 слов.",
+      "opener": {
+        "skills": ["Выписать цифры из репортажа", "Взять короткое интервью", "Написать портрет района"],
+        "grammar": ["oysa в тексте", "-CA: saatlerce, gençlerce", "dolayı в выводе"],
+        "words": ["аренда и цены", "будни и выходные", "структура текста"]
+      },
+      "prep": { "q": "Что спросить у хозяина кафе? Нажми на знакомые слова.", "chips": ["müşteri", "hafta sonu", "kira", "fiyat", "öğrenci", "değişim"] },
+      "culture": "В турецком тексте о городе принято ссылаться на источник даже в мелочи: *bir esnafa göre*, *gözlemlerimize göre*. Это не канцелярит, а честность: читатель видит, где цифра, а где мнение.",
+      "chapters": [
+        {
+          "time": "Pazar 10:00 · Radyo",
+          "title": "Репортаж «Ритм столицы»",
+          "caption": "Ты слушаешь и выписываешь цифры.",
+          "blocks": [
+            { "b": { "who": "Radyo", "ava": "RD", "tr": "Kızılay, metro hatlarının kesiştiği noktada yer aldığından dolayı her gün yüz binlerce kişinin geçtiği bir merkez. Gündüz bürokrasinin, akşam ise gençlerin semti.", "ru": "Кызылай находится на пересечении линий метро, поэтому через этот центр каждый день проходят сотни тысяч человек. Днём это район бюрократии, а вечером — молодёжи." } },
+            { "b": { "who": "Radyo", "ava": "RD", "tr": "Tunalı'da ise kafelerin sayısı son on yılda belirgin biçimde artmış; oysa kitapçılar azalmış.", "ru": "А на Тунали число кафе за последние десять лет заметно выросло; книжных же стало меньше." } },
+            { "choice": {
+                "q": "Что ты записал правильно?",
+                "opts": [
+                  { "tr": "Kızılay'dan günde yüz binlerce kişi geçiyor; Tunalı'da kafeler artmış, kitapçılar azalmış.", "ru": "Через Кызылай ежедневно проходят сотни тысяч; на Тунали кафе стало больше, книжных — меньше.", "ok": true, "then": "Ты сохранил и оценку (*yüz binlerce*), и контраст. Точной цифры в репортаже нет — и ты её не придумал." },
+                  { "tr": "Kızılay'dan günde tam iki yüz bin kişi geçiyor.", "ru": "Через Кызылай ежедневно проходят ровно двести тысяч человек.", "ok": false, "then": "В репортаже нет точной цифры — только *yüz binlerce*. Не превращай оценку в факт." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Цифра или оценка", "left": "оценка", "right": "точные данные",
+                "items": [
+                  { "tr": "çok kalabalık", "ru": "очень людно", "pos": 6, "note": "Впечатление." },
+                  { "tr": "yüz binlerce kişi", "ru": "сотни тысяч человек", "pos": 34, "note": "Порядок величины." },
+                  { "tr": "yarısından fazlası", "ru": "больше половины", "pos": 64, "note": "Доля без точного числа." },
+                  { "tr": "200 kişiden 80'i", "ru": "80 из 200 человек", "pos": 96, "note": "Свой подсчёт." }
+                ]
+            } },
+            { "quirk": "*Belirgin biçimde* — «заметно, явно». Книжная замена для *çok*: *belirgin biçimde artmış*." }
+          ]
+        },
+        {
+          "time": "Pazar 12:00 · Tunalı'da kafe",
+          "title": "Три вопроса хозяину кафе",
+          "caption": "Хозяин — Онур-бей, кафе работает двенадцать лет.",
+          "blocks": [
+            { "b": { "who": "Onur Bey", "ava": "OB", "tr": "Hafta içi müşterilerimin yarısından fazlası öğrenci; dizüstüyle saatlerce oturuyorlar. Oysa hafta sonu aileler ve genç çalışanlar geliyor.", "ru": "В будни больше половины моих посетителей — студенты; сидят с ноутбуками часами. А по выходным приходят семьи и работающая молодёжь." } },
+            { "choice": {
+                "q": "Какой вопрос задать дальше?",
+                "opts": [
+                  { "tr": "On iki yılda semtte en çok ne değişti, sizce neden?", "ru": "Что больше всего изменилось в районе за двенадцать лет и почему, по-вашему?", "ok": true, "then": "«Kiralar. Yüksek kiralardan dolayı küçük dükkânlar kapandı, yerlerine zincir kafeler geldi.» Открытый вопрос дал причину — то, чего не видно в подсчёте." },
+                  { "tr": "Kahveniz güzel mi?", "ru": "Кофе у вас хороший?", "ok": false, "then": "Для портрета района это ничего не даёт. Спроси об изменениях и причинах: *en çok ne değişti, sizce neden?*" }
+                ]
+            } },
+            { "b": { "who": "Onur Bey", "ava": "OB", "tr": "Öğrencilerce en çok tercih edilen saat öğleden sonra. Akşam yediden sonra masalar başka bir kalabalığa geçiyor.", "ru": "Студенты чаще всего приходят после обеда. После семи вечера столики переходят к другой публике." } },
+            { "viz": { "type": "bars", "title": "Кафе Онура-бея: кто за столиками", "unit": "%", "hint": "Будни и выходные — почти зеркальные картины.", "total": false, "items": [["Будни: студенты", 55, "«Yarısından fazlası.»"], ["Будни: остальные", 45, "Офис, соседи."], ["Выходные: семьи и молодые работающие", 70, "По его оценке."], ["Выходные: студенты", 30, "Меньше трети."]] } },
+            { "note": { "h": "-CA со временем", "text": "[[saatlerce|часами]], [[günlerce|днями]], [[yıllarca|годами]] — *-CA* после единицы времени: «долго, много раз по…».", "ex": [["Öğrenciler saatlerce oturuyor.", "Студенты сидят часами."], ["Bu dükkân yıllarca kitapçıydı.", "Этот магазин годами был книжным."]] } },
+            { "quirk": "*Zincir kafe* — сетевое кафе. *Zincir* — цепь: *zincir mağaza*, *zincir market*." }
+          ]
+        },
+        {
+          "time": "Pazar akşamı · Yazma",
+          "title": "Портрет на 250 слов",
+          "caption": "Ты садишься за текст с блокнотом.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Önce sayılar, sonra yorum. Her yorumun bir kaynağı olsun.", "ru": "Сначала цифры, потом толкование. У каждого толкования должен быть источник." } },
+            { "choice": {
+                "q": "Какое предложение лучше для вывода?",
+                "opts": [
+                  { "tr": "Gözlemlerimize göre Kızılay ve Tunalı aynı şehrin iki ritmini yansıtıyor: biri işe ve okula, öteki dinlenmeye ayarlı. Yüksek kiralardan dolayı bu fark giderek artıyor olabilir.", "ru": "По нашим наблюдениям, Кызылай и Тунали отражают два ритма одного города: один настроен на работу и учёбу, другой — на отдых. Из-за высокой аренды эта разница, возможно, растёт.", "ok": true, "then": "Источник, образ и осторожный прогноз (*olabilir*). Текст закончен — и ни одна цифра не выдумана." },
+                  { "tr": "Sonuç olarak Ankara çok güzel bir şehir.", "ru": "В итоге Анкара — очень красивый город.", "ok": false, "then": "Вывод должен вытекать из данных. Свяжи два района: *gözlemlerimize göre … iki ritmini yansıtıyor; … dolayı … olabilir*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "План текста", "unit": "сл.", "hint": "Больше всего слов — на данные и сравнение: это сердце портрета.", "items": [["Вступление: район и вопрос", 40, "Где и что мы считали."], ["Данные: два подсчёта", 90, "Доли, проценты."], ["Сравнение и причины", 70, "oysa, dolayı, источники."], ["Вывод", 50, "Образ и осторожный прогноз."]] } },
+            { "quirk": "*Gözlemlerimize göre* — «по нашим наблюдениям». Честная подпись под собственными данными." }
+          ]
+        }
+      ],
+      "end": "Репортаж дал оценки, кафе — причины, подсчёт — цифры. Из них сложился портрет на 250 слов: два ритма одного города, каждая цифра с источником, каждый вывод осторожный.",
+      "goals": [
+        ["Her gün yüz binlerce kişi geçiyor.", "Каждый день проходят сотни тысяч человек."],
+        ["Kafeler artmış; oysa kitapçılar azalmış.", "Кафе стало больше, а книжных — меньше."],
+        ["Öğrenciler saatlerce oturuyor.", "Студенты сидят часами."],
+        ["Yüksek kiralardan dolayı küçük dükkânlar kapandı.", "Из-за высокой аренды закрылись маленькие магазины."],
+        ["Gözlemlerimize göre…", "По нашим наблюдениям…"],
+        ["Bu fark giderek artıyor olabilir.", "Эта разница, возможно, растёт."]
+      ],
+      "words": [
+        ["kesişmek", "пересекаться"],
+        ["bürokrasi", "бюрократия"],
+        ["belirgin biçimde", "заметно"],
+        ["azalmak", "уменьшаться"],
+        ["müşteri", "посетитель, клиент"],
+        ["dizüstü", "ноутбук"],
+        ["saatlerce", "часами"],
+        ["kira", "аренда"],
+        ["zincir kafe", "сетевое кафе"],
+        ["kalabalık", "публика, толпа"],
+        ["gözlem", "наблюдение"],
+        ["yansıtmak", "отражать"],
+        ["giderek", "постепенно, всё больше"],
+        ["kaynak", "источник"]
+      ],
+      "yasiz": {
+        "tr": "Şehrinde son yıllarda en çok ne değişti?",
+        "ru": "Что больше всего изменилось в твоём городе за последние годы?",
+        "model": "Merkezde kafeler belirgin biçimde arttı; oysa eski dükkânların çoğu kapandı. Bence bu, kiraların yükselmesinden dolayı."
+      },
+      "grammar": {
+        "title": "Текст с данными",
+        "viz": [
+          { "type": "steps", "title": "Абзац портрета", "steps": [
+            { "label": "Источник", "tr": "Gözlemlerimize göre", "hl": "göre", "ru": "По нашим наблюдениям", "note": "Сначала — откуда данные." },
+            { "label": "Доля", "tr": "müşterilerin yarısından fazlası öğrenci.", "hl": "yarısından fazlası", "ru": "больше половины посетителей — студенты.", "note": "Доля вместо «многие»." },
+            { "label": "Контраст", "tr": "Oysa hafta sonu tablo değişiyor.", "hl": "Oysa", "ru": "А по выходным картина меняется.", "note": "oysa." },
+            { "label": "Причина", "tr": "Yüksek kiralardan dolayı küçük dükkânlar kapanıyor.", "hl": "dolayı", "ru": "Из-за высокой аренды закрываются маленькие магазины.", "note": "-DAn dolayı." }
+          ] },
+          { "type": "flow", "title": "Какая связка нужна?", "start": "q", "nodes": {
+            "q": { "q": "Что ты хочешь сделать?", "opts": [{ "label": "Сослаться на источник", "to": "gore" }, { "label": "Противопоставить", "to": "oysa" }, { "label": "Назвать причину", "to": "dolayi" }, { "label": "Сказать «долго, много»", "to": "ca" }] },
+            "gore": { "tr": "Bir esnafa göre kiralar iki katına çıkmış.", "ru": "По словам одного торговца, аренда выросла вдвое.", "note": "-A göre." },
+            "oysa": { "tr": "Hafta içi öğrenciler; oysa hafta sonu aileler.", "ru": "В будни студенты, а в выходные семьи.", "note": "oysa." },
+            "dolayi": { "tr": "Kalabalıktan dolayı yürümek zor.", "ru": "Из-за толпы трудно идти.", "note": "-DAn dolayı." },
+            "ca": { "tr": "Saatlerce oturuyorlar.", "ru": "Сидят часами.", "note": "-CA." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Tunalı'da kafe", "seconds": 60,
+        "situation": "Ты берёшь короткое интервью у хозяина кафе.",
+        "goal": "Получить доли и причину изменений.",
+        "steps": ["Представься и объясни цель.", "Спроси, кто посетители.", "Спроси, что изменилось и почему.", "Поблагодари и уточни, можно ли цитировать."],
+        "model": [
+          ["Sen", "Merhaba, Türkçe kursu için semt hakkında bir yazı hazırlıyorum.", "Здравствуйте, я готовлю текст о районе для курсов турецкого."],
+          ["Sen", "Müşterilerinizin çoğu kimler?", "Кто в основном ваши посетители?"],
+          ["Onur Bey", "Hafta içi yarısından fazlası öğrenci.", "В будни больше половины — студенты."],
+          ["Sen", "On iki yılda en çok ne değişti, sizce neden?", "Что больше всего изменилось за двенадцать лет и почему, по-вашему?"],
+          ["Onur Bey", "Yüksek kiralardan dolayı küçük dükkânlar kapandı.", "Из-за высокой аренды закрылись маленькие магазины."],
+          ["Sen", "Teşekkürler. Sözlerinizi yazımda aktarabilir miyim?", "Спасибо. Можно процитировать вас в тексте?"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Портрет на 250 слов", "items": [["yüz binlerce — не «ровно»", "оценка"], ["Gözlemlerimize göre…", "источник"], ["Oysa hafta sonu…", "контраст"], ["… dolayı … olabilir.", "вывод"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по репортажу и интервью?",
+          "items": [
+            { "id": "1", "statement": "Radyoya göre Kızılay'dan günde tam iki yüz bin kişi geçiyor.", "answer": false, "explanation": "Сказано только *yüz binlerce* — оценка." },
+            { "id": "2", "statement": "Tunalı'da son on yılda kafeler artmış.", "answer": true, "explanation": "«…kafelerin sayısı … belirgin biçimde artmış.»" },
+            { "id": "3", "statement": "Onur Bey'e göre hafta sonu müşterilerin çoğu öğrenci.", "answer": false, "explanation": "По выходным — семьи и работающая молодёжь." },
+            { "id": "4", "statement": "Küçük dükkânlar yüksek kiralardan dolayı kapanmış.", "answer": true, "explanation": "«Yüksek kiralardan dolayı küçük dükkânlar kapandı.»" }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши начало портрета района (5–6 предложений): источник, доли, контраст, причина.",
+          "items": [
+            { "id": "1", "task": "Kızılay ve Tunalı hakkında sosyal portrenin ilk paragrafını yazın.", "model": "Gözlemlerimize göre Kızılay, hafta içi akşamları iki farklı kalabalığa hizmet ediyor. Metro çıkışında saydığımız iki yüz kişinin yaklaşık %40'ı ofis çalışanı, üçte birinden fazlası öğrenciydi. Bu tablo, semtin bakanlıklara ve üniversitelere yakınlığından dolayı şaşırtıcı değil. Oysa cumartesi gecesi Tunalı'da durum farklı: kalabalığın neredeyse yarısı genç çalışanlardan oluşuyor. Bir kafe sahibine göre hafta içi müşterilerin yarısından fazlası öğrenci ve saatlerce oturuyorlar.", "answer": "Gözlemlerimize göre Kızılay, hafta içi akşamları iki farklı kalabalığa hizmet ediyor. Metro çıkışında saydığımız iki yüz kişinin yaklaşık %40'ı ofis çalışanı, üçte birinden fazlası öğrenciydi. Bu tablo, semtin bakanlıklara ve üniversitelere yakınlığından dolayı şaşırtıcı değil. Oysa cumartesi gecesi Tunalı'da durum farklı: kalabalığın neredeyse yarısı genç çalışanlardan oluşuyor. Bir kafe sahibine göre hafta içi müşterilerin yarısından fazlası öğrenci ve saatlerce oturuyorlar.", "explanation": "Источник → доли → причина → контраст → цитата." }
+          ]
+        }
+      ]
+    }
+  ]
+}

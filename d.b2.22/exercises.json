@@ -1,0 +1,603 @@
+{
+  "topic": "d.b2.22",
+  "exercises": [
+    {
+      "id": "d.b2.22.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "custom",
+      "instruction": "Ответь на вопросы по тексту полным предложением с долей или причиной.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Kızılay'da akşam altıda geçenlerin ne kadarı ofis çalışanı?",
+          "model": "Geçenlerin yaklaşık %40'ı ofis çalışanı.",
+          "answer": "Geçenlerin yaklaşık %40'ı ofis çalışanı.",
+          "explanation": "80 из 200 = 40%."
+        },
+        {
+          "id": "2",
+          "task": "İkinci el kitaplar neden çok aranıyor?",
+          "model": "Yeni kitapların pahalılığından dolayı ikinci el kitaplar çok aranıyor.",
+          "answer": "Yeni kitapların pahalılığından dolayı ikinci el kitaplar çok aranıyor.",
+          "explanation": "-DAn dolayı — причина."
+        },
+        {
+          "id": "3",
+          "task": "Tunalı Kızılay'dan nasıl farklı?",
+          "model": "Kızılay'da ofis çalışanları ve öğrenciler çok; oysa Tunalı'da cumartesi gecesi genç çalışanlar çoğunlukta.",
+          "answer": "Kızılay'da ofis çalışanları ve öğrenciler çok; oysa Tunalı'da cumartesi gecesi genç çalışanlar çoğunlukta.",
+          "explanation": "oysa — противопоставление двух фактов."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.22.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по тексту?",
+      "description": "Doğru mu, yanlış mı?",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Kızılay'da sayılan kişilerin yarısından fazlası öğrenci.",
+          "answer": false,
+          "explanation": "70 из 200 — это 35%, то есть больше трети, но меньше половины."
+        },
+        {
+          "id": "2",
+          "statement": "Sahafa göre müşterilerin çoğu öğrenci.",
+          "answer": true,
+          "explanation": "«Müşterilerimin çoğu öğrenci.»"
+        },
+        {
+          "id": "3",
+          "statement": "Konur Sokak'taki kitapçıların yarısı kafe olmuş.",
+          "answer": true,
+          "explanation": "«…şimdi yarısı kafe oldu.»"
+        },
+        {
+          "id": "4",
+          "statement": "Tunalı'da cumartesi gecesi takım elbiseliler çoğunlukta.",
+          "answer": false,
+          "explanation": "«…takım elbise neredeyse yok.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.22.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "ritim",
+          "options": [
+            "Из-за дороговизны ищут подержанные книги.",
+            "Больше трети выглядят как студенты.",
+            "часть",
+            "ритм"
+          ],
+          "answer": 3,
+          "explanation": "ritim — ритм"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Pahalılığından dolayı ikinci el kitaplar aranıyor.",
+          "options": [
+            "Из-за дороговизны ищут подержанные книги.",
+            "больше половины",
+            "очень немногие",
+            "Больше трети выглядят как студенты."
+          ],
+          "answer": 0,
+          "explanation": "Pahalılığından dolayı ikinci el kitaplar aranıyor. — Из-за дороговизны ищут подержанные книги."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "bir kısmı",
+          "options": [
+            "Примерно 40% прохожих — офисные работники.",
+            "ритм",
+            "кафе, которые выбирают студенты",
+            "часть"
+          ],
+          "answer": 3,
+          "explanation": "bir kısmı — часть"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "memur",
+          "options": [
+            "очень немногие",
+            "кафе, которые выбирают студенты",
+            "офисный работник",
+            "госслужащий"
+          ],
+          "answer": 3,
+          "explanation": "memur — госслужащий"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "oran",
+          "options": [
+            "кафе, которые выбирают студенты",
+            "часть",
+            "Больше трети выглядят как студенты.",
+            "доля, процент"
+          ],
+          "answer": 3,
+          "explanation": "oran — доля, процент"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.22.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Kızılay ve Tunalı: başkent ritmi",
+      "description": "Площадь Кызылай и улица Тунали Хильми",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Yarım saatte iki yüz kişi saydık. Takım elbiseli, yaka kartlı olanlar seksen; sırt çantalı gençler yetmiş; geri kalanı karışık.",
+            "ru": "За полчаса насчитали двести человек. В костюмах и с бейджами — восемьдесят; молодёжи с рюкзаками — семьдесят; остальные — разные."
+          },
+          "options": [
+            {
+              "tr": "Akşam altıda metro çıkışından geçenlerin yaklaşık %40'ı ofis çalışanı, üçte birinden fazlası öğrenci görünümünde.",
+              "ru": "В шесть вечера примерно 40% проходящих через выход метро — офисные работники, больше трети выглядят как студенты."
+            },
+            {
+              "tr": "Kızılay'da herkes memur.",
+              "ru": "На Кызылае все — чиновники.",
+              "hint": "Это стереотип, а не данные: студентов почти столько же. Скажи долями: yaklaşık %40'ı…, üçte birinden fazlası…."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Akşam altıda metro çıkışından geçenlerin yaklaşık %40'ı ofis çalışanı, üçte birinden fazlası öğrenci görünümünde. — В шесть вечера примерно 40% проходящих через выход метро — офисные работники, больше трети выглядят как студенты."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Eskiden bu sokakta yirmiden fazla kitapçı vardı; şimdi yarısı kafe oldu.",
+            "ru": "Раньше на этой улице было больше двадцати книжных; теперь половина стала кафе."
+          },
+          "options": [
+            {
+              "tr": "Bir sahafa göre müşterilerin çoğu öğrenci; ikinci el kitaplara ilgi, yeni kitapların pahalılığından dolayı artmış.",
+              "ru": "По словам букиниста, большинство покупателей — студенты; интерес к подержанным книгам вырос из-за дороговизны новых."
+            },
+            {
+              "tr": "Artık kimse kitap okumuyor.",
+              "ru": "Сейчас никто не читает книги.",
+              "hint": "Букинист сказал обратное: студенты покупают. Передай его слова с источником: bir sahafa göre…, -dAn dolayı."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bir sahafa göre müşterilerin çoğu öğrenci; ikinci el kitaplara ilgi, yeni kitapların pahalılığından dolayı artmış. — По словам букиниста, большинство покупателей — студенты; интерес к подержанным книгам вырос из-за дороговизны новых."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Yine iki yüz kişi. Ama bak: takım elbise neredeyse yok. Çoğu yirmili, otuzlu yaşlarda; aileler de var.",
+            "ru": "Опять двести человек. Но смотри: костюмов почти нет. Большинству двадцать-тридцать с небольшим; есть и семьи."
+          },
+          "options": [
+            {
+              "tr": "Kızılay hafta içi akşam ofis ve okul trafiğiyle dolu; oysa Tunalı'yı cumartesi gecesi genç çalışanlar dolduruyor.",
+              "ru": "Кызылай в будний вечер полон офисного и студенческого потока; а Тунали в субботу вечером заполняет работающая молодёжь."
+            },
+            {
+              "tr": "Tunalı daha güzel.",
+              "ru": "Тунали красивее.",
+              "hint": "Это вкус, а не портрет. Сравни людей и время: Kızılay … ; oysa Tunalı'yı … dolduruyor."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kızılay hafta içi akşam ofis ve okul trafiğiyle dolu; oysa Tunalı'yı cumartesi gecesi genç çalışanlar dolduruyor. — Кызылай в будний вечер полон офисного и студенческого потока; а Тунали в субботу вечером заполняет работающая молодёжь."
+        }
+      ],
+      "final": {
+        "tr": "Yine iki yüz kişi. Ama bak: takım elbise neredeyse yok. Çoğu yirmili, otuzlu yaşlarda; aileler de var.",
+        "ru": "Опять двести человек. Но смотри: костюмов почти нет. Большинству двадцать-тридцать с небольшим; есть и семьи."
+      },
+      "character": {
+        "name": "Kızılay Meydanı, Tunalı Hilmi Caddesi",
+        "role": "Площадь Кызылай и улица Тунали Хильми"
+      }
+    },
+    {
+      "id": "d.b2.22.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«yüzlerce» — это…",
+          "options": [
+            "доля, процент",
+            "сотни",
+            "кафе, которые выбирают студенты",
+            "больше половины"
+          ],
+          "answer": 1,
+          "explanation": "yüzlerce — сотни"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «офисный работник»?",
+          "options": [
+            "ofis çalışanı",
+            "Bir sahafa göre müşterilerin çoğu öğrenci.",
+            "yarısından fazlası",
+            "sahaf"
+          ],
+          "answer": 0,
+          "explanation": "ofis çalışanı — офисный работник"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Bir sahafa göre müşterilerin çoğu öğrenci.» — это…",
+          "options": [
+            "кафе, которые выбирают студенты",
+            "подержанный",
+            "По словам букиниста, большинство покупателей — студенты.",
+            "Кызылай полон офисного потока; а Тунали заполняет молодёжь."
+          ],
+          "answer": 2,
+          "explanation": "Bir sahafa göre müşterilerin çoğu öğrenci. — По словам букиниста, большинство покупателей — студенты."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «больше половины»?",
+          "options": [
+            "ikinci el",
+            "üçte biri",
+            "sahaf",
+            "yarısından fazlası"
+          ],
+          "answer": 3,
+          "explanation": "yarısından fazlası — больше половины"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«görünümünde» — это…",
+          "options": [
+            "Примерно 40% прохожих — офисные работники.",
+            "на вид, похожий на",
+            "большинство",
+            "очень немногие"
+          ],
+          "answer": 1,
+          "explanation": "görünümünde — на вид, похожий на"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.22.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по репортажу и интервью?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Radyoya göre Kızılay'dan günde tam iki yüz bin kişi geçiyor.",
+          "answer": false,
+          "explanation": "Сказано только *yüz binlerce* — оценка."
+        },
+        {
+          "id": "2",
+          "statement": "Tunalı'da son on yılda kafeler artmış.",
+          "answer": true,
+          "explanation": "«…kafelerin sayısı … belirgin biçimde artmış.»"
+        },
+        {
+          "id": "3",
+          "statement": "Onur Bey'e göre hafta sonu müşterilerin çoğu öğrenci.",
+          "answer": false,
+          "explanation": "По выходным — семьи и работающая молодёжь."
+        },
+        {
+          "id": "4",
+          "statement": "Küçük dükkânlar yüksek kiralardan dolayı kapanmış.",
+          "answer": true,
+          "explanation": "«Yüksek kiralardan dolayı küçük dükkânlar kapandı.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.22.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши начало портрета района (5–6 предложений): источник, доли, контраст, причина.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Kızılay ve Tunalı hakkında sosyal portrenin ilk paragrafını yazın.",
+          "model": "Gözlemlerimize göre Kızılay, hafta içi akşamları iki farklı kalabalığa hizmet ediyor. Metro çıkışında saydığımız iki yüz kişinin yaklaşık %40'ı ofis çalışanı, üçte birinden fazlası öğrenciydi. Bu tablo, semtin bakanlıklara ve üniversitelere yakınlığından dolayı şaşırtıcı değil. Oysa cumartesi gecesi Tunalı'da durum farklı: kalabalığın neredeyse yarısı genç çalışanlardan oluşuyor. Bir kafe sahibine göre hafta içi müşterilerin yarısından fazlası öğrenci ve saatlerce oturuyorlar.",
+          "answer": "Gözlemlerimize göre Kızılay, hafta içi akşamları iki farklı kalabalığa hizmet ediyor. Metro çıkışında saydığımız iki yüz kişinin yaklaşık %40'ı ofis çalışanı, üçte birinden fazlası öğrenciydi. Bu tablo, semtin bakanlıklara ve üniversitelere yakınlığından dolayı şaşırtıcı değil. Oysa cumartesi gecesi Tunalı'da durum farklı: kalabalığın neredeyse yarısı genç çalışanlardan oluşuyor. Bir kafe sahibine göre hafta içi müşterilerin yarısından fazlası öğrenci ve saatlerce oturuyorlar.",
+          "explanation": "Источник → доли → причина → контраст → цитата."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.22.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "bürokrasi",
+          "options": [
+            "уменьшаться",
+            "сетевое кафе",
+            "бюрократия",
+            "отражать"
+          ],
+          "answer": 2,
+          "explanation": "bürokrasi — бюрократия"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Bu fark giderek artıyor olabilir.",
+          "options": [
+            "ноутбук",
+            "Эта разница, возможно, растёт.",
+            "наблюдение",
+            "уменьшаться"
+          ],
+          "answer": 1,
+          "explanation": "Bu fark giderek artıyor olabilir. — Эта разница, возможно, растёт."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "gözlem",
+          "options": [
+            "постепенно, всё больше",
+            "бюрократия",
+            "наблюдение",
+            "По нашим наблюдениям…"
+          ],
+          "answer": 2,
+          "explanation": "gözlem — наблюдение"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "müşteri",
+          "options": [
+            "пересекаться",
+            "посетитель, клиент",
+            "уменьшаться",
+            "Эта разница, возможно, растёт."
+          ],
+          "answer": 1,
+          "explanation": "müşteri — посетитель, клиент"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Öğrenciler saatlerce oturuyor.",
+          "options": [
+            "Студенты сидят часами.",
+            "По нашим наблюдениям…",
+            "наблюдение",
+            "посетитель, клиент"
+          ],
+          "answer": 0,
+          "explanation": "Öğrenciler saatlerce oturuyor. — Студенты сидят часами."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.22.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Kızılay ve Tunalı: başkent ritmi",
+      "description": "Площадь Кызылай и улица Тунали Хильми",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Tunalı'da ise kafelerin sayısı son on yılda belirgin biçimde artmış; oysa kitapçılar azalmış.",
+            "ru": "А на Тунали число кафе за последние десять лет заметно выросло; книжных же стало меньше."
+          },
+          "options": [
+            {
+              "tr": "Kızılay'dan günde yüz binlerce kişi geçiyor; Tunalı'da kafeler artmış, kitapçılar azalmış.",
+              "ru": "Через Кызылай ежедневно проходят сотни тысяч; на Тунали кафе стало больше, книжных — меньше."
+            },
+            {
+              "tr": "Kızılay'dan günde tam iki yüz bin kişi geçiyor.",
+              "ru": "Через Кызылай ежедневно проходят ровно двести тысяч человек.",
+              "hint": "В репортаже нет точной цифры — только yüz binlerce. Не превращай оценку в факт."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kızılay'dan günde yüz binlerce kişi geçiyor; Tunalı'da kafeler artmış, kitapçılar azalmış. — Через Кызылай ежедневно проходят сотни тысяч; на Тунали кафе стало больше, книжных — меньше."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Hafta içi müşterilerimin yarısından fazlası öğrenci; dizüstüyle saatlerce oturuyorlar. Oysa hafta sonu aileler ve genç çalışanlar geliyor.",
+            "ru": "В будни больше половины моих посетителей — студенты; сидят с ноутбуками часами. А по выходным приходят семьи и работающая молодёжь."
+          },
+          "options": [
+            {
+              "tr": "On iki yılda semtte en çok ne değişti, sizce neden?",
+              "ru": "Что больше всего изменилось в районе за двенадцать лет и почему, по-вашему?"
+            },
+            {
+              "tr": "Kahveniz güzel mi?",
+              "ru": "Кофе у вас хороший?",
+              "hint": "Для портрета района это ничего не даёт. Спроси об изменениях и причинах: en çok ne değişti, sizce neden?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: On iki yılda semtte en çok ne değişti, sizce neden? — Что больше всего изменилось в районе за двенадцать лет и почему, по-вашему?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Önce sayılar, sonra yorum. Her yorumun bir kaynağı olsun.",
+            "ru": "Сначала цифры, потом толкование. У каждого толкования должен быть источник."
+          },
+          "options": [
+            {
+              "tr": "Gözlemlerimize göre Kızılay ve Tunalı aynı şehrin iki ritmini yansıtıyor: biri işe ve okula, öteki dinlenmeye ayarlı. Yüksek kiralardan dolayı bu fark giderek artıyor olabilir.",
+              "ru": "По нашим наблюдениям, Кызылай и Тунали отражают два ритма одного города: один настроен на работу и учёбу, другой — на отдых. Из-за высокой аренды эта разница, возможно, растёт."
+            },
+            {
+              "tr": "Sonuç olarak Ankara çok güzel bir şehir.",
+              "ru": "В итоге Анкара — очень красивый город.",
+              "hint": "Вывод должен вытекать из данных. Свяжи два района: gözlemlerimize göre … iki ritmini yansıtıyor; … dolayı … olabilir."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Gözlemlerimize göre Kızılay ve Tunalı aynı şehrin iki ritmini yansıtıyor: biri işe ve okula, öteki dinlenmeye ayarlı. Yüksek kiralardan dolayı bu fark giderek artıyor olabilir. — По нашим наблюдениям, Кызылай и Тунали отражают два ритма одного города: один настроен на работу и учёбу, другой — на отдых. Из-за высокой аренды эта разница, возможно, растёт."
+        }
+      ],
+      "final": {
+        "tr": "Önce sayılar, sonra yorum. Her yorumun bir kaynağı olsun.",
+        "ru": "Сначала цифры, потом толкование. У каждого толкования должен быть источник."
+      },
+      "character": {
+        "name": "Kızılay Meydanı, Tunalı Hilmi Caddesi",
+        "role": "Площадь Кызылай и улица Тунали Хильми"
+      }
+    },
+    {
+      "id": "d.b2.22.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Bu fark giderek artıyor olabilir.» — это…",
+          "options": [
+            "бюрократия",
+            "Эта разница, возможно, растёт.",
+            "По нашим наблюдениям…",
+            "заметно"
+          ],
+          "answer": 1,
+          "explanation": "Bu fark giderek artıyor olabilir. — Эта разница, возможно, растёт."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Yüksek kiralardan dolayı küçük dükkânlar kapandı.» — это…",
+          "options": [
+            "Из-за высокой аренды закрылись маленькие магазины.",
+            "наблюдение",
+            "Каждый день проходят сотни тысяч человек.",
+            "заметно"
+          ],
+          "answer": 0,
+          "explanation": "Yüksek kiralardan dolayı küçük dükkânlar kapandı. — Из-за высокой аренды закрылись маленькие магазины."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Kafeler artmış; oysa kitapçılar azalmış.» — это…",
+          "options": [
+            "бюрократия",
+            "Кафе стало больше, а книжных — меньше.",
+            "заметно",
+            "постепенно, всё больше"
+          ],
+          "answer": 1,
+          "explanation": "Kafeler artmış; oysa kitapçılar azalmış. — Кафе стало больше, а книжных — меньше."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «отражать»?",
+          "options": [
+            "bürokrasi",
+            "azalmak",
+            "kalabalık",
+            "yansıtmak"
+          ],
+          "answer": 3,
+          "explanation": "yansıtmak — отражать"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«azalmak» — это…",
+          "options": [
+            "Студенты сидят часами.",
+            "уменьшаться",
+            "Каждый день проходят сотни тысяч человек.",
+            "наблюдение"
+          ],
+          "answer": 1,
+          "explanation": "azalmak — уменьшаться"
+        }
+      ]
+    }
+  ]
+}
