@@ -1,0 +1,603 @@
+{
+  "topic": "d.b2.43",
+  "exercises": [
+    {
+      "id": "d.b2.43.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Выбери правильный вариант.",
+      "description": "Sorulara cevap verelim.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Какое предложение верно?",
+          "options": [
+            "Tutanak polis tarafından tutuldu.",
+            "Tutanak polis tarafından tuttu.",
+            "Tutanağı polis tarafından tutuldu."
+          ],
+          "answer": 0,
+          "explanation": "tarafından + пассив, подлежащее в именительном."
+        },
+        {
+          "id": "2",
+          "prompt": "«Я больше не чувствую себя чужим» — это…",
+          "options": [
+            "Hâlâ kendimi yabancı hissediyorum.",
+            "Artık kendimi yabancı hissetmiyorum.",
+            "Sanki kendimi yabancı hissediyorum."
+          ],
+          "answer": 1,
+          "explanation": "artık + отрицание = больше не."
+        },
+        {
+          "id": "3",
+          "prompt": "Какое обращение подходит для официального письма без имени?",
+          "options": [
+            "Merhaba arkadaşlar,",
+            "Sayın Yetkili,",
+            "Selam polisler,"
+          ],
+          "answer": 1,
+          "explanation": "Sayın Yetkili — универсальное официальное обращение."
+        },
+        {
+          "id": "4",
+          "prompt": "Как закончить сравнение: «Sanki yıllardır burada yaşıyormuşum…»?",
+          "options": [
+            "gibi",
+            "için",
+            "kadar"
+          ],
+          "answer": 0,
+          "explanation": "sanki… gibi."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.43.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини разговорную фразу и официальную.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Çok sağ ol.",
+              "right": "Teşekkürlerimi sunarım."
+            },
+            {
+              "left": "Polis tutanağı tuttu.",
+              "right": "Tutanak polis tarafından tutuldu."
+            },
+            {
+              "left": "Selin çok iyiydi.",
+              "right": "Memur Selin Hanım tarafından gösterilen ilgi…"
+            },
+            {
+              "left": "Merhaba!",
+              "right": "Sayın Yetkili,"
+            }
+          ],
+          "explanation": "Разговорный и официальный регистры."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.43.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "tutanak tutmak",
+          "options": [
+            "Уважаемый руководитель, хочу поблагодарить…",
+            "составлять протокол",
+            "будто бы",
+            "Уважаемый ответственный"
+          ],
+          "answer": 1,
+          "explanation": "tutanak tutmak — составлять протокол"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "ilgi",
+          "options": [
+            "выражать, представлять",
+            "презентация",
+            "внимание",
+            "вести (дело)"
+          ],
+          "answer": 2,
+          "explanation": "ilgi — внимание"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Gösterilen ilgi için teşekkürlerimi sunarım.",
+          "options": [
+            "внимание",
+            "благодарственное письмо",
+            "терпение",
+            "Выражаю признательность за внимание."
+          ],
+          "answer": 3,
+          "explanation": "Gösterilen ilgi için teşekkürlerimi sunarım. — Выражаю признательность за внимание."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Artık kendimi yabancı hissetmiyorum.",
+          "options": [
+            "Протокол полиция составила в ту же ночь.",
+            "Я больше не чувствую себя чужим.",
+            "Прокуратура вела дело месяцами.",
+            "кем (в пассиве)"
+          ],
+          "answer": 1,
+          "explanation": "Artık kendimi yabancı hissetmiyorum. — Я больше не чувствую себя чужим."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Dosyam savcılık tarafından aylarca takip edildi.",
+          "options": [
+            "Выражаю признательность за внимание.",
+            "выражать, представлять",
+            "ориентация (для новичков)",
+            "Прокуратура вела дело месяцами."
+          ],
+          "answer": 3,
+          "explanation": "Dosyam savcılık tarafından aylarca takip edildi. — Прокуратура вела дело месяцами."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.43.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Durak: Benim Ankara'm",
+      "description": "Чанкая",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Aralık'tan beri neler yaşadın, bir anlatsana. Ama kısaca!",
+            "ru": "Расскажи-ка, что ты пережил с декабря. Только коротко!"
+          },
+          "options": [
+            {
+              "tr": "Kızılay Polis Merkezi'nde bir memur tarafından her adım tek tek açıklandı; o gece bana en çok bu yardım etti.",
+              "ru": "В участке на Кызылае один сотрудник объяснил мне каждый шаг по отдельности; той ночью это помогло мне больше всего."
+            },
+            {
+              "tr": "Bir memur tarafından her adımı açıkladı.",
+              "ru": "Сотрудником объяснил каждый шаг.",
+              "hint": "С tarafından глагол должен быть в пассиве: bir memur tarafından açıklandı."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kızılay Polis Merkezi'nde bir memur tarafından her adım tek tek açıklandı; o gece bana en çok bu yardım etti. — В участке на Кызылае один сотрудник объяснил мне каждый шаг по отдельности; той ночью это помогло мне больше всего."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Kızılay Polis Merkezi'ne bir teşekkür yazısı yaz. Ama resmî olsun: \"Selin çok iyiydi\" diye değil.",
+            "ru": "Напиши благодарственное письмо в полицейский участок Кызылая. Только официальное, а не «Селин была очень хорошая»."
+          },
+          "options": [
+            {
+              "tr": "Sayın Yetkili, 3 Aralık 2026 tarihinde Merkezinize başvurduğumda memur Selin Hanım tarafından gösterilen ilgi ve sabır için teşekkür etmek istiyorum.",
+              "ru": "Уважаемый руководитель, хочу поблагодарить за внимание и терпение, проявленные сотрудником Селин Ханым, когда 3 декабря 2026 года я обратился в ваш участок."
+            },
+            {
+              "tr": "Merhaba polisler! Selin süperdi, teşekkürler!",
+              "ru": "Привет, полицейские! Селин — супер, спасибо!",
+              "hint": "Это сообщение другу. В официальном письме — Sayın Yetkili, дата обращения и что именно сделал сотрудник."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sayın Yetkili, 3 Aralık 2026 tarihinde Merkezinize başvurduğumda memur Selin Hanım tarafından gösterilen ilgi ve sabır için teşekkür etmek istiyorum. — Уважаемый руководитель, хочу поблагодарить за внимание и терпение, проявленные сотрудником Селин Ханым, когда 3 декабря 2026 года я обратился в ваш участок."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Perşembe yeni yabancı çalışanlarımız için bir oryantasyon var. Üç dakikalık bir sunum yapar mısın? Konu: Ankara'da bürokrasiyle nasıl başa çıkılır.",
+            "ru": "В четверг ориентация для наших новых иностранных сотрудников. Сделаешь трёхминутную презентацию? Тема: как справиться с бюрократией в Анкаре."
+          },
+          "options": [
+            {
+              "tr": "Seve seve. Artık bu konuda konuşabilirim; sanki altı ayda bir bürokrasi kursu bitirmiş gibiyim.",
+              "ru": "С удовольствием. Теперь я уже могу говорить на эту тему; будто за полгода окончил курс по бюрократии."
+            },
+            {
+              "tr": "Artık konuşamam, sanki.",
+              "ru": "Больше не могу говорить, будто.",
+              "hint": "Sanki требует продолжения: sanki… gibiyim. А artık с отрицанием значит больше не — здесь нужен смысл теперь уже могу."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Seve seve. Artık bu konuda konuşabilirim; sanki altı ayda bir bürokrasi kursu bitirmiş gibiyim. — С удовольствием. Теперь я уже могу говорить на эту тему; будто за полгода окончил курс по бюрократии."
+        }
+      ],
+      "final": {
+        "tr": "Perşembe yeni yabancı çalışanlarımız için bir oryantasyon var. Üç dakikalık bir sunum yapar mısın? Konu: Ankara'da bürokrasiyle nasıl başa çıkılır.",
+        "ru": "В четверг ориентация для наших новых иностранных сотрудников. Сделаешь трёхминутную презентацию? Тема: как справиться с бюрократией в Анкаре."
+      },
+      "character": {
+        "name": "Çankaya",
+        "role": "Чанкая"
+      }
+    },
+    {
+      "id": "d.b2.43.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«tutanak tutmak» — это…",
+          "options": [
+            "справляться",
+            "Уважаемый руководитель, хочу поблагодарить…",
+            "составлять протокол",
+            "кем (в пассиве)"
+          ],
+          "answer": 2,
+          "explanation": "tutanak tutmak — составлять протокол"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Sayın Yetkili, … teşekkür etmek istiyorum.» — это…",
+          "options": [
+            "составлять протокол",
+            "Прокуратура вела дело месяцами.",
+            "ориентация (для новичков)",
+            "Уважаемый руководитель, хочу поблагодарить…"
+          ],
+          "answer": 3,
+          "explanation": "Sayın Yetkili, … teşekkür etmek istiyorum. — Уважаемый руководитель, хочу поблагодарить…"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«sunmak» — это…",
+          "options": [
+            "выражать, представлять",
+            "Выражаю признательность за внимание.",
+            "Я больше не чувствую себя чужим.",
+            "Уважаемый руководитель, хочу поблагодарить…"
+          ],
+          "answer": 0,
+          "explanation": "sunmak — выражать, представлять"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «примирение»?",
+          "options": [
+            "Sayın Yetkili, … teşekkür etmek istiyorum.",
+            "oryantasyon",
+            "uzlaşma",
+            "Tutanak polis tarafından aynı gece tutuldu."
+          ],
+          "answer": 2,
+          "explanation": "uzlaşma — примирение"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«teşekkür yazısı» — это…",
+          "options": [
+            "благодарственное письмо",
+            "составлять протокол",
+            "Прокуратура вела дело месяцами.",
+            "внимание"
+          ],
+          "answer": 0,
+          "explanation": "teşekkür yazısı — благодарственное письмо"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.43.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по голосовому от Селин Ханым?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Sunum perşembe saat onda.",
+          "answer": true,
+          "explanation": "«Sunum perşembe saat onda…»"
+        },
+        {
+          "id": "2",
+          "statement": "Dinleyiciler yirmi kişi.",
+          "answer": false,
+          "explanation": "«Dinleyiciler on iki yeni yabancı çalışan.»"
+        },
+        {
+          "id": "3",
+          "statement": "Sunumda üç tavsiye olmalı.",
+          "answer": true,
+          "explanation": "«…sonra üç somut tavsiye.»"
+        },
+        {
+          "id": "4",
+          "statement": "Slayt hazırlamak zorunlu.",
+          "answer": false,
+          "explanation": "«Slayt şart değil.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.43.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши благодарственное письмо в учреждение (5–6 предложений): обращение, дата, что сделал сотрудник, просьба отметить, концовка.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Bir kuruma resmî bir teşekkür yazısı yazın.",
+          "model": "Sayın Yetkili, 3 Aralık 2026 tarihinde Kızılay Polis Merkezi'ne başvurdum. O gece memur Selin Hanım tarafından her adım sabırla açıklandı ve tutanak aynı gece tutuldu. Bu ilgi sayesinde sonraki tüm işlemleri zamanında yapabildim. Memur Selin Hanım'ın bu tutumunun takdirle karşılanmasını dilerim. Çalışmalarınızda başarılar diler, saygılarımı sunarım.",
+          "answer": "Sayın Yetkili, 3 Aralık 2026 tarihinde Kızılay Polis Merkezi'ne başvurdum. O gece memur Selin Hanım tarafından her adım sabırla açıklandı ve tutanak aynı gece tutuldu. Bu ilgi sayesinde sonraki tüm işlemleri zamanında yapabildim. Memur Selin Hanım'ın bu tutumunun takdirle karşılanmasını dilerim. Çalışmalarınızda başarılar diler, saygılarımı sunarım.",
+          "explanation": "Обращение, дата, tarafından, просьба и концовка."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.43.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Artık Türkçe benim için bir kalkan.",
+          "options": [
+            "Презентация в четверг в 10:00, на 3-м этаже.",
+            "Теперь турецкий для меня — щит.",
+            "голосовое сообщение",
+            "передавать"
+          ],
+          "answer": 1,
+          "explanation": "Artık Türkçe benim için bir kalkan. — Теперь турецкий для меня — щит."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "takdir",
+          "options": [
+            "Благодарю за эту возможность.",
+            "совет",
+            "слушатель",
+            "признание, оценка"
+          ],
+          "answer": 3,
+          "explanation": "takdir — признание, оценка"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Her belgenin bir kopyasını alın.",
+          "options": [
+            "Презентация в четверг в 10:00, на 3-м этаже.",
+            "Благодарю за эту возможность.",
+            "Снимайте копию с каждого документа.",
+            "Теперь турецкий для меня — щит."
+          ],
+          "answer": 2,
+          "explanation": "Her belgenin bir kopyasını alın. — Снимайте копию с каждого документа."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Sunum perşembe saat onda, 3. katta.",
+          "options": [
+            "конкретный",
+            "Презентация в четверг в 10:00, на 3-м этаже.",
+            "голосовое сообщение",
+            "с уважением"
+          ],
+          "answer": 1,
+          "explanation": "Sunum perşembe saat onda, 3. katta. — Презентация в четверг в 10:00, на 3-м этаже."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Aylarca gişeler arasında koştum.",
+          "options": [
+            "щит",
+            "Месяцами бегал между окнами.",
+            "передавать",
+            "обязательное условие"
+          ],
+          "answer": 1,
+          "explanation": "Aylarca gişeler arasında koştum. — Месяцами бегал между окнами."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.43.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Durak: Benim Ankara'm",
+      "description": "Чанкая",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Günaydın! Sunum perşembe saat onda, üçüncü kattaki toplantı salonunda. Dinleyiciler on iki yeni yabancı çalışan. Üç dakika: kısa bir hikâye, sonra üç somut tavsiye. Slayt şart değil.",
+            "ru": "Доброе утро! Презентация в четверг в десять, в переговорной на третьем этаже. Слушатели — двенадцать новых иностранных сотрудников. Три минуты: короткая история, потом три конкретных совета. Слайды не обязательны."
+          },
+          "options": [
+            {
+              "tr": "Perşembe 10:00, 3. kat toplantı salonu; 12 kişi; 3 dakika: hikâye ve üç tavsiye; slayt zorunlu değil.",
+              "ru": "Четверг, 10:00, переговорная на 3-м этаже; 12 человек; 3 минуты: история и три совета; слайды не обязательны."
+            },
+            {
+              "tr": "Cuma, on dakika, slayt şart.",
+              "ru": "Пятница, десять минут, слайды обязательны.",
+              "hint": "В сообщении: perşembe saat onda, üç dakika, slayt şart değil."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Perşembe 10:00, 3. kat toplantı salonu; 12 kişi; 3 dakika: hikâye ve üç tavsiye; slayt zorunlu değil. — Четверг, 10:00, переговорная на 3-м этаже; 12 человек; 3 минуты: история и три совета; слайды не обязательны."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Kapanışı unutma: dilek, saygı, ad soyad, tarih.",
+            "ru": "Не забудь концовку: пожелание, выражение уважения, имя и фамилия, дата."
+          },
+          "options": [
+            {
+              "tr": "Memur Selin Hanım'ın bu tutumunun takdirle karşılanmasını diler, çalışmalarınızda başarılar dilerim. Saygılarımla.",
+              "ru": "Прошу отметить такое отношение сотрудника Селин Ханым и желаю успехов в вашей работе. С уважением."
+            },
+            {
+              "tr": "Neyse, görüşürüz. Bay bay!",
+              "ru": "Ладно, увидимся. Пока-пока!",
+              "hint": "Это разговорный финал. Официальное письмо заканчивают пожеланием и Saygılarımla."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Memur Selin Hanım'ın bu tutumunun takdirle karşılanmasını diler, çalışmalarınızda başarılar dilerim. Saygılarımla. — Прошу отметить такое отношение сотрудника Селин Ханым и желаю успехов в вашей работе. С уважением."
+        }
+      ],
+      "final": {
+        "tr": "Kapanışı unutma: dilek, saygı, ad soyad, tarih.",
+        "ru": "Не забудь концовку: пожелание, выражение уважения, имя и фамилия, дата."
+      },
+      "character": {
+        "name": "Çankaya",
+        "role": "Чанкая"
+      }
+    },
+    {
+      "id": "d.b2.43.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Sunum perşembe saat onda, 3. katta.» — это…",
+          "options": [
+            "обязательное условие",
+            "отношение, поведение",
+            "Презентация в четверг в 10:00, на 3-м этаже.",
+            "щит"
+          ],
+          "answer": 2,
+          "explanation": "Sunum perşembe saat onda, 3. katta. — Презентация в четверг в 10:00, на 3-м этаже."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «конкретный»?",
+          "options": [
+            "somut",
+            "dinleyici",
+            "tavsiye",
+            "gişe"
+          ],
+          "answer": 0,
+          "explanation": "somut — конкретный"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«saygılarımla» — это…",
+          "options": [
+            "Благодарю за эту возможность.",
+            "с уважением",
+            "признание, оценка",
+            "Желаю успехов в работе. С уважением."
+          ],
+          "answer": 1,
+          "explanation": "saygılarımla — с уважением"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «передавать»?",
+          "options": [
+            "takdir",
+            "fırsat",
+            "kapanış",
+            "iletmek"
+          ],
+          "answer": 3,
+          "explanation": "iletmek — передавать"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«şart» — это…",
+          "options": [
+            "признание, оценка",
+            "обязательное условие",
+            "Благодарю за эту возможность.",
+            "Снимайте копию с каждого документа."
+          ],
+          "answer": 1,
+          "explanation": "şart — обязательное условие"
+        }
+      ]
+    }
+  ]
+}

@@ -1,329 +1,1194 @@
 {
-  "id": "d.b2.41",
-  "day": 41,
-  "title_ru": "Папка документов поездки",
-  "title_tr": "Seyahat dosyası",
-  "place_ru": "Чанкая",
-  "place_tr": "Çankaya",
-  "can_do": "Я могу разобраться в комплекте своих документов и объяснить обязательства.",
-  "design": { "name": "b2-dosya", "accent": "#7a3b69" },
-  "lessons": [
+ "id": "d.b2.41",
+ "day": 41,
+ "title_ru": "Папка документов поездки",
+ "title_tr": "Seyahat dosyası",
+ "place_ru": "Чанкая",
+ "place_tr": "Çankaya",
+ "can_do": "Я могу разобраться в комплекте своих документов и объяснить обязательства.",
+ "design": {
+  "name": "b2-dosya",
+  "accent": "#7a3b69"
+ },
+ "lessons": [
+  {
+   "minutes": 6,
+   "hook": "Девять недель в Анкаре — это папка на 14 бумаг: брони, чеки, договор аренды, письмо из миграционной службы. Ты хочешь остаться ещё на семестр. Дениз приносит кофе в кафе в Чанкае: «Hadi, hepsini sözlüksüz okuyalım».",
+   "can_do": "Я могу прочитать официальные формулировки в своих документах и понять, что от меня требуется.",
+   "opener": {
+    "skills": [
+     "Найти срок в документе",
+     "Понять, кто что обязан",
+     "Разобрать официальный тон"
+    ],
+    "grammar": [
+     "пассив: yapılmalıdır",
+     "-mAktAdIr: официальное настоящее",
+     "двойной залог: onaylatılması"
+    ],
+    "words": [
+     "вид на жительство",
+     "договор аренды",
+     "обязательство"
+    ]
+   },
+   "prep": {
+    "q": "Какие документы есть в твоей папке? Нажми на знакомые слова.",
+    "chips": [
+     "pasaport",
+     "ikamet izni",
+     "kira sözleşmesi",
+     "fatura",
+     "bilet",
+     "rezervasyon"
+    ]
+   },
+   "culture": "Многое в турецкой бюрократии видно через *e-Devlet* — государственный портал: статус заявления на вид на жительство, налоги, регистрация телефона. Официальные письма пишут особым языком: длинные пассивы и окончание *-mAktAdIr* — «осуществляется», «рассматривается».",
+   "chapters": [
     {
-      "minutes": 6,
-      "hook": "Девять недель в Анкаре — это папка на 14 бумаг: брони, чеки, договор аренды, письмо из миграционной службы. Ты хочешь остаться ещё на семестр. Дениз приносит кофе в кафе в Чанкае: «Hadi, hepsini sözlüksüz okuyalım».",
-      "can_do": "Я могу прочитать официальные формулировки в своих документах и понять, что от меня требуется.",
-      "opener": {
-        "skills": ["Найти срок в документе", "Понять, кто что обязан", "Разобрать официальный тон"],
-        "grammar": ["пассив: yapılmalıdır", "-mAktAdIr: официальное настоящее", "двойной залог: onaylatılması"],
-        "words": ["вид на жительство", "договор аренды", "обязательство"]
+     "time": "Perşembe 15:00 · Çankaya'da bir kafe",
+     "title": "Четырнадцать бумаг",
+     "caption": "Ты высыпаешь папку на стол.",
+     "blocks": [
+      {
+       "b": {
+        "who": "Deniz",
+        "ava": "ED",
+        "tr": "Önce ayıralım: rezervasyonlar bir yana, faturalar bir yana, resmî belgeler bir yana.",
+        "ru": "Сначала разложим: брони в одну сторону, чеки в другую, официальные документы в третью."
+       }
       },
-      "prep": { "q": "Какие документы есть в твоей папке? Нажми на знакомые слова.", "chips": ["pasaport", "ikamet izni", "kira sözleşmesi", "fatura", "bilet", "rezervasyon"] },
-      "culture": "Многое в турецкой бюрократии видно через *e-Devlet* — государственный портал: статус заявления на вид на жительство, налоги, регистрация телефона. Официальные письма пишут особым языком: длинные пассивы и окончание *-mAktAdIr* — «осуществляется», «рассматривается».",
-      "chapters": [
-        {
-          "time": "Perşembe 15:00 · Çankaya'da bir kafe",
-          "title": "Четырнадцать бумаг",
-          "caption": "Ты высыпаешь папку на стол.",
-          "blocks": [
-            { "b": { "who": "Deniz", "ava": "ED", "tr": "Önce ayıralım: rezervasyonlar bir yana, faturalar bir yana, resmî belgeler bir yana.", "ru": "Сначала разложим: брони в одну сторону, чеки в другую, официальные документы в третью." } },
-            { "viz": { "type": "bars", "title": "Что в папке", "unit": "док.", "hint": "Четырнадцать бумаг за девять недель — из твоей папки.", "items": [["Брони и билеты", 4, "отель, самолёт, автобус, музей"], ["Чеки и счета", 6, "свет, интернет, телефон…"], ["Официальные документы", 4, "ВНЖ, аренда, полис, налоговый номер"]] } },
-            { "b": { "who": "Deniz", "ava": "ED", "tr": "Göç İdaresi'nden gelen yazı: \"İkamet izninizin süresi 15 Ağustos 2027 tarihinde sona erecektir. Uzatma başvurusu, izin süresinin bitiminden önceki 60 gün içinde yapılmalıdır.\"", "ru": "Письмо из миграционной службы: «Срок вашего вида на жительство истекает 15 августа 2027 года. Заявление на продление должно быть подано в течение 60 дней до окончания срока»." } },
-            { "choice": {
-                "q": "Что из этого следует?",
-                "opts": [
-                  { "tr": "Başvuruyu 16 Haziran ile 15 Ağustos arasında yapmam gerekiyor; ne çok erken ne de geç.", "ru": "Мне нужно подать заявление между 16 июня и 15 августа — ни слишком рано, ни поздно.", "ok": true, "then": "Дениз: «Aynen. Takvime yazıyorum: 16 Haziran'da pencere açılıyor.» Ты превратил формулировку в конкретные даты." },
-                  { "tr": "15 Ağustos'tan sonra başvurabilirim.", "ru": "Я могу подать заявление после 15 августа.", "ok": false, "then": "Наоборот: *bitiminden önceki 60 gün içinde* — в течение 60 дней *до* окончания. После 15 августа уже поздно." }
-                ]
-            } },
-            { "quirk": "*Sona ermek* — «истекать, заканчиваться». Дословно «дойти до конца»." }
-          ]
-        },
-        {
-          "time": "15:20 · Kira sözleşmesi",
-          "title": "Официальное настоящее",
-          "caption": "Дениз открывает договор аренды и e-Devlet.",
-          "blocks": [
-            { "b": { "who": "Deniz", "ava": "ED", "tr": "Kira sözleşmesinin 7. maddesi: \"Kiracı, evden ayrılmadan en az 30 gün önce ev sahibine yazılı olarak bildirmekle yükümlüdür.\" Sen 1 Ağustos'ta yeni eve taşınıyorsun, değil mi?", "ru": "Пункт 7 договора аренды: «Арендатор обязан письменно уведомить арендодателя не менее чем за 30 дней до выезда». Ты же 1 августа переезжаешь в новую квартиру?" } },
-            { "choice": {
-                "q": "До какого числа надо уведомить хозяина?",
-                "opts": [
-                  { "tr": "En geç 1 Temmuz'da ev sahibine yazılı bildirim göndermeliyim; WhatsApp mesajı yetmeyebilir.", "ru": "Самое позднее 1 июля я должен отправить хозяину письменное уведомление; сообщения в WhatsApp может быть недостаточно.", "ok": true, "then": "Дениз: «Akıllıca. Yazılı ve imzalı olsun.» Ты нашёл срок и форму уведомления." },
-                  { "tr": "Taşınacağım gün söylerim, yeter.", "ru": "Скажу в день переезда, этого хватит.", "ok": false, "then": "Пункт 7: *en az 30 gün önce*, *yazılı olarak*. Значит, не позже 1 июля и в письменном виде." }
-                ]
-            } },
-            { "b": { "who": "e-Devlet", "ava": "eD", "tr": "Vergi numarası başvurunuz onaylanmıştır. Adres kaydınız güncellenmektedir.", "ru": "Ваше заявление на налоговый номер одобрено. Ваша регистрация по адресу обновляется." } },
-            { "note": { "h": "-mAktAdIr: официальное «сейчас»", "text": "[[güncellenmektedir|обновляется]] — процесс идёт прямо сейчас, официальным тоном. В разговоре то же самое: [[güncelleniyor|обновляется]].", "ex": [["Başvurunuz değerlendirilmektedir.", "Ваше заявление рассматривается."], ["Kartınız basılmaktadır.", "Ваша карта печатается."]] } },
-            { "quirk": "*Yükümlü* — «обязанный». От *yük* — «груз»: обязанность буквально «нагружена» на тебя." }
-          ]
-        },
-        {
-          "time": "15:45 · Telefon ve noter",
-          "title": "Двойной залог",
-          "caption": "Последние две бумаги.",
-          "blocks": [
-            { "b": { "who": "Deniz", "ava": "ED", "tr": "Yeni ev sahibi, diplomanın Türkçe tercümesinin notere onaylatılmasını istiyor. Bir de telefonun: yurt dışından getirilen telefonların 120 gün içinde kayıt ettirilmesi gerekiyor.", "ru": "Новый хозяин хочет, чтобы перевод твоего диплома заверили у нотариуса. И ещё телефон: телефоны, привезённые из-за границы, нужно зарегистрировать в течение 120 дней." } },
-            { "choice": {
-                "q": "Кто что делает в «notere onaylatılması»?",
-                "opts": [
-                  { "tr": "Onaylayan noter; ben onaylatan kişiyim. Cümlede ikisi de yok: \"onaylatılması\" ettirgen ve edilgen birlikte.", "ru": "Заверяет нотариус, я — тот, кто отдаёт на заверение. В предложении нет ни того, ни другого: в «onaylatılması» вместе понудительный и страдательный залоги.", "ok": true, "then": "Дениз: «Türkçe hocası gibi konuştun.» Ты разобрал двойной залог: *onayla-t-ıl-ma-sı*." },
-                  { "tr": "Belgeyi ben onaylıyorum.", "ru": "Документ заверяю я.", "ok": false, "then": "Заверяет нотариус. *-t-* значит «заставить сделать», *-ıl-* — «быть сделанным»: документ «отдан на заверение»." }
-                ]
-            } },
-            { "viz": { "type": "anatomy", "word": "onaylatılması", "ru": "то, что (его) отдадут на заверение", "parts": [["onayla", "заверять", "корень"], ["t", "заставить", "понудительный"], ["ıl", "быть", "страдательный"], ["ma", "-ние", "имя действия"], ["sı", "его", "принадлежность"]] } },
-            { "note": { "h": "двойной залог: -DIr/-t + -Il", "text": "[[kayıt ettirilmesi|чтобы (его) зарегистрировали]] — кто-то заставляет, кто-то делает, а в предложении — только документ.", "ex": [["Telefonun kayıt ettirilmesi gerekiyor.", "Телефон нужно отдать на регистрацию."], ["Tercüme notere onaylatıldı.", "Перевод заверили у нотариуса."]] } },
-            { "quirk": "*Noter* — нотариус. В Турции нотариусы заверяют не только подписи, но и переводы — поэтому у них очереди иностранцев." }
-          ]
-        }
-      ],
-      "end": "Ты разложил папку на три стопки, перевёл «в течение 60 дней до окончания» в конкретное окно с 16 июня по 15 августа, нашёл срок уведомления хозяина, понял официальное *-mAktAdIr* и разобрал двойной залог в *onaylatılması*. Во второй части составишь календарь сроков.",
-      "goals": [
-        ["İkamet izni 15 Ağustos'ta sona erecek.", "ВНЖ истекает 15 августа."],
-        ["Başvuru 16 Haziran ile 15 Ağustos arasında yapılmalı.", "Подать нужно с 16 июня по 15 августа."],
-        ["Kiracı 30 gün önce yazılı bildirmekle yükümlüdür.", "Арендатор обязан уведомить письменно за 30 дней."],
-        ["Adres kaydınız güncellenmektedir.", "Регистрация по адресу обновляется."],
-        ["Tercümenin notere onaylatılması gerekiyor.", "Перевод нужно заверить у нотариуса."],
-        ["Telefonun 120 gün içinde kayıt ettirilmesi gerekiyor.", "Телефон нужно зарегистрировать за 120 дней."]
-      ],
-      "words": [
-        ["ikamet izni", "вид на жительство"],
-        ["Göç İdaresi", "миграционная служба"],
-        ["uzatma", "продление"],
-        ["sona ermek", "истекать"],
-        ["kira sözleşmesi", "договор аренды"],
-        ["madde", "пункт, статья"],
-        ["kiracı", "арендатор"],
-        ["ev sahibi", "хозяин жилья"],
-        ["bildirim", "уведомление"],
-        ["yükümlü", "обязанный"],
-        ["vergi numarası", "налоговый номер"],
-        ["noter", "нотариус"],
-        ["tercüme", "перевод"],
-        ["kayıt ettirmek", "зарегистрировать"]
-      ],
-      "yasiz": {
-        "tr": "Belgelerini nasıl düzenlersin?",
-        "ru": "Как ты организуешь свои документы?",
-        "model": "Hepsini telefonuma tarayıp klasörlere ayırıyorum: resmî belgeler, faturalar, rezervasyonlar. Önemli tarihleri de takvime yazıyorum; yoksa bir son tarihi kaçırmam çok kolay."
-      },
-      "grammar": {
-        "title": "Язык официальных бумаг",
-        "viz": [
-          { "type": "steps", "title": "От документа к действию", "steps": [
-            { "label": "Срок", "tr": "Süre 15 Ağustos'ta sona erecektir.", "hl": "sona erecektir", "ru": "Срок истекает 15 августа.", "note": "Когда." },
-            { "label": "Обязанность", "tr": "Başvuru yapılmalıdır.", "hl": "yapılmalıdır", "ru": "Заявление должно быть подано.", "note": "Пассив + -mAlI." },
-            { "label": "Процесс", "tr": "Kaydınız güncellenmektedir.", "hl": "güncellenmektedir", "ru": "Регистрация обновляется.", "note": "-mAktAdIr." },
-            { "label": "Через кого", "tr": "Tercümenin onaylatılması gerekiyor.", "hl": "onaylatılması", "ru": "Перевод нужно заверить.", "note": "Двойной залог." }
-          ] },
-          { "type": "flow", "title": "Что значит окончание?", "start": "q", "nodes": {
-            "q": { "q": "Какое окончание ты видишь?", "opts": [{ "label": "-ılmalıdır", "to": "zorunlu" }, { "label": "-mektedir", "to": "surec" }, { "label": "-tıl-", "to": "cift" }, { "label": "-mıştır", "to": "sonuc" }] },
-            "zorunlu": { "tr": "Başvuru yapılmalıdır.", "ru": "Заявление должно быть подано.", "note": "Обязанность." },
-            "surec": { "tr": "Başvurunuz değerlendirilmektedir.", "ru": "Заявление рассматривается.", "note": "Идёт процесс." },
-            "cift": { "tr": "Belge onaylatıldı.", "ru": "Документ отдали на заверение.", "note": "Через посредника." },
-            "sonuc": { "tr": "Başvurunuz onaylanmıştır.", "ru": "Заявление одобрено.", "note": "Готовый результат." }
-          } }
+      {
+       "viz": {
+        "type": "bars",
+        "title": "Что в папке",
+        "unit": "док.",
+        "hint": "Четырнадцать бумаг за девять недель — из твоей папки.",
+        "items": [
+         [
+          "Брони и билеты",
+          4,
+          "отель, самолёт, автобус, музей"
+         ],
+         [
+          "Чеки и счета",
+          6,
+          "свет, интернет, телефон…"
+         ],
+         [
+          "Официальные документы",
+          4,
+          "ВНЖ, аренда, полис, налоговый номер"
+         ]
         ]
+       }
       },
-      "konusma": {
-        "where": "Çankaya, kafe", "seconds": 60,
-        "situation": "Дениз проверяет, понял ли ты все сроки.",
-        "goal": "Назвать три обязательства и их сроки.",
-        "steps": ["Скажи про ВНЖ.", "Скажи про аренду.", "Скажи про телефон.", "Скажи про нотариуса."],
-        "model": [
-          ["Deniz", "Özetle bakalım: ne yapman lazım?", "Давай итог: что тебе нужно сделать?"],
-          ["Sen", "İkamet uzatma başvurusunu 16 Haziran ile 15 Ağustos arasında yapmalıyım.", "Подать на продление ВНЖ мне нужно между 16 июня и 15 августа."],
-          ["Sen", "Ev sahibine en geç 1 Temmuz'da yazılı bildirim göndermeliyim.", "Хозяину надо отправить письменное уведомление не позже 1 июля."],
-          ["Deniz", "Telefon?", "А телефон?"],
-          ["Sen", "Telefonu 120 gün dolmadan kayıt ettirmem gerekiyor.", "Телефон нужно зарегистрировать, пока не прошло 120 дней."],
-          ["Sen", "Bir de diploma tercümesini notere onaylatacağım.", "И ещё заверю перевод диплома у нотариуса."]
+      {
+       "b": {
+        "who": "Deniz",
+        "ava": "ED",
+        "tr": "Göç İdaresi'nden gelen yazı: \"İkamet izniniz onaylanmıştır; kartınız basılmakta olup kayıtlı adresinize gönderilecektir. Adres değişikliği, taşınma tarihinden itibaren 20 iş günü içinde bildirilmelidir.\" Sen 1 Ağustos'ta taşınıyorsun, değil mi?",
+        "ru": "Письмо из миграционной службы: «Ваш вид на жительство одобрен; карта печатается и будет отправлена на ваш зарегистрированный адрес. О смене адреса необходимо сообщить в течение 20 рабочих дней с даты переезда». Ты ведь 1 августа переезжаешь?"
+       }
+      },
+      {
+       "choice": {
+        "q": "Что из этого следует?",
+        "opts": [
+         {
+          "tr": "1 Ağustos'ta taşınınca yeni adresimi 20 iş günü içinde, yani en geç 27 Ağustos'ta bildirmem gerekiyor.",
+          "ru": "Когда я перееду 1 августа, мне нужно сообщить новый адрес в течение 20 рабочих дней, то есть не позже 27 августа.",
+          "ok": true,
+          "then": "Дениз: «Aynen. Takvime yazıyorum: 27 Ağustos.» Ты превратил «20 рабочих дней» в конкретную дату — выходные не считаются."
+         },
+         {
+          "tr": "Adresimi sadece istersem bildiririm.",
+          "ru": "Сообщу адрес, только если захочу.",
+          "ok": false,
+          "then": "*Bildirilmelidir* — обязанность, а не возможность: 20 рабочих дней после переезда."
+         }
         ]
+       }
       },
-      "after_ozet": [
-        { "type": "tasks", "title": "Три стопки", "items": [["rezervasyonlar", "брони"], ["faturalar", "чеки"], ["resmî belgeler", "официальные"], ["onaylatılması", "двойной залог"]] }
-      ],
-      "practice": [
-        {
-          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
-          "instruction": "Соедини документ и обязательство.",
-          "items": [
-            { "id": "1", "pairs": [
-              { "left": "İkamet izni", "right": "Uzatma başvurusu 60 gün içinde yapılmalıdır." },
-              { "left": "Kira sözleşmesi", "right": "30 gün önce yazılı bildirim gerekir." },
-              { "left": "Telefon", "right": "120 gün içinde kayıt ettirilmelidir." },
-              { "left": "Diploma tercümesi", "right": "Notere onaylatılmalıdır." }
-            ], "explanation": "Каждому документу — своё обязательство и срок." }
-          ]
-        },
-        {
-          "kit": "tf", "rubric": "Doğru mu, yanlış mı?", "type": "true_false", "difficulty": 2,
-          "instruction": "Верно или нет по документам из папки?",
-          "items": [
-            { "id": "1", "statement": "İkamet izni 15 Ağustos 2027'de sona eriyor.", "answer": true, "explanation": "«…15 Ağustos 2027 tarihinde sona erecektir.»" },
-            { "id": "2", "statement": "Uzatma başvurusu süre bittikten sonra yapılmalı.", "answer": false, "explanation": "«…bitiminden önceki 60 gün içinde…»" },
-            { "id": "3", "statement": "Kiracı ev sahibine sözlü olarak haber verebilir.", "answer": false, "explanation": "«…yazılı olarak bildirmekle yükümlüdür.»" },
-            { "id": "4", "statement": "Vergi numarası başvurusu onaylandı.", "answer": true, "explanation": "«Vergi numarası başvurunuz onaylanmıştır.»" }
-          ]
-        }
-      ]
+      {
+       "quirk": "*İş günü* — «рабочий день»: выходные и праздники не считаются. 20 рабочих дней — это почти месяц."
+      }
+     ]
     },
     {
-      "minutes": 5,
-      "hook": "Ты превращаешь папку в календарь сроков. Дениз играет в «кто первый»: называет документ, а ты — дату и действие. Потом звонишь хозяину квартиры, чтобы предупредить о переезде.",
-      "can_do": "Я могу составить календарь сроков и объяснить свои обязательства собеседнику.",
-      "opener": {
-        "skills": ["Расставить сроки по порядку", "Отличить «обязан» от «может»", "Объяснить план по телефону"],
-        "grammar": ["пассив + -mAlI", "-mAktAdIr", "двойной залог"],
-        "words": ["крайний срок", "штраф", "бесплатная отмена"]
+     "time": "15:20 · Kira sözleşmesi",
+     "title": "Официальное настоящее",
+     "caption": "Дениз открывает договор аренды и e-Devlet.",
+     "blocks": [
+      {
+       "b": {
+        "who": "Deniz",
+        "ava": "ED",
+        "tr": "Kira sözleşmesinin 7. maddesi: \"Kiracı, evden ayrılmadan en az 30 gün önce ev sahibine yazılı olarak bildirmekle yükümlüdür.\" Yeni eve 1 Ağustos'ta geçiyorsun.",
+        "ru": "Пункт 7 договора аренды: «Арендатор обязан письменно уведомить арендодателя не менее чем за 30 дней до выезда». В новую квартиру ты переезжаешь 1 августа."
+       }
       },
-      "prep": { "q": "Какие слова о сроках ты знаешь? Нажми на знакомые.", "chips": ["son tarih", "en geç", "içinde", "önce", "sonra", "gecikme"] },
-      "culture": "В турецких бронях всегда смотри *iptal koşulları* — условия отмены. Формулы *ücretsiz iptal* — «бесплатная отмена» — и *iade edilmez* — «не возвращается» — решают, потеряешь ли ты деньги.",
-      "chapters": [
-        {
-          "time": "16:10 · Takvim",
-          "title": "Кто первый",
-          "caption": "Дениз называет документ — ты называешь дату.",
-          "blocks": [
-            { "b": { "who": "Deniz", "ava": "ED", "tr": "Uçak biletin: \"Uçuştan 7 gün öncesine kadar tarih değişikliği ücretsizdir; sonrasında değişiklik ücreti uygulanır.\" Uçuşun 20 Temmuz'da.", "ru": "Твой билет: «Изменение даты бесплатно до 7 дней до вылета; позже взимается плата за изменение». Вылет у тебя 20 июля." } },
-            { "viz": { "type": "bars", "title": "Сколько дней осталось (с 3 июня)", "unit": "дн.", "total": false, "hint": "Даты — из твоих документов. Чем короче полоса, тем раньше дело.", "items": [["Открывается окно ВНЖ", 13, "16 июня"], ["Уведомить хозяина", 28, "1 июля"], ["Бесплатно поменять билет", 40, "до 13 июля"], ["Зарегистрировать телефон", 56, "29 июля"], ["ВНЖ истекает", 73, "15 августа"]] } },
-            { "choice": {
-                "q": "Дениз: «İlk ne yapacaksın?»",
-                "opts": [
-                  { "tr": "İlk iş 16 Haziran'da ikamet uzatma başvurusu; pencere açılır açılmaz yapacağım. Sonra 1 Temmuz'dan önce ev sahibine bildirim.", "ru": "Первым делом 16 июня — заявление на продление ВНЖ, сделаю, как только откроется окно. Потом до 1 июля — уведомление хозяину.", "ok": true, "then": "Дениз ставит первый кружок в календаре: «Sıralama doğru.» Ты расставил дела по срокам." },
-                  { "tr": "Önce telefonu kaydettiririm, en acil o.", "ru": "Сначала зарегистрирую телефон, это самое срочное.", "ok": false, "then": "У телефона срок 29 июля — это четвёртое дело. Раньше всего открывается окно ВНЖ (16 июня) и срок хозяину (1 июля)." }
-                ]
-            } },
-            { "quirk": "*-ır -maz* — «как только»: *açılır açılmaz* — «как только откроется». Одна форма, два раза: да и нет." }
-          ]
-        },
-        {
-          "time": "16:30 · Yükümlülük mü, seçenek mi?",
-          "title": "Обязан или может",
-          "caption": "Дениз подчёркивает модальные слова.",
-          "blocks": [
-            { "b": { "who": "Deniz", "ava": "ED", "tr": "Dikkat: \"-malıdır\" ve \"yükümlüdür\" zorunluluk; \"-abilir\" ise seçenek. Otel rezervasyonunda \"Giriş tarihinden 48 saat öncesine kadar iptal edilebilir\" yazıyor.", "ru": "Внимание: «-malıdır» и «yükümlüdür» — обязанность, а «-abilir» — возможность. В брони отеля написано: «Можно отменить не позднее чем за 48 часов до заезда»." } },
-            { "choice": {
-                "q": "Что верно про бронь отеля?",
-                "opts": [
-                  { "tr": "İptal etmek zorunda değilim; ama istersem girişten en az 48 saat önce iptal edebilirim.", "ru": "Я не обязан отменять, но если захочу, могу отменить минимум за 48 часов до заезда.", "ok": true, "then": "Дениз: «Doğru, bu bir hak, yükümlülük değil.» Ты отличил возможность от обязанности." },
-                  { "tr": "48 saat önce iptal etmem gerekiyor.", "ru": "Мне нужно отменить за 48 часов.", "ok": false, "then": "*İptal edilebilir* — «может быть отменено». Это право, а не обязанность." }
-                ]
-            } },
-            { "viz": {
-                "type": "scale", "title": "Насколько обязательно", "left": "можно", "right": "обязательно",
-                "items": [
-                  { "tr": "iptal edilebilir", "ru": "можно отменить", "pos": 8, "note": "Право." },
-                  { "tr": "tavsiye edilir", "ru": "рекомендуется", "pos": 38, "note": "Совет." },
-                  { "tr": "yapılması gerekir", "ru": "нужно сделать", "pos": 74, "note": "Требование." },
-                  { "tr": "yükümlüdür", "ru": "обязан", "pos": 96, "note": "Юридическая обязанность." }
-                ]
-            } },
-            { "quirk": "*Tavsiye edilir* — «рекомендуется». В объявлениях это мягкое «лучше сделайте», а не закон." }
-          ]
-        },
-        {
-          "time": "17:00 · Ev sahibine telefon",
-          "title": "Звонок хозяину",
-          "caption": "Ты звонишь Мехмету Бею, хозяину квартиры.",
-          "blocks": [
-            { "b": { "who": "Mehmet Bey", "ava": "MB", "tr": "Alo, buyurun?", "ru": "Алло, слушаю?" } },
-            { "choice": {
-                "q": "Как начать разговор?",
-                "opts": [
-                  { "tr": "Mehmet Bey, iyi günler. Sözleşmenin 7. maddesi gereği önceden haber vermek istedim: 1 Ağustos'ta evden çıkacağım. Yazılı bildirimi de bu hafta göndereceğim.", "ru": "Мехмет Бей, добрый день. Согласно пункту 7 договора хотел предупредить заранее: 1 августа я съезжаю. Письменное уведомление тоже отправлю на этой неделе.", "ok": true, "then": "Мехмет Бей: «Haber verdiğiniz için sağ olun. Depozito için çıkışta evi birlikte kontrol ederiz.» Вежливо, со ссылкой на договор и с датой." },
-                  { "tr": "Ben çıkıyorum, haberiniz olsun.", "ru": "Я съезжаю, имейте в виду.", "ok": false, "then": "Слишком резко и без даты. Назовите дату, сошлитесь на договор и пообещайте письменное уведомление." }
-                ]
-            } },
-            { "viz": { "type": "anatomy", "word": "verdiğiniz", "ru": "(то, что) вы дали", "parts": [["ver", "давать", "корень"], ["diğ", "что", "причастие -DIk"], ["iniz", "ваше", "принадлежность"]] } },
-            { "quirk": "*Depozito* — залог за квартиру. При выезде хозяин проверяет квартиру и возвращает его." }
-          ]
-        }
-      ],
-      "end": "Ты составил календарь из пяти сроков, начал с окна для ВНЖ 16 июня, отличил «можно отменить» от «обязан» и вежливо предупредил хозяина со ссылкой на пункт 7 договора.",
-      "goals": [
-        ["Tarih değişikliği 7 gün öncesine kadar ücretsiz.", "Поменять дату бесплатно до 7 дней до вылета."],
-        ["İlk iş 16 Haziran'da ikamet başvurusu.", "Первое дело — заявление на ВНЖ 16 июня."],
-        ["Pencere açılır açılmaz başvuracağım.", "Подам, как только откроется окно."],
-        ["İptal edilebilir: bu bir hak, yükümlülük değil.", "«Можно отменить» — право, не обязанность."],
-        ["Sözleşmenin 7. maddesi gereği haber veriyorum.", "Предупреждаю согласно пункту 7 договора."],
-        ["Yazılı bildirimi bu hafta göndereceğim.", "Письменное уведомление отправлю на этой неделе."]
-      ],
-      "words": [
-        ["son tarih", "крайний срок"],
-        ["en geç", "самое позднее"],
-        ["takvim", "календарь"],
-        ["tarih değişikliği", "смена даты"],
-        ["değişiklik ücreti", "плата за изменение"],
-        ["uygulanmak", "применяться"],
-        ["iptal koşulları", "условия отмены"],
-        ["ücretsiz iptal", "бесплатная отмена"],
-        ["iade edilmez", "не возвращается"],
-        ["zorunluluk", "обязательность"],
-        ["tavsiye edilir", "рекомендуется"],
-        ["gereği", "согласно"],
-        ["depozito", "залог"],
-        ["haber vermek", "предупреждать"]
-      ],
-      "yasiz": {
-        "tr": "Hiç bir son tarihi kaçırdın mı?",
-        "ru": "Ты когда-нибудь пропускал крайний срок?",
-        "model": "Bir kez bir bileti ücretsiz değiştirme süresini kaçırdım ve değişiklik ücreti ödedim. O günden beri her önemli tarihi takvime yazıyorum ve bir hafta önceden hatırlatma kuruyorum."
-      },
-      "grammar": {
-        "title": "Календарь обязательств",
-        "viz": [
-          { "type": "steps", "title": "Пять сроков по порядку", "steps": [
-            { "label": "16 июня", "tr": "İkamet uzatma başvurusu yapılmalıdır.", "hl": "yapılmalıdır", "ru": "Подать на продление ВНЖ.", "note": "Окно открывается." },
-            { "label": "1 июля", "tr": "Ev sahibine yazılı bildirim gönderilmelidir.", "hl": "gönderilmelidir", "ru": "Уведомить хозяина письменно.", "note": "За 30 дней." },
-            { "label": "13 июля", "tr": "Bilet ücretsiz değiştirilebilir.", "hl": "değiştirilebilir", "ru": "Билет можно поменять бесплатно.", "note": "Возможность." },
-            { "label": "29 июля", "tr": "Telefon kayıt ettirilmelidir.", "hl": "ettirilmelidir", "ru": "Зарегистрировать телефон.", "note": "Двойной залог." }
-          ] },
-          { "type": "flow", "title": "Обязан или может?", "start": "q", "nodes": {
-            "q": { "q": "Что написано?", "opts": [{ "label": "-ılabilir", "to": "hak" }, { "label": "-ılmalıdır", "to": "zorunlu" }, { "label": "yükümlüdür", "to": "yukum" }, { "label": "tavsiye edilir", "to": "tavsiye" }] },
-            "hak": { "tr": "İptal edilebilir.", "ru": "Можно отменить.", "note": "Право." },
-            "zorunlu": { "tr": "Başvuru yapılmalıdır.", "ru": "Подать обязательно.", "note": "Обязанность." },
-            "yukum": { "tr": "Kiracı bildirmekle yükümlüdür.", "ru": "Арендатор обязан уведомить.", "note": "Юридически." },
-            "tavsiye": { "tr": "Erken gelmeniz tavsiye edilir.", "ru": "Рекомендуется прийти заранее.", "note": "Совет." }
-          } }
+      {
+       "choice": {
+        "q": "До какого числа надо уведомить хозяина?",
+        "opts": [
+         {
+          "tr": "En geç 1 Temmuz'da ev sahibine yazılı bildirim göndermeliyim; WhatsApp mesajı yetmeyebilir.",
+          "ru": "Самое позднее 1 июля я должен отправить хозяину письменное уведомление; сообщения в WhatsApp может быть недостаточно.",
+          "ok": true,
+          "then": "Дениз: «Akıllıca. Yazılı ve imzalı olsun.» Ты нашёл срок и форму уведомления."
+         },
+         {
+          "tr": "Taşınacağım gün söylerim, yeter.",
+          "ru": "Скажу в день переезда, этого хватит.",
+          "ok": false,
+          "then": "Пункт 7: *en az 30 gün önce*, *yazılı olarak*. Значит, не позже 1 июля и в письменном виде."
+         }
         ]
+       }
       },
-      "konusma": {
-        "where": "Telefon", "seconds": 60,
-        "situation": "Ты звонишь хозяину квартиры, чтобы предупредить о переезде.",
-        "goal": "Назвать дату, сослаться на договор и договориться о проверке квартиры.",
-        "steps": ["Поздоровайся и представься.", "Сошлись на пункт договора.", "Назови дату выезда.", "Договорись о залоге."],
-        "model": [
-          ["Mehmet Bey", "Alo, buyurun?", "Алло, слушаю?"],
-          ["Sen", "Mehmet Bey, iyi günler, 4 numaralı dairenin kiracısıyım.", "Мехмет Бей, добрый день, я арендатор квартиры номер 4."],
-          ["Sen", "Sözleşmenin 7. maddesi gereği haber vermek istedim: 1 Ağustos'ta çıkıyorum.", "Согласно пункту 7 договора хотел предупредить: 1 августа я съезжаю."],
-          ["Mehmet Bey", "Haber verdiğiniz için sağ olun.", "Спасибо, что предупредили."],
-          ["Sen", "Yazılı bildirimi bu hafta gönderiyorum. Depozito için evi ne zaman birlikte kontrol edebiliriz?", "Письменное уведомление отправлю на этой неделе. Когда мы сможем вместе осмотреть квартиру насчёт залога?"],
-          ["Mehmet Bey", "31 Temmuz akşamı uygun mu?", "Вечер 31 июля подойдёт?"]
+      {
+       "b": {
+        "who": "e-Devlet",
+        "ava": "eD",
+        "tr": "Vergi numarası başvurunuz onaylanmıştır. Adres kaydınız güncellenmektedir.",
+        "ru": "Ваше заявление на налоговый номер одобрено. Ваша регистрация по адресу обновляется."
+       }
+      },
+      {
+       "note": {
+        "h": "-mAktAdIr: официальное «сейчас»",
+        "text": "[[güncellenmektedir|обновляется]] — процесс идёт прямо сейчас, официальным тоном. В разговоре то же самое: [[güncelleniyor|обновляется]].",
+        "ex": [
+         [
+          "Başvurunuz değerlendirilmektedir.",
+          "Ваше заявление рассматривается."
+         ],
+         [
+          "Kartınız basılmaktadır.",
+          "Ваша карта печатается."
+         ]
         ]
+       }
       },
-      "after_ozet": [
-        { "type": "tasks", "title": "Календарь", "items": [["16 Haziran", "ВНЖ"], ["1 Temmuz", "хозяин"], ["13 Temmuz", "билет"], ["29 Temmuz", "телефон"]] }
-      ],
-      "practice": [
-        {
-          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
-          "instruction": "Вставь нужную форму.",
-          "items": [
-            { "id": "1", "text": "Uzatma başvurusu 60 gün içinde yapıl___.", "answers": [["malıdır"]], "explanation": "Обязанность в официальном тексте: yapılmalıdır." },
-            { "id": "2", "text": "Başvurunuz değerlendiril___.", "answers": [["mektedir"]], "explanation": "Официальное настоящее: değerlendirilmektedir." },
-            { "id": "3", "text": "Tercümenin notere onayla___ gerekiyor.", "answers": [["tılması"]], "explanation": "Двойной залог: onaylatılması." },
-            { "id": "4", "text": "Rezervasyon 48 saat öncesine kadar iptal edil___.", "answers": [["ebilir"]], "explanation": "Возможность: edilebilir." }
-          ]
-        },
-        {
-          "kit": "complete", "rubric": "Cümleyi tamamlayalım.", "type": "gap_fill", "difficulty": 2,
-          "instruction": "Выбери подходящий вариант.",
-          "items": [
-            { "id": "1", "text": "Kiracı 30 gün önce bildirmekle ___.", "answers": [["yükümlüdür"]], "options": [["yükümlüdür", "tavsiye edilir", "iptal edilebilir"]], "explanation": "Юридическая обязанность: yükümlüdür." },
-            { "id": "2", "text": "Pencere açılır ___ başvuracağım.", "answers": [["açılmaz"]], "options": [["açılmaz", "açılınca", "açılsa"]], "explanation": "-ır -maz: как только." },
-            { "id": "3", "text": "Sözleşmenin 7. maddesi ___ haber veriyorum.", "answers": [["gereği"]], "options": [["gereği", "rağmen", "dolayı"]], "explanation": "gereği — согласно." },
-            { "id": "4", "text": "Uçuşa 7 günden az kala değişiklik ücreti ___.", "answers": [["uygulanır"]], "options": [["uygulanır", "uygular", "uygulattı"]], "explanation": "Пассив: плата применяется." }
-          ]
-        }
-      ]
+      {
+       "quirk": "*Yükümlü* — «обязанный». От *yük* — «груз»: обязанность буквально «нагружена» на тебя."
+      }
+     ]
+    },
+    {
+     "time": "15:45 · Telefon ve noter",
+     "title": "Двойной залог",
+     "caption": "Последние две бумаги.",
+     "blocks": [
+      {
+       "b": {
+        "who": "Deniz",
+        "ava": "ED",
+        "tr": "Yeni ev sahibi, diplomanın Türkçe tercümesinin sözleşmeden önce, 15 Haziran'a kadar notere onaylatılmasını istiyor. Bir de telefonun: yurt dışından getirilen telefonların 120 gün içinde kayıt ettirilmesi gerekiyor.",
+        "ru": "Новый хозяин хочет, чтобы перевод твоего диплома заверили у нотариуса до подписания договора, к 15 июня. И ещё телефон: телефоны, привезённые из-за границы, нужно зарегистрировать в течение 120 дней."
+       }
+      },
+      {
+       "choice": {
+        "q": "Кто что делает в «notere onaylatılması»?",
+        "opts": [
+         {
+          "tr": "Onaylayan noter; ben onaylatan kişiyim. Cümlede ikisi de yok: \"onaylatılması\" ettirgen ve edilgen birlikte.",
+          "ru": "Заверяет нотариус, я — тот, кто отдаёт на заверение. В предложении нет ни того, ни другого: в «onaylatılması» вместе понудительный и страдательный залоги.",
+          "ok": true,
+          "then": "Дениз: «Türkçe hocası gibi konuştun.» Ты разобрал двойной залог: *onayla-t-ıl-ma-sı*."
+         },
+         {
+          "tr": "Belgeyi ben onaylıyorum.",
+          "ru": "Документ заверяю я.",
+          "ok": false,
+          "then": "Заверяет нотариус. *-t-* значит «заставить сделать», *-ıl-* — «быть сделанным»: документ «отдан на заверение»."
+         }
+        ]
+       }
+      },
+      {
+       "viz": {
+        "type": "anatomy",
+        "word": "onaylatılması",
+        "ru": "то, что (его) отдадут на заверение",
+        "parts": [
+         [
+          "onayla",
+          "заверять",
+          "корень"
+         ],
+         [
+          "t",
+          "заставить",
+          "понудительный"
+         ],
+         [
+          "ıl",
+          "быть",
+          "страдательный"
+         ],
+         [
+          "ma",
+          "-ние",
+          "имя действия"
+         ],
+         [
+          "sı",
+          "его",
+          "принадлежность"
+         ]
+        ]
+       }
+      },
+      {
+       "note": {
+        "h": "двойной залог: -DIr/-t + -Il",
+        "text": "[[kayıt ettirilmesi|чтобы (его) зарегистрировали]] — кто-то заставляет, кто-то делает, а в предложении — только документ.",
+        "ex": [
+         [
+          "Telefonun kayıt ettirilmesi gerekiyor.",
+          "Телефон нужно отдать на регистрацию."
+         ],
+         [
+          "Tercüme notere onaylatıldı.",
+          "Перевод заверили у нотариуса."
+         ]
+        ]
+       }
+      },
+      {
+       "quirk": "*Noter* — нотариус. В Турции нотариусы заверяют не только подписи, но и переводы — поэтому у них очереди иностранцев."
+      }
+     ]
     }
-  ]
+   ],
+   "end": "Ты разложил папку на три стопки, перевёл «в течение 20 рабочих дней» в конкретную дату — 27 августа, нашёл срок уведомления хозяина, понял официальное *-mAktAdIr* и разобрал двойной залог в *onaylatılması*. Во второй части составишь календарь сроков.",
+   "goals": [
+    [
+     "İkamet kartınız basılmaktadır.",
+     "Твоя карта ВНЖ печатается."
+    ],
+    [
+     "Adres değişikliği 20 iş günü içinde bildirilmelidir.",
+     "О смене адреса нужно сообщить за 20 рабочих дней."
+    ],
+    [
+     "Kiracı 30 gün önce yazılı bildirmekle yükümlüdür.",
+     "Арендатор обязан уведомить письменно за 30 дней."
+    ],
+    [
+     "Adres kaydınız güncellenmektedir.",
+     "Регистрация по адресу обновляется."
+    ],
+    [
+     "Tercümenin notere onaylatılması gerekiyor.",
+     "Перевод нужно заверить у нотариуса."
+    ],
+    [
+     "Telefonun 120 gün içinde kayıt ettirilmesi gerekiyor.",
+     "Телефон нужно зарегистрировать за 120 дней."
+    ]
+   ],
+   "words": [
+    [
+     "ikamet izni",
+     "вид на жительство"
+    ],
+    [
+     "Göç İdaresi",
+     "миграционная служба"
+    ],
+    [
+     "adres değişikliği",
+     "смена адреса"
+    ],
+    [
+     "iş günü",
+     "рабочий день"
+    ],
+    [
+     "kira sözleşmesi",
+     "договор аренды"
+    ],
+    [
+     "madde",
+     "пункт, статья"
+    ],
+    [
+     "kiracı",
+     "арендатор"
+    ],
+    [
+     "ev sahibi",
+     "хозяин жилья"
+    ],
+    [
+     "bildirim",
+     "уведомление"
+    ],
+    [
+     "yükümlü",
+     "обязанный"
+    ],
+    [
+     "vergi numarası",
+     "налоговый номер"
+    ],
+    [
+     "noter",
+     "нотариус"
+    ],
+    [
+     "tercüme",
+     "перевод"
+    ],
+    [
+     "kayıt ettirmek",
+     "зарегистрировать"
+    ]
+   ],
+   "yasiz": {
+    "tr": "Belgelerini nasıl düzenlersin?",
+    "ru": "Как ты организуешь свои документы?",
+    "model": "Hepsini telefonuma tarayıp klasörlere ayırıyorum: resmî belgeler, faturalar, rezervasyonlar. Önemli tarihleri de takvime yazıyorum; yoksa bir son tarihi kaçırmam çok kolay."
+   },
+   "grammar": {
+    "title": "Язык официальных бумаг",
+    "viz": [
+     {
+      "type": "steps",
+      "title": "От документа к действию",
+      "steps": [
+       {
+        "label": "Будущее",
+        "tr": "Kartınız adresinize gönderilecektir.",
+        "hl": "gönderilecektir",
+        "ru": "Карту пришлют на ваш адрес.",
+        "note": "Что будет."
+       },
+       {
+        "label": "Обязанность",
+        "tr": "Başvuru yapılmalıdır.",
+        "hl": "yapılmalıdır",
+        "ru": "Заявление должно быть подано.",
+        "note": "Пассив + -mAlI."
+       },
+       {
+        "label": "Процесс",
+        "tr": "Kaydınız güncellenmektedir.",
+        "hl": "güncellenmektedir",
+        "ru": "Регистрация обновляется.",
+        "note": "-mAktAdIr."
+       },
+       {
+        "label": "Через кого",
+        "tr": "Tercümenin onaylatılması gerekiyor.",
+        "hl": "onaylatılması",
+        "ru": "Перевод нужно заверить.",
+        "note": "Двойной залог."
+       }
+      ]
+     },
+     {
+      "type": "flow",
+      "title": "Что значит окончание?",
+      "start": "q",
+      "nodes": {
+       "q": {
+        "q": "Какое окончание ты видишь?",
+        "opts": [
+         {
+          "label": "-ılmalıdır",
+          "to": "zorunlu"
+         },
+         {
+          "label": "-mektedir",
+          "to": "surec"
+         },
+         {
+          "label": "-tıl-",
+          "to": "cift"
+         },
+         {
+          "label": "-mıştır",
+          "to": "sonuc"
+         }
+        ]
+       },
+       "zorunlu": {
+        "tr": "Başvuru yapılmalıdır.",
+        "ru": "Заявление должно быть подано.",
+        "note": "Обязанность."
+       },
+       "surec": {
+        "tr": "Başvurunuz değerlendirilmektedir.",
+        "ru": "Заявление рассматривается.",
+        "note": "Идёт процесс."
+       },
+       "cift": {
+        "tr": "Belge onaylatıldı.",
+        "ru": "Документ отдали на заверение.",
+        "note": "Через посредника."
+       },
+       "sonuc": {
+        "tr": "Başvurunuz onaylanmıştır.",
+        "ru": "Заявление одобрено.",
+        "note": "Готовый результат."
+       }
+      }
+     }
+    ]
+   },
+   "konusma": {
+    "where": "Çankaya, kafe",
+    "seconds": 60,
+    "situation": "Дениз проверяет, понял ли ты все сроки.",
+    "goal": "Назвать три обязательства и их сроки.",
+    "steps": [
+     "Скажи про адрес.",
+     "Скажи про аренду.",
+     "Скажи про телефон.",
+     "Скажи про нотариуса."
+    ],
+    "model": [
+     [
+      "Deniz",
+      "Özetle bakalım: ne yapman lazım?",
+      "Давай итог: что тебе нужно сделать?"
+     ],
+     [
+      "Sen",
+      "Taşındıktan sonra yeni adresimi 20 iş günü içinde, 27 Ağustos'a kadar bildirmeliyim.",
+      "После переезда мне нужно сообщить новый адрес в течение 20 рабочих дней, до 27 августа."
+     ],
+     [
+      "Sen",
+      "Ev sahibine en geç 1 Temmuz'da yazılı bildirim göndermeliyim.",
+      "Хозяину надо отправить письменное уведомление не позже 1 июля."
+     ],
+     [
+      "Deniz",
+      "Telefon?",
+      "А телефон?"
+     ],
+     [
+      "Sen",
+      "Telefonu 120 gün dolmadan kayıt ettirmem gerekiyor.",
+      "Телефон нужно зарегистрировать, пока не прошло 120 дней."
+     ],
+     [
+      "Sen",
+      "Bir de diploma tercümesini notere onaylatacağım.",
+      "И ещё заверю перевод диплома у нотариуса."
+     ]
+    ]
+   },
+   "after_ozet": [
+    {
+     "type": "tasks",
+     "title": "Три стопки",
+     "items": [
+      [
+       "rezervasyonlar",
+       "брони"
+      ],
+      [
+       "faturalar",
+       "чеки"
+      ],
+      [
+       "resmî belgeler",
+       "официальные"
+      ],
+      [
+       "onaylatılması",
+       "двойной залог"
+      ]
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kit": "match",
+     "rubric": "Eşleştirelim.",
+     "type": "matching",
+     "difficulty": 2,
+     "instruction": "Соедини документ и обязательство.",
+     "items": [
+      {
+       "id": "1",
+       "pairs": [
+        {
+         "left": "Adres değişikliği",
+         "right": "20 iş günü içinde bildirilmelidir."
+        },
+        {
+         "left": "Kira sözleşmesi",
+         "right": "30 gün önce yazılı bildirim gerekir."
+        },
+        {
+         "left": "Telefon",
+         "right": "120 gün içinde kayıt ettirilmelidir."
+        },
+        {
+         "left": "Diploma tercümesi",
+         "right": "Notere onaylatılmalıdır."
+        }
+       ],
+       "explanation": "Каждому документу — своё обязательство и срок."
+      }
+     ]
+    },
+    {
+     "kit": "tf",
+     "rubric": "Doğru mu, yanlış mı?",
+     "type": "true_false",
+     "difficulty": 2,
+     "instruction": "Верно или нет по документам из папки?",
+     "items": [
+      {
+       "id": "1",
+       "statement": "İkamet izni onaylandı.",
+       "answer": true,
+       "explanation": "«İkamet izniniz onaylanmıştır.»"
+      },
+      {
+       "id": "2",
+       "statement": "Adres değişikliğini bildirmek isteğe bağlı.",
+       "answer": false,
+       "explanation": "«…20 iş günü içinde bildirilmelidir.»"
+      },
+      {
+       "id": "3",
+       "statement": "Kiracı ev sahibine sözlü olarak haber verebilir.",
+       "answer": false,
+       "explanation": "«…yazılı olarak bildirmekle yükümlüdür.»"
+      },
+      {
+       "id": "4",
+       "statement": "Vergi numarası başvurusu onaylandı.",
+       "answer": true,
+       "explanation": "«Vergi numarası başvurunuz onaylanmıştır.»"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "minutes": 5,
+   "hook": "Ты превращаешь папку в календарь сроков. Дениз играет в «кто первый»: называет документ, а ты — дату и действие. Потом звонишь хозяину квартиры, чтобы предупредить о переезде.",
+   "can_do": "Я могу составить календарь сроков и объяснить свои обязательства собеседнику.",
+   "opener": {
+    "skills": [
+     "Расставить сроки по порядку",
+     "Отличить «обязан» от «может»",
+     "Объяснить план по телефону"
+    ],
+    "grammar": [
+     "пассив + -mAlI",
+     "-mAktAdIr",
+     "двойной залог"
+    ],
+    "words": [
+     "крайний срок",
+     "штраф",
+     "бесплатная отмена"
+    ]
+   },
+   "prep": {
+    "q": "Какие слова о сроках ты знаешь? Нажми на знакомые.",
+    "chips": [
+     "son tarih",
+     "en geç",
+     "içinde",
+     "önce",
+     "sonra",
+     "gecikme"
+    ]
+   },
+   "culture": "В турецких бронях всегда смотри *iptal koşulları* — условия отмены. Формулы *ücretsiz iptal* — «бесплатная отмена» — и *iade edilmez* — «не возвращается» — решают, потеряешь ли ты деньги.",
+   "chapters": [
+    {
+     "time": "16:10 · Takvim",
+     "title": "Кто первый",
+     "caption": "Дениз называет документ — ты называешь дату.",
+     "blocks": [
+      {
+       "b": {
+        "who": "Deniz",
+        "ava": "ED",
+        "tr": "Uçak biletin: \"Uçuştan 7 gün öncesine kadar tarih değişikliği ücretsizdir; sonrasında değişiklik ücreti uygulanır.\" Uçuşun 20 Temmuz'da.",
+        "ru": "Твой билет: «Изменение даты бесплатно до 7 дней до вылета; позже взимается плата за изменение». Вылет у тебя 20 июля."
+       }
+      },
+      {
+       "viz": {
+        "type": "bars",
+        "title": "Сколько дней осталось (с 3 июня)",
+        "unit": "дн.",
+        "total": false,
+        "hint": "Даты — из твоих документов. Чем короче полоса, тем раньше дело.",
+        "items": [
+         [
+          "Нотариус для нового хозяина",
+          12,
+          "до 15 июня"
+         ],
+         [
+          "Уведомить старого хозяина",
+          28,
+          "1 июля"
+         ],
+         [
+          "Бесплатно поменять билет",
+          40,
+          "до 13 июля"
+         ],
+         [
+          "Зарегистрировать телефон",
+          56,
+          "29 июля"
+         ],
+         [
+          "Сообщить новый адрес",
+          85,
+          "до 27 августа"
+         ]
+        ]
+       }
+      },
+      {
+       "choice": {
+        "q": "Дениз: «İlk ne yapacaksın?»",
+        "opts": [
+         {
+          "tr": "İlk iş 15 Haziran'dan önce tercümeyi notere onaylatmak; yeni ev sahibi onu sözleşmeden önce istiyor. Sonra 1 Temmuz'dan önce eski ev sahibine yazılı bildirim.",
+          "ru": "Первым делом до 15 июня заверить перевод у нотариуса: новый хозяин хочет его до договора. Потом до 1 июля — письменное уведомление старому хозяину.",
+          "ok": true,
+          "then": "Дениз ставит первый кружок в календаре: «Sıralama doğru.» Ты расставил дела по срокам."
+         },
+         {
+          "tr": "Önce telefonu kaydettiririm, en acil o.",
+          "ru": "Сначала зарегистрирую телефон, это самое срочное.",
+          "ok": false,
+          "then": "У телефона срок 29 июля — это четвёртое дело. Раньше всего нотариус (15 июня) и уведомление хозяину (1 июля)."
+         }
+        ]
+       }
+      },
+      {
+       "quirk": "*-ır -maz* — «как только»: *noter açılır açılmaz* — «как только нотариус откроется». Одна форма, два раза: да и нет."
+      }
+     ]
+    },
+    {
+     "time": "16:30 · Yükümlülük mü, seçenek mi?",
+     "title": "Обязан или может",
+     "caption": "Дениз подчёркивает модальные слова.",
+     "blocks": [
+      {
+       "b": {
+        "who": "Deniz",
+        "ava": "ED",
+        "tr": "Dikkat: \"-malıdır\" ve \"yükümlüdür\" zorunluluk; \"-abilir\" ise seçenek. Otel rezervasyonunda \"Giriş tarihinden 48 saat öncesine kadar iptal edilebilir\" yazıyor.",
+        "ru": "Внимание: «-malıdır» и «yükümlüdür» — обязанность, а «-abilir» — возможность. В брони отеля написано: «Можно отменить не позднее чем за 48 часов до заезда»."
+       }
+      },
+      {
+       "choice": {
+        "q": "Что верно про бронь отеля?",
+        "opts": [
+         {
+          "tr": "İptal etmek zorunda değilim; ama istersem girişten en az 48 saat önce iptal edebilirim.",
+          "ru": "Я не обязан отменять, но если захочу, могу отменить минимум за 48 часов до заезда.",
+          "ok": true,
+          "then": "Дениз: «Doğru, bu bir hak, yükümlülük değil.» Ты отличил возможность от обязанности."
+         },
+         {
+          "tr": "48 saat önce iptal etmem gerekiyor.",
+          "ru": "Мне нужно отменить за 48 часов.",
+          "ok": false,
+          "then": "*İptal edilebilir* — «может быть отменено». Это право, а не обязанность."
+         }
+        ]
+       }
+      },
+      {
+       "viz": {
+        "type": "scale",
+        "title": "Насколько обязательно",
+        "left": "можно",
+        "right": "обязательно",
+        "items": [
+         {
+          "tr": "iptal edilebilir",
+          "ru": "можно отменить",
+          "pos": 8,
+          "note": "Право."
+         },
+         {
+          "tr": "tavsiye edilir",
+          "ru": "рекомендуется",
+          "pos": 38,
+          "note": "Совет."
+         },
+         {
+          "tr": "yapılması gerekir",
+          "ru": "нужно сделать",
+          "pos": 74,
+          "note": "Требование."
+         },
+         {
+          "tr": "yükümlüdür",
+          "ru": "обязан",
+          "pos": 96,
+          "note": "Юридическая обязанность."
+         }
+        ]
+       }
+      },
+      {
+       "quirk": "*Tavsiye edilir* — «рекомендуется». В объявлениях это мягкое «лучше сделайте», а не закон."
+      }
+     ]
+    },
+    {
+     "time": "17:00 · Ev sahibine telefon",
+     "title": "Звонок хозяину",
+     "caption": "Ты звонишь Мехмету Бею, хозяину квартиры.",
+     "blocks": [
+      {
+       "b": {
+        "who": "Mehmet Bey",
+        "ava": "MB",
+        "tr": "Alo, buyurun?",
+        "ru": "Алло, слушаю?"
+       }
+      },
+      {
+       "choice": {
+        "q": "Как начать разговор?",
+        "opts": [
+         {
+          "tr": "Mehmet Bey, iyi günler. Sözleşmenin 7. maddesi gereği önceden haber vermek istedim: 1 Ağustos'ta evden çıkacağım. Yazılı bildirimi de bu hafta göndereceğim.",
+          "ru": "Мехмет Бей, добрый день. Согласно пункту 7 договора хотел предупредить заранее: 1 августа я съезжаю. Письменное уведомление тоже отправлю на этой неделе.",
+          "ok": true,
+          "then": "Мехмет Бей: «Haber verdiğiniz için sağ olun. Depozito için çıkışta evi birlikte kontrol ederiz.» Вежливо, со ссылкой на договор и с датой."
+         },
+         {
+          "tr": "Ben çıkıyorum, haberiniz olsun.",
+          "ru": "Я съезжаю, имейте в виду.",
+          "ok": false,
+          "then": "Слишком резко и без даты. Назовите дату, сошлитесь на договор и пообещайте письменное уведомление."
+         }
+        ]
+       }
+      },
+      {
+       "viz": {
+        "type": "anatomy",
+        "word": "verdiğiniz",
+        "ru": "(то, что) вы дали",
+        "parts": [
+         [
+          "ver",
+          "давать",
+          "корень"
+         ],
+         [
+          "diğ",
+          "что",
+          "причастие -DIk"
+         ],
+         [
+          "iniz",
+          "ваше",
+          "принадлежность"
+         ]
+        ]
+       }
+      },
+      {
+       "quirk": "*Depozito* — залог за квартиру. При выезде хозяин проверяет квартиру и возвращает его."
+      }
+     ]
+    }
+   ],
+   "end": "Ты составил календарь из пяти сроков, начал с нотариуса до 15 июня, отличил «можно отменить» от «обязан» и вежливо предупредил хозяина со ссылкой на пункт 7 договора.",
+   "goals": [
+    [
+     "Tarih değişikliği 7 gün öncesine kadar ücretsiz.",
+     "Поменять дату бесплатно до 7 дней до вылета."
+    ],
+    [
+     "İlk iş 15 Haziran'dan önce noter.",
+     "Первое дело — нотариус до 15 июня."
+    ],
+    [
+     "Noter açılır açılmaz gideceğim.",
+     "Пойду к нотариусу, как только он откроется."
+    ],
+    [
+     "İptal edilebilir: bu bir hak, yükümlülük değil.",
+     "«Можно отменить» — право, не обязанность."
+    ],
+    [
+     "Sözleşmenin 7. maddesi gereği haber veriyorum.",
+     "Предупреждаю согласно пункту 7 договора."
+    ],
+    [
+     "Yazılı bildirimi bu hafta göndereceğim.",
+     "Письменное уведомление отправлю на этой неделе."
+    ]
+   ],
+   "words": [
+    [
+     "son tarih",
+     "крайний срок"
+    ],
+    [
+     "en geç",
+     "самое позднее"
+    ],
+    [
+     "takvim",
+     "календарь"
+    ],
+    [
+     "tarih değişikliği",
+     "смена даты"
+    ],
+    [
+     "değişiklik ücreti",
+     "плата за изменение"
+    ],
+    [
+     "uygulanmak",
+     "применяться"
+    ],
+    [
+     "iptal koşulları",
+     "условия отмены"
+    ],
+    [
+     "ücretsiz iptal",
+     "бесплатная отмена"
+    ],
+    [
+     "iade edilmez",
+     "не возвращается"
+    ],
+    [
+     "zorunluluk",
+     "обязательность"
+    ],
+    [
+     "tavsiye edilir",
+     "рекомендуется"
+    ],
+    [
+     "gereği",
+     "согласно"
+    ],
+    [
+     "depozito",
+     "залог"
+    ],
+    [
+     "haber vermek",
+     "предупреждать"
+    ]
+   ],
+   "yasiz": {
+    "tr": "Hiç bir son tarihi kaçırdın mı?",
+    "ru": "Ты когда-нибудь пропускал крайний срок?",
+    "model": "Bir kez bir bileti ücretsiz değiştirme süresini kaçırdım ve değişiklik ücreti ödedim. O günden beri her önemli tarihi takvime yazıyorum ve bir hafta önceden hatırlatma kuruyorum."
+   },
+   "grammar": {
+    "title": "Календарь обязательств",
+    "viz": [
+     {
+      "type": "steps",
+      "title": "Пять сроков по порядку",
+      "steps": [
+       {
+        "label": "15 июня",
+        "tr": "Tercüme notere onaylatılmalıdır.",
+        "hl": "onaylatılmalıdır",
+        "ru": "Заверить перевод у нотариуса.",
+        "note": "Для нового хозяина."
+       },
+       {
+        "label": "1 июля",
+        "tr": "Ev sahibine yazılı bildirim gönderilmelidir.",
+        "hl": "gönderilmelidir",
+        "ru": "Уведомить хозяина письменно.",
+        "note": "За 30 дней."
+       },
+       {
+        "label": "13 июля",
+        "tr": "Bilet ücretsiz değiştirilebilir.",
+        "hl": "değiştirilebilir",
+        "ru": "Билет можно поменять бесплатно.",
+        "note": "Возможность."
+       },
+       {
+        "label": "29 июля",
+        "tr": "Telefon kayıt ettirilmelidir.",
+        "hl": "ettirilmelidir",
+        "ru": "Зарегистрировать телефон.",
+        "note": "Двойной залог."
+       }
+      ]
+     },
+     {
+      "type": "flow",
+      "title": "Обязан или может?",
+      "start": "q",
+      "nodes": {
+       "q": {
+        "q": "Что написано?",
+        "opts": [
+         {
+          "label": "-ılabilir",
+          "to": "hak"
+         },
+         {
+          "label": "-ılmalıdır",
+          "to": "zorunlu"
+         },
+         {
+          "label": "yükümlüdür",
+          "to": "yukum"
+         },
+         {
+          "label": "tavsiye edilir",
+          "to": "tavsiye"
+         }
+        ]
+       },
+       "hak": {
+        "tr": "İptal edilebilir.",
+        "ru": "Можно отменить.",
+        "note": "Право."
+       },
+       "zorunlu": {
+        "tr": "Başvuru yapılmalıdır.",
+        "ru": "Подать обязательно.",
+        "note": "Обязанность."
+       },
+       "yukum": {
+        "tr": "Kiracı bildirmekle yükümlüdür.",
+        "ru": "Арендатор обязан уведомить.",
+        "note": "Юридически."
+       },
+       "tavsiye": {
+        "tr": "Erken gelmeniz tavsiye edilir.",
+        "ru": "Рекомендуется прийти заранее.",
+        "note": "Совет."
+       }
+      }
+     }
+    ]
+   },
+   "konusma": {
+    "where": "Telefon",
+    "seconds": 60,
+    "situation": "Ты звонишь хозяину квартиры, чтобы предупредить о переезде.",
+    "goal": "Назвать дату, сослаться на договор и договориться о проверке квартиры.",
+    "steps": [
+     "Поздоровайся и представься.",
+     "Сошлись на пункт договора.",
+     "Назови дату выезда.",
+     "Договорись о залоге."
+    ],
+    "model": [
+     [
+      "Mehmet Bey",
+      "Alo, buyurun?",
+      "Алло, слушаю?"
+     ],
+     [
+      "Sen",
+      "Mehmet Bey, iyi günler, 4 numaralı dairenin kiracısıyım.",
+      "Мехмет Бей, добрый день, я арендатор квартиры номер 4."
+     ],
+     [
+      "Sen",
+      "Sözleşmenin 7. maddesi gereği haber vermek istedim: 1 Ağustos'ta çıkıyorum.",
+      "Согласно пункту 7 договора хотел предупредить: 1 августа я съезжаю."
+     ],
+     [
+      "Mehmet Bey",
+      "Haber verdiğiniz için sağ olun.",
+      "Спасибо, что предупредили."
+     ],
+     [
+      "Sen",
+      "Yazılı bildirimi bu hafta gönderiyorum. Depozito için evi ne zaman birlikte kontrol edebiliriz?",
+      "Письменное уведомление отправлю на этой неделе. Когда мы сможем вместе осмотреть квартиру насчёт залога?"
+     ],
+     [
+      "Mehmet Bey",
+      "31 Temmuz akşamı uygun mu?",
+      "Вечер 31 июля подойдёт?"
+     ]
+    ]
+   },
+   "after_ozet": [
+    {
+     "type": "tasks",
+     "title": "Календарь",
+     "items": [
+      [
+       "15 Haziran",
+       "нотариус"
+      ],
+      [
+       "1 Temmuz",
+       "хозяин"
+      ],
+      [
+       "13 Temmuz",
+       "билет"
+      ],
+      [
+       "29 Temmuz",
+       "телефон"
+      ]
+     ]
+    }
+   ],
+   "practice": [
+    {
+     "kit": "gap",
+     "rubric": "Boşlukları dolduralım.",
+     "type": "gap_fill",
+     "difficulty": 2,
+     "instruction": "Вставь нужную форму.",
+     "items": [
+      {
+       "id": "1",
+       "text": "Adres değişikliği 20 iş günü içinde bildiril___.",
+       "answers": [
+        [
+         "melidir"
+        ]
+       ],
+       "explanation": "Обязанность в официальном тексте: bildirilmelidir."
+      },
+      {
+       "id": "2",
+       "text": "Başvurunuz değerlendiril___.",
+       "answers": [
+        [
+         "mektedir"
+        ]
+       ],
+       "explanation": "Официальное настоящее: değerlendirilmektedir."
+      },
+      {
+       "id": "3",
+       "text": "Tercümenin notere onayla___ gerekiyor.",
+       "answers": [
+        [
+         "tılması"
+        ]
+       ],
+       "explanation": "Двойной залог: onaylatılması."
+      },
+      {
+       "id": "4",
+       "text": "Rezervasyon 48 saat öncesine kadar iptal edil___.",
+       "answers": [
+        [
+         "ebilir"
+        ]
+       ],
+       "explanation": "Возможность: edilebilir."
+      }
+     ]
+    },
+    {
+     "kit": "complete",
+     "rubric": "Cümleyi tamamlayalım.",
+     "type": "gap_fill",
+     "difficulty": 2,
+     "instruction": "Выбери подходящий вариант.",
+     "items": [
+      {
+       "id": "1",
+       "text": "Kiracı 30 gün önce bildirmekle ___.",
+       "answers": [
+        [
+         "yükümlüdür"
+        ]
+       ],
+       "options": [
+        [
+         "yükümlüdür",
+         "tavsiye edilir",
+         "iptal edilebilir"
+        ]
+       ],
+       "explanation": "Юридическая обязанность: yükümlüdür."
+      },
+      {
+       "id": "2",
+       "text": "Noter açılır ___ gideceğim.",
+       "answers": [
+        [
+         "açılmaz"
+        ]
+       ],
+       "options": [
+        [
+         "açılmaz",
+         "açılınca",
+         "açılsa"
+        ]
+       ],
+       "explanation": "-ır -maz: как только."
+      },
+      {
+       "id": "3",
+       "text": "Sözleşmenin 7. maddesi ___ haber veriyorum.",
+       "answers": [
+        [
+         "gereği"
+        ]
+       ],
+       "options": [
+        [
+         "gereği",
+         "rağmen",
+         "dolayı"
+        ]
+       ],
+       "explanation": "gereği — согласно."
+      },
+      {
+       "id": "4",
+       "text": "Uçuşa 7 günden az kala değişiklik ücreti ___.",
+       "answers": [
+        [
+         "uygulanır"
+        ]
+       ],
+       "options": [
+        [
+         "uygulanır",
+         "uygular",
+         "uygulattı"
+        ]
+       ],
+       "explanation": "Пассив: плата применяется."
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

@@ -1,0 +1,29 @@
+<svg viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#eef3ef"/>
+  <rect x="0" y="560" width="1280" height="160" fill="#d4e2d8"/>
+  <g fill="#c3d6c8">
+    <rect x="120" y="420" width="120" height="140"/><rect x="250" y="380" width="90" height="180"/><rect x="900" y="400" width="110" height="160"/><rect x="1020" y="440" width="140" height="120"/>
+  </g>
+  <g transform="translate(560 560)">
+    <rect x="-14" y="-300" width="28" height="300" fill="#2e6046"/>
+    <ellipse cx="0" cy="-320" rx="56" ry="30" fill="#2e6046"/>
+    <rect x="-40" y="-340" width="80" height="10" rx="5" fill="#cfe2d5"/>
+    <rect x="-3" y="-400" width="6" height="56" fill="#2e6046"/>
+  </g>
+  <g class="an-bob">
+    <g transform="translate(780 560)">
+      <path d="M-60 0 l12 -150 h96 l12 150z" fill="#2e6046"/>
+      <rect x="-70" y="-166" width="140" height="18" rx="6" fill="#3f7a5c"/>
+      <path d="M20 -166 q10 -40 34 -46" stroke="#4a4a52" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <rect x="48" y="-226" width="16" height="24" rx="8" fill="#4a4a52"/>
+    </g>
+  </g>
+  <g class="an-pop">
+    <g transform="translate(150 230) rotate(-6)">
+      <rect width="190" height="120" rx="8" fill="#ffffff" stroke="#c3d6c8" stroke-width="3"/>
+      <path d="M4 6 l91 64 l91 -64" fill="none" stroke="#2e6046" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="150" cy="92" r="14" fill="#c0504d"/>
+    </g>
+  </g>
+  <g class="an-drift"><circle cx="1110" cy="200" r="38" fill="#e8c766"/></g>
+</svg>

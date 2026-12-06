@@ -1,0 +1,335 @@
+{
+  "id": "d.b2.43",
+  "day": 43,
+  "title_ru": "Остановка: Моя Анкара",
+  "title_tr": "Durak: Benim Ankara'm",
+  "place_ru": "Чанкая",
+  "place_tr": "Çankaya",
+  "can_do": "Я могу написать официальное письмо и выступить с профессиональной презентацией.",
+  "design": { "name": "b2-ankaram", "accent": "#2e6046" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Полгода назад на Кызылае украли рюкзак с паспортом. С тех пор были протокол, консульство, страховая, комиссия, прокуратура — и музеи тоже. Сидя с Денизом под Атакуле, ты понимаешь: турецкий стал для тебя защитой. Пора сказать об этом официально — письмом и выступлением.",
+      "can_do": "Я могу рассказать о пройденном пути и выбрать регистр для официального письма.",
+      "opener": {
+        "skills": ["Рассказать историю в пассиве", "Выбрать регистр письма", "Сказать, что изменилось"],
+        "grammar": ["tarafından: кем сделано", "artık: уже / больше не", "sanki: будто бы"],
+        "words": ["благодарственное письмо", "учреждение", "выступление"]
+      },
+      "prep": { "q": "Что было за эти месяцы? Нажми на знакомые слова.", "chips": ["tutanak", "konsolosluk", "sigorta", "savcılık", "müze", "dilekçe"] },
+      "culture": "Через государственный центр обращений *CİMER* можно отправить не только жалобу, но и благодарность учреждению или конкретному сотруднику. Турки этим пользуются: благодарственное письмо — *teşekkür yazısı* — часто доходит до руководства и попадает в личное дело сотрудника.",
+      "chapters": [
+        {
+          "time": "Pazar 17:00 · Atakule'nin altında",
+          "title": "Полгода в одном рассказе",
+          "caption": "Дениз просит рассказать всё с самого начала.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Aralık'tan beri neler yaşadın, bir anlatsana. Ama kısaca!", "ru": "Расскажи-ка, что ты пережил с декабря. Только коротко!" } },
+            { "b": { "who": "Sen", "ava": "SN", "tr": "Çantam Kızılay'da çalındı. Tutanak polis tarafından aynı gece tutuldu, dosyam savcılık tarafından aylarca takip edildi. Sonunda hırsız yakalandı ve uzlaşmayla dosya kapandı.", "ru": "Рюкзак украли на Кызылае. Протокол полиция составила в ту же ночь, дело прокуратура вела месяцами. В итоге вора поймали, и дело закрыли примирением." } },
+            { "choice": {
+                "q": "Дениз: «Peki seni en çok kim şaşırttı?» Как ответить в пассиве с tarafından?",
+                "opts": [
+                  { "tr": "Kızılay Polis Merkezi'nde bir memur tarafından her adım tek tek açıklandı; o gece bana en çok bu yardım etti.", "ru": "В участке на Кызылае один сотрудник объяснил мне каждый шаг по отдельности; той ночью это помогло мне больше всего.", "ok": true, "then": "Дениз: «Memur Selin, değil mi? Ona teşekkür etmelisin.» Деятель в пассиве назван через *tarafından*." },
+                  { "tr": "Bir memur tarafından her adımı açıkladı.", "ru": "Сотрудником объяснил каждый шаг.", "ok": false, "then": "С *tarafından* глагол должен быть в пассиве: *bir memur tarafından açıklandı*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Как изменился твой турецкий", "unit": "из 10", "total": false, "hint": "Твоя самооценка: декабрь и сейчас.", "items": [["Официальные письма: декабрь", 2, "«Sayın…» и всё"], ["Официальные письма: сейчас", 8, "пассив, номинализации"], ["Звонки в учреждения: декабрь", 3, "просил повторить"], ["Звонки в учреждения: сейчас", 7, "уточняю и записываю"]] } },
+            { "note": { "h": "tarafından: кем", "text": "[[polis tarafından tutuldu|составлен полицией]] — деятель в пассиве. Официальнее и весомее, чем *-CA*.", "ex": [["Dosya savcılık tarafından takip edildi.", "Дело вела прокуратура."], ["Mektup müdür tarafından imzalandı.", "Письмо подписал директор."]] } },
+            { "quirk": "*Uzlaşma* — «примирение» в уголовном деле: стороны договариваются, и дело закрывают без приговора." }
+          ]
+        },
+        {
+          "time": "17:30 · Teşekkür yazısı",
+          "title": "Письмо благодарности",
+          "caption": "Дениз открывает CİMER на телефоне.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Kızılay Polis Merkezi'ne bir teşekkür yazısı yaz. Ama resmî olsun: \"Selin çok iyiydi\" diye değil.", "ru": "Напиши благодарственное письмо в полицейский участок Кызылая. Только официальное, а не «Селин была очень хорошая»." } },
+            { "choice": {
+                "q": "Как начать письмо?",
+                "opts": [
+                  { "tr": "Sayın Yetkili, 3 Aralık 2026 tarihinde Merkezinize başvurduğumda memur Selin Hanım tarafından gösterilen ilgi ve sabır için teşekkür etmek istiyorum.", "ru": "Уважаемый руководитель, хочу поблагодарить за внимание и терпение, проявленные сотрудником Селин Ханым, когда 3 декабря 2026 года я обратился в ваш участок.", "ok": true, "then": "Дениз: «Tarih, isim, somut davranış. Bu yazı dosyasına girer.» Обращение, дата, конкретное действие — всё на месте." },
+                  { "tr": "Merhaba polisler! Selin süperdi, teşekkürler!", "ru": "Привет, полицейские! Селин — супер, спасибо!", "ok": false, "then": "Это сообщение другу. В официальном письме — *Sayın Yetkili*, дата обращения и что именно сделал сотрудник." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Регистр благодарности", "left": "дружески", "right": "официально",
+                "items": [
+                  { "tr": "Eyvallah!", "ru": "Спасибо, брат!", "pos": 4, "note": "Сленг." },
+                  { "tr": "Çok sağ ol.", "ru": "Огромное спасибо.", "pos": 28, "note": "Разговорно." },
+                  { "tr": "İlginiz için teşekkür ederim.", "ru": "Благодарю за внимание.", "pos": 66, "note": "Вежливо." },
+                  { "tr": "Gösterilen ilgi için teşekkürlerimi sunarım.", "ru": "Выражаю признательность за проявленное внимание.", "pos": 96, "note": "Официально." }
+                ]
+            } },
+            { "quirk": "*Sayın Yetkili* — «Уважаемый ответственный сотрудник»: универсальное обращение, когда имени адресата нет." }
+          ]
+        },
+        {
+          "time": "18:00 · Selin Hanım arıyor",
+          "title": "Уже не чужой",
+          "caption": "Звонит Селин Ханым — твоя руководительница.",
+          "blocks": [
+            { "b": { "who": "Selin Hanım", "ava": "SH", "tr": "Perşembe yeni yabancı çalışanlarımız için bir oryantasyon var. Üç dakikalık bir sunum yapar mısın? Konu: Ankara'da bürokrasiyle nasıl başa çıkılır.", "ru": "В четверг ориентация для наших новых иностранных сотрудников. Сделаешь трёхминутную презентацию? Тема: как справиться с бюрократией в Анкаре." } },
+            { "choice": {
+                "q": "Как ответить с artık и sanki?",
+                "opts": [
+                  { "tr": "Seve seve. Artık bu konuda konuşabilirim; sanki altı ayda bir bürokrasi kursu bitirmiş gibiyim.", "ru": "С удовольствием. Теперь я уже могу говорить на эту тему; будто за полгода окончил курс по бюрократии.", "ok": true, "then": "Селин Ханым смеётся: «O zaman tam doğru kişi sensin.» *Artık* — «теперь уже», *sanki… gibi* — «будто бы»." },
+                  { "tr": "Artık konuşamam, sanki.", "ru": "Больше не могу говорить, будто.", "ok": false, "then": "*Sanki* требует продолжения: *sanki… gibiyim*. А *artık* с отрицанием значит «больше не» — здесь нужен смысл «теперь уже могу»." }
+                ]
+            } },
+            { "note": { "h": "artık и sanki", "text": "[[artık|теперь уже / больше не]] — граница «до и после». [[sanki… gibi|будто бы]] — сравнение с воображаемым.", "ex": [["Artık kendimi yabancı hissetmiyorum.", "Я больше не чувствую себя чужим."], ["Sanki yıllardır burada yaşıyormuşum gibi.", "Будто живу здесь годами."]] } },
+            { "viz": { "type": "anatomy", "word": "yaşıyormuşum", "ru": "(будто) я живу", "parts": [["yaşa", "жить", "корень"], ["ıyor", "", "настоящее"], ["muş", "будто", "-mIş: кажущееся"], ["um", "я", "лицо"]] } },
+            { "quirk": "*Seve seve* — «с удовольствием», дословно «любя-любя». Повтор деепричастия усиливает смысл." }
+          ]
+        }
+      ],
+      "end": "Ты пересказал полгода в пассиве с *tarafından*, начал благодарственное письмо в правильном регистре и согласился выступить, сказав главное через *artık* и *sanki*. Во второй части — инструкции Селин Ханым, выступление и финальное письмо.",
+      "goals": [
+        ["Tutanak polis tarafından aynı gece tutuldu.", "Протокол полиция составила в ту же ночь."],
+        ["Dosyam savcılık tarafından aylarca takip edildi.", "Прокуратура вела дело месяцами."],
+        ["Sayın Yetkili, … teşekkür etmek istiyorum.", "Уважаемый руководитель, хочу поблагодарить…"],
+        ["Gösterilen ilgi için teşekkürlerimi sunarım.", "Выражаю признательность за внимание."],
+        ["Artık kendimi yabancı hissetmiyorum.", "Я больше не чувствую себя чужим."],
+        ["Sanki bir bürokrasi kursu bitirmiş gibiyim.", "Будто окончил курс по бюрократии."]
+      ],
+      "words": [
+        ["tarafından", "кем (в пассиве)"],
+        ["tutanak tutmak", "составлять протокол"],
+        ["takip etmek", "вести (дело)"],
+        ["uzlaşma", "примирение"],
+        ["teşekkür yazısı", "благодарственное письмо"],
+        ["Sayın Yetkili", "Уважаемый ответственный"],
+        ["ilgi", "внимание"],
+        ["sabır", "терпение"],
+        ["sunmak", "выражать, представлять"],
+        ["oryantasyon", "ориентация (для новичков)"],
+        ["sunum", "презентация"],
+        ["başa çıkmak", "справляться"],
+        ["artık", "теперь уже / больше не"],
+        ["sanki", "будто бы"]
+      ],
+      "yasiz": {
+        "tr": "Ankara'da geçirdiğin aylar seni nasıl değiştirdi?",
+        "ru": "Как тебя изменили месяцы в Анкаре?",
+        "model": "Artık resmî bir yazıdan korkmuyorum. Bir memurla konuşurken sakin kalıp ne istediğimi net söyleyebiliyorum. Sanki dil benim için bir kalkan oldu."
+      },
+      "grammar": {
+        "title": "Итог уровня: три инструмента",
+        "viz": [
+          { "type": "steps", "title": "Рассказ о пути", "steps": [
+            { "label": "Событие", "tr": "Çantam Kızılay'da çalındı.", "hl": "çalındı", "ru": "Рюкзак украли на Кызылае.", "note": "Пассив без деятеля." },
+            { "label": "Кем", "tr": "Tutanak polis tarafından tutuldu.", "hl": "tarafından", "ru": "Протокол составила полиция.", "note": "Деятель назван." },
+            { "label": "Перемена", "tr": "Artık resmî yazılardan korkmuyorum.", "hl": "Artık", "ru": "Я больше не боюсь официальных писем.", "note": "До и после." },
+            { "label": "Образ", "tr": "Sanki dil bir kalkan oldu.", "hl": "Sanki", "ru": "Будто язык стал щитом.", "note": "Сравнение." }
+          ] },
+          { "type": "flow", "title": "Что выбрать?", "start": "q", "nodes": {
+            "q": { "q": "Что хочешь сказать?", "opts": [{ "label": "Кто сделал", "to": "taraf" }, { "label": "Что изменилось", "to": "artik" }, { "label": "На что похоже", "to": "sanki" }, { "label": "Поблагодарить официально", "to": "tesekkur" }] },
+            "taraf": { "tr": "Dosya savcılık tarafından takip edildi.", "ru": "Дело вела прокуратура.", "note": "tarafından." },
+            "artik": { "tr": "Artık kendimi yabancı hissetmiyorum.", "ru": "Больше не чувствую себя чужим.", "note": "artık." },
+            "sanki": { "tr": "Sanki yıllardır burada yaşıyormuşum gibi.", "ru": "Будто живу здесь годами.", "note": "sanki… gibi." },
+            "tesekkur": { "tr": "Gösterilen ilgi için teşekkürlerimi sunarım.", "ru": "Выражаю признательность за внимание.", "note": "Официально." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Atakule, bank", "seconds": 60,
+        "situation": "Дениз просит рассказать всю историю за минуту.",
+        "goal": "Рассказать о пути с tarafından, artık и sanki.",
+        "steps": ["Скажи, что случилось.", "Скажи, кто помог.", "Скажи, что изменилось.", "Подведи итог образом."],
+        "model": [
+          ["Deniz", "Bir dakikada anlat bakalım.", "Давай, расскажи за минуту."],
+          ["Sen", "Aralık'ta çantam Kızılay'da çalındı.", "В декабре на Кызылае украли мой рюкзак."],
+          ["Sen", "Tutanak polis tarafından aynı gece tutuldu, dosya savcılık tarafından takip edildi.", "Протокол полиция составила в ту же ночь, дело вела прокуратура."],
+          ["Deniz", "Ya şimdi?", "А сейчас?"],
+          ["Sen", "Artık resmî yazılardan korkmuyorum.", "Теперь я больше не боюсь официальных писем."],
+          ["Sen", "Sanki dil benim için bir kalkan oldu.", "Будто язык стал для меня щитом."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Три инструмента", "items": [["polis tarafından", "кем"], ["artık", "до и после"], ["sanki … gibi", "образ"], ["Sayın Yetkili", "официальное письмо"]] }
+      ],
+      "practice": [
+        {
+          "kit": "choose", "rubric": "Sorulara cevap verelim.", "type": "multiple_choice", "difficulty": 2,
+          "instruction": "Выбери правильный вариант.",
+          "items": [
+            { "id": "1", "prompt": "Какое предложение верно?", "options": ["Tutanak polis tarafından tutuldu.", "Tutanak polis tarafından tuttu.", "Tutanağı polis tarafından tutuldu."], "answer": 0, "explanation": "tarafından + пассив, подлежащее в именительном." },
+            { "id": "2", "prompt": "«Я больше не чувствую себя чужим» — это…", "options": ["Hâlâ kendimi yabancı hissediyorum.", "Artık kendimi yabancı hissetmiyorum.", "Sanki kendimi yabancı hissediyorum."], "answer": 1, "explanation": "artık + отрицание = больше не." },
+            { "id": "3", "prompt": "Какое обращение подходит для официального письма без имени?", "options": ["Merhaba arkadaşlar,", "Sayın Yetkili,", "Selam polisler,"], "answer": 1, "explanation": "Sayın Yetkili — универсальное официальное обращение." },
+            { "id": "4", "prompt": "Как закончить сравнение: «Sanki yıllardır burada yaşıyormuşum…»?", "options": ["gibi", "için", "kadar"], "answer": 0, "explanation": "sanki… gibi." }
+          ]
+        },
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини разговорную фразу и официальную.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "Çok sağ ol.", "right": "Teşekkürlerimi sunarım." },
+              { "left": "Polis tutanağı tuttu.", "right": "Tutanak polis tarafından tutuldu." },
+              { "left": "Selin çok iyiydi.", "right": "Memur Selin Hanım tarafından gösterilen ilgi…" },
+              { "left": "Merhaba!", "right": "Sayın Yetkili," }
+            ], "explanation": "Разговорный и официальный регистры." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 6,
+      "hook": "В понедельник Селин Ханым присылает голосовое сообщение с деталями выступления. В четверг ты стоишь перед двенадцатью новыми коллегами в офисе в Чанкае. А вечером дописываешь благодарственное письмо и отправляешь его.",
+      "can_do": "Я могу выступить с короткой профессиональной презентацией и закончить официальное письмо.",
+      "opener": {
+        "skills": ["Понять задачу на слух", "Выступить за три минуты", "Закончить официальное письмо"],
+        "grammar": ["tarafından в рассказе", "artık в выводе", "-CA: aylarca, bence"],
+        "words": ["аудитория", "совет", "заключение"]
+      },
+      "prep": { "q": "Что бывает в презентации? Нажми на знакомые слова.", "chips": ["giriş", "örnek", "tavsiye", "slayt", "soru", "kapanış"] },
+      "culture": "На турецких рабочих презентациях принято начинать с короткого личного вступления и благодарности организатору: *Bu fırsat için Selin Hanım'a teşekkür ederim*. Заканчивают часто фразой *Dinlediğiniz için teşekkürler* и приглашением к вопросам.",
+      "chapters": [
+        {
+          "time": "Pazartesi 09:00 · Sesli mesaj",
+          "title": "Задача на слух",
+          "caption": "Голосовое от Селин Ханым.",
+          "blocks": [
+            { "b": { "who": "Selin Hanım", "ava": "SH", "tr": "Günaydın! Sunum perşembe saat onda, üçüncü kattaki toplantı salonunda. Dinleyiciler on iki yeni yabancı çalışan. Üç dakika: kısa bir hikâye, sonra üç somut tavsiye. Slayt şart değil.", "ru": "Доброе утро! Презентация в четверг в десять, в переговорной на третьем этаже. Слушатели — двенадцать новых иностранных сотрудников. Три минуты: короткая история, потом три конкретных совета. Слайды не обязательны." } },
+            { "choice": {
+                "q": "Что ты записал?",
+                "opts": [
+                  { "tr": "Perşembe 10:00, 3. kat toplantı salonu; 12 kişi; 3 dakika: hikâye ve üç tavsiye; slayt zorunlu değil.", "ru": "Четверг, 10:00, переговорная на 3-м этаже; 12 человек; 3 минуты: история и три совета; слайды не обязательны.", "ok": true, "then": "Ты перечитал заметку — всё на месте: время, место, аудитория, формат." },
+                  { "tr": "Cuma, on dakika, slayt şart.", "ru": "Пятница, десять минут, слайды обязательны.", "ok": false, "then": "В сообщении: *perşembe saat onda*, *üç dakika*, *slayt şart değil*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Три минуты по секундам", "unit": "сек", "hint": "Больше всего времени — советам: ради них и пришли слушатели.", "items": [["Вступление", 20, "кто я и благодарность"], ["История", 60, "рюкзак на Кызылае"], ["Три совета", 80, "по 25–30 секунд"], ["Заключение", 20, "artık… и вопросы"]] } },
+            { "quirk": "*Şart* — «обязательное условие»: *slayt şart değil* — «слайды не обязательны». Отсюда и *şartname* — «техническое задание»." }
+          ]
+        },
+        {
+          "time": "Perşembe 10:00 · Toplantı salonu",
+          "title": "Выступление",
+          "caption": "Двенадцать новых коллег смотрят на тебя.",
+          "blocks": [
+            { "choice": {
+                "q": "Какое начало лучше?",
+                "opts": [
+                  { "tr": "Günaydın. Bu fırsat için Selin Hanım'a teşekkür ederim. Altı ay önce Kızılay'da çantam çalındı; bugün size o günden öğrendiğim üç şeyi anlatacağım.", "ru": "Доброе утро. Благодарю Селин Ханым за эту возможность. Полгода назад на Кызылае у меня украли рюкзак; сегодня я расскажу вам о трёх вещах, которым меня это научило.", "ok": true, "then": "Коллеги поднимают глаза от телефонов. Благодарность, крючок-история и обещание трёх пунктов — за двадцать секунд." },
+                  { "tr": "Şey… Ben bürokrasi hakkında konuşacağım, biraz uzun olabilir.", "ru": "Э-э… Я буду говорить о бюрократии, может получиться длинновато.", "ok": false, "then": "Неуверенное начало и обещание «длинно» — аудиторию теряешь сразу. Начни с благодарности и крючка." }
+                ]
+            } },
+            { "b": { "who": "Sen", "ava": "SN", "tr": "Birinci tavsiye: her belgenin bir kopyasını alın. İkinci: her görüşmeden sonra kısa bir e-postayla özet gönderin. Üçüncü: \"Başka bir şey gerekiyor mu?\" diye sormadan gişeden ayrılmayın.", "ru": "Первый совет: снимайте копию с каждого документа. Второй: после каждой встречи отправляйте короткое письмо с итогом. Третий: не отходите от окна, не спросив: «Нужно что-нибудь ещё?»" } },
+            { "b": { "who": "Sen", "ava": "SN", "tr": "Aylarca formlar ve gişeler arasında koştum. Ama artık şunu biliyorum: Türkçe benim için sadece bir dil değil, bir kalkan oldu. Dinlediğiniz için teşekkürler; sorularınızı alabilirim.", "ru": "Месяцами я бегал между формами и окнами. Но теперь я знаю: турецкий стал для меня не просто языком, а щитом. Спасибо, что слушали; готов ответить на вопросы." } },
+            { "viz": {
+                "type": "scale", "title": "Совет: от размытого к конкретному", "left": "размыто", "right": "конкретно",
+                "items": [
+                  { "tr": "Dikkatli olun.", "ru": "Будьте внимательны.", "pos": 6, "note": "Ничего не даёт." },
+                  { "tr": "Belgelerinizi saklayın.", "ru": "Храните документы.", "pos": 40, "note": "Лучше." },
+                  { "tr": "Her belgenin kopyasını alın.", "ru": "Снимайте копию с каждого.", "pos": 74, "note": "Действие." },
+                  { "tr": "Gişeden ayrılmadan \"Başka bir şey gerekiyor mu?\" diye sorun.", "ru": "Перед уходом спросите: «Нужно что-то ещё?»", "pos": 96, "note": "Готовая фраза." }
+                ]
+            } },
+            { "quirk": "*Kalkan* — «щит». А *kalkan balığı* — камбала: плоская, как щит." }
+          ]
+        },
+        {
+          "time": "Akşam · Mektubu bitirmek",
+          "title": "Финал письма",
+          "caption": "Ты дописываешь благодарственное письмо.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Kapanışı unutma: dilek, saygı, ad soyad, tarih.", "ru": "Не забудь концовку: пожелание, выражение уважения, имя и фамилия, дата." } },
+            { "choice": {
+                "q": "Какая концовка правильная?",
+                "opts": [
+                  { "tr": "Memur Selin Hanım'ın bu tutumunun takdirle karşılanmasını diler, çalışmalarınızda başarılar dilerim. Saygılarımla.", "ru": "Прошу отметить такое отношение сотрудника Селин Ханым и желаю успехов в вашей работе. С уважением.", "ok": true, "then": "Дениз: «Gönder.» Через CİMER приходит ответ: *Başvurunuz ilgili birime iletilmiştir*. Письмо ушло." },
+                  { "tr": "Neyse, görüşürüz. Bay bay!", "ru": "Ладно, увидимся. Пока-пока!", "ok": false, "then": "Это разговорный финал. Официальное письмо заканчивают пожеланием и *Saygılarımla*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "karşılanmasını", "ru": "(чтобы это) было встречено", "parts": [["karşıla", "встречать", "корень"], ["n", "быть", "страдательный"], ["ma", "-ние", "имя действия"], ["sı", "его", "принадлежность"], ["nı", "", "винительный"]] } },
+            { "quirk": "*İletilmiştir* — «передано». Официальный ответ почти всегда в пассиве с *-mIştIr*: так звучит итог уровня." }
+          ]
+        }
+      ],
+      "end": "Ты выписал задачу из голосового, выступил за три минуты — благодарность, история, три конкретных совета и вывод через *artık* — и закончил благодарственное письмо по всем правилам. Оно передано в нужный отдел.",
+      "goals": [
+        ["Sunum perşembe saat onda, 3. katta.", "Презентация в четверг в 10:00, на 3-м этаже."],
+        ["Bu fırsat için teşekkür ederim.", "Благодарю за эту возможность."],
+        ["Her belgenin bir kopyasını alın.", "Снимайте копию с каждого документа."],
+        ["Aylarca gişeler arasında koştum.", "Месяцами бегал между окнами."],
+        ["Artık Türkçe benim için bir kalkan.", "Теперь турецкий для меня — щит."],
+        ["Çalışmalarınızda başarılar dilerim. Saygılarımla.", "Желаю успехов в работе. С уважением."]
+      ],
+      "words": [
+        ["sesli mesaj", "голосовое сообщение"],
+        ["toplantı salonu", "переговорная"],
+        ["dinleyici", "слушатель"],
+        ["şart", "обязательное условие"],
+        ["somut", "конкретный"],
+        ["tavsiye", "совет"],
+        ["fırsat", "возможность"],
+        ["gişe", "окно (приёма)"],
+        ["kalkan", "щит"],
+        ["kapanış", "заключение"],
+        ["tutum", "отношение, поведение"],
+        ["takdir", "признание, оценка"],
+        ["saygılarımla", "с уважением"],
+        ["iletmek", "передавать"]
+      ],
+      "yasiz": {
+        "tr": "Yeni gelen bir yabancıya Ankara için hangi tavsiyeyi verirsin?",
+        "ru": "Какой совет об Анкаре ты дал бы новоприбывшему иностранцу?",
+        "model": "Her belgenin kopyasını alsın ve gişeden ayrılmadan \"Başka bir şey gerekiyor mu?\" diye sorsun. Bir de bürokrasiden yorulunca Ulus'a gidip müzeleri gezsin; şehir sanki ona teşekkür eder."
+      },
+      "grammar": {
+        "title": "Презентация и письмо",
+        "viz": [
+          { "type": "steps", "title": "Три минуты", "steps": [
+            { "label": "Вступление", "tr": "Bu fırsat için teşekkür ederim.", "hl": "teşekkür ederim", "ru": "Благодарю за эту возможность.", "note": "20 секунд." },
+            { "label": "История", "tr": "Altı ay önce çantam çalındı.", "hl": "çalındı", "ru": "Полгода назад у меня украли рюкзак.", "note": "Крючок." },
+            { "label": "Советы", "tr": "Her belgenin kopyasını alın.", "hl": "alın", "ru": "Снимайте копию с каждого документа.", "note": "Конкретно." },
+            { "label": "Вывод", "tr": "Artık Türkçe bir kalkan.", "hl": "Artık", "ru": "Теперь турецкий — щит.", "note": "До и после." }
+          ] },
+          { "type": "flow", "title": "Какая часть письма?", "start": "q", "nodes": {
+            "q": { "q": "Что пишешь?", "opts": [{ "label": "Обращение", "to": "hitap" }, { "label": "Факт", "to": "olay" }, { "label": "Просьба", "to": "talep" }, { "label": "Концовка", "to": "kapanis" }] },
+            "hitap": { "tr": "Sayın Yetkili,", "ru": "Уважаемый руководитель,", "note": "Обращение." },
+            "olay": { "tr": "Memur Selin Hanım tarafından gösterilen ilgi…", "ru": "Внимание, проявленное Селин Ханым…", "note": "tarafından." },
+            "talep": { "tr": "…takdirle karşılanmasını dilerim.", "ru": "…прошу отметить.", "note": "Номинализация." },
+            "kapanis": { "tr": "Saygılarımla.", "ru": "С уважением.", "note": "Финал." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Toplantı salonu", "seconds": 90,
+        "situation": "Ты выступаешь перед новыми коллегами.",
+        "goal": "Произнести трёхминутную речь в сжатом виде.",
+        "steps": ["Поблагодари организатора.", "Расскажи историю в одном предложении.", "Дай три совета.", "Закончи выводом и пригласи к вопросам."],
+        "model": [
+          ["Sen", "Günaydın. Bu fırsat için Selin Hanım'a teşekkür ederim.", "Доброе утро. Благодарю Селин Ханым за эту возможность."],
+          ["Sen", "Altı ay önce Kızılay'da çantam çalındı; pasaportum da içindeydi.", "Полгода назад на Кызылае у меня украли рюкзак, в нём был паспорт."],
+          ["Sen", "Birinci tavsiye: her belgenin kopyasını alın.", "Совет первый: снимайте копию с каждого документа."],
+          ["Sen", "İkinci: her görüşmeden sonra özet e-postası gönderin. Üçüncü: \"Başka bir şey gerekiyor mu?\" diye sorun.", "Второй: после каждой встречи отправляйте письмо с итогом. Третий: спрашивайте «Нужно что-нибудь ещё?»"],
+          ["Sen", "Artık biliyorum: Türkçe benim için bir kalkan oldu.", "Теперь я знаю: турецкий стал для меня щитом."],
+          ["Sen", "Dinlediğiniz için teşekkürler; sorularınızı alabilirim.", "Спасибо, что слушали; готов ответить на вопросы."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Итог", "items": [["20 + 60 + 80 + 20", "секунды"], ["her belgenin kopyası", "совет"], ["artık … kalkan", "вывод"], ["Saygılarımla", "письмо"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по голосовому от Селин Ханым?",
+          "items": [
+            { "id": "1", "statement": "Sunum perşembe saat onda.", "answer": true, "explanation": "«Sunum perşembe saat onda…»" },
+            { "id": "2", "statement": "Dinleyiciler yirmi kişi.", "answer": false, "explanation": "«Dinleyiciler on iki yeni yabancı çalışan.»" },
+            { "id": "3", "statement": "Sunumda üç tavsiye olmalı.", "answer": true, "explanation": "«…sonra üç somut tavsiye.»" },
+            { "id": "4", "statement": "Slayt hazırlamak zorunlu.", "answer": false, "explanation": "«Slayt şart değil.»" }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши благодарственное письмо в учреждение (5–6 предложений): обращение, дата, что сделал сотрудник, просьба отметить, концовка.",
+          "items": [
+            { "id": "1", "task": "Bir kuruma resmî bir teşekkür yazısı yazın.", "model": "Sayın Yetkili, 3 Aralık 2026 tarihinde Kızılay Polis Merkezi'ne başvurdum. O gece memur Selin Hanım tarafından her adım sabırla açıklandı ve tutanak aynı gece tutuldu. Bu ilgi sayesinde sonraki tüm işlemleri zamanında yapabildim. Memur Selin Hanım'ın bu tutumunun takdirle karşılanmasını dilerim. Çalışmalarınızda başarılar diler, saygılarımı sunarım.", "answer": "Sayın Yetkili, 3 Aralık 2026 tarihinde Kızılay Polis Merkezi'ne başvurdum. O gece memur Selin Hanım tarafından her adım sabırla açıklandı ve tutanak aynı gece tutuldu. Bu ilgi sayesinde sonraki tüm işlemleri zamanında yapabildim. Memur Selin Hanım'ın bu tutumunun takdirle karşılanmasını dilerim. Çalışmalarınızda başarılar diler, saygılarımı sunarım.", "explanation": "Обращение, дата, tarafından, просьба и концовка." }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -15,8 +15,8 @@
           "id": "1",
           "pairs": [
             {
-              "left": "İkamet izni",
-              "right": "Uzatma başvurusu 60 gün içinde yapılmalıdır."
+              "left": "Adres değişikliği",
+              "right": "20 iş günü içinde bildirilmelidir."
             },
             {
               "left": "Kira sözleşmesi",
@@ -47,15 +47,15 @@
       "items": [
         {
           "id": "1",
-          "statement": "İkamet izni 15 Ağustos 2027'de sona eriyor.",
+          "statement": "İkamet izni onaylandı.",
           "answer": true,
-          "explanation": "«…15 Ağustos 2027 tarihinde sona erecektir.»"
+          "explanation": "«İkamet izniniz onaylanmıştır.»"
         },
         {
           "id": "2",
-          "statement": "Uzatma başvurusu süre bittikten sonra yapılmalı.",
+          "statement": "Adres değişikliğini bildirmek isteğe bağlı.",
           "answer": false,
-          "explanation": "«…bitiminden önceki 60 gün içinde…»"
+          "explanation": "«…20 iş günü içinde bildirilmelidir.»"
         },
         {
           "id": "3",
@@ -89,7 +89,7 @@
             "арендатор",
             "Перевод нужно заверить у нотариуса.",
             "хозяин жилья",
-            "Подать нужно с 16 июня по 15 августа."
+            "О смене адреса нужно сообщить за 20 рабочих дней."
           ],
           "answer": 1,
           "explanation": "Tercümenin notere onaylatılması gerekiyor. — Перевод нужно заверить у нотариуса."
@@ -127,7 +127,7 @@
           "options": [
             "миграционная служба",
             "уведомление",
-            "Подать нужно с 16 июня по 15 августа.",
+            "О смене адреса нужно сообщить за 20 рабочих дней.",
             "Арендатор обязан уведомить письменно за 30 дней."
           ],
           "answer": 3,
@@ -138,10 +138,10 @@
           "prompt": "Что ты слышишь?",
           "say": "yükümlü",
           "options": [
-            "ВНЖ истекает 15 августа.",
+            "Твоя карта ВНЖ печатается.",
             "обязанный",
             "договор аренды",
-            "истекать"
+            "рабочий день"
           ],
           "answer": 1,
           "explanation": "yükümlü — обязанный"
@@ -161,29 +161,29 @@
         {
           "id": "1",
           "bot": {
-            "tr": "Göç İdaresi'nden gelen yazı: \"İkamet izninizin süresi 15 Ağustos 2027 tarihinde sona erecektir. Uzatma başvurusu, izin süresinin bitiminden önceki 60 gün içinde yapılmalıdır.\"",
-            "ru": "Письмо из миграционной службы: «Срок вашего вида на жительство истекает 15 августа 2027 года. Заявление на продление должно быть подано в течение 60 дней до окончания срока»."
+            "tr": "Göç İdaresi'nden gelen yazı: \"İkamet izniniz onaylanmıştır; kartınız basılmakta olup kayıtlı adresinize gönderilecektir. Adres değişikliği, taşınma tarihinden itibaren 20 iş günü içinde bildirilmelidir.\" Sen 1 Ağustos'ta taşınıyorsun, değil mi?",
+            "ru": "Письмо из миграционной службы: «Ваш вид на жительство одобрен; карта печатается и будет отправлена на ваш зарегистрированный адрес. О смене адреса необходимо сообщить в течение 20 рабочих дней с даты переезда». Ты ведь 1 августа переезжаешь?"
           },
           "options": [
             {
-              "tr": "Başvuruyu 16 Haziran ile 15 Ağustos arasında yapmam gerekiyor; ne çok erken ne de geç.",
-              "ru": "Мне нужно подать заявление между 16 июня и 15 августа — ни слишком рано, ни поздно."
+              "tr": "1 Ağustos'ta taşınınca yeni adresimi 20 iş günü içinde, yani en geç 27 Ağustos'ta bildirmem gerekiyor.",
+              "ru": "Когда я перееду 1 августа, мне нужно сообщить новый адрес в течение 20 рабочих дней, то есть не позже 27 августа."
             },
             {
-              "tr": "15 Ağustos'tan sonra başvurabilirim.",
-              "ru": "Я могу подать заявление после 15 августа.",
-              "hint": "Наоборот: bitiminden önceki 60 gün içinde — в течение 60 дней до окончания. После 15 августа уже поздно."
+              "tr": "Adresimi sadece istersem bildiririm.",
+              "ru": "Сообщу адрес, только если захочу.",
+              "hint": "Bildirilmelidir — обязанность, а не возможность: 20 рабочих дней после переезда."
             }
           ],
           "answer": 0,
           "reply": null,
-          "explanation": "Подходит: Başvuruyu 16 Haziran ile 15 Ağustos arasında yapmam gerekiyor; ne çok erken ne de geç. — Мне нужно подать заявление между 16 июня и 15 августа — ни слишком рано, ни поздно."
+          "explanation": "Подходит: 1 Ağustos'ta taşınınca yeni adresimi 20 iş günü içinde, yani en geç 27 Ağustos'ta bildirmem gerekiyor. — Когда я перееду 1 августа, мне нужно сообщить новый адрес в течение 20 рабочих дней, то есть не позже 27 августа."
         },
         {
           "id": "2",
           "bot": {
-            "tr": "Kira sözleşmesinin 7. maddesi: \"Kiracı, evden ayrılmadan en az 30 gün önce ev sahibine yazılı olarak bildirmekle yükümlüdür.\" Sen 1 Ağustos'ta yeni eve taşınıyorsun, değil mi?",
-            "ru": "Пункт 7 договора аренды: «Арендатор обязан письменно уведомить арендодателя не менее чем за 30 дней до выезда». Ты же 1 августа переезжаешь в новую квартиру?"
+            "tr": "Kira sözleşmesinin 7. maddesi: \"Kiracı, evden ayrılmadan en az 30 gün önce ev sahibine yazılı olarak bildirmekle yükümlüdür.\" Yeni eve 1 Ağustos'ta geçiyorsun.",
+            "ru": "Пункт 7 договора аренды: «Арендатор обязан письменно уведомить арендодателя не менее чем за 30 дней до выезда». В новую квартиру ты переезжаешь 1 августа."
           },
           "options": [
             {
@@ -203,8 +203,8 @@
         {
           "id": "3",
           "bot": {
-            "tr": "Yeni ev sahibi, diplomanın Türkçe tercümesinin notere onaylatılmasını istiyor. Bir de telefonun: yurt dışından getirilen telefonların 120 gün içinde kayıt ettirilmesi gerekiyor.",
-            "ru": "Новый хозяин хочет, чтобы перевод твоего диплома заверили у нотариуса. И ещё телефон: телефоны, привезённые из-за границы, нужно зарегистрировать в течение 120 дней."
+            "tr": "Yeni ev sahibi, diplomanın Türkçe tercümesinin sözleşmeden önce, 15 Haziran'a kadar notere onaylatılmasını istiyor. Bir de telefonun: yurt dışından getirilen telefonların 120 gün içinde kayıt ettirilmesi gerekiyor.",
+            "ru": "Новый хозяин хочет, чтобы перевод твоего диплома заверили у нотариуса до подписания договора, к 15 июня. И ещё телефон: телефоны, привезённые из-за границы, нужно зарегистрировать в течение 120 дней."
           },
           "options": [
             {
@@ -223,8 +223,8 @@
         }
       ],
       "final": {
-        "tr": "Yeni ev sahibi, diplomanın Türkçe tercümesinin notere onaylatılmasını istiyor. Bir de telefonun: yurt dışından getirilen telefonların 120 gün içinde kayıt ettirilmesi gerekiyor.",
-        "ru": "Новый хозяин хочет, чтобы перевод твоего диплома заверили у нотариуса. И ещё телефон: телефоны, привезённые из-за границы, нужно зарегистрировать в течение 120 дней."
+        "tr": "Yeni ev sahibi, diplomanın Türkçe tercümesinin sözleşmeden önce, 15 Haziran'a kadar notere onaylatılmasını istiyor. Bir de telefonun: yurt dışından getirilen telefonların 120 gün içinde kayıt ettirilmesi gerekiyor.",
+        "ru": "Новый хозяин хочет, чтобы перевод твоего диплома заверили у нотариуса до подписания договора, к 15 июня. И ещё телефон: телефоны, привезённые из-за границы, нужно зарегистрировать в течение 120 дней."
       },
       "character": {
         "name": "Çankaya",
@@ -244,15 +244,15 @@
         {
           "id": "1",
           "type": "multiple_choice",
-          "prompt": "«sona ermek» — это…",
+          "prompt": "«iş günü» — это…",
           "options": [
-            "истекать",
+            "рабочий день",
             "миграционная служба",
             "Регистрация по адресу обновляется.",
             "зарегистрировать"
           ],
           "answer": 0,
-          "explanation": "sona ermek — истекать"
+          "explanation": "iş günü — рабочий день"
         },
         {
           "id": "2",
@@ -301,7 +301,7 @@
             "Телефон нужно зарегистрировать за 120 дней.",
             "зарегистрировать",
             "Перевод нужно заверить у нотариуса.",
-            "продление"
+            "смена адреса"
           ],
           "answer": 1,
           "explanation": "kayıt ettirmek — зарегистрировать"
@@ -320,13 +320,13 @@
       "items": [
         {
           "id": "1",
-          "text": "Uzatma başvurusu 60 gün içinde yapıl___.",
+          "text": "Adres değişikliği 20 iş günü içinde bildiril___.",
           "answers": [
             [
-              "malıdır"
+              "melidir"
             ]
           ],
-          "explanation": "Обязанность в официальном тексте: yapılmalıdır."
+          "explanation": "Обязанность в официальном тексте: bildirilmelidir."
         },
         {
           "id": "2",
@@ -389,7 +389,7 @@
         },
         {
           "id": "2",
-          "text": "Pencere açılır ___ başvuracağım.",
+          "text": "Noter açılır ___ gideceğim.",
           "answers": [
             [
               "açılmaz"
@@ -466,15 +466,15 @@
         {
           "id": "2",
           "prompt": "Что ты слышишь?",
-          "say": "Pencere açılır açılmaz başvuracağım.",
+          "say": "Noter açılır açılmaz gideceğim.",
           "options": [
             "условия отмены",
-            "Подам, как только откроется окно.",
-            "Первое дело — заявление на ВНЖ 16 июня.",
+            "Пойду к нотариусу, как только он откроется.",
+            "Первое дело — нотариус до 15 июня.",
             "рекомендуется"
           ],
           "answer": 1,
-          "explanation": "Pencere açılır açılmaz başvuracağım. — Подам, как только откроется окно."
+          "explanation": "Noter açılır açılmaz gideceğim. — Пойду к нотариусу, как только он откроется."
         },
         {
           "id": "3",
@@ -496,7 +496,7 @@
           "options": [
             "согласно",
             "залог",
-            "Первое дело — заявление на ВНЖ 16 июня.",
+            "Первое дело — нотариус до 15 июня.",
             "применяться"
           ],
           "answer": 3,
@@ -535,18 +535,18 @@
           },
           "options": [
             {
-              "tr": "İlk iş 16 Haziran'da ikamet uzatma başvurusu; pencere açılır açılmaz yapacağım. Sonra 1 Temmuz'dan önce ev sahibine bildirim.",
-              "ru": "Первым делом 16 июня — заявление на продление ВНЖ, сделаю, как только откроется окно. Потом до 1 июля — уведомление хозяину."
+              "tr": "İlk iş 15 Haziran'dan önce tercümeyi notere onaylatmak; yeni ev sahibi onu sözleşmeden önce istiyor. Sonra 1 Temmuz'dan önce eski ev sahibine yazılı bildirim.",
+              "ru": "Первым делом до 15 июня заверить перевод у нотариуса: новый хозяин хочет его до договора. Потом до 1 июля — письменное уведомление старому хозяину."
             },
             {
               "tr": "Önce telefonu kaydettiririm, en acil o.",
               "ru": "Сначала зарегистрирую телефон, это самое срочное.",
-              "hint": "У телефона срок 29 июля — это четвёртое дело. Раньше всего открывается окно ВНЖ (16 июня) и срок хозяину (1 июля)."
+              "hint": "У телефона срок 29 июля — это четвёртое дело. Раньше всего нотариус (15 июня) и уведомление хозяину (1 июля)."
             }
           ],
           "answer": 0,
           "reply": null,
-          "explanation": "Подходит: İlk iş 16 Haziran'da ikamet uzatma başvurusu; pencere açılır açılmaz yapacağım. Sonra 1 Temmuz'dan önce ev sahibine bildirim. — Первым делом 16 июня — заявление на продление ВНЖ, сделаю, как только откроется окно. Потом до 1 июля — уведомление хозяину."
+          "explanation": "Подходит: İlk iş 15 Haziran'dan önce tercümeyi notere onaylatmak; yeni ev sahibi onu sözleşmeden önce istiyor. Sonra 1 Temmuz'dan önce eski ev sahibine yazılı bildirim. — Первым делом до 15 июня заверить перевод у нотариуса: новый хозяин хочет его до договора. Потом до 1 июля — письменное уведомление старому хозяину."
         },
         {
           "id": "2",
@@ -617,7 +617,7 @@
           "options": [
             "плата за изменение",
             "условия отмены",
-            "Первое дело — заявление на ВНЖ 16 июня.",
+            "Первое дело — нотариус до 15 июня.",
             "Поменять дату бесплатно до 7 дней до вылета."
           ],
           "answer": 0,
