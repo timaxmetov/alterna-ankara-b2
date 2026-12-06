@@ -140,6 +140,8 @@ const PAGE_JS = `<script>
     e.preventDefault();
     scene(Number(a.dataset.route.replace('ch-', '')) - 1);
   }));
+  // кликабельное слово: перевод раскрывается по нажатию (звук даёт kit по data-say)
+  document.querySelectorAll('.st-w').forEach((w) => w.addEventListener('click', () => w.setAttribute('aria-expanded', String(w.getAttribute('aria-expanded') !== 'true'))));
   if (RM || !window.gsap) return;
   const q = (c) => document.querySelectorAll('.lx-scene .' + c);
   gsap.from(q('an-drive'), { x: -380, duration: 2.2, ease: 'power3.out', delay: 0.2 });
@@ -175,7 +177,7 @@ ${lines}
         </div>
         ${IC.chat_ctrl}
 ${vizs}${vizs ? '\n' : ''}${quirks}
-        ${i < all.length - 1 ? `<button type="button" class="lx-btn lx-btn--ghost vz-scene-next" data-dlg-go="${i + 1}">Сцена ${i + 2}: ${esc(all[i + 1].title)} →</button>` : ''}
+        ${i < all.length - 1 ? `<button type="button" class="lx-btn lx-btn--ghost vz-scene-next" data-dlg-go="${i + 1}">Сцена ${i + 2}: ${esc(all[i + 1].title)}</button>` : ''}
       </div>`;
 }
 
@@ -421,7 +423,7 @@ function simulator(D, L, id) {
 
 function design(D) {
   const tpl = readFileSync(join(ROOT, 'tools/design.css'), 'utf8');
-  return tpl.replaceAll('__NAME__', D.design.name).replaceAll('__ACCENT__', D.design.accent) + readFileSync(join(ROOT, 'tools/viz.css'), 'utf8') + readFileSync(join(ROOT, 'tools/viz-book.css'), 'utf8') + readFileSync(join(ROOT, 'tools/design-scenes.css'), 'utf8');
+  return tpl.replaceAll('__NAME__', D.design.name).replaceAll('__ACCENT__', D.design.accent) + readFileSync(join(ROOT, 'tools/viz.css'), 'utf8') + readFileSync(join(ROOT, 'tools/viz-book.css'), 'utf8') + readFileSync(join(ROOT, 'tools/design-scenes.css'), 'utf8') + readFileSync(join(ROOT, 'tools/design-audit.css'), 'utf8');
 }
 
 function buildDay(id) {

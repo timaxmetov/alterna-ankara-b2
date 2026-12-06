@@ -170,7 +170,7 @@ function steps(v) {
           <ol class="vz-steps__l">
           ${li}
           </ol>
-          <div class="vz-steps__ctrl" data-ui><button type="button" class="lx-btn lx-btn--ghost" data-step="-1">← Назад</button><span class="vz-steps__pos" aria-live="polite">Шаг 1 из ${v.steps.length}</span><button type="button" class="lx-btn" data-step="1">Дальше →</button></div>
+          <div class="vz-steps__ctrl" data-ui><button type="button" class="lx-btn lx-btn--ghost" data-step="-1">Назад</button><span class="vz-steps__pos" aria-live="polite">Шаг 1 из ${v.steps.length}</span><button type="button" class="lx-btn" data-step="1">Дальше</button></div>
         </figure>`;
 }
 

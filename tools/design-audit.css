@@ -1,0 +1,22 @@
+
+/* ---------- правки по аудиту ux-check / ui-polish (дни 1–3) ---------- */
+
+/* контраст: вторичный текст ≥ 4.5:1 и на белом, и на серых подложках (#f0f0f3, soft) */
+
+
+/* иерархия весом и размером, без капслока */
+.lx[data-design] .vz-steps__k, .lx[data-design] .vz-flow__k { text-transform: none; letter-spacing: 0; font-size: .85em; }
+
+/* зоны нажатия от 44 px: вкладки на телефоне, чипсы, переключатели */
+.lx[data-design] .lx-tab { min-width: 52px; }
+.lx[data-design] :is(.lx-chip, .dy-prep__chip) { min-height: 44px; }
+.lx[data-design] .lx-switch { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 4px; cursor: pointer; }
+.lx[data-design] .lx-switch input { width: 24px; height: 24px; margin: 0; accent-color: var(--lx-accent); }
+
+/* кликабельное турецкое слово в подсказках и культурных блоках: звук + перевод по нажатию */
+.lx[data-design] .st-w { position: relative; display: inline; margin: 0; padding: 1px 5px; border: 0; border-radius: 6px; background: var(--lx-soft); color: var(--lx-ink); font: inherit; font-weight: 650; line-height: inherit; text-align: left; cursor: pointer; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.lx[data-design] .st-w::after { content: ""; position: absolute; inset: -11px -2px; }
+.lx[data-design] .st-w > span[lang] { border-bottom: 2px dotted var(--lx-accent); }
+.lx[data-design] .st-w__ru { display: none; margin-left: 4px; color: var(--lx-muted); font-weight: 500; }
+.lx[data-design] .st-w[aria-expanded="true"] .st-w__ru { display: inline; }
+.lx[data-design] .st-w[aria-expanded="true"] { background: color-mix(in srgb, var(--lx-accent) 16%, #fff); }
