@@ -1,0 +1,746 @@
+{
+  "topic": "d.b2.09",
+  "exercises": [
+    {
+      "id": "d.b2.09.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Закончи фразу языком страховой.",
+      "description": "Cümleleri tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Bilgisayarımın ___ sonucu zarara uğradım.",
+          "answers": [
+            [
+              "çalınması"
+            ]
+          ],
+          "options": [
+            [
+              "çaldı",
+              "çalınması",
+              "çalındı",
+              "çalacak"
+            ]
+          ],
+          "explanation": "Bilgisayarımın çalınması sonucu zarara uğradım."
+        },
+        {
+          "id": "2",
+          "text": "İhbar ___ süresi içinde yapıldı.",
+          "answers": [
+            [
+              "tarafımca"
+            ]
+          ],
+          "options": [
+            [
+              "tarafımca",
+              "benimle",
+              "bana",
+              "beni"
+            ]
+          ],
+          "explanation": "İhbar tarafımca süresi içinde yapıldı."
+        },
+        {
+          "id": "3",
+          "text": "Zararın ___ talep ederim.",
+          "answers": [
+            [
+              "tazminini"
+            ]
+          ],
+          "options": [
+            [
+              "tazmin",
+              "tazmini",
+              "tazminini",
+              "tazminde"
+            ]
+          ],
+          "explanation": "Zararın tazminini talep ederim — винительный: tazmin-i-n-i."
+        },
+        {
+          "id": "4",
+          "text": "E-arşiv faturanın ___ kâğıt faturayla aynıdır.",
+          "answers": [
+            [
+              "geçerliliği"
+            ]
+          ],
+          "options": [
+            [
+              "geçerli",
+              "geçerliliği",
+              "geçmesi",
+              "geçerken"
+            ]
+          ],
+          "explanation": "E-arşiv faturanın geçerliliği kâğıt faturayla aynıdır."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.09.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Заполни поле «Olayın açıklaması» (3–4 предложения): что, где, когда, как, требование.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Hasar başvuru formundaki «Olayın açıklaması» alanını doldurun.",
+          "model": "3 Aralık 2026 akşamı saat 19.30 sularında Kızılay, Sakarya Caddesi'nde sırt çantamın fermuarı açılarak dizüstü bilgisayarım çalınmıştır. Olay aynı akşam polise bildirilmiş ve tutanak düzenlenmiştir. Hasar ihbarı tarafımca süresi içinde yapılmıştır. Hırsızlık sonucu oluşan zararın tazminini talep ederim.",
+          "answer": "3 Aralık 2026 akşamı saat 19.30 sularında Kızılay, Sakarya Caddesi'nde sırt çantamın fermuarı açılarak dizüstü bilgisayarım çalınmıştır. Olay aynı akşam polise bildirilmiş ve tutanak düzenlenmiştir. Hasar ihbarı tarafımca süresi içinde yapılmıştır. Hırsızlık sonucu oluşan zararın tazminini talep ederim.",
+          "explanation": "Можно так: 3 Aralık 2026 akşamı saat 19.30 sularında Kızılay, Sakarya Caddesi'nde sırt çantamın fermuarı açılarak dizüstü bilgisayarım çalınmıştır. Olay aynı akşam polise bildirilmiş ve tutanak düzenlenmiştir. Hasar ihbarı tarafımca süresi içinde yapılmıştır. Hırsızlık sonucu oluşan zararın tazminini talep ederim."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.09.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "geçerlilik",
+          "options": [
+            "действительность",
+            "В результате кражи ноутбука я понёс ущерб.",
+            "покрытие",
+            "охватывать, покрывать"
+          ],
+          "answer": 0,
+          "explanation": "geçerlilik — действительность"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "tazmin",
+          "options": [
+            "мной",
+            "электронный чек",
+            "в результате",
+            "возмещение"
+          ],
+          "answer": 3,
+          "explanation": "tazmin — возмещение"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Bilgisayarımın çalınması sonucu zarara uğradım.",
+          "options": [
+            "Я сообщил о случае в срок.",
+            "Прошу возместить ущерб.",
+            "В результате кражи ноутбука я понёс ущерб.",
+            "в результате"
+          ],
+          "answer": 2,
+          "explanation": "Bilgisayarımın çalınması sonucu zarara uğradım. — В результате кражи ноутбука я понёс ущерб."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "muafiyet",
+          "options": [
+            "франшиза",
+            "Электронный чек имеет ту же силу?",
+            "возмещение",
+            "в результате"
+          ],
+          "answer": 0,
+          "explanation": "muafiyet — франшиза"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "hasar ihbarı",
+          "options": [
+            "В результате кражи ноутбука я понёс ущерб.",
+            "действительность",
+            "электронный чек",
+            "уведомление о страховом случае"
+          ],
+          "answer": 3,
+          "explanation": "hasar ihbarı — уведомление о страховом случае"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.09.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Sigortaya hasar başvurusu",
+      "description": "Страховое агентство в Чанкае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Yalnız hasar ihbarının olaydan itibaren beş gün içinde yapılması gerekiyordu.",
+            "ru": "Только о страховом случае нужно было сообщить в течение пяти дней с момента события."
+          },
+          "options": [
+            {
+              "tr": "İhbar tarafımca üç gün içinde e-postayla yapıldı. Yazışmayı gösterebilirim.",
+              "ru": "Я сообщил о случае по почте в течение трёх дней. Могу показать переписку."
+            },
+            {
+              "tr": "Bilmiyordum, yurt dışındaydım.",
+              "ru": "Я не знал, был за границей.",
+              "hint": "Незнание срока страховая не примет. Но ты ведь сообщал! Скажи факт: ihbar tarafımca süresi içinde yapıldı."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: İhbar tarafımca üç gün içinde e-postayla yapıldı. Yazışmayı gösterebilirim. — Я сообщил о случае по почте в течение трёх дней. Могу показать переписку."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Olayı kısaca ama eksiksiz yazın: ne oldu, nerede, ne zaman, nasıl.",
+            "ru": "Опишите событие коротко, но полно: что случилось, где, когда, как."
+          },
+          "options": [
+            {
+              "tr": "3 Aralık akşamı Kızılay'da çantamın fermuarı açılarak dizüstü bilgisayarımın çalınması sonucu zarara uğradım.",
+              "ru": "Вечером 3 декабря на Кызылае у меня открыли молнию рюкзака и украли ноутбук, в результате чего я понёс ущерб."
+            },
+            {
+              "tr": "Laptopum gitti, lütfen parasını verin.",
+              "ru": "Ноут пропал, верните, пожалуйста, деньги.",
+              "hint": "Gitti — пропал? украли? потерял? Страховой нужны факты: где, когда и как украли. И laptop лучше заменить на dizüstü bilgisayar."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: 3 Aralık akşamı Kızılay'da çantamın fermuarı açılarak dizüstü bilgisayarımın çalınması sonucu zarara uğradım. — Вечером 3 декабря на Кызылае у меня открыли молнию рюкзака и украли ноутбук, в результате чего я понёс ущерб."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Tutanak sureti, savcılık yazısı ve faturanın aslı gerekiyor.",
+            "ru": "Нужны копия протокола, письмо прокуратуры и оригинал чека."
+          },
+          "options": [
+            {
+              "tr": "E-arşiv faturanın geçerliliği kâğıt faturayla aynı mı? PDF'i yüklesem yeterli olur mu?",
+              "ru": "Электронный чек имеет ту же силу, что и бумажный? Хватит загрузить PDF?"
+            },
+            {
+              "tr": "O zaman faturasız başvururum.",
+              "ru": "Тогда подам без чека.",
+              "hint": "Без чека страховая не узнает стоимость и серийный номер. Спроси, подойдёт ли электронный: e-arşiv faturanın geçerliliği…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: E-arşiv faturanın geçerliliği kâğıt faturayla aynı mı? PDF'i yüklesem yeterli olur mu? — Электронный чек имеет ту же силу, что и бумажный? Хватит загрузить PDF?"
+        }
+      ],
+      "final": {
+        "tr": "PDF yeterli. Savcılık yazısını da e-Devlet'ten indirebilirsiniz.",
+        "ru": "PDF достаточно. Письмо прокуратуры тоже можно скачать в e-Devlet."
+      },
+      "character": {
+        "name": "Sigorta acentesi, Çankaya",
+        "role": "Страховое агентство в Чанкае"
+      }
+    },
+    {
+      "id": "d.b2.09.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Poliçem hırsızlık teminatını kapsıyor mu?» — это…",
+          "options": [
+            "понести ущерб",
+            "возмещение",
+            "Документы приложены мной.",
+            "Мой полис покрывает кражу?"
+          ],
+          "answer": 3,
+          "explanation": "Poliçem hırsızlık teminatını kapsıyor mu? — Мой полис покрывает кражу?"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «в результате»?",
+          "options": [
+            "Zararın tazminini talep ederim.",
+            "Bilgisayarımın çalınması sonucu zarara uğradım.",
+            "Poliçem hırsızlık teminatını kapsıyor mu?",
+            "sonucu"
+          ],
+          "answer": 3,
+          "explanation": "sonucu — в результате"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Zararın tazminini talep ederim.» — это…",
+          "options": [
+            "электронный чек",
+            "охватывать, покрывать",
+            "страховой полис",
+            "Прошу возместить ущерб."
+          ],
+          "answer": 3,
+          "explanation": "Zararın tazminini talep ederim. — Прошу возместить ущерб."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «страховой полис»?",
+          "options": [
+            "E-arşiv faturanın geçerliliği aynı mı?",
+            "hasar ihbarı",
+            "Belgeler tarafımca ekte sunulmuştur.",
+            "poliçe"
+          ],
+          "answer": 3,
+          "explanation": "poliçe — страховой полис"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«E-arşiv faturanın geçerliliği aynı mı?» — это…",
+          "options": [
+            "мной",
+            "ущерб, страховой случай",
+            "Электронный чек имеет ту же силу?",
+            "В результате кражи ноутбука я понёс ущерб."
+          ],
+          "answer": 2,
+          "explanation": "E-arşiv faturanın geçerliliği aynı mı? — Электронный чек имеет ту же силу?"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.09.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "build_sentence",
+      "instruction": "Собери предложение из слов.",
+      "description": "Cümle kuralım.",
+      "items": [
+        {
+          "id": "1",
+          "translation": "Рюкзак всё время был у меня на спине.",
+          "words": [
+            "Çanta",
+            "sürekli",
+            "sırtımdaydı."
+          ],
+          "distractors": [
+            "sırtımda"
+          ],
+          "explanation": "Çanta sürekli sırtımdaydı."
+        },
+        {
+          "id": "2",
+          "translation": "Пришлите, пожалуйста, подробный расчёт письменно.",
+          "words": [
+            "Hesaplamanın",
+            "ayrıntısını",
+            "yazılı",
+            "olarak",
+            "iletebilir",
+            "misiniz?"
+          ],
+          "distractors": [
+            "ayrıntı"
+          ],
+          "explanation": "Hesaplamanın ayrıntısını yazılı olarak iletebilir misiniz?"
+        },
+        {
+          "id": "3",
+          "translation": "Выплату произведём мы.",
+          "words": [
+            "Ödeme",
+            "tarafımızca",
+            "yapılacaktır."
+          ],
+          "distractors": [
+            "bizimle"
+          ],
+          "explanation": "Ödeme tarafımızca yapılacaktır."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.09.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Заполни пропуски.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Muafiyet tutarı sizin ___ aittir.",
+          "answers": [
+            [
+              "sorumluluğunuza"
+            ]
+          ],
+          "explanation": "Muafiyet tutarı sizin sorumluluğunuza aittir."
+        },
+        {
+          "id": "2",
+          "text": "Olayı ___ anlatır mısınız?",
+          "answers": [
+            [
+              "kısaca"
+            ]
+          ],
+          "explanation": "Olayı kısaca anlatır mısınız?"
+        },
+        {
+          "id": "3",
+          "text": "Muafiyet ___ 27.000 TL ödenecek.",
+          "answers": [
+            [
+              "düşülerek"
+            ]
+          ],
+          "explanation": "Muafiyet düşülerek 27.000 TL ödenecek."
+        },
+        {
+          "id": "4",
+          "text": "IBAN bilgim ekte yer ___.",
+          "answers": [
+            [
+              "almaktadır",
+              "alıyor"
+            ]
+          ],
+          "explanation": "IBAN bilgim ekte yer almaktadır."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.09.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "gözetim",
+          "options": [
+            "согласующийся, совпадающий",
+            "Что значит «за вычетом франшизы»?",
+            "ответственность",
+            "присмотр"
+          ],
+          "answer": 3,
+          "explanation": "gözetim — присмотр"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "sorumluluk",
+          "options": [
+            "эксперт страховой",
+            "Мой IBAN — во вложении.",
+            "ответственность",
+            "Что молнию открыли, я заметил позже."
+          ],
+          "answer": 2,
+          "explanation": "sorumluluk — ответственность"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "yazılı olarak",
+          "options": [
+            "эксперт страховой",
+            "нами",
+            "в письменном виде",
+            "завершиться"
+          ],
+          "answer": 2,
+          "explanation": "yazılı olarak — в письменном виде"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "sonuçlanmak",
+          "options": [
+            "завершиться",
+            "согласующийся, совпадающий",
+            "расчёт",
+            "Пришлите, пожалуйста, подробный расчёт письменно."
+          ],
+          "answer": 0,
+          "explanation": "sonuçlanmak — завершиться"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "fark etmek",
+          "options": [
+            "Что молнию открыли, я заметил позже.",
+            "Пришлите, пожалуйста, подробный расчёт письменно.",
+            "Мой IBAN — во вложении.",
+            "заметить"
+          ],
+          "answer": 3,
+          "explanation": "fark etmek — заметить"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.09.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Sigortaya hasar başvurusu",
+      "description": "Страховое агентство в Чанкае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Dosyanızı inceliyorum. Olay anında çanta gözetiminizde miydi?",
+            "ru": "Я изучаю ваше дело. В момент события рюкзак был под вашим присмотром?"
+          },
+          "options": [
+            {
+              "tr": "Evet, çanta sürekli sırtımdaydı. Fermuarın açıldığını sonradan fark ettim.",
+              "ru": "Да, рюкзак всё время был у меня на спине. Что молнию открыли, я заметил позже."
+            },
+            {
+              "tr": "Galiba bir ara sandalyeye koymuştum.",
+              "ru": "Кажется, я ненадолго ставил его на стул.",
+              "hint": "Это неправда, а в страховом деле — повод для отказа: gözetimsiz bırakma. Рюкзак был на спине — так и скажи."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Evet, çanta sürekli sırtımdaydı. Fermuarın açıldığını sonradan fark ettim. — Да, рюкзак всё время был у меня на спине. Что молнию открыли, я заметил позже."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Olayı kısaca tekrar anlatır mısınız?",
+            "ru": "Коротко расскажете ещё раз, как всё было?"
+          },
+          "options": [
+            {
+              "tr": "Gökhan Bey, «muafiyet düşülerek» ne demek?",
+              "ru": "Гёкхан-бей, что значит «за вычетом франшизы»?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "IBAN bilgim ekte yer almaktadır. Ödeme ne zaman yapılır?",
+              "ru": "Мой IBAN — во вложении. Когда будет выплата?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Saat yedi buçuk sularında Sakarya Caddesi'ndeydim. Kalabalıktı. Çantamın hafiflediğini fark edince baktım, fermuar açıktı.",
+              "ru": "Около половины восьмого я был на улице Сакарья. Было людно. Заметил, что рюкзак стал легче, посмотрел — молния открыта."
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Saat yedi buçuk sularında Sakarya Caddesi'ndeydim. Kalabalıktı. Çantamın hafiflediğini fark edince baktım, fermuar açıktı. — Около половины восьмого я был на улице Сакарья. Было людно. Заметил, что рюкзак стал легче, посмотрел — молния открыта."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Hasarınızın tazmini için muafiyet düşülerek 27.000 TL ödenmesine karar verilmiştir.",
+            "ru": "Принято решение выплатить 27 000 лир в возмещение ущерба за вычетом франшизы."
+          },
+          "options": [
+            {
+              "tr": "IBAN bilgim ekte yer almaktadır. Ödeme ne zaman yapılır?",
+              "ru": "Мой IBAN — во вложении. Когда будет выплата?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Gökhan Bey, «muafiyet düşülerek» ne demek?",
+              "ru": "Гёкхан-бей, что значит «за вычетом франшизы»?"
+            },
+            {
+              "tr": "Saat yedi buçuk sularında Sakarya Caddesi'ndeydim. Kalabalıktı. Çantamın hafiflediğini fark edince baktım, fermuar açıktı.",
+              "ru": "Около половины восьмого я был на улице Сакарья. Было людно. Заметил, что рюкзак стал легче, посмотрел — молния открыта.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Gökhan Bey, «muafiyet düşülerek» ne demek? — Гёкхан-бей, что значит «за вычетом франшизы»?"
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Poliçedeki 3.000 TL'lik kısım sizin sorumluluğunuzda. Kalanı ödeniyor.",
+            "ru": "Часть в 3000 лир по полису на вас. Остальное выплачивают."
+          },
+          "options": [
+            {
+              "tr": "Hesaplamanın ayrıntısını yazılı olarak iletebilir misiniz?",
+              "ru": "Не могли бы вы прислать подробный расчёт в письменном виде?"
+            },
+            {
+              "tr": "Bu çok az, kabul etmiyorum.",
+              "ru": "Это слишком мало, не принимаю.",
+              "hint": "Отказ без расчёта ни к чему не ведёт. Сначала попроси детали: hesaplamanın ayrıntısı. Спорить можно, когда видишь цифры."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Hesaplamanın ayrıntısını yazılı olarak iletebilir misiniz? — Не могли бы вы прислать подробный расчёт в письменном виде?"
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Ödemenin yapılabilmesi için IBAN bilginizin tarafımıza iletilmesi gerekmektedir.",
+            "ru": "Для проведения выплаты необходимо передать нам ваш IBAN."
+          },
+          "options": [
+            {
+              "tr": "Saat yedi buçuk sularında Sakarya Caddesi'ndeydim. Kalabalıktı. Çantamın hafiflediğini fark edince baktım, fermuar açıktı.",
+              "ru": "Около половины восьмого я был на улице Сакарья. Было людно. Заметил, что рюкзак стал легче, посмотрел — молния открыта.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Gökhan Bey, «muafiyet düşülerek» ne demek?",
+              "ru": "Гёкхан-бей, что значит «за вычетом франшизы»?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "IBAN bilgim ekte yer almaktadır. Ödeme ne zaman yapılır?",
+              "ru": "Мой IBAN — во вложении. Когда будет выплата?"
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: IBAN bilgim ekte yer almaktadır. Ödeme ne zaman yapılır? — Мой IBAN — во вложении. Когда будет выплата?"
+        }
+      ],
+      "final": {
+        "tr": "Ödeme, IBAN bilgisinin alınmasından itibaren beş iş günü içinde yapılacaktır.",
+        "ru": "Выплата будет произведена в течение пяти рабочих дней с момента получения IBAN."
+      },
+      "character": {
+        "name": "Sigorta acentesi, Çankaya",
+        "role": "Страховое агентство в Чанкае"
+      }
+    },
+    {
+      "id": "d.b2.09.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«hesaplama» — это…",
+          "options": [
+            "расчёт",
+            "Мой IBAN — во вложении.",
+            "в письменном виде",
+            "присмотр"
+          ],
+          "answer": 0,
+          "explanation": "hesaplama — расчёт"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "««Muafiyet düşülerek» ne demek?» — это…",
+          "options": [
+            "Что значит «за вычетом франшизы»?",
+            "вычесть",
+            "согласующийся, совпадающий",
+            "Что молнию открыли, я заметил позже."
+          ],
+          "answer": 0,
+          "explanation": "«Muafiyet düşülerek» ne demek? — Что значит «за вычетом франшизы»?"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Çanta sürekli sırtımdaydı.» — это…",
+          "options": [
+            "Рюкзак всё время был у меня на спине.",
+            "Мой IBAN — во вложении.",
+            "завершиться",
+            "Когда будет выплата?"
+          ],
+          "answer": 0,
+          "explanation": "Çanta sürekli sırtımdaydı. — Рюкзак всё время был у меня на спине."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «ответственность»?",
+          "options": [
+            "Fermuarın açıldığını sonradan fark ettim.",
+            "sorumluluk",
+            "uyumlu",
+            "gözetim"
+          ],
+          "answer": 1,
+          "explanation": "sorumluluk — ответственность"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«fark etmek» — это…",
+          "options": [
+            "в письменном виде",
+            "подробность",
+            "присмотр",
+            "заметить"
+          ],
+          "answer": 3,
+          "explanation": "fark etmek — заметить"
+        }
+      ]
+    }
+  ]
+}

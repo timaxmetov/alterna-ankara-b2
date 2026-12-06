@@ -1,0 +1,1375 @@
+{
+  "id": "d.b2.09",
+  "day": 9,
+  "title_ru": "Заявление в страховую",
+  "title_tr": "Sigortaya hasar başvurusu",
+  "place_ru": "Страховое агентство в Чанкае",
+  "place_tr": "Sigorta acentesi, Çankaya",
+  "can_do": "Я могу написать официальное заявление о страховом случае в принятом формате.",
+  "design": {
+    "name": "b2-sigorta",
+    "accent": "#0b5f74"
+  },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Новый паспорт, обратный билет — и снова Анкара. Ноутбук был застрахован здесь, в Турции. Поле «описание события» на 1500 знаков: страховой текст — это номинализации.",
+      "can_do": "Я могу подать заявление о страховом случае: проверить полис, описать событие и собрать документы.",
+      "opener": {
+        "skills": [
+          "Проверить, что покрывает полис",
+          "Описать событие языком страховой",
+          "Собрать документы к заявлению"
+        ],
+        "grammar": [
+          "номинализация: çalınması",
+          "-lIk: geçerlilik",
+          "-CA: tarafımca"
+        ],
+        "words": [
+          "полис и покрытие",
+          "ущерб и возмещение",
+          "документы к заявлению"
+        ]
+      },
+      "prep": {
+        "q": "Что спросит страховая про украденную вещь? Нажми на знакомые слова.",
+        "chips": [
+          "sigorta",
+          "fatura",
+          "tutanak",
+          "tarih",
+          "fiyat",
+          "poliçe"
+        ]
+      },
+      "culture": "Страховой агент в Турции — *acente* — не платит сам, а передаёт дело в страховую компанию. Но заполнить заявление правильно помогает именно он: [[Formu birlikte doldurabilir miyiz?|можем заполнить форму вместе?]] — нормальная просьба.",
+      "chapters": [
+        {
+          "time": "10:00 · Sigorta acentesi",
+          "title": "Что покрывает полис",
+          "caption": "Агентство на первом этаже, на стене — логотипы страховых компаний.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Poliçenize baktım. Cihaz sigortanız hırsızlık teminatını kapsıyor.",
+                "ru": "Я посмотрел ваш полис. Страховка устройства покрывает кражу."
+              }
+            },
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Yalnız hasar ihbarının olaydan itibaren beş gün içinde yapılması gerekiyordu.",
+                "ru": "Только о страховом случае нужно было сообщить в течение пяти дней с момента события."
+              }
+            },
+            {
+              "choice": {
+                "q": "Ты сообщал из дома по почте на третий день. Как ответить?",
+                "opts": [
+                  {
+                    "tr": "İhbar tarafımca üç gün içinde e-postayla yapıldı. Yazışmayı gösterebilirim.",
+                    "ru": "Я сообщил о случае по почте в течение трёх дней. Могу показать переписку.",
+                    "ok": true,
+                    "then": "Гёкхан находит письмо в системе: «Tamam, süre içinde.» *Tarafımca* — «мной»: официальный способ сказать «я сделал»."
+                  },
+                  {
+                    "tr": "Bilmiyordum, yurt dışındaydım.",
+                    "ru": "Я не знал, был за границей.",
+                    "ok": false,
+                    "then": "Незнание срока страховая не примет. Но ты ведь сообщал! Скажи факт: *ihbar tarafımca süresi içinde yapıldı*."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Süre içinde yapılmış, sorun yok. Şimdi hasar başvuru formunu dolduralım.",
+                "ru": "Сообщено в срок, проблем нет. Теперь заполним заявление о страховом случае."
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Что указано в чеке",
+                "unit": "тыс. TL",
+                "hint": "Весь ущерб — 30 тысяч. Из них страховая вычтет франшизу в 3 тысячи.",
+                "items": [
+                  [
+                    "Ноутбук",
+                    27.5,
+                    "Сама техника, серийный номер в чеке."
+                  ],
+                  [
+                    "Зарядное устройство",
+                    1.5,
+                    "Было в том же рюкзаке."
+                  ],
+                  [
+                    "Чехол",
+                    1,
+                    "Куплен вместе с ноутбуком."
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "мной: tarafımca",
+                "text": "[[tarafımca|мной, с моей стороны]]: *taraf* — сторона, *-ım* — моя, *-CA* — «со стороны». В заявлениях так говорят о своих действиях вместо простого «я».",
+                "ex": [
+                  [
+                    "İhbar tarafımca süresi içinde yapılmıştır.",
+                    "Я сообщил о случае в срок."
+                  ],
+                  [
+                    "Belgeler tarafımca ekte sunulmuştur.",
+                    "Документы приложены мной."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Teminat* — покрытие, то, от чего защищает полис. *Muafiyet* — франшиза. Эти два слова решают, сколько заплатят: читай их в полисе первыми."
+            }
+          ]
+        },
+        {
+          "time": "10:20 · Form",
+          "title": "Поле на 1500 знаков",
+          "caption": "Монитор агента, поле «Olayın açıklaması» мигает курсором.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Olayı kısaca ama eksiksiz yazın: ne oldu, nerede, ne zaman, nasıl.",
+                "ru": "Опишите событие коротко, но полно: что случилось, где, когда, как."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Şöyle yazdım: «Kızılay'da laptopumu çaldılar, çok kötü oldu.»",
+                "ru": "Я написал так: «На Кызылае у меня спёрли ноут, очень плохо вышло»."
+              }
+            },
+            {
+              "choice": {
+                "q": "Гёкхан морщится. Как переписать?",
+                "opts": [
+                  {
+                    "tr": "3 Aralık akşamı Kızılay'da çantamın fermuarı açılarak dizüstü bilgisayarımın çalınması sonucu zarara uğradım.",
+                    "ru": "Вечером 3 декабря на Кызылае у меня открыли молнию рюкзака и украли ноутбук, в результате чего я понёс ущерб.",
+                    "ok": true,
+                    "then": "«İşte bu.» Дата, место, способ и итог — в одной фразе. Номинализация *çalınması sonucu* делает текст страховым, а не эмоциональным."
+                  },
+                  {
+                    "tr": "Laptopum gitti, lütfen parasını verin.",
+                    "ru": "Ноут пропал, верните, пожалуйста, деньги.",
+                    "ok": false,
+                    "then": "«Gitti» — пропал? украли? потерял? Страховой нужны факты: где, когда и как украли. И «laptop» лучше заменить на *dizüstü bilgisayar*."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Sonuna da talebinizi ekleyin: zararın tazmini.",
+                "ru": "А в конце добавьте свою просьбу: возмещение ущерба."
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Сказать языком страховой",
+                "left": "разговорно",
+                "right": "язык страховой",
+                "items": [
+                  {
+                    "tr": "Laptopumu çaldılar.",
+                    "ru": "У меня спёрли ноут.",
+                    "pos": 6,
+                    "note": "Эмоция и жаргон. Для друзей."
+                  },
+                  {
+                    "tr": "Dizüstü bilgisayarım çalındı.",
+                    "ru": "У меня украли ноутбук.",
+                    "pos": 36,
+                    "note": "Точно и нейтрально."
+                  },
+                  {
+                    "tr": "Bilgisayarımın çalınması sonucu zarara uğradım.",
+                    "ru": "В результате кражи ноутбука я понёс ущерб.",
+                    "pos": 70,
+                    "note": "Номинализация и «понести ущерб»."
+                  },
+                  {
+                    "tr": "Hırsızlık sonucu oluşan zararın tazminini talep ederim.",
+                    "ru": "Прошу возместить ущерб, возникший в результате кражи.",
+                    "pos": 96,
+                    "note": "Формула требования: так кончают заявление."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "событие как существительное",
+                "text": "[[çalınması sonucu|в результате кражи]]: *çalın-ma-sı* — «то, что украли», *sonucu* — «в результате». Страховой текст строится из таких существительных: *tazmini*, *ödenmesi*, *bildirilmesi*.",
+                "ex": [
+                  [
+                    "Bilgisayarın çalınması sonucu zarara uğradım.",
+                    "В результате кражи компьютера я понёс ущерб."
+                  ],
+                  [
+                    "Zararın tazminini talep ederim.",
+                    "Прошу возместить ущерб."
+                  ]
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "tazminini",
+                "ru": "его возмещение (объект)",
+                "parts": [
+                  [
+                    "tazmin",
+                    "возмещение",
+                    "корень"
+                  ],
+                  [
+                    "i",
+                    "его",
+                    "принадлежность"
+                  ],
+                  [
+                    "n",
+                    "соединитель",
+                    "связка"
+                  ],
+                  [
+                    "i",
+                    "кого? что?",
+                    "винительный"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "time": "10:45 · Belgeler",
+          "title": "Документы к заявлению",
+          "caption": "Чек-лист агента и папка с бумагами из Анкары и из дома.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Tutanak sureti, savcılık yazısı ve faturanın aslı gerekiyor.",
+                "ru": "Нужны копия протокола, письмо прокуратуры и оригинал чека."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Faturam e-arşiv fatura. Kâğıt aslı yok, e-postada PDF olarak var.",
+                "ru": "У меня электронный чек. Бумажного оригинала нет, есть PDF в почте."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как уточнить, примут ли электронный чек?",
+                "opts": [
+                  {
+                    "tr": "E-arşiv faturanın geçerliliği kâğıt faturayla aynı mı? PDF'i yüklesem yeterli olur mu?",
+                    "ru": "Электронный чек имеет ту же силу, что и бумажный? Хватит загрузить PDF?",
+                    "ok": true,
+                    "then": "«Evet, aynı geçerlilikte. PDF yeterli.» *Geçerlilik* — «действительность»: суффикс *-lIk* превращает прилагательное в понятие."
+                  },
+                  {
+                    "tr": "O zaman faturasız başvururum.",
+                    "ru": "Тогда подам без чека.",
+                    "ok": false,
+                    "then": "Без чека страховая не узнает стоимость и серийный номер. Спроси, подойдёт ли электронный: *e-arşiv faturanın geçerliliği…*"
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "PDF yeterli. Savcılık yazısını da e-Devlet'ten indirebilirsiniz.",
+                "ru": "PDF достаточно. Письмо прокуратуры тоже можно скачать в e-Devlet."
+              }
+            },
+            {
+              "viz": {
+                "type": "map",
+                "title": "Откуда каждый документ",
+                "hint": "нажми на точку",
+                "points": [
+                  {
+                    "id": "polis",
+                    "tr": "Polis merkezi",
+                    "ru": "Отделение полиции",
+                    "x": 60,
+                    "y": 90,
+                    "note": "Копия протокола с номером дела."
+                  },
+                  {
+                    "id": "edevlet",
+                    "tr": "e-Devlet",
+                    "ru": "Портал госуслуг",
+                    "x": 60,
+                    "y": 300,
+                    "note": "Письмо прокуратуры о том, что расследование идёт."
+                  },
+                  {
+                    "id": "eposta",
+                    "tr": "E-posta",
+                    "ru": "Почта",
+                    "x": 300,
+                    "y": 200,
+                    "note": "Электронный чек из магазина: стоимость и серийный номер."
+                  },
+                  {
+                    "id": "acente",
+                    "tr": "Acente",
+                    "ru": "Агентство",
+                    "x": 600,
+                    "y": 110,
+                    "note": "Всё вместе — с заявлением в одной папке."
+                  }
+                ],
+                "route": [
+                  "polis",
+                  "edevlet",
+                  "eposta",
+                  "acente"
+                ],
+                "legs": [
+                  "tutanak",
+                  "yazı",
+                  "fatura"
+                ],
+                "streets": [],
+                "areas": []
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "geçerlilik",
+                "ru": "действительность",
+                "parts": [
+                  [
+                    "geç",
+                    "проходить",
+                    "корень"
+                  ],
+                  [
+                    "er",
+                    "проходящий",
+                    "причастие"
+                  ],
+                  [
+                    "li",
+                    "имеющий",
+                    "прилагательное"
+                  ],
+                  [
+                    "lik",
+                    "-ость",
+                    "существительное"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*E-arşiv fatura* — электронный чек, который магазины в Турции присылают на почту. По закону он равен бумажному."
+            }
+          ]
+        }
+      ],
+      "end": "Полис проверен, событие описано языком страховой, документы собраны. Во второй части — звонок эксперта и расчёт выплаты.",
+      "goals": [
+        [
+          "Poliçem hırsızlık teminatını kapsıyor mu?",
+          "Мой полис покрывает кражу?"
+        ],
+        [
+          "İhbar tarafımca süresi içinde yapıldı.",
+          "Я сообщил о случае в срок."
+        ],
+        [
+          "Bilgisayarımın çalınması sonucu zarara uğradım.",
+          "В результате кражи ноутбука я понёс ущерб."
+        ],
+        [
+          "Zararın tazminini talep ederim.",
+          "Прошу возместить ущерб."
+        ],
+        [
+          "E-arşiv faturanın geçerliliği aynı mı?",
+          "Электронный чек имеет ту же силу?"
+        ],
+        [
+          "Belgeler tarafımca ekte sunulmuştur.",
+          "Документы приложены мной."
+        ]
+      ],
+      "words": [
+        [
+          "poliçe",
+          "страховой полис"
+        ],
+        [
+          "teminat",
+          "покрытие"
+        ],
+        [
+          "kapsamak",
+          "охватывать, покрывать"
+        ],
+        [
+          "hasar",
+          "ущерб, страховой случай"
+        ],
+        [
+          "hasar ihbarı",
+          "уведомление о страховом случае"
+        ],
+        [
+          "muafiyet",
+          "франшиза"
+        ],
+        [
+          "zarara uğramak",
+          "понести ущерб"
+        ],
+        [
+          "tazmin",
+          "возмещение"
+        ],
+        [
+          "sonucu",
+          "в результате"
+        ],
+        [
+          "tarafımca",
+          "мной"
+        ],
+        [
+          "geçerlilik",
+          "действительность"
+        ],
+        [
+          "e-arşiv fatura",
+          "электронный чек"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Hiç sigortadan para aldın mı? Nasıl bir süreçti?",
+        "ru": "Ты когда-нибудь получал выплату от страховой? Как это было?",
+        "model": "Bir kez aldım. Hasarın bildirilmesi kolaydı, ama ödemenin yapılması bir ay sürdü."
+      },
+      "grammar": {
+        "title": "Номинализация: как пишет страховая",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "От рассказа к заявлению",
+            "steps": [
+              {
+                "label": "Рассказ",
+                "tr": "Bilgisayarımı çaldılar.",
+                "hl": "çaldılar",
+                "ru": "У меня украли ноутбук.",
+                "note": "Есть «они», но кто — неизвестно."
+              },
+              {
+                "label": "Пассив",
+                "tr": "Bilgisayarım çalındı.",
+                "hl": "çalındı",
+                "ru": "Мой ноутбук украли.",
+                "note": "Важна вещь, а не вор."
+              },
+              {
+                "label": "Событие как существительное",
+                "tr": "bilgisayarımın çalınması",
+                "hl": "çalınması",
+                "ru": "кража моего ноутбука",
+                "note": "-mA + принадлежность: глагол стал существительным."
+              },
+              {
+                "label": "Язык страховой",
+                "tr": "Bilgisayarımın çalınması sonucu oluşan zararın tazminini talep ederim.",
+                "hl": "tazminini talep ederim",
+                "ru": "Прошу возместить ущерб, возникший в результате кражи моего ноутбука.",
+                "note": "Цепочка существительных и одно действие в конце — talep ederim."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Как сделать из слова понятие",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Что нужно назвать?",
+                "opts": [
+                  {
+                    "label": "Действие",
+                    "to": "ma"
+                  },
+                  {
+                    "label": "Способ, как это было",
+                    "to": "is"
+                  },
+                  {
+                    "label": "Качество, свойство",
+                    "to": "lik"
+                  },
+                  {
+                    "label": "Факт",
+                    "to": "dik"
+                  }
+                ]
+              },
+              "ma": {
+                "tr": "zararın ödenmesi",
+                "ru": "выплата ущерба",
+                "note": "-mA: само действие — ödenmesi, bildirilmesi."
+              },
+              "is": {
+                "tr": "olayın oluş şekli",
+                "ru": "как произошло событие",
+                "note": "-Iş: способ — oluş, gidiş."
+              },
+              "lik": {
+                "tr": "faturanın geçerliliği",
+                "ru": "действительность чека",
+                "note": "-lIk: свойство — geçerlilik, eksiklik."
+              },
+              "dik": {
+                "tr": "çalındığını bildirdim",
+                "ru": "я сообщил, что украли",
+                "note": "-DIk: факт как объект глагола."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Sigorta acentesi, Çankaya",
+        "seconds": 60,
+        "situation": "Агент проверяет полис и сроки, потом просит описать событие.",
+        "goal": "Подтвердить, что сообщил в срок, описать событие языком страховой и уточнить документы.",
+        "steps": [
+          "Спроси, покрывает ли полис кражу.",
+          "Скажи, что сообщил о случае в срок.",
+          "Опиши событие одной фразой: когда, где, как, итог.",
+          "Уточни, подойдёт ли электронный чек."
+        ],
+        "model": [
+          [
+            "Sen",
+            "Poliçem hırsızlık teminatını kapsıyor mu?",
+            "Мой полис покрывает кражу?"
+          ],
+          [
+            "Acente Gökhan",
+            "Kapsıyor. İhbar süresi beş gündü.",
+            "Покрывает. Срок уведомления был пять дней."
+          ],
+          [
+            "Sen",
+            "İhbar tarafımca üç gün içinde e-postayla yapıldı.",
+            "Я сообщил по почте в течение трёх дней."
+          ],
+          [
+            "Sen",
+            "3 Aralık akşamı Kızılay'da bilgisayarımın çalınması sonucu zarara uğradım.",
+            "Вечером 3 декабря на Кызылае у меня украли ноутбук, я понёс ущерб."
+          ],
+          [
+            "Acente Gökhan",
+            "Faturanın aslı var mı?",
+            "Оригинал чека есть?"
+          ],
+          [
+            "Sen",
+            "E-arşiv fatura var. Geçerliliği kâğıt faturayla aynı mı?",
+            "Есть электронный. Он имеет ту же силу, что и бумажный?"
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Заявление в страховую",
+          "items": [
+            [
+              "Poliçem hırsızlık teminatını kapsıyor mu?",
+              "проверить покрытие"
+            ],
+            [
+              "İhbar tarafımca süresi içinde yapıldı.",
+              "подтвердить срок"
+            ],
+            [
+              "… çalınması sonucu zarara uğradım.",
+              "описать событие"
+            ],
+            [
+              "Zararın tazminini talep ederim.",
+              "сформулировать требование"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "complete",
+          "rubric": "Cümleleri tamamlayalım.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Закончи фразу языком страховой.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Bilgisayarımın ___ sonucu zarara uğradım.",
+              "answers": [
+                [
+                  "çalınması"
+                ]
+              ],
+              "options": [
+                [
+                  "çaldı",
+                  "çalınması",
+                  "çalındı",
+                  "çalacak"
+                ]
+              ],
+              "explanation": "Bilgisayarımın çalınması sonucu zarara uğradım."
+            },
+            {
+              "id": "2",
+              "text": "İhbar ___ süresi içinde yapıldı.",
+              "answers": [
+                [
+                  "tarafımca"
+                ]
+              ],
+              "options": [
+                [
+                  "tarafımca",
+                  "benimle",
+                  "bana",
+                  "beni"
+                ]
+              ],
+              "explanation": "İhbar tarafımca süresi içinde yapıldı."
+            },
+            {
+              "id": "3",
+              "text": "Zararın ___ talep ederim.",
+              "answers": [
+                [
+                  "tazminini"
+                ]
+              ],
+              "options": [
+                [
+                  "tazmin",
+                  "tazmini",
+                  "tazminini",
+                  "tazminde"
+                ]
+              ],
+              "explanation": "Zararın tazminini talep ederim — винительный: tazmin-i-n-i."
+            },
+            {
+              "id": "4",
+              "text": "E-arşiv faturanın ___ kâğıt faturayla aynıdır.",
+              "answers": [
+                [
+                  "geçerliliği"
+                ]
+              ],
+              "options": [
+                [
+                  "geçerli",
+                  "geçerliliği",
+                  "geçmesi",
+                  "geçerken"
+                ]
+              ],
+              "explanation": "E-arşiv faturanın geçerliliği kâğıt faturayla aynıdır."
+            }
+          ]
+        },
+        {
+          "kit": "write",
+          "rubric": "Yazalım.",
+          "type": "custom",
+          "difficulty": 3,
+          "instruction": "Заполни поле «Olayın açıklaması» (3–4 предложения): что, где, когда, как, требование.",
+          "items": [
+            {
+              "id": "1",
+              "task": "Hasar başvuru formundaki «Olayın açıklaması» alanını doldurun.",
+              "model": "3 Aralık 2026 akşamı saat 19.30 sularında Kızılay, Sakarya Caddesi'nde sırt çantamın fermuarı açılarak dizüstü bilgisayarım çalınmıştır. Olay aynı akşam polise bildirilmiş ve tutanak düzenlenmiştir. Hasar ihbarı tarafımca süresi içinde yapılmıştır. Hırsızlık sonucu oluşan zararın tazminini talep ederim.",
+              "answer": "3 Aralık 2026 akşamı saat 19.30 sularında Kızılay, Sakarya Caddesi'nde sırt çantamın fermuarı açılarak dizüstü bilgisayarım çalınmıştır. Olay aynı akşam polise bildirilmiş ve tutanak düzenlenmiştir. Hasar ihbarı tarafımca süresi içinde yapılmıştır. Hırsızlık sonucu oluşan zararın tazminini talep ederim.",
+              "explanation": "Можно так: 3 Aralık 2026 akşamı saat 19.30 sularında Kızılay, Sakarya Caddesi'nde sırt çantamın fermuarı açılarak dizüstü bilgisayarım çalınmıştır. Olay aynı akşam polise bildirilmiş ve tutanak düzenlenmiştir. Hasar ihbarı tarafımca süresi içinde yapılmıştır. Hırsızlık sonucu oluşan zararın tazminini talep ederim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Через неделю звонит эксперт страховой. Его вопросы с подвохом: «рюкзак был при вас?». Потом письмо с расчётом — и слово, которое съедает часть выплаты.",
+      "can_do": "Я могу ответить эксперту точно, понять расчёт выплаты и уточнить его письменно.",
+      "opener": {
+        "skills": [
+          "Ответить на вопросы эксперта",
+          "Понять расчёт выплаты",
+          "Подтвердить реквизиты для выплаты"
+        ],
+        "grammar": [
+          "-CA: kısaca, tarafımızca",
+          "-lIk: sorumluluk",
+          "номинализация в письме"
+        ],
+        "words": [
+          "эксперт и присмотр",
+          "франшиза и расчёт",
+          "реквизиты"
+        ]
+      },
+      "prep": {
+        "q": "Что спросит эксперт страховой? Нажми на знакомые слова.",
+        "chips": [
+          "çanta",
+          "yanımda",
+          "saat",
+          "kamera",
+          "tanık",
+          "fiyat"
+        ]
+      },
+      "culture": "Главная ловушка страховых по кражам — *gözetimsiz bırakma*, «оставил без присмотра». Ответ [[Çanta sürekli sırtımdaydı|рюкзак всё время был у меня на спине]] решает, заплатят или нет.",
+      "chapters": [
+        {
+          "time": "Ertesi hafta · Eksper",
+          "title": "Вопросы с подвохом",
+          "caption": "Звонок с незнакомого номера: эксперт страховой компании.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Eksper Nihan",
+                "ava": "EN",
+                "tr": "Dosyanızı inceliyorum. Olay anında çanta gözetiminizde miydi?",
+                "ru": "Я изучаю ваше дело. В момент события рюкзак был под вашим присмотром?"
+              }
+            },
+            {
+              "choice": {
+                "q": "Как ответить точно?",
+                "opts": [
+                  {
+                    "tr": "Evet, çanta sürekli sırtımdaydı. Fermuarın açıldığını sonradan fark ettim.",
+                    "ru": "Да, рюкзак всё время был у меня на спине. Что молнию открыли, я заметил позже.",
+                    "ok": true,
+                    "then": "Нихан записывает: «Gözetim altında, yankesicilik.» Кража из рюкзака на спине — страховой случай. Точный ответ закрыл главный вопрос."
+                  },
+                  {
+                    "tr": "Galiba bir ara sandalyeye koymuştum.",
+                    "ru": "Кажется, я ненадолго ставил его на стул.",
+                    "ok": false,
+                    "then": "Это неправда, а в страховом деле — повод для отказа: *gözetimsiz bırakma*. Рюкзак был на спине — так и скажи."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Eksper Nihan",
+                "ava": "EN",
+                "tr": "Olayı kısaca tekrar anlatır mısınız?",
+                "ru": "Коротко расскажете ещё раз, как всё было?"
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Saat yedi buçuk sularında Sakarya Caddesi'ndeydim. Kalabalıktı. Çantamın hafiflediğini fark edince baktım, fermuar açıktı.",
+                "ru": "Около половины восьмого я был на улице Сакарья. Было людно. Заметил, что рюкзак стал легче, посмотрел — молния открыта."
+              }
+            },
+            {
+              "b": {
+                "who": "Eksper Nihan",
+                "ava": "EN",
+                "tr": "Tutanaktaki ifadenizle uyumlu. Teşekkür ederim.",
+                "ru": "Совпадает с вашими показаниями в протоколе. Спасибо."
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Как отвечать эксперту",
+                "left": "неуверенно",
+                "right": "точно",
+                "items": [
+                  {
+                    "tr": "Bilmiyorum, galiba…",
+                    "ru": "Не знаю, кажется…",
+                    "pos": 6,
+                    "note": "Неуверенность эксперт запишет как сомнение."
+                  },
+                  {
+                    "tr": "Çanta yanımdaydı.",
+                    "ru": "Рюкзак был при мне.",
+                    "pos": 36,
+                    "note": "Верно, но «рядом» — это где? На стуле?"
+                  },
+                  {
+                    "tr": "Çanta sırtımdaydı.",
+                    "ru": "Рюкзак был на спине.",
+                    "pos": 68,
+                    "note": "Точно: присмотр есть."
+                  },
+                  {
+                    "tr": "Çanta sürekli sırtımdaydı; fermuarın açıldığını sonradan fark ettim.",
+                    "ru": "Рюкзак всё время был на спине; что молнию открыли, заметил позже.",
+                    "pos": 96,
+                    "note": "Факт и объяснение — совпадает с протоколом."
+                  }
+                ]
+              }
+            },
+            {
+              "quirk": "*Eksper* — эксперт страховой: проверяет обстоятельства и считает ущерб. Его вопросы сверяют с протоколом, поэтому отвечай так же, как в полиции."
+            }
+          ]
+        },
+        {
+          "time": "İki gün sonra · E-posta",
+          "title": "Расчёт выплаты",
+          "caption": "Письмо: «Hasar dosyanız sonuçlanmıştır».",
+          "blocks": [
+            {
+              "b": {
+                "who": "Sigorta şirketi",
+                "ava": "SŞ",
+                "tr": "Hasarınızın tazmini için muafiyet düşülerek 27.000 TL ödenmesine karar verilmiştir.",
+                "ru": "Принято решение выплатить 27 000 лир в возмещение ущерба за вычетом франшизы."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Gökhan Bey, «muafiyet düşülerek» ne demek?",
+                "ru": "Гёкхан-бей, что значит «за вычетом франшизы»?"
+              }
+            },
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Poliçedeki 3.000 TL'lik kısım sizin sorumluluğunuzda. Kalanı ödeniyor.",
+                "ru": "Часть в 3000 лир по полису на вас. Остальное выплачивают."
+              }
+            },
+            {
+              "choice": {
+                "q": "Хочешь проверить расчёт. Что написать?",
+                "opts": [
+                  {
+                    "tr": "Hesaplamanın ayrıntısını yazılı olarak iletebilir misiniz?",
+                    "ru": "Не могли бы вы прислать подробный расчёт в письменном виде?",
+                    "ok": true,
+                    "then": "Через час приходит таблица: стоимость 30 000, франшиза 3 000, выплата 27 000. Письменный расчёт пригодится, если придётся спорить."
+                  },
+                  {
+                    "tr": "Bu çok az, kabul etmiyorum.",
+                    "ru": "Это слишком мало, не принимаю.",
+                    "ok": false,
+                    "then": "Отказ без расчёта ни к чему не ведёт. Сначала попроси детали: *hesaplamanın ayrıntısı*. Спорить можно, когда видишь цифры."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Как делятся 30 тысяч",
+                "unit": "тыс. TL",
+                "hint": "Из 30 тысяч по чеку 27 платит страховая, 3 — ты сам.",
+                "items": [
+                  [
+                    "К выплате",
+                    27,
+                    "Переведут на твой IBAN."
+                  ],
+                  [
+                    "Франшиза",
+                    3,
+                    "Эту часть ущерба несёшь ты."
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "ответственность: -lUk",
+                "text": "[[sorumluluğunuzda|на вашей ответственности]]: *sorumlu* — ответственный, *-luk* — «-ость». Из прилагательного получилось понятие: *sorumluluk*, *geçerlilik*, *eksiklik*.",
+                "ex": [
+                  [
+                    "Muafiyet tutarı sizin sorumluluğunuzdadır.",
+                    "Сумма франшизы — на вашей ответственности."
+                  ],
+                  [
+                    "Belgedeki eksiklik giderildi.",
+                    "Недостаток в документе устранён."
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "time": "Ödeme",
+          "title": "Реквизиты",
+          "caption": "Последнее письмо: страховой нужен IBAN.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Sigorta şirketi",
+                "ava": "SŞ",
+                "tr": "Ödemenin yapılabilmesi için IBAN bilginizin tarafımıza iletilmesi gerekmektedir.",
+                "ru": "Для проведения выплаты необходимо передать нам ваш IBAN."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "IBAN bilgim ekte yer almaktadır. Ödeme ne zaman yapılır?",
+                "ru": "Мой IBAN — во вложении. Когда будет выплата?"
+              }
+            },
+            {
+              "b": {
+                "who": "Sigorta şirketi",
+                "ava": "SŞ",
+                "tr": "Ödeme, IBAN bilgisinin alınmasından itibaren beş iş günü içinde yapılacaktır.",
+                "ru": "Выплата будет произведена в течение пяти рабочих дней с момента получения IBAN."
+              }
+            },
+            {
+              "choice": {
+                "q": "Куда отправить IBAN?",
+                "opts": [
+                  {
+                    "tr": "Şirketin resmî e-posta adresine, dosya numarasıyla birlikte gönderirim.",
+                    "ru": "Отправлю на официальный адрес компании вместе с номером дела.",
+                    "ok": true,
+                    "then": "Правильно: реквизиты — только по официальному каналу и с номером дела. Так их не перепутают и не перехватят."
+                  },
+                  {
+                    "tr": "SMS'teki linke tıklayıp girerim.",
+                    "ru": "Перейду по ссылке из SMS и введу.",
+                    "ok": false,
+                    "then": "Опасно: мошенники часто присылают SMS «от страховой» как раз после кражи. Реквизиты отправляй только на официальный адрес."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "tarafımızca",
+                "ru": "нами, с нашей стороны",
+                "parts": [
+                  [
+                    "taraf",
+                    "сторона",
+                    "корень"
+                  ],
+                  [
+                    "ımız",
+                    "наша",
+                    "принадлежность"
+                  ],
+                  [
+                    "ca",
+                    "со стороны",
+                    "-CA"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "В Турции IBAN начинается с TR и 26 символов. Компании просят его письменно и с полным именем — оно должно совпадать с именем в полисе."
+            }
+          ]
+        }
+      ],
+      "end": "Эксперт получил точные ответы, расчёт пришёл письменно, IBAN отправлен по официальному адресу. 27 000 лир — через пять рабочих дней.",
+      "goals": [
+        [
+          "Çanta sürekli sırtımdaydı.",
+          "Рюкзак всё время был у меня на спине."
+        ],
+        [
+          "Fermuarın açıldığını sonradan fark ettim.",
+          "Что молнию открыли, я заметил позже."
+        ],
+        [
+          "«Muafiyet düşülerek» ne demek?",
+          "Что значит «за вычетом франшизы»?"
+        ],
+        [
+          "Hesaplamanın ayrıntısını yazılı olarak iletebilir misiniz?",
+          "Пришлите, пожалуйста, подробный расчёт письменно."
+        ],
+        [
+          "IBAN bilgim ekte yer almaktadır.",
+          "Мой IBAN — во вложении."
+        ],
+        [
+          "Ödeme ne zaman yapılır?",
+          "Когда будет выплата?"
+        ]
+      ],
+      "words": [
+        [
+          "eksper",
+          "эксперт страховой"
+        ],
+        [
+          "gözetim",
+          "присмотр"
+        ],
+        [
+          "gözetimsiz bırakmak",
+          "оставить без присмотра"
+        ],
+        [
+          "fark etmek",
+          "заметить"
+        ],
+        [
+          "uyumlu",
+          "согласующийся, совпадающий"
+        ],
+        [
+          "sonuçlanmak",
+          "завершиться"
+        ],
+        [
+          "düşmek",
+          "вычесть"
+        ],
+        [
+          "sorumluluk",
+          "ответственность"
+        ],
+        [
+          "hesaplama",
+          "расчёт"
+        ],
+        [
+          "ayrıntı",
+          "подробность"
+        ],
+        [
+          "yazılı olarak",
+          "в письменном виде"
+        ],
+        [
+          "tarafımızca",
+          "нами"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Önemli bir konuyu yazılı mı, sözlü mü konuşmayı tercih edersin?",
+        "ru": "Важный вопрос ты предпочитаешь решать письменно или устно?",
+        "model": "Önemli konularda yazılı olarak konuşmayı tercih ederim. Kısaca, her şey kayıtta olsun isterim."
+      },
+      "grammar": {
+        "title": "-lIk и -CA",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Слова, которые делает страховая",
+            "steps": [
+              {
+                "label": "Прилагательное",
+                "tr": "sorumlu",
+                "hl": "sorumlu",
+                "ru": "ответственный",
+                "note": "Обычное прилагательное."
+              },
+              {
+                "label": "-lUk: понятие",
+                "tr": "sorumluluk",
+                "hl": "luk",
+                "ru": "ответственность",
+                "note": "-lIk превращает свойство в существительное."
+              },
+              {
+                "label": "-CA: со стороны",
+                "tr": "tarafımızca",
+                "hl": "ca",
+                "ru": "нами",
+                "note": "-CA после «стороны» — кем сделано. Официальная замена «мы»."
+              },
+              {
+                "label": "В письме",
+                "tr": "Muafiyet sizin sorumluluğunuzdadır; ödeme tarafımızca yapılacaktır.",
+                "hl": "tarafımızca",
+                "ru": "Франшиза — на вашей ответственности; выплату произведём мы.",
+                "note": "Оба суффикса в одной фразе — обычное дело для страховой."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Что значит -CA?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Какое слово с -CA?",
+                "opts": [
+                  {
+                    "label": "kısaca",
+                    "to": "kisa"
+                  },
+                  {
+                    "label": "tarafımca",
+                    "to": "taraf"
+                  },
+                  {
+                    "label": "bence",
+                    "to": "ben"
+                  },
+                  {
+                    "label": "aylarca",
+                    "to": "ay"
+                  }
+                ]
+              },
+              "kisa": {
+                "tr": "Olayı kısaca anlatır mısınız?",
+                "ru": "Коротко расскажете, что случилось?",
+                "note": "-CA от прилагательного — «как»: кратко."
+              },
+              "taraf": {
+                "tr": "İhbar tarafımca yapıldı.",
+                "ru": "Уведомление сделано мной.",
+                "note": "-CA от «стороны» — кем сделано."
+              },
+              "ben": {
+                "tr": "Bence hesaplama doğru.",
+                "ru": "По-моему, расчёт верный.",
+                "note": "-CA от местоимения — «по мнению»."
+              },
+              "ay": {
+                "tr": "Bazı dosyalar aylarca sürer.",
+                "ru": "Некоторые дела тянутся месяцами.",
+                "note": "-CA от времени — «целыми …»."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Telefon · Eksper",
+        "seconds": 60,
+        "situation": "Звонит эксперт страховой и проверяет обстоятельства кражи.",
+        "goal": "Ответить точно про присмотр, коротко пересказать событие и спросить о расчёте.",
+        "steps": [
+          "Ответь, был ли рюкзак под присмотром.",
+          "Коротко перескажи, как всё было.",
+          "Спроси, как будет рассчитана выплата.",
+          "Попроси прислать расчёт письменно."
+        ],
+        "model": [
+          [
+            "Eksper Nihan",
+            "Olay anında çanta gözetiminizde miydi?",
+            "Рюкзак был под вашим присмотром?"
+          ],
+          [
+            "Sen",
+            "Evet, çanta sürekli sırtımdaydı.",
+            "Да, рюкзак всё время был на спине."
+          ],
+          [
+            "Sen",
+            "Kalabalıktı; fermuarın açıldığını sonradan fark ettim.",
+            "Было людно; что молнию открыли, заметил позже."
+          ],
+          [
+            "Eksper Nihan",
+            "Tutanakla uyumlu.",
+            "Совпадает с протоколом."
+          ],
+          [
+            "Sen",
+            "Ödeme nasıl hesaplanacak? Muafiyet düşülecek mi?",
+            "Как рассчитают выплату? Франшизу вычтут?"
+          ],
+          [
+            "Sen",
+            "Hesaplamanın ayrıntısını yazılı olarak iletebilir misiniz?",
+            "Пришлите, пожалуйста, подробный расчёт письменно."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Эксперт и выплата",
+          "items": [
+            [
+              "Çanta sürekli sırtımdaydı.",
+              "ответить про присмотр"
+            ],
+            [
+              "«Muafiyet düşülerek» ne demek?",
+              "понять расчёт"
+            ],
+            [
+              "Hesaplamanın ayrıntısını yazılı olarak iletebilir misiniz?",
+              "попросить расчёт"
+            ],
+            [
+              "IBAN bilgim ekte yer almaktadır.",
+              "передать реквизиты"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "build",
+          "rubric": "Cümle kuralım.",
+          "type": "build_sentence",
+          "difficulty": 3,
+          "instruction": "Собери предложение из слов.",
+          "items": [
+            {
+              "id": "1",
+              "translation": "Рюкзак всё время был у меня на спине.",
+              "words": [
+                "Çanta",
+                "sürekli",
+                "sırtımdaydı."
+              ],
+              "distractors": [
+                "sırtımda"
+              ],
+              "explanation": "Çanta sürekli sırtımdaydı."
+            },
+            {
+              "id": "2",
+              "translation": "Пришлите, пожалуйста, подробный расчёт письменно.",
+              "words": [
+                "Hesaplamanın",
+                "ayrıntısını",
+                "yazılı",
+                "olarak",
+                "iletebilir",
+                "misiniz?"
+              ],
+              "distractors": [
+                "ayrıntı"
+              ],
+              "explanation": "Hesaplamanın ayrıntısını yazılı olarak iletebilir misiniz?"
+            },
+            {
+              "id": "3",
+              "translation": "Выплату произведём мы.",
+              "words": [
+                "Ödeme",
+                "tarafımızca",
+                "yapılacaktır."
+              ],
+              "distractors": [
+                "bizimle"
+              ],
+              "explanation": "Ödeme tarafımızca yapılacaktır."
+            }
+          ]
+        },
+        {
+          "kit": "gap",
+          "rubric": "Boşlukları dolduralım.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Заполни пропуски.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Muafiyet tutarı sizin ___ aittir.",
+              "answers": [
+                [
+                  "sorumluluğunuza"
+                ]
+              ],
+              "explanation": "Muafiyet tutarı sizin sorumluluğunuza aittir."
+            },
+            {
+              "id": "2",
+              "text": "Olayı ___ anlatır mısınız?",
+              "answers": [
+                [
+                  "kısaca"
+                ]
+              ],
+              "explanation": "Olayı kısaca anlatır mısınız?"
+            },
+            {
+              "id": "3",
+              "text": "Muafiyet ___ 27.000 TL ödenecek.",
+              "answers": [
+                [
+                  "düşülerek"
+                ]
+              ],
+              "explanation": "Muafiyet düşülerek 27.000 TL ödenecek."
+            },
+            {
+              "id": "4",
+              "text": "IBAN bilgim ekte yer ___.",
+              "answers": [
+                [
+                  "almaktadır",
+                  "alıyor"
+                ]
+              ],
+              "explanation": "IBAN bilgim ekte yer almaktadır."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
