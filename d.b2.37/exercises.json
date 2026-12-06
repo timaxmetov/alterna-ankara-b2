@@ -1,0 +1,707 @@
+{
+  "topic": "d.b2.37",
+  "exercises": [
+    {
+      "id": "d.b2.37.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "build_sentence",
+      "instruction": "Собери предложение из слов.",
+      "description": "Sıraya koyalım.",
+      "items": [
+        {
+          "id": "1",
+          "translation": "Хадживат считает себя знающим, а на деле прав оказывается Карагёз.",
+          "words": [
+            "Hacivat",
+            "bilgili",
+            "olduğunu",
+            "sanıyor;",
+            "oysa",
+            "Karagöz",
+            "haklı",
+            "çıkıyor."
+          ],
+          "distractors": [
+            "çünkü"
+          ],
+          "explanation": "Hacivat bilgili olduğunu sanıyor; oysa Karagöz haklı çıkıyor."
+        },
+        {
+          "id": "2",
+          "translation": "Дети вышли из зала, смеясь.",
+          "words": [
+            "Çocuklar",
+            "güle",
+            "güle",
+            "salondan",
+            "çıktı."
+          ],
+          "distractors": [
+            "gülerek"
+          ],
+          "explanation": "Çocuklar güle güle salondan çıktı."
+        },
+        {
+          "id": "3",
+          "translation": "Все смеялись, и я смеялся.",
+          "words": [
+            "Herkes",
+            "güldü,",
+            "ben",
+            "de",
+            "güldüm."
+          ],
+          "distractors": [
+            "da"
+          ],
+          "explanation": "Herkes güldü, ben de güldüm."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.37.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь нужное слово.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Karagöz cahil görünüyor; ___ en doğrusunu o söylüyor.",
+          "answers": [
+            [
+              "oysa"
+            ]
+          ],
+          "options": [
+            [
+              "oysa",
+              "çünkü",
+              "ayrıca"
+            ]
+          ],
+          "explanation": "Ожидание ≠ реальность: oysa."
+        },
+        {
+          "id": "2",
+          "text": "Akıllı değil ___ dürüst diyelim.",
+          "answers": [
+            [
+              "de"
+            ]
+          ],
+          "options": [
+            [
+              "de",
+              "ki",
+              "mi"
+            ]
+          ],
+          "explanation": "değil de — «не …, а скорее»."
+        },
+        {
+          "id": "3",
+          "text": "Ayaklarım koşa ___ yoruldu.",
+          "answers": [
+            [
+              "koşa"
+            ]
+          ],
+          "options": [
+            [
+              "koşa",
+              "koşarak",
+              "koştu"
+            ]
+          ],
+          "explanation": "Повтор -A -A: koşa koşa."
+        },
+        {
+          "id": "4",
+          "text": "Şaka, iki kelimenin birbirine ___.",
+          "answers": [
+            [
+              "benzemesinde"
+            ]
+          ],
+          "options": [
+            [
+              "benzemesinde",
+              "benzer",
+              "benzediği"
+            ]
+          ],
+          "explanation": "Шутка — в чём? -mAsIndA."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.37.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "boş ver",
+          "options": [
+            "не бери в голову",
+            "прямой",
+            "экран, занавес",
+            "Все смеялись, и я смеялся."
+          ],
+          "answer": 0,
+          "explanation": "boş ver — не бери в голову"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Ayaklarım koşa koşa yoruldu.",
+          "options": [
+            "Ноги устали бегать.",
+            "Карагёз принимает его за похожее по звучанию слово.",
+            "теневой театр",
+            "витиеватый"
+          ],
+          "answer": 0,
+          "explanation": "Ayaklarım koşa koşa yoruldu. — Ноги устали бегать."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "yanlış anlama",
+          "options": [
+            "недопонимание",
+            "Карагёз принимает его за похожее по звучанию слово.",
+            "кукольник Карагёза",
+            "витиеватый"
+          ],
+          "answer": 0,
+          "explanation": "yanlış anlama — недопонимание"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "gölge oyunu",
+          "options": [
+            "витиеватый",
+            "теневой театр",
+            "Ноги устали бегать.",
+            "экран, занавес"
+          ],
+          "answer": 1,
+          "explanation": "gölge oyunu — теневой театр"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "halktan biri",
+          "options": [
+            "Скажем, не умный, а честный.",
+            "человек из народа",
+            "теневой театр",
+            "оказаться правым"
+          ],
+          "answer": 1,
+          "explanation": "halktan biri — человек из народа"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.37.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Mizah ve Karagöz",
+      "description": "Хамамёню у Анкарской крепости, теневой театр",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Yani Karagöz daha mı akıllı?",
+            "ru": "То есть Карагёз умнее?"
+          },
+          "options": [
+            {
+              "tr": "Akıllı değil de, dürüst diyelim. Hacivat zor kelimeler kullanıyor, Karagöz de onları anlamıyor; ama bu yüzden herkesin düşündüğünü o söylüyor.",
+              "ru": "Не то чтобы умнее, скорее честнее. Хадживат говорит сложными словами, а Карагёз их не понимает; но поэтому именно он говорит то, что думают все."
+            },
+            {
+              "tr": "Karagöz aptal, ondan komik.",
+              "ru": "Карагёз глупый, поэтому смешно.",
+              "hint": "Не совсем: зал смеётся вместе с Карагёзом, а не над ним. Hacivat kendini bilgili sanır; oysa Karagöz haklı çıkar."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Akıllı değil de, dürüst diyelim. Hacivat zor kelimeler kullanıyor, Karagöz de onları anlamıyor; ama bu yüzden herkesin düşündüğünü o söylüyor. — Не то чтобы умнее, скорее честнее. Хадживат говорит сложными словами, а Карагёз их не понимает; но поэтому именно он говорит то, что думают все."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Müzeye mi? Ben müzeden daha yeni geldim, ayaklarım koşa koşa yoruldu!",
+            "ru": "В музей? Я только что из музея, ноги устали бегать!"
+          },
+          "options": [
+            {
+              "tr": "Hacivat zor bir kelime söylüyor; Karagöz de onu sesi benzeyen basit bir kelime sanıyor: tefekkür → tef, müzakere → müze.",
+              "ru": "Хадживат произносит сложное слово, а Карагёз принимает его за похожее по звучанию простое: tefekkür → бубен, müzakere → музей."
+            },
+            {
+              "tr": "Çünkü Karagöz'ün sesi komik.",
+              "ru": "Потому что у Карагёза смешной голос.",
+              "hint": "Голос помогает, но шутка в словах: tefekkür звучит как tef, müzakere — как müze."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Hacivat zor bir kelime söylüyor; Karagöz de onu sesi benzeyen basit bir kelime sanıyor: tefekkür → tef, müzakere → müze. — Хадживат произносит сложное слово, а Карагёз принимает его за похожее по звучанию простое: tefekkür → бубен, müzakere → музей."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "\"İstirahat et\" deyince Karagöz neden \"istiridye\" dedi? Herkes güldü, ben de güldüm ama anlamadım.",
+            "ru": "Когда сказали «отдохни», почему Карагёз ответил «устрица»? Все смеялись, я тоже смеялся, но не понял."
+          },
+          "options": [
+            {
+              "tr": "\"İstirahat\" dinlenmek demek, ama eski ve zor bir kelime. Karagöz de anlamıyor, kulağına benzer gelen \"istiridye\"yi söylüyor. Yani şaka, iki kelimenin birbirine benzemesinde.",
+              "ru": "«İstirahat» значит «отдых», но это старое и трудное слово. Карагёз тоже не понимает и говорит похожее по звучанию «устрица». То есть шутка — в том, что два слова похожи."
+            },
+            {
+              "tr": "Boş ver, büyüyünce anlarsın.",
+              "ru": "Не бери в голову, вырастешь — поймёшь.",
+              "hint": "Арда обижается. Объясни просто: значение, похожее слово, и в чём фокус."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: \"İstirahat\" dinlenmek demek, ama eski ve zor bir kelime. Karagöz de anlamıyor, kulağına benzer gelen \"istiridye\"yi söylüyor. Yani şaka, iki kelimenin birbirine benzemesinde. — «İstirahat» значит «отдых», но это старое и трудное слово. Карагёз тоже не понимает и говорит похожее по звучанию «устрица». То есть шутка — в том, что два слова похожи."
+        }
+      ],
+      "final": {
+        "tr": "\"İstirahat et\" deyince Karagöz neden \"istiridye\" dedi? Herkes güldü, ben de güldüm ama anlamadım.",
+        "ru": "Когда сказали «отдохни», почему Карагёз ответил «устрица»? Все смеялись, я тоже смеялся, но не понял."
+      },
+      "character": {
+        "name": "Ankara Kalesi ve Hamamönü",
+        "role": "Хамамёню у Анкарской крепости, теневой театр"
+      }
+    },
+    {
+      "id": "d.b2.37.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«halktan biri» — это…",
+          "options": [
+            "шутка",
+            "быть похожим",
+            "человек из народа",
+            "не бери в голову"
+          ],
+          "answer": 2,
+          "explanation": "halktan biri — человек из народа"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «игра слов»?",
+          "options": [
+            "perde",
+            "espri",
+            "kelime oyunu",
+            "Hacivat kendini bilgili sanır; oysa Karagöz haklı çıkar."
+          ],
+          "answer": 2,
+          "explanation": "kelime oyunu — игра слов"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Herkes güldü, ben de güldüm.» — это…",
+          "options": [
+            "быть похожим",
+            "Все смеялись, и я смеялся.",
+            "прямой",
+            "экран, занавес"
+          ],
+          "answer": 1,
+          "explanation": "Herkes güldü, ben de güldüm. — Все смеялись, и я смеялся."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «оказаться правым»?",
+          "options": [
+            "haklı çıkmak",
+            "süslü",
+            "Karagöz onu sesi benzeyen bir kelime sanıyor.",
+            "Akıllı değil de dürüst diyelim."
+          ],
+          "answer": 0,
+          "explanation": "haklı çıkmak — оказаться правым"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«süslü» — это…",
+          "options": [
+            "шутка",
+            "теневой театр",
+            "смеясь; до свидания",
+            "витиеватый"
+          ],
+          "answer": 3,
+          "explanation": "süslü — витиеватый"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.37.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини шутку с её механизмом.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Tefekkür → tef",
+              "right": "ses benzerliğinden yanlış anlama"
+            },
+            {
+              "left": "Ye kürküm ye",
+              "right": "ironi"
+            },
+            {
+              "left": "On yedinci efendim",
+              "right": "tekrar"
+            },
+            {
+              "left": "Ayaklarım koşa koşa eridi",
+              "right": "abartı"
+            }
+          ],
+          "explanation": "Созвучие, ирония, повтор и преувеличение — четыре главных механизма."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.37.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Объясни механизм шутки 1–2 предложениями.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "\"Müzakere edelim\" — \"Müzeye mi?\" Neden komik?",
+          "model": "Hacivat zor bir kelime kullanıyor; Karagöz de onu sesi benzeyen \"müze\" sanıyor. Şaka, yanlış anlamada.",
+          "answer": "Hacivat zor bir kelime kullanıyor; Karagöz de onu sesi benzeyen \"müze\" sanıyor. Şaka, yanlış anlamada.",
+          "explanation": "Созвучие → недопонимание."
+        },
+        {
+          "id": "2",
+          "task": "\"Ye kürküm ye\" fıkrasının mesajı ne?",
+          "model": "İnsanlar kişiye değil kıyafete değer veriyor; oysa önemli olan insanın kendisi. Hoca bunu abartarak gösteriyor.",
+          "answer": "İnsanlar kişiye değil kıyafete değer veriyor; oysa önemli olan insanın kendisi. Hoca bunu abartarak gösteriyor.",
+          "explanation": "Ирония + oysa."
+        },
+        {
+          "id": "3",
+          "task": "Öğrenci fıkrası neden işe yarıyor?",
+          "model": "Öğretmen masum bir soruya cevap veriyor, oysa soru bir tuzak. Final beklenmedik olduğu için gülüyoruz.",
+          "answer": "Öğretmen masum bir soruya cevap veriyor, oysa soru bir tuzak. Final beklenmedik olduğu için gülüyoruz.",
+          "explanation": "Ловушка + неожиданный финал."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.37.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Artık ben de efendi oldum!",
+          "options": [
+            "Теперь и я стал сударем!",
+            "Люди уважают не человека, а одежду.",
+            "Длинный анекдот не смешной.",
+            "расхохотаться"
+          ],
+          "answer": 0,
+          "explanation": "Artık ben de efendi oldum! — Теперь и я стал сударем!"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Uzun fıkra komik olmaz.",
+          "options": [
+            "неожиданный",
+            "Длинный анекдот не смешной.",
+            "А как только надевает шубу, все уважают.",
+            "Пришёл, хохоча до колик."
+          ],
+          "answer": 1,
+          "explanation": "Uzun fıkra komik olmaz. — Длинный анекдот не смешной."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "kıyafet",
+          "options": [
+            "одежда",
+            "А как только надевает шубу, все уважают.",
+            "Теперь и я стал сударем!",
+            "попадание"
+          ],
+          "answer": 0,
+          "explanation": "kıyafet — одежда"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "İnsanlar kişiye değil kıyafete saygı gösteriyor.",
+          "options": [
+            "повтор",
+            "Одно слово повторяется столько раз, что становится смешным.",
+            "преувеличение",
+            "Люди уважают не человека, а одежду."
+          ],
+          "answer": 3,
+          "explanation": "İnsanlar kişiye değil kıyafete saygı gösteriyor. — Люди уважают не человека, а одежду."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "isabet",
+          "options": [
+            "механизм",
+            "смеяться до колик",
+            "ирония",
+            "попадание"
+          ],
+          "answer": 3,
+          "explanation": "isabet — попадание"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.37.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Mizah ve Karagöz",
+      "description": "Хамамёню у Анкарской крепости, теневой театр",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Dördüncü kart, Nasreddin Hoca: Hoca bir düğüne eski giysilerle gider, kimse yüzüne bakmaz. Eve dönüp kürkünü giyer, gelir; herkes yer gösterir. Hoca kürkünün yenini çorbaya batırır: \"Ye kürküm ye!\"",
+            "ru": "Четвёртая карточка, Насреддин Ходжа: Ходжа приходит на свадьбу в старой одежде — на него никто не смотрит. Возвращается домой, надевает шубу, приходит снова — все уступают место. Ходжа макает рукав шубы в суп: «Ешь, моя шуба, ешь!»"
+          },
+          "options": [
+            {
+              "tr": "İroniye: insanlar kişiye değil kıyafete saygı gösteriyor. Hoca da bunu abartarak gösteriyor: madem kürke ikram ediliyor, kürk yesin!",
+              "ru": "На иронии: люди уважают не человека, а одежду. А Ходжа показывает это через преувеличение: раз угощают шубу, пусть шуба и ест!"
+            },
+            {
+              "tr": "Kelime oyununa.",
+              "ru": "На игре слов.",
+              "hint": "Здесь нет созвучия. Шутка в поступке: Ходжа показывает, что уважают шубу, а не человека."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: İroniye: insanlar kişiye değil kıyafete saygı gösteriyor. Hoca da bunu abartarak gösteriyor: madem kürke ikram ediliyor, kürk yesin! — На иронии: люди уважают не человека, а одежду. А Ходжа показывает это через преувеличение: раз угощают шубу, пусть шуба и ест!"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Beşinci kart: Hacivat her cümlesine \"efendim\" diye başlıyor. Karagöz sayıyor: \"Bir efendim, iki efendim… on yedinci efendim, artık ben de efendi oldum!\"",
+            "ru": "Пятая карточка: Хадживат каждую фразу начинает с «сударь». Карагёз считает: «Один „сударь“, два „сударь“… семнадцатый „сударь“ — теперь и я стал сударем!»"
+          },
+          "options": [
+            {
+              "tr": "Tekrara: aynı kelime o kadar çok tekrarlanıyor ki komikleşiyor; sonda da Karagöz beklenmedik bir sonuç çıkarıyor.",
+              "ru": "На повторе: одно слово повторяется столько раз, что становится смешным; а в конце Карагёз делает неожиданный вывод."
+            },
+            {
+              "tr": "İroniye.",
+              "ru": "На иронии.",
+              "hint": "Главное здесь — tekrar: слово повторяется до абсурда, и только потом — неожиданный финал."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Tekrara: aynı kelime o kadar çok tekrarlanıyor ki komikleşiyor; sonda da Karagöz beklenmedik bir sonuç çıkarıyor. — На повторе: одно слово повторяется столько раз, что становится смешным; а в конце Карагёз делает неожиданный вывод."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Sıra sende! Ama kısa olsun, uzun fıkra komik olmaz.",
+            "ru": "Твоя очередь! Только коротко, длинный анекдот не смешной."
+          },
+          "options": [
+            {
+              "tr": "Bir öğrenci öğretmene sorar: \"Hocam, yapmadığım bir şey için beni cezalandırır mısınız?\" Öğretmen: \"Tabii ki hayır.\" Öğrenci: \"Oh, iyi. Ödevimi yapmadım.\"",
+              "ru": "Ученик спрашивает учителя: «Учитель, вы накажете меня за то, чего я не делал?» Учитель: «Конечно нет». Ученик: «Ну и отлично. Я не сделал домашку»."
+            },
+            {
+              "tr": "Bir gün bir adam vardı, çok uzun bir yolculuğa çıktı, önce bir şehre gitti, sonra başka bir şehre…",
+              "ru": "Однажды жил человек, отправился в очень долгое путешествие, сначала поехал в один город, потом в другой…",
+              "hint": "Арда зевает. Анекдот — это коротко: подводка, ловушка и неожиданный финал."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bir öğrenci öğretmene sorar: \"Hocam, yapmadığım bir şey için beni cezalandırır mısınız?\" Öğretmen: \"Tabii ki hayır.\" Öğrenci: \"Oh, iyi. Ödevimi yapmadım.\" — Ученик спрашивает учителя: «Учитель, вы накажете меня за то, чего я не делал?» Учитель: «Конечно нет». Ученик: «Ну и отлично. Я не сделал домашку»."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Arda dün gece eve katıla katıla gülerek geldi. Ne yaptınız siz?",
+            "ru": "Арда вчера вечером пришёл домой, хохоча до колик. Что вы там делали?"
+          },
+          "options": [
+            {
+              "tr": "Mekanizma: ironi ve abartı. Hoca'ya önce kimse ilgi göstermiyor; oysa kürkünü giyince herkes saygı gösteriyor. Hoca da çorbayı kürke ikram ederek bu ikiyüzlülüğü gözler önüne seriyor.",
+              "ru": "Механизм: ирония и преувеличение. Сначала на Ходжу никто не обращает внимания; а как только он надевает шубу, все проявляют уважение. И Ходжа, угощая супом шубу, выставляет это лицемерие напоказ."
+            },
+            {
+              "tr": "Komik bir fıkra, Hoca kürkünü çorbaya sokuyor.",
+              "ru": "Смешной анекдот, Ходжа суёт шубу в суп.",
+              "hint": "Это пересказ, а не разбор. Назови механизм и смысл: ironi; oysa kürkünü giyince herkes saygı gösteriyor…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Mekanizma: ironi ve abartı. Hoca'ya önce kimse ilgi göstermiyor; oysa kürkünü giyince herkes saygı gösteriyor. Hoca da çorbayı kürke ikram ederek bu ikiyüzlülüğü gözler önüne seriyor. — Механизм: ирония и преувеличение. Сначала на Ходжу никто не обращает внимания; а как только он надевает шубу, все проявляют уважение. И Ходжа, угощая супом шубу, выставляет это лицемерие напоказ."
+        }
+      ],
+      "final": {
+        "tr": "Arda dün gece eve katıla katıla gülerek geldi. Ne yaptınız siz?",
+        "ru": "Арда вчера вечером пришёл домой, хохоча до колик. Что вы там делали?"
+      },
+      "character": {
+        "name": "Ankara Kalesi ve Hamamönü",
+        "role": "Хамамёню у Анкарской крепости, теневой театр"
+      }
+    },
+    {
+      "id": "d.b2.37.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«mekanizma» — это…",
+          "options": [
+            "угощать",
+            "расхохотаться",
+            "попадание",
+            "механизм"
+          ],
+          "answer": 3,
+          "explanation": "mekanizma — механизм"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «ирония»?",
+          "options": [
+            "ironi",
+            "ikram etmek",
+            "fıkra",
+            "Artık ben de efendi oldum!"
+          ],
+          "answer": 0,
+          "explanation": "ironi — ирония"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«isabet» — это…",
+          "options": [
+            "хихикать",
+            "попадание",
+            "механизм",
+            "ирония"
+          ],
+          "answer": 1,
+          "explanation": "isabet — попадание"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «хихикать»?",
+          "options": [
+            "tekrar",
+            "kıkırdamak",
+            "Artık ben de efendi oldum!",
+            "Katıla katıla gülerek geldi."
+          ],
+          "answer": 1,
+          "explanation": "kıkırdamak — хихикать"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Artık ben de efendi oldum!» — это…",
+          "options": [
+            "Теперь и я стал сударем!",
+            "хихикать",
+            "лицемерие",
+            "выставить напоказ"
+          ],
+          "answer": 0,
+          "explanation": "Artık ben de efendi oldum! — Теперь и я стал сударем!"
+        }
+      ]
+    }
+  ]
+}

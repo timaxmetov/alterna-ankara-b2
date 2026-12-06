@@ -1,0 +1,348 @@
+{
+  "id": "d.b2.37",
+  "day": 37,
+  "title_ru": "Юмор и Карагёз",
+  "title_tr": "Mizah ve Karagöz",
+  "place_ru": "Хамамёню у Анкарской крепости, теневой театр",
+  "place_tr": "Ankara Kalesi ve Hamamönü",
+  "can_do": "Я могу объяснить, на чём держится шутка.",
+  "design": { "name": "b2-karagoz", "accent": "#6b4e16" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "В Хамамёню вечером — представление теневого театра Карагёз. Ты привёл Арду, зал битком: взрослые смеются громче детей. Ты понимаешь каждое слово — и всё равно не понимаешь, почему все хохочут. Пора разобрать механику шутки.",
+      "can_do": "Я могу понять игру слов в Карагёзе и объяснить, почему смешно.",
+      "opener": {
+        "skills": ["Понять, кто такие Хадживат и Карагёз", "Заметить игру слов", "Объяснить шутку ребёнку"],
+        "grammar": ["dA: и, тоже, даже", "oysa: а на деле", "-A -A: güle güle, koşa koşa"],
+        "words": ["шутка и смех", "игра слов", "недопонимание"]
+      },
+      "prep": { "q": "Какие слова о смехе ты знаешь? Нажми на знакомые.", "chips": ["şaka", "komik", "gülmek", "fıkra", "espri", "kahkaha"] },
+      "culture": "Карагёз — турецкий теневой театр: фигурки из крашеной кожи двигаются за светящимся экраном. В 2009 году его внесли в список нематериального наследия ЮНЕСКО. Хадживат — образованный и витиеватый, Карагёз — простой и прямой: смех рождается, когда они не понимают друг друга.",
+      "chapters": [
+        {
+          "time": "Cumartesi 19:00 · Hamamönü",
+          "title": "Кто есть кто",
+          "caption": "Перед началом кукольник — hayalî — выходит к зрителям.",
+          "blocks": [
+            { "b": { "who": "Hayalî Usta", "ava": "HU", "tr": "Hacivat okumuş bir adam, süslü ve ağır kelimelerle konuşur. Karagöz ise halktan biri, dobra ve pratik. Hacivat kendini çok bilgili sanır; oysa sonunda çoğu zaman Karagöz haklı çıkar.", "ru": "Хадживат — человек учёный, говорит витиевато, тяжёлыми словами. А Карагёз — человек из народа, прямой и практичный. Хадживат считает себя очень знающим; а на деле в конце чаще всего прав оказывается Карагёз." } },
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Yani Karagöz daha mı akıllı?", "ru": "То есть Карагёз умнее?" } },
+            { "choice": {
+                "q": "Как объяснить Арде?",
+                "opts": [
+                  { "tr": "Akıllı değil de, dürüst diyelim. Hacivat zor kelimeler kullanıyor, Karagöz de onları anlamıyor; ama bu yüzden herkesin düşündüğünü o söylüyor.", "ru": "Не то чтобы умнее, скорее честнее. Хадживат говорит сложными словами, а Карагёз их не понимает; но поэтому именно он говорит то, что думают все.", "ok": true, "then": "Арда кивает: «Yani bizim gibi.» Ты объяснил главное: смешно не потому, что Карагёз глупый, а потому, что он честный." },
+                  { "tr": "Karagöz aptal, ondan komik.", "ru": "Карагёз глупый, поэтому смешно.", "ok": false, "then": "Не совсем: зал смеётся вместе с Карагёзом, а не над ним. *Hacivat kendini bilgili sanır; oysa Karagöz haklı çıkar.*" }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Как они говорят", "left": "Хадживат", "right": "Карагёз",
+                "items": [
+                  { "tr": "Tefekkür edelim.", "ru": "предадимся размышлению", "pos": 6, "note": "Книжное, арабское слово." },
+                  { "tr": "Müzakere edelim.", "ru": "проведём переговоры", "pos": 24, "note": "Официально." },
+                  { "tr": "Biraz düşünelim.", "ru": "давай подумаем", "pos": 66, "note": "Обычный язык." },
+                  { "tr": "Kafa yoralım bakalım!", "ru": "пошевелим мозгами!", "pos": 94, "note": "Просто и прямо." }
+                ]
+            } },
+            { "note": { "h": "а на деле: oysa", "text": "[[oysa|а на деле, а между тем]] — главный двигатель комедии: ожидание сталкивается с реальностью.", "ex": [["Hacivat her şeyi bildiğini sanıyor; oysa en basit soruda takılıyor.", "Хадживат думает, что знает всё; а на деле спотыкается на простейшем вопросе."], ["Karagöz cahil görünüyor; oysa en doğrusunu o söylüyor.", "Карагёз кажется невеждой; а на деле самое верное говорит он."]] } },
+            { "quirk": "*Dobra* — «прямой, говорящий как есть». *Dobra dobra söylemek* — сказать без обиняков." }
+          ]
+        },
+        {
+          "time": "19:20 · Perde",
+          "title": "Tefekkür",
+          "caption": "Свет гаснет, на экране появляются двое.",
+          "blocks": [
+            { "b": { "who": "Hacivat", "ava": "HC", "tr": "Ah Karagöz'üm, gel seninle biraz tefekkür edelim.", "ru": "Ах, мой Карагёз, давай с тобой немного предадимся размышлению." } },
+            { "b": { "who": "Karagöz", "ava": "KG", "tr": "Tef mi? Ben tef çalmayı bilmem ki! Davul olsa neyse.", "ru": "Бубен? Я на бубне играть не умею! Был бы барабан — другое дело." } },
+            { "b": { "who": "Hacivat", "ava": "HC", "tr": "Tefekkür, düşünmek demek! Peki, o hâlde meseleyi müzakere edelim.", "ru": "Размышление — значит думать! Ладно, тогда давай проведём переговоры по этому вопросу." } },
+            { "b": { "who": "Karagöz", "ava": "KG", "tr": "Müzeye mi? Ben müzeden daha yeni geldim, ayaklarım koşa koşa yoruldu!", "ru": "В музей? Я только что из музея, ноги устали бегать!" } },
+            { "choice": {
+                "q": "Почему зал смеётся?",
+                "opts": [
+                  { "tr": "Hacivat zor bir kelime söylüyor; Karagöz de onu sesi benzeyen basit bir kelime sanıyor: tefekkür → tef, müzakere → müze.", "ru": "Хадживат произносит сложное слово, а Карагёз принимает его за похожее по звучанию простое: tefekkür → бубен, müzakere → музей.", "ok": true, "then": "Арда хохочет: «Tef! Müze!» Механизм назван: непонимание через созвучие." },
+                  { "tr": "Çünkü Karagöz'ün sesi komik.", "ru": "Потому что у Карагёза смешной голос.", "ok": false, "then": "Голос помогает, но шутка в словах: *tefekkür* звучит как *tef*, *müzakere* — как *müze*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "tefekkür", "ru": "размышление", "parts": [["tef", "бубен (для Карагёза)", "созвучие"], ["ekkür", "остаток слова", "непонятная часть"]] } },
+            { "note": { "h": "двойное действие: -A -A", "text": "[[koşa koşa|бегом, без остановки]], [[güle güle|смеясь; до свидания]] — глагол на *-A* повторяется и показывает, как идёт действие. Часто — интенсивно или долго.", "ex": [["Çocuklar güle güle salondan çıktı.", "Дети вышли из зала, смеясь."], ["Bağıra bağıra konuşma, herkes duyuyor.", "Не кричи так, все слышат."]] } },
+            { "quirk": "*Güle güle* — и «до свидания» (говорит тот, кто остаётся), и «смеясь»: *güle güle kullan* — «носи с радостью»." }
+          ]
+        },
+        {
+          "time": "20:00 · Çıkış",
+          "title": "Объясни Арде",
+          "caption": "Арда спрашивает про шутку, которую не понял.",
+          "blocks": [
+            { "b": { "who": "Arda", "ava": "AR", "tr": "\"İstirahat et\" deyince Karagöz neden \"istiridye\" dedi? Herkes güldü, ben de güldüm ama anlamadım.", "ru": "Когда сказали «отдохни», почему Карагёз ответил «устрица»? Все смеялись, я тоже смеялся, но не понял." } },
+            { "choice": {
+                "q": "Как объяснить шутку двенадцатилетнему?",
+                "opts": [
+                  { "tr": "\"İstirahat\" dinlenmek demek, ama eski ve zor bir kelime. Karagöz de anlamıyor, kulağına benzer gelen \"istiridye\"yi söylüyor. Yani şaka, iki kelimenin birbirine benzemesinde.", "ru": "«İstirahat» значит «отдых», но это старое и трудное слово. Карагёз тоже не понимает и говорит похожее по звучанию «устрица». То есть шутка — в том, что два слова похожи.", "ok": true, "then": "Арда: «Ha! İstirahat, istiridye!» — и смеётся во второй раз, теперь уже понимая. Ты объяснил значение, звучание и механизм." },
+                  { "tr": "Boş ver, büyüyünce anlarsın.", "ru": "Не бери в голову, вырастешь — поймёшь.", "ok": false, "then": "Арда обижается. Объясни просто: значение, похожее слово, и в чём фокус." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Шутки в спектакле по механизму", "unit": "шут.", "hint": "Больше всего шуток держится на непонимании — это главный приём Карагёза.", "items": [["Непонимание слов", 9, "tefekkür → tef, müzakere → müze."], ["Повтор", 5, "Одна фраза снова и снова."], ["Преувеличение", 4, "Всё «самое-самое»."], ["Потасовка", 3, "Карагёз гоняет Хадживата."]] } },
+            { "note": { "h": "три работы dA", "text": "[[ben de güldüm|я тоже смеялся]] — «тоже». [[Karagöz de anlamıyor|и Карагёз не понимает]] — «и вот». [[akıllı değil de dürüst|не умный, а честный]] — «а скорее».", "ex": [["Herkes güldü, ben de güldüm.", "Все смеялись, и я смеялся."], ["Kızgın değil de yorgun.", "Он не злой, а скорее уставший."]] } },
+            { "quirk": "*Boş ver* — «не бери в голову», дословно «дай пустое». Удобно, но объяснение лучше." }
+          ]
+        }
+      ],
+      "end": "Ты узнал, почему Хадживат и Карагёз не понимают друг друга, назвал главный механизм — непонимание через созвучие — и объяснил шутку Арде, а *oysa* показало, как ожидание сталкивается с реальностью. Во второй части — игра «в чём фокус» и твоя собственная шутка.",
+      "goals": [
+        ["Hacivat kendini bilgili sanır; oysa Karagöz haklı çıkar.", "Хадживат считает себя знающим, а прав оказывается Карагёз."],
+        ["Akıllı değil de dürüst diyelim.", "Скажем, не умный, а честный."],
+        ["Karagöz onu sesi benzeyen bir kelime sanıyor.", "Карагёз принимает его за похожее по звучанию слово."],
+        ["Ayaklarım koşa koşa yoruldu.", "Ноги устали бегать."],
+        ["Herkes güldü, ben de güldüm.", "Все смеялись, и я смеялся."],
+        ["Şaka, iki kelimenin birbirine benzemesinde.", "Шутка — в том, что два слова похожи."]
+      ],
+      "words": [
+        ["gölge oyunu", "теневой театр"],
+        ["perde", "экран, занавес"],
+        ["hayalî", "кукольник Карагёза"],
+        ["süslü", "витиеватый"],
+        ["dobra", "прямой"],
+        ["halktan biri", "человек из народа"],
+        ["haklı çıkmak", "оказаться правым"],
+        ["kelime oyunu", "игра слов"],
+        ["yanlış anlama", "недопонимание"],
+        ["benzemek", "быть похожим"],
+        ["şaka", "шутка"],
+        ["espri", "острота"],
+        ["güle güle", "смеясь; до свидания"],
+        ["boş ver", "не бери в голову"]
+      ],
+      "yasiz": {
+        "tr": "Senin dilinde kelime oyunlarına dayanan bir şaka biliyor musun?",
+        "ru": "Знаешь ли ты шутку на своём языке, основанную на игре слов?",
+        "model": "Evet, ama Türkçeye çevirince komikliği kayboluyor; çünkü şaka iki kelimenin sesinin benzemesinde. Oysa Karagöz'ün şakalarını artık ben de anlıyorum!"
+      },
+      "grammar": {
+        "title": "Как устроена шутка",
+        "viz": [
+          { "type": "steps", "title": "Шутка Карагёза в четыре хода", "steps": [
+            { "label": "Сложное слово", "tr": "Gel, tefekkür edelim.", "hl": "tefekkür", "ru": "Давай предадимся размышлению.", "note": "Хадживат." },
+            { "label": "Созвучие", "tr": "Tef mi? Ben tef çalamam!", "hl": "Tef", "ru": "Бубен? Я не умею на бубне!", "note": "Карагёз." },
+            { "label": "Поправка", "tr": "Tefekkür, düşünmek demek!", "hl": "demek", "ru": "Размышление — значит думать!", "note": "Хадживат злится." },
+            { "label": "Новый круг", "tr": "Müzakere? Müzeden yeni geldim!", "hl": "Müzeden", "ru": "Переговоры? Я только из музея!", "note": "Повтор приёма." }
+          ] },
+          { "type": "flow", "title": "На чём держится шутка?", "start": "q", "nodes": {
+            "q": { "q": "Что происходит?", "opts": [{ "label": "Слово похоже на другое", "to": "ses" }, { "label": "Ожидание ≠ реальность", "to": "oysa" }, { "label": "Одно и то же снова", "to": "tekrar" }, { "label": "Всё слишком", "to": "abarti" }] },
+            "ses": { "tr": "İstirahat → istiridye.", "ru": "Отдых → устрица.", "note": "Созвучие." },
+            "oysa": { "tr": "Bilgili sanıyor; oysa yanılıyor.", "ru": "Думает, что знает; а на деле ошибается.", "note": "Ирония." },
+            "tekrar": { "tr": "\"Efendim\" der, Karagöz sayar: beşinci efendim!", "ru": "Говорит «сударь», Карагёз считает: пятый «сударь»!", "note": "Повтор." },
+            "abarti": { "tr": "Öyle yoruldum ki ayaklarım koşa koşa eridi!", "ru": "Так устал, что ноги стёрлись от беготни!", "note": "Преувеличение." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Hamamönü, çıkış", "seconds": 60,
+        "situation": "Арда просит объяснить, почему все смеялись.",
+        "goal": "Объяснить шутку просто: значение, созвучие, механизм.",
+        "steps": ["Скажи, что значит сложное слово.", "Назови похожее слово.", "Объясни механизм.", "Приведи второй пример."],
+        "model": [
+          ["Arda", "\"Tefekkür\" neden komikti?", "Почему «tefekkür» было смешно?"],
+          ["Sen", "Tefekkür düşünmek demek, ama çok eski bir kelime.", "Tefekkür значит «думать», но это очень старое слово."],
+          ["Sen", "Karagöz de onu \"tef\" sanıyor, yani çalgı.", "А Карагёз думает, что это «tef», то есть бубен."],
+          ["Arda", "Ha, sesleri benziyor!", "А, они похоже звучат!"],
+          ["Sen", "Aynen. Şaka, yanlış anlamada.", "Именно. Шутка — в недопонимании."],
+          ["Sen", "Müzakere de öyle: Karagöz müzeye gitmek sanıyor.", "С «müzakere» так же: Карагёз думает, что речь о походе в музей."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Механика шутки", "items": [["tefekkür → tef", "созвучие"], ["… sanır; oysa …", "ирония"], ["ben de, değil de", "dA"], ["koşa koşa, güle güle", "-A -A"]] }
+      ],
+      "practice": [
+        {
+          "kit": "order", "rubric": "Sıraya koyalım.", "type": "build_sentence", "difficulty": 2,
+          "instruction": "Собери предложение из слов.",
+          "items": [
+            { "id": "1", "translation": "Хадживат считает себя знающим, а на деле прав оказывается Карагёз.", "words": ["Hacivat", "bilgili", "olduğunu", "sanıyor;", "oysa", "Karagöz", "haklı", "çıkıyor."], "distractors": ["çünkü"], "explanation": "Hacivat bilgili olduğunu sanıyor; oysa Karagöz haklı çıkıyor." },
+            { "id": "2", "translation": "Дети вышли из зала, смеясь.", "words": ["Çocuklar", "güle", "güle", "salondan", "çıktı."], "distractors": ["gülerek"], "explanation": "Çocuklar güle güle salondan çıktı." },
+            { "id": "3", "translation": "Все смеялись, и я смеялся.", "words": ["Herkes", "güldü,", "ben", "de", "güldüm."], "distractors": ["da"], "explanation": "Herkes güldü, ben de güldüm." }
+          ]
+        },
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь нужное слово.",
+          "items": [
+            { "id": "1", "text": "Karagöz cahil görünüyor; ___ en doğrusunu o söylüyor.", "answers": [["oysa"]], "options": [["oysa", "çünkü", "ayrıca"]], "explanation": "Ожидание ≠ реальность: oysa." },
+            { "id": "2", "text": "Akıllı değil ___ dürüst diyelim.", "answers": [["de"]], "options": [["de", "ki", "mi"]], "explanation": "değil de — «не …, а скорее»." },
+            { "id": "3", "text": "Ayaklarım koşa ___ yoruldu.", "answers": [["koşa"]], "options": [["koşa", "koşarak", "koştu"]], "explanation": "Повтор -A -A: koşa koşa." },
+            { "id": "4", "text": "Şaka, iki kelimenin birbirine ___.", "answers": [["benzemesinde"]], "options": [["benzemesinde", "benzer", "benzediği"]], "explanation": "Шутка — в чём? -mAsIndA." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "После спектакля кукольник устраивает для зрителей игру: шесть шуток на карточках, нужно угадать механизм каждой. Победителю — фигурка Карагёза. А потом Арда требует: «Şimdi sen bir fıkra anlat!»",
+      "can_do": "Я могу назвать механизм шутки и рассказать короткий анекдот по-турецки.",
+      "opener": {
+        "skills": ["Определить механизм шутки", "Рассказать анекдот", "Описать, как смеялись"],
+        "grammar": ["oysa в иронии", "dA в рассказе", "-A -A: katıla katıla"],
+        "words": ["анекдот и ирония", "повтор и преувеличение", "виды смеха"]
+      },
+      "prep": { "q": "Каких героев турецкого юмора ты знаешь? Нажми на знакомые.", "chips": ["Nasreddin Hoca", "Karagöz", "Hacivat", "fıkra", "karikatür", "komedi"] },
+      "culture": "Главный герой турецких анекдотов — Насреддин Ходжа: то мудрец, то простак. Его истории короткие, а мораль часто прячется в иронии. Самая известная — «Ye kürküm ye»: «ешь, моя шуба, ешь».",
+      "chapters": [
+        {
+          "time": "Cumartesi 20:15 · Oyun masası",
+          "title": "В чём фокус?",
+          "caption": "Кукольник зачитывает карточки.",
+          "blocks": [
+            { "b": { "who": "Hayalî Usta", "ava": "HU", "tr": "Dördüncü kart, Nasreddin Hoca: Hoca bir düğüne eski giysilerle gider, kimse yüzüne bakmaz. Eve dönüp kürkünü giyer, gelir; herkes yer gösterir. Hoca kürkünün yenini çorbaya batırır: \"Ye kürküm ye!\"", "ru": "Четвёртая карточка, Насреддин Ходжа: Ходжа приходит на свадьбу в старой одежде — на него никто не смотрит. Возвращается домой, надевает шубу, приходит снова — все уступают место. Ходжа макает рукав шубы в суп: «Ешь, моя шуба, ешь!»" } },
+            { "choice": {
+                "q": "На чём держится эта шутка?",
+                "opts": [
+                  { "tr": "İroniye: insanlar kişiye değil kıyafete saygı gösteriyor. Hoca da bunu abartarak gösteriyor: madem kürke ikram ediliyor, kürk yesin!", "ru": "На иронии: люди уважают не человека, а одежду. А Ходжа показывает это через преувеличение: раз угощают шубу, пусть шуба и ест!", "ok": true, "then": "Кукольник: «Bravo, tam isabet!» Ты назвал два механизма сразу: иронию и преувеличение." },
+                  { "tr": "Kelime oyununa.", "ru": "На игре слов.", "ok": false, "then": "Здесь нет созвучия. Шутка в поступке: Ходжа показывает, что уважают *шубу, а не человека*." }
+                ]
+            } },
+            { "b": { "who": "Hayalî Usta", "ava": "HU", "tr": "Beşinci kart: Hacivat her cümlesine \"efendim\" diye başlıyor. Karagöz sayıyor: \"Bir efendim, iki efendim… on yedinci efendim, artık ben de efendi oldum!\"", "ru": "Пятая карточка: Хадживат каждую фразу начинает с «сударь». Карагёз считает: «Один „сударь“, два „сударь“… семнадцатый „сударь“ — теперь и я стал сударем!»" } },
+            { "choice": {
+                "q": "А эта?",
+                "opts": [
+                  { "tr": "Tekrara: aynı kelime o kadar çok tekrarlanıyor ki komikleşiyor; sonda da Karagöz beklenmedik bir sonuç çıkarıyor.", "ru": "На повторе: одно слово повторяется столько раз, что становится смешным; а в конце Карагёз делает неожиданный вывод.", "ok": true, "then": "«İki puan!» Повтор создаёт ожидание, а неожиданная развязка его ломает." },
+                  { "tr": "İroniye.", "ru": "На иронии.", "ok": false, "then": "Главное здесь — *tekrar*: слово повторяется до абсурда, и только потом — неожиданный финал." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Шесть карточек по механизму", "unit": "шут.", "hint": "Половина шуток — на непонимании, но анекдоты Насреддина держатся на иронии.", "items": [["Непонимание: созвучие", 3, "tefekkür, müzakere, istirahat."], ["Ирония", 1, "«Ye kürküm ye»."], ["Повтор", 1, "«Efendim» ×17."], ["Преувеличение", 1, "Ноги стёрлись от беготни."]] } },
+            { "quirk": "*Yen* — рукав (старое слово). *Yenini çorbaya batırmak* — макнуть рукав в суп." }
+          ]
+        },
+        {
+          "time": "20:40 · Kafe",
+          "title": "Теперь ты",
+          "caption": "Арда скрещивает руки: «Hadi, bir fıkra!»",
+          "blocks": [
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Sıra sende! Ama kısa olsun, uzun fıkra komik olmaz.", "ru": "Твоя очередь! Только коротко, длинный анекдот не смешной." } },
+            { "choice": {
+                "q": "Как рассказать анекдот, чтобы он сработал?",
+                "opts": [
+                  { "tr": "Bir öğrenci öğretmene sorar: \"Hocam, yapmadığım bir şey için beni cezalandırır mısınız?\" Öğretmen: \"Tabii ki hayır.\" Öğrenci: \"Oh, iyi. Ödevimi yapmadım.\"", "ru": "Ученик спрашивает учителя: «Учитель, вы накажете меня за то, чего я не делал?» Учитель: «Конечно нет». Ученик: «Ну и отлично. Я не сделал домашку»." , "ok": true, "then": "Арда смеётся до слёз: «Bunu yarın sınıfta anlatacağım!» Короткая подводка, вопрос-ловушка и неожиданный ответ в конце." },
+                  { "tr": "Bir gün bir adam vardı, çok uzun bir yolculuğa çıktı, önce bir şehre gitti, sonra başka bir şehre…", "ru": "Однажды жил человек, отправился в очень долгое путешествие, сначала поехал в один город, потом в другой…", "ok": false, "then": "Арда зевает. Анекдот — это коротко: подводка, ловушка и неожиданный финал." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Как смеются", "left": "чуть-чуть", "right": "до упаду",
+                "items": [
+                  { "tr": "gülümsemek", "ru": "улыбнуться", "pos": 6, "note": "Без звука." },
+                  { "tr": "kıkırdamak", "ru": "хихикать", "pos": 30, "note": "Тихо." },
+                  { "tr": "kahkaha atmak", "ru": "расхохотаться", "pos": 62, "note": "Громко." },
+                  { "tr": "katıla katıla gülmek", "ru": "смеяться до колик", "pos": 84, "note": "-A -A." },
+                  { "tr": "gülmekten yerlere yatmak", "ru": "кататься со смеху", "pos": 98, "note": "Предел." }
+                ]
+            } },
+            { "quirk": "*Fıkra* — короткий анекдот, *espri* — острота в разговоре, *şaka* — шутка вообще или розыгрыш." }
+          ]
+        },
+        {
+          "time": "Pazar · Not defteri",
+          "title": "Разбор шести шуток",
+          "caption": "Ты записываешь механизм каждой шутки для себя.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Arda dün gece eve katıla katıla gülerek geldi. Ne yaptınız siz?", "ru": "Арда вчера вечером пришёл домой, хохоча до колик. Что вы там делали?" } },
+            { "choice": {
+                "q": "Какое объяснение шутки «Ye kürküm ye» точнее для записи?",
+                "opts": [
+                  { "tr": "Mekanizma: ironi ve abartı. Hoca'ya önce kimse ilgi göstermiyor; oysa kürkünü giyince herkes saygı gösteriyor. Hoca da çorbayı kürke ikram ederek bu ikiyüzlülüğü gözler önüne seriyor.", "ru": "Механизм: ирония и преувеличение. Сначала на Ходжу никто не обращает внимания; а как только он надевает шубу, все проявляют уважение. И Ходжа, угощая супом шубу, выставляет это лицемерие напоказ.", "ok": true, "then": "Дениз читает через плечо: «Vay, fıkrayı tez gibi yazmışsın!» Механизм, *oysa* для контраста и смысл — разбор готов." },
+                  { "tr": "Komik bir fıkra, Hoca kürkünü çorbaya sokuyor.", "ru": "Смешной анекдот, Ходжа суёт шубу в суп.", "ok": false, "then": "Это пересказ, а не разбор. Назови механизм и смысл: *ironi; oysa kürkünü giyince herkes saygı gösteriyor…*" }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "katıla katıla", "ru": "до колик", "parts": [["katıl", "задыхаться (от смеха)", "корень"], ["a", "-я", "деепричастие -A"], ["katıla", "снова", "повтор: интенсивность"]] } },
+            { "quirk": "*Gözler önüne sermek* — «выставить напоказ», дословно «расстелить перед глазами»." }
+          ]
+        }
+      ],
+      "end": "Ты определил механизм шести шуток — созвучие, ирония, повтор, преувеличение, — рассказал Арде короткий анекдот с неожиданным финалом и записал разбор «Ye kürküm ye» через *oysa*.",
+      "goals": [
+        ["İnsanlar kişiye değil kıyafete saygı gösteriyor.", "Люди уважают не человека, а одежду."],
+        ["Aynı kelime o kadar çok tekrarlanıyor ki komikleşiyor.", "Одно слово повторяется столько раз, что становится смешным."],
+        ["Artık ben de efendi oldum!", "Теперь и я стал сударем!"],
+        ["Uzun fıkra komik olmaz.", "Длинный анекдот не смешной."],
+        ["Katıla katıla gülerek geldi.", "Пришёл, хохоча до колик."],
+        ["Oysa kürkünü giyince herkes saygı gösteriyor.", "А как только надевает шубу, все уважают."]
+      ],
+      "words": [
+        ["fıkra", "анекдот"],
+        ["ironi", "ирония"],
+        ["abartı", "преувеличение"],
+        ["tekrar", "повтор"],
+        ["mekanizma", "механизм"],
+        ["kıyafet", "одежда"],
+        ["ikram etmek", "угощать"],
+        ["ikiyüzlülük", "лицемерие"],
+        ["kıkırdamak", "хихикать"],
+        ["kahkaha atmak", "расхохотаться"],
+        ["katıla katıla gülmek", "смеяться до колик"],
+        ["beklenmedik", "неожиданный"],
+        ["isabet", "попадание"],
+        ["gözler önüne sermek", "выставить напоказ"]
+      ],
+      "yasiz": {
+        "tr": "En son ne zaman katıla katıla güldün? Ne olmuştu?",
+        "ru": "Когда ты в последний раз смеялся до колик? Что случилось?",
+        "model": "Geçen hafta arkadaşım bir garsona \"Afiyet olsun\" yerine yanlışlıkla \"Geçmiş olsun\" dedi. Garson da şaşırdı, biz de katıla katıla güldük."
+      },
+      "grammar": {
+        "title": "Разбор шутки",
+        "viz": [
+          { "type": "steps", "title": "Разбор в четыре шага", "steps": [
+            { "label": "Ситуация", "tr": "Hoca düğüne eski giysilerle gidiyor.", "hl": "eski giysilerle", "ru": "Ходжа идёт на свадьбу в старой одежде.", "note": "Подводка." },
+            { "label": "Контраст", "tr": "Oysa kürkle gelince herkes saygı gösteriyor.", "hl": "Oysa", "ru": "А когда приходит в шубе, все уважают.", "note": "oysa." },
+            { "label": "Развязка", "tr": "\"Ye kürküm ye!\"", "hl": "Ye kürküm ye", "ru": "«Ешь, моя шуба, ешь!»", "note": "Неожиданный финал." },
+            { "label": "Механизм", "tr": "İroni ve abartı.", "hl": "İroni", "ru": "Ирония и преувеличение.", "note": "Название приёма." }
+          ] },
+          { "type": "flow", "title": "Как смеялись?", "start": "q", "nodes": {
+            "q": { "q": "Насколько смешно?", "opts": [{ "label": "Чуть-чуть", "to": "az" }, { "label": "Громко", "to": "kahkaha" }, { "label": "До колик", "to": "katila" }, { "label": "Все вместе", "to": "de" }] },
+            "az": { "tr": "Sadece gülümsedim.", "ru": "Я только улыбнулся.", "note": "gülümsemek." },
+            "kahkaha": { "tr": "Salon kahkahalarla çınladı.", "ru": "Зал взорвался хохотом.", "note": "kahkaha." },
+            "katila": { "tr": "Katıla katıla güldük.", "ru": "Мы смеялись до колик.", "note": "-A -A." },
+            "de": { "tr": "Herkes güldü, Hacivat bile, ben de.", "ru": "Смеялись все, даже Хадживат, и я тоже.", "note": "dA, bile." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Kafe", "seconds": 60,
+        "situation": "Арда просит рассказать анекдот и объяснить, почему он смешной.",
+        "goal": "Рассказать короткий анекдот и назвать механизм.",
+        "steps": ["Сделай короткую подводку.", "Поставь вопрос-ловушку.", "Дай неожиданный финал.", "Назови механизм."],
+        "model": [
+          ["Arda", "Hadi, bir fıkra anlat!", "Давай, расскажи анекдот!"],
+          ["Sen", "Bir öğrenci öğretmenine soruyor: yapmadığım bir şey için ceza verir misiniz?", "Ученик спрашивает учителя: вы накажете меня за то, чего я не делал?"],
+          ["Sen", "Öğretmen \"Tabii ki hayır\" diyor.", "Учитель говорит: «Конечно нет»."],
+          ["Sen", "Öğrenci de \"Oh, iyi, ödevimi yapmadım\" diyor.", "А ученик: «Ну и отлично, я не сделал домашку»."],
+          ["Arda", "Hahaha! Neden komik bu?", "Ха-ха! А почему это смешно?"],
+          ["Sen", "Çünkü öğretmen bir tuzağa düşüyor; final beklenmedik.", "Потому что учитель попадает в ловушку; финал неожиданный."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Шесть шуток", "items": [["созвучие ×3", "Карагёз"], ["ирония", "Насреддин"], ["повтор, преувеличение", "Карагёз"], ["katıla katıla", "как смеялись"]] }
+      ],
+      "practice": [
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини шутку с её механизмом.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "Tefekkür → tef", "right": "ses benzerliğinden yanlış anlama" },
+              { "left": "Ye kürküm ye", "right": "ironi" },
+              { "left": "On yedinci efendim", "right": "tekrar" },
+              { "left": "Ayaklarım koşa koşa eridi", "right": "abartı" }
+            ], "explanation": "Созвучие, ирония, повтор и преувеличение — четыре главных механизма." }
+          ]
+        },
+        {
+          "kit": "answer", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Объясни механизм шутки 1–2 предложениями.",
+          "items": [
+            { "id": "1", "task": "\"Müzakere edelim\" — \"Müzeye mi?\" Neden komik?", "model": "Hacivat zor bir kelime kullanıyor; Karagöz de onu sesi benzeyen \"müze\" sanıyor. Şaka, yanlış anlamada.", "answer": "Hacivat zor bir kelime kullanıyor; Karagöz de onu sesi benzeyen \"müze\" sanıyor. Şaka, yanlış anlamada.", "explanation": "Созвучие → недопонимание." },
+            { "id": "2", "task": "\"Ye kürküm ye\" fıkrasının mesajı ne?", "model": "İnsanlar kişiye değil kıyafete değer veriyor; oysa önemli olan insanın kendisi. Hoca bunu abartarak gösteriyor.", "answer": "İnsanlar kişiye değil kıyafete değer veriyor; oysa önemli olan insanın kendisi. Hoca bunu abartarak gösteriyor.", "explanation": "Ирония + oysa." },
+            { "id": "3", "task": "Öğrenci fıkrası neden işe yarıyor?", "model": "Öğretmen masum bir soruya cevap veriyor, oysa soru bir tuzak. Final beklenmedik olduğu için gülüyoruz.", "answer": "Öğretmen masum bir soruya cevap veriyor, oysa soru bir tuzak. Final beklenmedik olduğu için gülüyoruz.", "explanation": "Ловушка + неожиданный финал." }
+          ]
+        }
+      ]
+    }
+  ]
+}

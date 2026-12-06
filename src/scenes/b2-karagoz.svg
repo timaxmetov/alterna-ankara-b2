@@ -1,0 +1,28 @@
+<svg viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#2e2620"/>
+  <rect x="300" y="110" width="680" height="440" rx="10" fill="#6b4e16"/>
+  <rect x="330" y="140" width="620" height="380" rx="6" fill="#f6ead0"/>
+  <ellipse cx="640" cy="330" rx="300" ry="190" fill="#fff6e2" opacity=".8"/>
+  <g class="an-bob">
+    <g transform="translate(500 470)">
+      <path d="M-30 0 l10 -120 q-20 -10 -10 -40 q10 -30 40 -26 q34 4 34 34 q0 26 -24 34 l10 118z" fill="#9c2f2f" opacity=".85"/>
+      <circle cx="12" cy="-140" r="6" fill="#2e2620"/>
+      <path d="M-24 -60 l-40 30 M30 -60 l40 30" stroke="#9c2f2f" stroke-width="10" stroke-linecap="round" opacity=".85"/>
+    </g>
+  </g>
+  <g class="an-pop">
+    <g transform="translate(780 470)">
+      <path d="M-30 0 l6 -130 q-14 -12 -6 -40 q14 -40 50 -20 q20 12 14 40 l-10 20 l8 130z" fill="#2f6b3a" opacity=".85"/>
+      <path d="M-6 -200 q10 -30 34 -20" stroke="#2f6b3a" stroke-width="8" fill="none" opacity=".85"/>
+      <circle cx="0" cy="-160" r="6" fill="#2e2620"/>
+      <path d="M-24 -70 l-36 36 M28 -70 l36 36" stroke="#2f6b3a" stroke-width="10" stroke-linecap="round" opacity=".85"/>
+    </g>
+  </g>
+  <g fill="#4a3d32">
+    <circle cx="380" cy="590" r="36"/><circle cx="520" cy="584" r="40"/><circle cx="660" cy="590" r="36"/><circle cx="800" cy="586" r="38"/><circle cx="940" cy="590" r="36"/>
+  </g>
+  <g class="an-drift">
+    <circle cx="180" cy="240" r="34" fill="#f2c14e" opacity=".9"/>
+    <path d="M160 300 h40 l-6 30 h-28z" fill="#6b4e16"/>
+  </g>
+</svg>
