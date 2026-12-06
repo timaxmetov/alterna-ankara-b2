@@ -1,0 +1,350 @@
+{
+  "id": "d.b2.08",
+  "day": 8,
+  "title_ru": "Протокол и что из него следует",
+  "title_tr": "Tutanak ve sonuçları",
+  "place_ru": "Отделение полиции на Кызылае",
+  "place_tr": "Polis merkezi, Kızılay",
+  "can_do": "Я могу прочитать протокол и объяснить правовые последствия.",
+  "design": { "name": "b2-tutanak", "accent": "#7a2e3a" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Копия протокола: номер дела, статья, «faili meçhul». В протоколе каждая строка имеет последствие — срок, право или обязанность.",
+      "can_do": "Я могу прочитать копию протокола и понять, что из каждой строки следует для меня.",
+      "opener": {
+        "skills": ["Найти в протоколе номер дела и статью", "Понять, куда передано дело", "Понять звонок о найденной вещи"],
+        "grammar": ["пассив: sevk edilmiştir", "-mAsIndAn dolayı", "oysa"],
+        "words": ["дело и статья", "прокуратура и сроки", "найденные вещи"]
+      },
+      "prep": { "q": "Какие слова ты уже видел в протоколе на третий день? Нажми на знакомые.", "chips": ["tutanak", "müşteki", "hırsızlık", "şüpheli", "imza", "ifade"] },
+      "culture": "В турецком протоколе потерпевший называется *müşteki* — «тот, кто жалуется». [[Faili meçhul|виновный не установлен]] не значит, что дело закрыто: его передают прокурору, и оно живёт дальше.",
+      "chapters": [
+        {
+          "time": "09:00 · Tutanak örneği",
+          "title": "Как читать шапку",
+          "caption": "Копия протокола и чай. Дениз читает вместе с тобой.",
+          "blocks": [
+            { "b": { "who": "Tutanak", "ava": "TT", "tr": "Dosya No: 2026/4581. Suç: Hırsızlık (TCK 141). Şüpheli: faili meçhul.", "ru": "Дело № 2026/4581. Преступление: кража (ст. 141 УК). Подозреваемый: не установлен." } },
+            { "b": { "who": "Sen", "tr": "«Faili meçhul» ne demek?", "ru": "Что значит «faili meçhul»?" } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Failin kim olduğu bilinmiyor demek. Ama dosya kapanmadı.", "ru": "Значит, неизвестно, кто преступник. Но дело не закрыто." } },
+            { "b": { "who": "Tutanak", "ava": "TT", "tr": "Müşteki, şikâyetçi olduğunu ve eşyalarının iadesini talep ettiğini beyan etmiştir.", "ru": "Потерпевший заявил, что подаёт жалобу и требует вернуть вещи." } },
+            { "choice": {
+                "q": "Кто в протоколе «müşteki»?",
+                "opts": [
+                  { "tr": "Benim. Şikâyet eden kişi.", "ru": "Я. Тот, кто подал жалобу.", "ok": true, "then": "Дениз кивает: «Müşteki — sen, şüpheli — hırsız.» Зная роли, протокол читается в два раза быстрее." },
+                  { "tr": "Polis memuru.", "ru": "Полицейский.", "ok": false, "then": "Нет: полицейский — *memur* или *zabıt*. *Müşteki* — это ты, тот, кто жалуется. Вор — *şüpheli* или *fail*." }
+                ]
+            } },
+            { "viz": {
+                "type": "map", "title": "Как читать протокол", "hint": "нажми на блок",
+                "points": [
+                  { "id": "dosya", "tr": "Dosya No", "ru": "Номер дела", "x": 60, "y": 70, "note": "Твоя ссылка на дело: её спросят в прокуратуре и страховой." },
+                  { "id": "suc", "tr": "Suç türü", "ru": "Вид преступления", "x": 330, "y": 150, "note": "Hırsızlık, ст. 141. Страховой важно: кража, а не потеря." },
+                  { "id": "ozet", "tr": "Olayın özeti", "ru": "Суть события", "x": 60, "y": 240, "note": "Время, место, что пропало. Сверь с тем, что говорил." },
+                  { "id": "sonuc", "tr": "Sonuç", "ru": "Итог", "x": 320, "y": 330, "note": "Куда передано дело и что дальше. Отсюда идут сроки." }
+                ],
+                "route": ["dosya", "suc", "ozet", "sonuc"], "legs": ["1", "2", "3"],
+                "streets": ["M40 110 L600 110", "M40 200 L600 200", "M40 290 L600 290"],
+                "areas": []
+            } },
+            { "note": { "h": "роли в протоколе", "text": "[[müşteki|потерпевший, заявитель]] — ты. [[şüpheli|подозреваемый]] — тот, на кого подозрение. [[fail|исполнитель преступления]] — тот, кто совершил. *Faili meçhul* — «исполнитель неизвестен».", "ex": [["Müşteki şikâyetçi olduğunu beyan etmiştir.", "Потерпевший заявил, что подаёт жалобу."], ["Failin kim olduğu bilinmiyor.", "Неизвестно, кто совершил."]] } },
+            { "quirk": "TCK — Türk Ceza Kanunu, Уголовный кодекс Турции. Статья 141 — простая кража, 142 — кража при отягчающих обстоятельствах. Номер статьи пишут в шапке протокола." }
+          ]
+        },
+        {
+          "time": "09:20 · Sonuç",
+          "title": "Что из этого следует",
+          "caption": "Последний абзац протокола — тот, ради которого он написан.",
+          "blocks": [
+            { "b": { "who": "Tutanak", "ava": "TT", "tr": "Failin tespit edilememesinden dolayı dosya Cumhuriyet Başsavcılığına sevk edilmiştir.", "ru": "Поскольку исполнителя установить не удалось, дело передано в прокуратуру." } },
+            { "b": { "who": "Sen", "tr": "Yani artık polis değil, savcılık mı ilgileniyor?", "ru": "То есть теперь занимается не полиция, а прокуратура?" } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Evet. Savcı karar verecek, karar sana tebliğ edilecek.", "ru": "Да. Решение примет прокурор, и тебе его официально вручат." } },
+            { "b": { "who": "Sen", "tr": "Karar olumsuz olursa itiraz edebilir miyim?", "ru": "Если решение будет отрицательным, я могу его обжаловать?" } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Edebilirsin, ama tebliğden itibaren on beş gün içinde.", "ru": "Можешь, но в течение пятнадцати дней со дня вручения." } },
+            { "viz": { "type": "bars", "title": "Сроки, которые запускает протокол", "unit": "дней", "hint": "Срок на обжалование считают не от сегодня, а от дня вручения решения.", "items": [["Страховая: подать протокол", 5, "Срок из договора страховки — с дня кражи."], ["Обжаловать отказ прокурора", 15, "С дня, когда решение официально вручено."], ["Скан нового паспорта в e-İkamet", 20, "Как только выйдет новый паспорт."]] } },
+            { "note": { "h": "по причине того, что не удалось", "text": "[[tespit edilememesinden dolayı|поскольку не удалось установить]]: *tespit edil-eme-me-si-nden dolayı* — пассив, «не смочь», имя действия и причина. Длинно, но читается по частям.", "ex": [["Failin tespit edilememesinden dolayı dosya savcılığa gönderildi.", "Поскольку виновного не установили, дело отправили прокурору."], ["Belgelerin eksik olmasından dolayı başvuru reddedildi.", "Из-за неполных документов заявление отклонили."]] } },
+            { "quirk": "*Tebliğ* — официальное вручение документа. С этого дня начинают считать сроки. Решения часто приходят в электронный ящик e-Devlet, поэтому пароль к нему лучше получить заранее." }
+          ]
+        },
+        {
+          "time": "09:40 · Telefon",
+          "title": "Кошелёк нашёлся, а паспорт нет",
+          "caption": "Звонит номер, который ты уже знаешь: дежурная из отделения.",
+          "blocks": [
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Günaydın. Cüzdanınız Güvenpark'ta bir çöp kutusunda bulunmuştur.", "ru": "Доброе утро. Ваш кошелёк нашли в урне в парке Гювен." } },
+            { "b": { "who": "Sen", "tr": "Harika! Pasaportum da var mı?", "ru": "Отлично! А паспорт там тоже?" } },
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Maalesef. Cüzdan bulundu, oysa pasaport ve bilgisayar hâlâ bulunamadı.", "ru": "К сожалению, нет. Кошелёк нашли, а вот паспорт и ноутбук так и не нашли." } },
+            { "choice": {
+                "q": "Нужно приехать за кошельком. Что уточнить?",
+                "opts": [
+                  { "tr": "Teslim almak için ne getirmem gerekiyor? Saat kaça kadar gelebilirim?", "ru": "Что мне взять, чтобы забрать? До скольких можно прийти?", "ok": true, "then": "«Geçici belgeniz yeterli, nöbetçi memur her saat teslim eder.» Два вопроса — и не придётся ехать дважды." },
+                  { "tr": "Siz evime getirebilir misiniz?", "ru": "Можете привезти его мне домой?", "ok": false, "then": "«Hayır efendim, teslim tutanakla yapılır.» Найденную вещь выдают лично и под подпись. Лучше спроси, что взять с собой." }
+                ]
+            } },
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Geçici belgeniz yeterli. Teslim tutanağını imzalamanız gerekiyor.", "ru": "Вашего временного документа достаточно. Нужно будет подписать акт передачи." } },
+            { "viz": {
+                "type": "scale", "title": "Как противопоставить", "left": "разговорно", "right": "книжно",
+                "items": [
+                  { "tr": "Cüzdan bulundu ama pasaport yok.", "ru": "Кошелёк нашли, но паспорта нет.", "pos": 8, "note": "ama — обычное «но»." },
+                  { "tr": "Cüzdan bulundu, fakat pasaport bulunamadı.", "ru": "Кошелёк нашли, однако паспорт не нашли.", "pos": 38, "note": "fakat — чуть официальнее ama." },
+                  { "tr": "Cüzdan bulundu, pasaport ise bulunamadı.", "ru": "Кошелёк нашли, паспорт же — нет.", "pos": 66, "note": "ise сравнивает две вещи бок о бок." },
+                  { "tr": "Cüzdan bulundu; oysa pasaport hâlâ kayıp.", "ru": "Кошелёк нашли, тогда как паспорт до сих пор пропавший.", "pos": 94, "note": "oysa подчёркивает контраст с ожиданием: «а ведь…, тогда как…»." }
+                ]
+            } },
+            { "quirk": "Воры часто выбрасывают кошелёк и документы в урны рядом с местом кражи. Поэтому найденные паспорта и кошельки приносят в отделения и в консульства." }
+          ]
+        }
+      ],
+      "end": "Протокол прочитан: дело у прокурора, сроки понятны, кошелёк нашёлся. Во второй части — забрать его под подпись и сообщить страховой.",
+      "goals": [
+        ["«Faili meçhul» — failin kim olduğu bilinmiyor.", "«Faili meçhul» — неизвестно, кто преступник."],
+        ["Müşteki benim.", "Потерпевший — это я."],
+        ["Dosya savcılığa sevk edilmiştir.", "Дело передано в прокуратуру."],
+        ["Karar olumsuz olursa itiraz edebilir miyim?", "Если решение отрицательное, могу обжаловать?"],
+        ["Tebliğden itibaren on beş gün içinde.", "В течение пятнадцати дней со дня вручения."],
+        ["Cüzdan bulundu, oysa pasaport hâlâ kayıp.", "Кошелёк нашли, а паспорт до сих пор не нашли."]
+      ],
+      "words": [
+        ["dosya", "дело"],
+        ["suç", "преступление"],
+        ["müşteki", "потерпевший, заявитель"],
+        ["fail", "исполнитель преступления"],
+        ["faili meçhul", "виновный не установлен"],
+        ["tespit etmek", "установить"],
+        ["savcılık", "прокуратура"],
+        ["sevk etmek", "направить, передать"],
+        ["tebliğ", "официальное вручение"],
+        ["itiraz etmek", "обжаловать, возразить"],
+        ["teslim tutanağı", "акт передачи"],
+        ["oysa", "тогда как, а ведь"]
+      ],
+      "yasiz": {
+        "tr": "Senin ülkende kayıp eşyalar genelde bulunur mu?",
+        "ru": "У тебя на родине потерянные вещи обычно находятся?",
+        "model": "Bazen bulunur. Belgeler genelde geri gelir, oysa para ve telefon neredeyse hiç bulunmaz."
+      },
+      "grammar": {
+        "title": "Пассив протокола и dolayı",
+        "viz": [
+          { "type": "steps", "title": "Как пишется последний абзац", "steps": [
+            { "label": "Рассказ", "tr": "Polis dosyayı savcılığa gönderdi.", "hl": "gönderdi", "ru": "Полиция отправила дело прокурору.", "note": "Обычный актив." },
+            { "label": "Пассив", "tr": "Dosya savcılığa gönderildi.", "hl": "gönderildi", "ru": "Дело отправили прокурору.", "note": "Важна папка, а не тот, кто её нёс." },
+            { "label": "Язык протокола", "tr": "Dosya savcılığa sevk edilmiştir.", "hl": "sevk edilmiştir", "ru": "Дело передано в прокуратуру.", "note": "sevk etmek вместо göndermek и -mIştIr — официально." },
+            { "label": "С причиной", "tr": "Failin tespit edilememesinden dolayı dosya savcılığa sevk edilmiştir.", "hl": "edilememesinden dolayı", "ru": "Поскольку виновного установить не удалось, дело передано в прокуратуру.", "note": "Причина в форме -mAsIndAn dolayı стоит в начале фразы." }
+          ] },
+          { "type": "flow", "title": "Что значит строка протокола?", "start": "q", "nodes": {
+            "q": { "q": "Какая строка тебя интересует?", "opts": [{ "label": "Faili meçhul", "to": "fm" }, { "label": "Savcılığa sevk edilmiştir", "to": "sevk" }, { "label": "Müşteki şikâyetçidir", "to": "sik" }, { "label": "Bulunması hâlinde teslim edilecektir", "to": "bul" }] },
+            "fm": { "tr": "Failin kim olduğu bilinmiyor.", "ru": "Неизвестно, кто совершил.", "note": "Дело не закрыто, его ведёт прокуратура." },
+            "sevk": { "tr": "Dosya artık savcılıkta.", "ru": "Дело теперь в прокуратуре.", "note": "Решение примет прокурор, его тебе вручат." },
+            "sik": { "tr": "Ben suçlunun cezalandırılmasını istiyorum.", "ru": "Я требую наказать виновного.", "note": "Без этой строки расследования могло бы не быть." },
+            "bul": { "tr": "Eşyalar bulunursa bana verilecek.", "ru": "Если вещи найдут, их отдадут мне.", "note": "Как с кошельком: выдают под подпись." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Telefon · Polis merkezi", "seconds": 60,
+        "situation": "Дежурная звонит: нашли кошелёк. Заодно хочешь понять, что дальше с делом.",
+        "goal": "Уточнить, что с паспортом, как забрать кошелёк и какой срок на обжалование.",
+        "steps": ["Поблагодари и спроси, нашли ли паспорт.", "Спроси, что взять, чтобы забрать кошелёк.", "Уточни, куда передано дело.", "Спроси, с какого дня считают срок обжалования."],
+        "model": [
+          ["Memur Selin", "Cüzdanınız bulunmuştur.", "Ваш кошелёк нашли."],
+          ["Sen", "Çok teşekkürler! Pasaportum da bulundu mu?", "Спасибо! А паспорт тоже нашли?"],
+          ["Memur Selin", "Maalesef, pasaport hâlâ bulunamadı.", "К сожалению, паспорт так и не нашли."],
+          ["Sen", "Teslim almak için ne getirmem gerekiyor?", "Что мне взять, чтобы забрать?"],
+          ["Sen", "Dosya savcılığa mı sevk edildi?", "Дело передано в прокуратуру?"],
+          ["Sen", "İtiraz süresi ne zaman başlıyor?", "С какого момента начинается срок обжалования?"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Что следует из протокола", "items": [["Müşteki benim.", "понять роли"], ["Dosya savcılığa sevk edilmiştir.", "понять, где дело"], ["Tebliğden itibaren on beş gün.", "понять срок"], ["Cüzdan bulundu, oysa pasaport hâlâ kayıp.", "понять, что нашли"]] }
+      ],
+      "practice": [
+        {
+          "kit": "truefalse", "rubric": "Doğru mu, yanlış mı?", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или неверно по протоколу?",
+          "items": [
+            { "id": "1", "statement": "«Faili meçhul» olduğu için dosya kapatıldı.", "answer": false, "explanation": "Неверно: дело не закрыто, его передали в прокуратуру." },
+            { "id": "2", "statement": "Müşteki, şikâyet eden kişidir.", "answer": true, "explanation": "Верно: müşteki — потерпевший, тот, кто подал жалобу." },
+            { "id": "3", "statement": "İtiraz süresi bugünden başlıyor.", "answer": false, "explanation": "Неверно: срок считают со дня вручения решения — tebliğden itibaren." },
+            { "id": "4", "statement": "Cüzdan bulundu, oysa pasaport bulunamadı.", "answer": true, "explanation": "Верно: Cüzdan bulundu, oysa pasaport ve bilgisayar hâlâ bulunamadı." }
+          ]
+        },
+        {
+          "kit": "order", "rubric": "Sıralayalım.", "type": "multiple_choice", "difficulty": 2,
+          "instruction": "Что идёт следующим шагом? Выбери.",
+          "items": [
+            { "id": "1", "prompt": "Протокол составлен, виновный не установлен. Что дальше?", "options": ["Dosya kapatılır.", "Dosya savcılığa sevk edilir.", "Müşteki ceza öder.", "Eşyalar sigortaya verilir."], "answer": 1, "explanation": "Dosya savcılığa sevk edilir — дело передают прокурору." },
+            { "id": "2", "prompt": "Прокурор принял решение. Что дальше?", "options": ["Karar müştekiye tebliğ edilir.", "Karar gizli tutulur.", "Polis yeniden ifade alır.", "Dosya noter tarafından onaylanır."], "answer": 0, "explanation": "Karar müştekiye tebliğ edilir — решение официально вручают тебе." },
+            { "id": "3", "prompt": "Решение отрицательное. Что можно сделать?", "options": ["Hiçbir şey.", "On beş gün içinde itiraz etmek.", "Bir yıl sonra yeniden başvurmak.", "Polise para ödemek."], "answer": 1, "explanation": "Tebliğden itibaren on beş gün içinde itiraz edilebilir." },
+            { "id": "4", "prompt": "Твою вещь нашли. Что дальше?", "options": ["Eve gönderilir.", "Teslim tutanağıyla şahsen verilir.", "Savcılıkta saklanır.", "Sigorta şirketine verilir."], "answer": 1, "explanation": "Найденное выдают лично, под подпись: teslim tutanağıyla." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Кошелёк вернули без наличных. Акт передачи, обновлённая опись для страховой и маршрут дела: от полиции к прокурору и, если надо, к судье.",
+      "can_do": "Я могу забрать найденную вещь под подпись, понять маршрут дела и коротко сообщить об изменениях страховой.",
+      "opener": {
+        "skills": ["Проверить вещь перед подписью акта", "Понять маршрут дела и сроки", "Написать короткое сообщение страховой"],
+        "grammar": ["oysa · ise", "-AmA- в пассиве: bulunamadı", "-dAn itibaren"],
+        "words": ["акт передачи", "прокуратура и суд", "письмо страховой"]
+      },
+      "prep": { "q": "Что проверишь в найденном кошельке? Нажми на знакомые слова.", "chips": ["nakit", "kart", "kimlik", "fotoğraf", "fiş", "anahtar"] },
+      "culture": "Акт передачи — тоже протокол, и его тоже читают до подписи. Если чего-то не хватает, это вписывают: [[Eksik olduğunu tutanağa yazdırmak istiyorum|хочу, чтобы недостачу вписали в акт]].",
+      "chapters": [
+        {
+          "time": "11:00 · Teslim",
+          "title": "Кошелёк без наличных",
+          "caption": "Прозрачный пакет с номером дела на столе дежурной.",
+          "blocks": [
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Buyurun, cüzdanınız. Lütfen içini kontrol edin.", "ru": "Пожалуйста, ваш кошелёк. Проверьте, пожалуйста, содержимое." } },
+            { "b": { "who": "Sen", "tr": "Kartlar duruyor, oysa nakit paranın hepsi alınmış.", "ru": "Карты на месте, а вот наличные забрали все." } },
+            { "choice": {
+                "q": "Наличных нет. Что сделать до подписи?",
+                "opts": [
+                  { "tr": "Nakit paranın eksik olduğunu teslim tutanağına yazdırmak istiyorum.", "ru": "Хочу, чтобы в акт передачи вписали, что наличных нет.", "ok": true, "then": "Селин дописывает строку: «Cüzdan içinde nakit para bulunmamaktadır.» Страховая увидит: кошелёк вернули, деньги — нет." },
+                  { "tr": "Önemli değil, imzalarım.", "ru": "Неважно, подпишу.", "ok": false, "then": "Подпись под актом без пометки значит: кошелёк вернули целым. Две тысячи лир страховая уже не возместит." }
+                ]
+            } },
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Yazdım: «Cüzdan içinde nakit para bulunmamaktadır.» Bu tutanağı sigortaya da verebilirsiniz.", "ru": "Вписала: «В кошельке наличные отсутствуют». Этот акт можно отдать и страховой." } },
+            { "viz": { "type": "bars", "title": "Что осталось в описи для страховой", "unit": "тыс. TL", "hint": "Кошелёк вернули — его из описи убирают, а наличные остаются.", "items": [["Ноутбук", 30, "Не найден."], ["Наушники", 4, "Не найдены."], ["Наличные", 2, "Кошелёк вернули пустым — вписано в акт."]] } },
+            { "quirk": "*Bulunmamaktadır* — «отсутствует», дословно «не находится». Так в актах фиксируют то, чего нет: отрицание плюс -mAktAdIr." }
+          ]
+        },
+        {
+          "time": "11:30 · Savcılık kalemi",
+          "title": "Маршрут дела",
+          "caption": "Звонок из канцелярии прокуратуры: номер расследования и что будет дальше.",
+          "blocks": [
+            { "b": { "who": "Savcılık kalemi", "ava": "SK", "tr": "Soruşturma numaranız 2026/12458. Dosya savcımız tarafından incelenmektedir.", "ru": "Номер вашего расследования 2026/12458. Дело рассматривает прокурор." } },
+            { "b": { "who": "Sen", "tr": "Ben ülkeme dönüyorum. Karar bana nasıl tebliğ edilir?", "ru": "Я возвращаюсь на родину. Как мне вручат решение?" } },
+            { "b": { "who": "Savcılık kalemi", "ava": "SK", "tr": "e-Devlet hesabınız varsa elektronik tebligat yapılır. Yoksa adresinize gönderilir.", "ru": "Если у вас есть аккаунт e-Devlet, вручат электронно. Если нет — отправят по адресу." } },
+            { "choice": {
+                "q": "Когда начинается срок обжалования?",
+                "opts": [
+                  { "tr": "Kararın tebliğ edildiği günden itibaren, değil mi?", "ru": "Со дня вручения решения, верно?", "ok": true, "then": "«Doğru, on beş gün.» *-dAn itibaren* — «начиная с». Отсчёт идёт от вручения, а не от даты решения." },
+                  { "tr": "Bugünden itibaren on beş gün mü?", "ru": "Пятнадцать дней с сегодняшнего дня?", "ok": false, "then": "«Hayır, tebliğden itibaren.» Решения ещё нет, значит, и срок пока не идёт." }
+                ]
+            } },
+            { "viz": {
+                "type": "map", "title": "Куда идёт дело", "hint": "нажми на шаг",
+                "points": [
+                  { "id": "polis", "tr": "Polis merkezi", "ru": "Отделение полиции", "x": 60, "y": 300, "note": "Протокол составлен, вещи в описи." },
+                  { "id": "savci", "tr": "Savcılık", "ru": "Прокуратура", "x": 230, "y": 90, "note": "Прокурор изучает дело и принимает решение." },
+                  { "id": "karar", "tr": "Karar", "ru": "Решение", "x": 400, "y": 300, "note": "Решение вручают: e-Devlet или почтой." },
+                  { "id": "hakim", "tr": "Sulh ceza hâkimliği", "ru": "Мировой уголовный судья", "x": 600, "y": 170, "note": "Сюда подают возражение на отказ — в течение 15 дней." }
+                ],
+                "route": ["polis", "savci", "karar", "hakim"], "legs": ["sevk", "inceleme", "15 gün"],
+                "streets": [],
+                "areas": []
+            } },
+            { "note": { "h": "начиная с", "text": "[[-dAn itibaren|начиная с]] задаёт точку отсчёта. В документах после него почти всегда идёт срок: *tebliğden itibaren 15 gün*, *bugünden itibaren*.", "ex": [["Tebliğden itibaren on beş gün içinde itiraz edilebilir.", "Обжаловать можно в течение пятнадцати дней со дня вручения."], ["Pazartesiden itibaren şubede olacağım.", "С понедельника буду в отделении."]] } }
+          ]
+        },
+        {
+          "time": "12:00 · Sigortaya e-posta",
+          "title": "Сообщить страховой",
+          "caption": "Почта, тема «Hasar dosyası — güncelleme».",
+          "blocks": [
+            { "b": { "who": "Sen", "tr": "Deniz, şöyle yazdım: «Cüzdanım bulunmuştur; oysa nakit para, pasaport ve bilgisayar hâlâ kayıptır.»", "ru": "Дениз, я написал так: «Кошелёк найден, тогда как наличные, паспорт и ноутбук по-прежнему пропали»." } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Çok iyi. Teslim tutanağını da ekle, eksik para orada yazılı.", "ru": "Отлично. Приложи и акт передачи, недостача денег там вписана." } },
+            { "choice": {
+                "q": "Кошелёк нашёлся. Сообщать ли страховой?",
+                "opts": [
+                  { "tr": "Evet, bildiririm. Bulunan eşyayı listeden çıkarmazsam sonra sorun olur.", "ru": "Да, сообщу. Если не уберу найденную вещь из описи, потом будут проблемы.", "ok": true, "then": "Честное обновление — часть заявления. Страховая сверяет данные с полицией: найденную вещь всё равно увидят." },
+                  { "tr": "Hayır, söylemeye gerek yok.", "ru": "Нет, говорить не нужно.", "ok": false, "then": "Страховая получает данные из полиции и увидит акт передачи. Скрытая находка — повод отказать по всему заявлению." }
+                ]
+            } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Sonuna da dosya numarasını yaz. Artık her yazışmada o sorulacak.", "ru": "И в конце укажи номер дела. Теперь его будут спрашивать в каждой переписке." } },
+            { "viz": { "type": "anatomy", "word": "bulunamadı", "ru": "не удалось найти", "parts": [["bul", "находить", "корень"], ["un", "«быть найденным»", "пассив"], ["ama", "не смочь", "невозможность"], ["dı", "в прошлом", "прошедшее"]] } },
+            { "quirk": "*Hasar dosyası* — страховое дело. У него свой номер, отдельный от номера полиции. В письмах страховой указывают оба." }
+          ]
+        }
+      ],
+      "end": "Кошелёк забран, недостача вписана, маршрут дела понятен, страховая получила обновление. Неделя «когда всё пропало» закрыта.",
+      "goals": [
+        ["Kartlar duruyor, oysa nakit para alınmış.", "Карты на месте, а наличные забрали."],
+        ["Nakit paranın eksik olduğunu tutanağa yazdırmak istiyorum.", "Хочу, чтобы недостачу денег вписали в акт."],
+        ["Karar bana nasıl tebliğ edilir?", "Как мне вручат решение?"],
+        ["Kararın tebliğ edildiği günden itibaren on beş gün.", "Пятнадцать дней со дня вручения решения."],
+        ["Cüzdanım bulunmuştur; oysa pasaport hâlâ kayıptır.", "Кошелёк найден, а паспорт по-прежнему пропал."],
+        ["Teslim tutanağını ekte gönderiyorum.", "Прилагаю акт передачи."]
+      ],
+      "words": [
+        ["teslim etmek", "передать, выдать"],
+        ["eksik", "недостающий"],
+        ["yazdırmak", "попросить вписать"],
+        ["bulunmamak", "отсутствовать"],
+        ["soruşturma", "расследование"],
+        ["savcı", "прокурор"],
+        ["tebligat", "уведомление, вручение"],
+        ["-dAn itibaren", "начиная с"],
+        ["sulh ceza hâkimliği", "мировой уголовный судья"],
+        ["hasar dosyası", "страховое дело"],
+        ["güncelleme", "обновление"],
+        ["ek", "приложение"]
+      ],
+      "yasiz": {
+        "tr": "Bir belgeyi imzalamadan önce neleri kontrol edersin?",
+        "ru": "Что ты проверяешь перед тем, как подписать документ?",
+        "model": "Önce adımı ve tarihleri kontrol ederim. Eksik bir şey varsa yazdırırım, oysa eskiden okumadan imzalardım."
+      },
+      "grammar": {
+        "title": "oysa: тогда как, а ведь",
+        "viz": [
+          { "type": "steps", "title": "От «но» к «тогда как»", "steps": [
+            { "label": "Два предложения", "tr": "Cüzdan bulundu. Ama pasaport yok.", "hl": "Ama", "ru": "Кошелёк нашли. Но паспорта нет.", "note": "Просто и разговорно." },
+            { "label": "Сравнение через ise", "tr": "Cüzdan bulundu, pasaport ise bulunamadı.", "hl": "ise", "ru": "Кошелёк нашли, паспорт же — нет.", "note": "ise ставят после второго подлежащего: две вещи рядом." },
+            { "label": "oysa", "tr": "Cüzdan bulundu; oysa pasaport hâlâ kayıp.", "hl": "oysa", "ru": "Кошелёк нашли, тогда как паспорт всё ещё пропал.", "note": "oysa подчёркивает контраст: ждали одного, вышло другое." },
+            { "label": "oysa с упрёком", "tr": "Başvuru reddedildi, oysa belgelerim eksiksizdi.", "hl": "oysa", "ru": "Заявление отклонили, а ведь мои документы были полными.", "note": "Здесь oysa — довод: факт, который противоречит решению. Пригодится в претензиях." }
+          ] },
+          { "type": "flow", "title": "ama, ise или oysa?", "start": "q", "nodes": {
+            "q": { "q": "Что ты хочешь сказать?", "opts": [{ "label": "Просто «но»", "to": "ama" }, { "label": "Сравнить две вещи", "to": "ise" }, { "label": "Контраст с ожиданием", "to": "oysa" }, { "label": "Довод против решения", "to": "itiraz" }] },
+            "ama": { "tr": "Kart bulundu ama para yok.", "ru": "Карту нашли, но денег нет.", "note": "ama — для разговора." },
+            "ise": { "tr": "Kartlar duruyor, nakit ise yok.", "ru": "Карты на месте, а наличных нет.", "note": "ise — «а что касается…»." },
+            "oysa": { "tr": "Cüzdan bulundu, oysa pasaport hâlâ kayıp.", "ru": "Кошелёк нашли, тогда как паспорт до сих пор не нашли.", "note": "oysa — книжный контраст." },
+            "itiraz": { "tr": "Talebim reddedildi, oysa her şeyi zamanında bildirmiştim.", "ru": "Мне отказали, а ведь я обо всём сообщил вовремя.", "note": "oysa + -mIştIm: факт, который ты уже сделал." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Polis merkezi, Kızılay", "seconds": 60,
+        "situation": "Тебе выдают найденный кошелёк, но наличных в нём нет.",
+        "goal": "Проверить кошелёк, вписать недостачу в акт и уточнить, как вручат решение прокурора.",
+        "steps": ["Скажи, что на месте и чего не хватает.", "Попроси вписать недостачу в акт передачи.", "Спроси, можно ли отдать акт страховой.", "Уточни, как вручат решение, если ты уедешь."],
+        "model": [
+          ["Memur Selin", "Lütfen cüzdanın içini kontrol edin.", "Проверьте, пожалуйста, содержимое кошелька."],
+          ["Sen", "Kartlar duruyor, oysa nakit paranın hepsi alınmış.", "Карты на месте, а наличные забрали все."],
+          ["Sen", "Nakit paranın eksik olduğunu tutanağa yazdırmak istiyorum.", "Хочу, чтобы недостачу денег вписали в акт."],
+          ["Memur Selin", "Yazdım. Bu tutanağı sigortaya da verebilirsiniz.", "Вписала. Этот акт можно отдать и страховой."],
+          ["Sen", "Ülkeme dönüyorum. Savcılığın kararı bana nasıl tebliğ edilir?", "Я уезжаю на родину. Как мне вручат решение прокурора?"],
+          ["Memur Selin", "e-Devlet üzerinden ya da adresinize.", "Через e-Devlet или по адресу."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Найденная вещь и дело", "items": [["Kartlar duruyor, oysa nakit alınmış.", "проверить вещь"], ["Eksik olduğunu tutanağa yazdırmak istiyorum.", "вписать недостачу"], ["Tebliğden itibaren on beş gün.", "понять срок"], ["Cüzdanım bulunmuştur; oysa pasaport hâlâ kayıptır.", "сообщить страховой"]] }
+      ],
+      "practice": [
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Заполни пропуски.",
+          "items": [
+            { "id": "1", "text": "Cüzdan bulundu, ___ pasaport hâlâ kayıp.", "answers": [["oysa"]], "explanation": "Cüzdan bulundu, oysa pasaport hâlâ kayıp." },
+            { "id": "2", "text": "Tebliğden ___ on beş gün içinde itiraz edilebilir.", "answers": [["itibaren"]], "explanation": "Tebliğden itibaren on beş gün içinde itiraz edilebilir." },
+            { "id": "3", "text": "Pasaport hâlâ ___.", "answers": [["bulunamadı", "bulunamamıştır"]], "explanation": "Pasaport hâlâ bulunamadı." },
+            { "id": "4", "text": "Cüzdan içinde nakit para ___.", "answers": [["bulunmamaktadır", "yok"]], "explanation": "Cüzdan içinde nakit para bulunmamaktadır." }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши страховой короткое обновление (3–4 предложения): что нашли, чего нет, что прилагаешь. Используй oysa.",
+          "items": [
+            { "id": "1", "task": "Sigorta şirketine kısa bir güncelleme yazın: cüzdan bulundu, nakit para yok, pasaport ve bilgisayar hâlâ kayıp.", "model": "Sayın yetkili, 2026/4581 numaralı dosyayla ilgili bilgi vermek isterim. Cüzdanım bulunmuştur; oysa içindeki nakit para, pasaportum ve bilgisayarım hâlâ kayıptır. Nakit paranın eksik olduğu teslim tutanağında yazılıdır, tutanağı ekte gönderiyorum. Saygılarımla.", "answer": "Sayın yetkili, 2026/4581 numaralı dosyayla ilgili bilgi vermek isterim. Cüzdanım bulunmuştur; oysa içindeki nakit para, pasaportum ve bilgisayarım hâlâ kayıptır. Nakit paranın eksik olduğu teslim tutanağında yazılıdır, tutanağı ekte gönderiyorum. Saygılarımla.", "explanation": "Можно так: Sayın yetkili, 2026/4581 numaralı dosyayla ilgili bilgi vermek isterim. Cüzdanım bulunmuştur; oysa içindeki nakit para, pasaportum ve bilgisayarım hâlâ kayıptır. Nakit paranın eksik olduğu teslim tutanağında yazılıdır, tutanağı ekte gönderiyorum. Saygılarımla." }
+          ]
+        }
+      ]
+    }
+  ]
+}

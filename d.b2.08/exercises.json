@@ -1,0 +1,762 @@
+{
+  "topic": "d.b2.08",
+  "exercises": [
+    {
+      "id": "d.b2.08.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или неверно по протоколу?",
+      "description": "Doğru mu, yanlış mı?",
+      "items": [
+        {
+          "id": "1",
+          "statement": "«Faili meçhul» olduğu için dosya kapatıldı.",
+          "answer": false,
+          "explanation": "Неверно: дело не закрыто, его передали в прокуратуру."
+        },
+        {
+          "id": "2",
+          "statement": "Müşteki, şikâyet eden kişidir.",
+          "answer": true,
+          "explanation": "Верно: müşteki — потерпевший, тот, кто подал жалобу."
+        },
+        {
+          "id": "3",
+          "statement": "İtiraz süresi bugünden başlıyor.",
+          "answer": false,
+          "explanation": "Неверно: срок считают со дня вручения решения — tebliğden itibaren."
+        },
+        {
+          "id": "4",
+          "statement": "Cüzdan bulundu, oysa pasaport bulunamadı.",
+          "answer": true,
+          "explanation": "Верно: Cüzdan bulundu, oysa pasaport ve bilgisayar hâlâ bulunamadı."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.08.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Что идёт следующим шагом? Выбери.",
+      "description": "Sıralayalım.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Протокол составлен, виновный не установлен. Что дальше?",
+          "options": [
+            "Dosya kapatılır.",
+            "Dosya savcılığa sevk edilir.",
+            "Müşteki ceza öder.",
+            "Eşyalar sigortaya verilir."
+          ],
+          "answer": 1,
+          "explanation": "Dosya savcılığa sevk edilir — дело передают прокурору."
+        },
+        {
+          "id": "2",
+          "prompt": "Прокурор принял решение. Что дальше?",
+          "options": [
+            "Karar müştekiye tebliğ edilir.",
+            "Karar gizli tutulur.",
+            "Polis yeniden ifade alır.",
+            "Dosya noter tarafından onaylanır."
+          ],
+          "answer": 0,
+          "explanation": "Karar müştekiye tebliğ edilir — решение официально вручают тебе."
+        },
+        {
+          "id": "3",
+          "prompt": "Решение отрицательное. Что можно сделать?",
+          "options": [
+            "Hiçbir şey.",
+            "On beş gün içinde itiraz etmek.",
+            "Bir yıl sonra yeniden başvurmak.",
+            "Polise para ödemek."
+          ],
+          "answer": 1,
+          "explanation": "Tebliğden itibaren on beş gün içinde itiraz edilebilir."
+        },
+        {
+          "id": "4",
+          "prompt": "Твою вещь нашли. Что дальше?",
+          "options": [
+            "Eve gönderilir.",
+            "Teslim tutanağıyla şahsen verilir.",
+            "Savcılıkta saklanır.",
+            "Sigorta şirketine verilir."
+          ],
+          "answer": 1,
+          "explanation": "Найденное выдают лично, под подпись: teslim tutanağıyla."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.08.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Karar olumsuz olursa itiraz edebilir miyim?",
+          "options": [
+            "направить, передать",
+            "официальное вручение",
+            "Если решение отрицательное, могу обжаловать?",
+            "В течение пятнадцати дней со дня вручения."
+          ],
+          "answer": 2,
+          "explanation": "Karar olumsuz olursa itiraz edebilir miyim? — Если решение отрицательное, могу обжаловать?"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "sevk etmek",
+          "options": [
+            "Если решение отрицательное, могу обжаловать?",
+            "В течение пятнадцати дней со дня вручения.",
+            "направить, передать",
+            "Потерпевший — это я."
+          ],
+          "answer": 2,
+          "explanation": "sevk etmek — направить, передать"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "tespit etmek",
+          "options": [
+            "установить",
+            "акт передачи",
+            "обжаловать, возразить",
+            "направить, передать"
+          ],
+          "answer": 0,
+          "explanation": "tespit etmek — установить"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Tebliğden itibaren on beş gün içinde.",
+          "options": [
+            "официальное вручение",
+            "В течение пятнадцати дней со дня вручения.",
+            "направить, передать",
+            "виновный не установлен"
+          ],
+          "answer": 1,
+          "explanation": "Tebliğden itibaren on beş gün içinde. — В течение пятнадцати дней со дня вручения."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "dosya",
+          "options": [
+            "Потерпевший — это я.",
+            "дело",
+            "направить, передать",
+            "исполнитель преступления"
+          ],
+          "answer": 1,
+          "explanation": "dosya — дело"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.08.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Tutanak ve sonuçları",
+      "description": "Отделение полиции на Кызылае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Dosya No: 2026/4581. Suç: Hırsızlık (TCK 141). Şüpheli: faili meçhul.",
+            "ru": "Дело № 2026/4581. Преступление: кража (ст. 141 УК). Подозреваемый: не установлен."
+          },
+          "options": [
+            {
+              "tr": "«Faili meçhul» ne demek?",
+              "ru": "Что значит «faili meçhul»?"
+            },
+            {
+              "tr": "Yani artık polis değil, savcılık mı ilgileniyor?",
+              "ru": "То есть теперь занимается не полиция, а прокуратура?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Karar olumsuz olursa itiraz edebilir miyim?",
+              "ru": "Если решение будет отрицательным, я могу его обжаловать?",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: «Faili meçhul» ne demek? — Что значит «faili meçhul»?"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Müşteki, şikâyetçi olduğunu ve eşyalarının iadesini talep ettiğini beyan etmiştir.",
+            "ru": "Потерпевший заявил, что подаёт жалобу и требует вернуть вещи."
+          },
+          "options": [
+            {
+              "tr": "Benim. Şikâyet eden kişi.",
+              "ru": "Я. Тот, кто подал жалобу."
+            },
+            {
+              "tr": "Polis memuru.",
+              "ru": "Полицейский.",
+              "hint": "Нет: полицейский — memur или zabıt. Müşteki — это ты, тот, кто жалуется. Вор — şüpheli или fail."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Benim. Şikâyet eden kişi. — Я. Тот, кто подал жалобу."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Failin tespit edilememesinden dolayı dosya Cumhuriyet Başsavcılığına sevk edilmiştir.",
+            "ru": "Поскольку исполнителя установить не удалось, дело передано в прокуратуру."
+          },
+          "options": [
+            {
+              "tr": "Karar olumsuz olursa itiraz edebilir miyim?",
+              "ru": "Если решение будет отрицательным, я могу его обжаловать?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Yani artık polis değil, savcılık mı ilgileniyor?",
+              "ru": "То есть теперь занимается не полиция, а прокуратура?"
+            },
+            {
+              "tr": "«Faili meçhul» ne demek?",
+              "ru": "Что значит «faili meçhul»?",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Yani artık polis değil, savcılık mı ilgileniyor? — То есть теперь занимается не полиция, а прокуратура?"
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Evet. Savcı karar verecek, karar sana tebliğ edilecek.",
+            "ru": "Да. Решение примет прокурор, и тебе его официально вручат."
+          },
+          "options": [
+            {
+              "tr": "Karar olumsuz olursa itiraz edebilir miyim?",
+              "ru": "Если решение будет отрицательным, я могу его обжаловать?"
+            },
+            {
+              "tr": "«Faili meçhul» ne demek?",
+              "ru": "Что значит «faili meçhul»?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Yani artık polis değil, savcılık mı ilgileniyor?",
+              "ru": "То есть теперь занимается не полиция, а прокуратура?",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Karar olumsuz olursa itiraz edebilir miyim? — Если решение будет отрицательным, я могу его обжаловать?"
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Günaydın. Cüzdanınız Güvenpark'ta bir çöp kutusunda bulunmuştur.",
+            "ru": "Доброе утро. Ваш кошелёк нашли в урне в парке Гювен."
+          },
+          "options": [
+            {
+              "tr": "«Faili meçhul» ne demek?",
+              "ru": "Что значит «faili meçhul»?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Yani artık polis değil, savcılık mı ilgileniyor?",
+              "ru": "То есть теперь занимается не полиция, а прокуратура?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Harika! Pasaportum da var mı?",
+              "ru": "Отлично! А паспорт там тоже?"
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Harika! Pasaportum da var mı? — Отлично! А паспорт там тоже?"
+        }
+      ],
+      "final": {
+        "tr": "Geçici belgeniz yeterli. Teslim tutanağını imzalamanız gerekiyor.",
+        "ru": "Вашего временного документа достаточно. Нужно будет подписать акт передачи."
+      },
+      "character": {
+        "name": "Polis merkezi, Kızılay",
+        "role": "Отделение полиции на Кызылае"
+      }
+    },
+    {
+      "id": "d.b2.08.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Cüzdan bulundu, oysa pasaport hâlâ kayıp.» — это…",
+          "options": [
+            "преступление",
+            "обжаловать, возразить",
+            "Кошелёк нашли, а паспорт до сих пор не нашли.",
+            "дело"
+          ],
+          "answer": 2,
+          "explanation": "Cüzdan bulundu, oysa pasaport hâlâ kayıp. — Кошелёк нашли, а паспорт до сих пор не нашли."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «прокуратура»?",
+          "options": [
+            "savcılık",
+            "«Faili meçhul» — failin kim olduğu bilinmiyor.",
+            "fail",
+            "Karar olumsuz olursa itiraz edebilir miyim?"
+          ],
+          "answer": 0,
+          "explanation": "savcılık — прокуратура"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Karar olumsuz olursa itiraz edebilir miyim?» — это…",
+          "options": [
+            "направить, передать",
+            "обжаловать, возразить",
+            "Кошелёк нашли, а паспорт до сих пор не нашли.",
+            "Если решение отрицательное, могу обжаловать?"
+          ],
+          "answer": 3,
+          "explanation": "Karar olumsuz olursa itiraz edebilir miyim? — Если решение отрицательное, могу обжаловать?"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «обжаловать, возразить»?",
+          "options": [
+            "oysa",
+            "tespit etmek",
+            "suç",
+            "itiraz etmek"
+          ],
+          "answer": 3,
+          "explanation": "itiraz etmek — обжаловать, возразить"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Müşteki benim.» — это…",
+          "options": [
+            "Дело передано в прокуратуру.",
+            "акт передачи",
+            "Потерпевший — это я.",
+            "Кошелёк нашли, а паспорт до сих пор не нашли."
+          ],
+          "answer": 2,
+          "explanation": "Müşteki benim. — Потерпевший — это я."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.08.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Заполни пропуски.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Cüzdan bulundu, ___ pasaport hâlâ kayıp.",
+          "answers": [
+            [
+              "oysa"
+            ]
+          ],
+          "explanation": "Cüzdan bulundu, oysa pasaport hâlâ kayıp."
+        },
+        {
+          "id": "2",
+          "text": "Tebliğden ___ on beş gün içinde itiraz edilebilir.",
+          "answers": [
+            [
+              "itibaren"
+            ]
+          ],
+          "explanation": "Tebliğden itibaren on beş gün içinde itiraz edilebilir."
+        },
+        {
+          "id": "3",
+          "text": "Pasaport hâlâ ___.",
+          "answers": [
+            [
+              "bulunamadı",
+              "bulunamamıştır"
+            ]
+          ],
+          "explanation": "Pasaport hâlâ bulunamadı."
+        },
+        {
+          "id": "4",
+          "text": "Cüzdan içinde nakit para ___.",
+          "answers": [
+            [
+              "bulunmamaktadır",
+              "yok"
+            ]
+          ],
+          "explanation": "Cüzdan içinde nakit para bulunmamaktadır."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.08.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши страховой короткое обновление (3–4 предложения): что нашли, чего нет, что прилагаешь. Используй oysa.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Sigorta şirketine kısa bir güncelleme yazın: cüzdan bulundu, nakit para yok, pasaport ve bilgisayar hâlâ kayıp.",
+          "model": "Sayın yetkili, 2026/4581 numaralı dosyayla ilgili bilgi vermek isterim. Cüzdanım bulunmuştur; oysa içindeki nakit para, pasaportum ve bilgisayarım hâlâ kayıptır. Nakit paranın eksik olduğu teslim tutanağında yazılıdır, tutanağı ekte gönderiyorum. Saygılarımla.",
+          "answer": "Sayın yetkili, 2026/4581 numaralı dosyayla ilgili bilgi vermek isterim. Cüzdanım bulunmuştur; oysa içindeki nakit para, pasaportum ve bilgisayarım hâlâ kayıptır. Nakit paranın eksik olduğu teslim tutanağında yazılıdır, tutanağı ekte gönderiyorum. Saygılarımla.",
+          "explanation": "Можно так: Sayın yetkili, 2026/4581 numaralı dosyayla ilgili bilgi vermek isterim. Cüzdanım bulunmuştur; oysa içindeki nakit para, pasaportum ve bilgisayarım hâlâ kayıptır. Nakit paranın eksik olduğu teslim tutanağında yazılıdır, tutanağı ekte gönderiyorum. Saygılarımla."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.08.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "soruşturma",
+          "options": [
+            "приложение",
+            "Кошелёк найден, а паспорт по-прежнему пропал.",
+            "Пятнадцать дней со дня вручения решения.",
+            "расследование"
+          ],
+          "answer": 3,
+          "explanation": "soruşturma — расследование"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "hasar dosyası",
+          "options": [
+            "попросить вписать",
+            "уведомление, вручение",
+            "страховое дело",
+            "начиная с"
+          ],
+          "answer": 2,
+          "explanation": "hasar dosyası — страховое дело"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "eksik",
+          "options": [
+            "страховое дело",
+            "Как мне вручат решение?",
+            "недостающий",
+            "отсутствовать"
+          ],
+          "answer": 2,
+          "explanation": "eksik — недостающий"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Teslim tutanağını ekte gönderiyorum.",
+          "options": [
+            "Хочу, чтобы недостачу денег вписали в акт.",
+            "Прилагаю акт передачи.",
+            "Как мне вручат решение?",
+            "передать, выдать"
+          ],
+          "answer": 1,
+          "explanation": "Teslim tutanağını ekte gönderiyorum. — Прилагаю акт передачи."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "güncelleme",
+          "options": [
+            "Хочу, чтобы недостачу денег вписали в акт.",
+            "Кошелёк найден, а паспорт по-прежнему пропал.",
+            "Карты на месте, а наличные забрали.",
+            "обновление"
+          ],
+          "answer": 3,
+          "explanation": "güncelleme — обновление"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.08.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Tutanak ve sonuçları",
+      "description": "Отделение полиции на Кызылае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Buyurun, cüzdanınız. Lütfen içini kontrol edin.",
+            "ru": "Пожалуйста, ваш кошелёк. Проверьте, пожалуйста, содержимое."
+          },
+          "options": [
+            {
+              "tr": "Kartlar duruyor, oysa nakit paranın hepsi alınmış.",
+              "ru": "Карты на месте, а вот наличные забрали все."
+            },
+            {
+              "tr": "Ben ülkeme dönüyorum. Karar bana nasıl tebliğ edilir?",
+              "ru": "Я возвращаюсь на родину. Как мне вручат решение?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Deniz, şöyle yazdım: «Cüzdanım bulunmuştur; oysa nakit para, pasaport ve bilgisayar hâlâ kayıptır.»",
+              "ru": "Дениз, я написал так: «Кошелёк найден, тогда как наличные, паспорт и ноутбук по-прежнему пропали».",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kartlar duruyor, oysa nakit paranın hepsi alınmış. — Карты на месте, а вот наличные забрали все."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Buyurun, cüzdanınız. Lütfen içini kontrol edin.",
+            "ru": "Пожалуйста, ваш кошелёк. Проверьте, пожалуйста, содержимое."
+          },
+          "options": [
+            {
+              "tr": "Nakit paranın eksik olduğunu teslim tutanağına yazdırmak istiyorum.",
+              "ru": "Хочу, чтобы в акт передачи вписали, что наличных нет."
+            },
+            {
+              "tr": "Önemli değil, imzalarım.",
+              "ru": "Неважно, подпишу.",
+              "hint": "Подпись под актом без пометки значит: кошелёк вернули целым. Две тысячи лир страховая уже не возместит."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Nakit paranın eksik olduğunu teslim tutanağına yazdırmak istiyorum. — Хочу, чтобы в акт передачи вписали, что наличных нет."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Soruşturma numaranız 2026/12458. Dosya savcımız tarafından incelenmektedir.",
+            "ru": "Номер вашего расследования 2026/12458. Дело рассматривает прокурор."
+          },
+          "options": [
+            {
+              "tr": "Deniz, şöyle yazdım: «Cüzdanım bulunmuştur; oysa nakit para, pasaport ve bilgisayar hâlâ kayıptır.»",
+              "ru": "Дениз, я написал так: «Кошелёк найден, тогда как наличные, паспорт и ноутбук по-прежнему пропали».",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Ben ülkeme dönüyorum. Karar bana nasıl tebliğ edilir?",
+              "ru": "Я возвращаюсь на родину. Как мне вручат решение?"
+            },
+            {
+              "tr": "Kartlar duruyor, oysa nakit paranın hepsi alınmış.",
+              "ru": "Карты на месте, а вот наличные забрали все.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Ben ülkeme dönüyorum. Karar bana nasıl tebliğ edilir? — Я возвращаюсь на родину. Как мне вручат решение?"
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "e-Devlet hesabınız varsa elektronik tebligat yapılır. Yoksa adresinize gönderilir.",
+            "ru": "Если у вас есть аккаунт e-Devlet, вручат электронно. Если нет — отправят по адресу."
+          },
+          "options": [
+            {
+              "tr": "Kararın tebliğ edildiği günden itibaren, değil mi?",
+              "ru": "Со дня вручения решения, верно?"
+            },
+            {
+              "tr": "Bugünden itibaren on beş gün mü?",
+              "ru": "Пятнадцать дней с сегодняшнего дня?",
+              "hint": "Hayır, tebliğden itibaren. Решения ещё нет, значит, и срок пока не идёт."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kararın tebliğ edildiği günden itibaren, değil mi? — Со дня вручения решения, верно?"
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Çok iyi. Teslim tutanağını da ekle, eksik para orada yazılı.",
+            "ru": "Отлично. Приложи и акт передачи, недостача денег там вписана."
+          },
+          "options": [
+            {
+              "tr": "Evet, bildiririm. Bulunan eşyayı listeden çıkarmazsam sonra sorun olur.",
+              "ru": "Да, сообщу. Если не уберу найденную вещь из описи, потом будут проблемы."
+            },
+            {
+              "tr": "Hayır, söylemeye gerek yok.",
+              "ru": "Нет, говорить не нужно.",
+              "hint": "Страховая получает данные из полиции и увидит акт передачи. Скрытая находка — повод отказать по всему заявлению."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Evet, bildiririm. Bulunan eşyayı listeden çıkarmazsam sonra sorun olur. — Да, сообщу. Если не уберу найденную вещь из описи, потом будут проблемы."
+        }
+      ],
+      "final": {
+        "tr": "Sonuna da dosya numarasını yaz. Artık her yazışmada o sorulacak.",
+        "ru": "И в конце укажи номер дела. Теперь его будут спрашивать в каждой переписке."
+      },
+      "character": {
+        "name": "Polis merkezi, Kızılay",
+        "role": "Отделение полиции на Кызылае"
+      }
+    },
+    {
+      "id": "d.b2.08.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Kartlar duruyor, oysa nakit para alınmış.» — это…",
+          "options": [
+            "Кошелёк найден, а паспорт по-прежнему пропал.",
+            "прокурор",
+            "начиная с",
+            "Карты на месте, а наличные забрали."
+          ],
+          "answer": 3,
+          "explanation": "Kartlar duruyor, oysa nakit para alınmış. — Карты на месте, а наличные забрали."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «уведомление, вручение»?",
+          "options": [
+            "Kartlar duruyor, oysa nakit para alınmış.",
+            "tebligat",
+            "bulunmamak",
+            "teslim etmek"
+          ],
+          "answer": 1,
+          "explanation": "tebligat — уведомление, вручение"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«bulunmamak» — это…",
+          "options": [
+            "отсутствовать",
+            "Кошелёк найден, а паспорт по-прежнему пропал.",
+            "Хочу, чтобы недостачу денег вписали в акт.",
+            "страховое дело"
+          ],
+          "answer": 0,
+          "explanation": "bulunmamak — отсутствовать"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Kararın tebliğ edildiği günden itibaren on beş gün.» — это…",
+          "options": [
+            "Карты на месте, а наличные забрали.",
+            "начиная с",
+            "Хочу, чтобы недостачу денег вписали в акт.",
+            "Пятнадцать дней со дня вручения решения."
+          ],
+          "answer": 3,
+          "explanation": "Kararın tebliğ edildiği günden itibaren on beş gün. — Пятнадцать дней со дня вручения решения."
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Karar bana nasıl tebliğ edilir?» — это…",
+          "options": [
+            "прокурор",
+            "страховое дело",
+            "расследование",
+            "Как мне вручат решение?"
+          ],
+          "answer": 3,
+          "explanation": "Karar bana nasıl tebliğ edilir? — Как мне вручат решение?"
+        }
+      ]
+    }
+  ]
+}
