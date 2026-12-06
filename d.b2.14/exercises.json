@@ -1,0 +1,628 @@
+{
+  "topic": "d.b2.14",
+  "exercises": [
+    {
+      "id": "d.b2.14.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини юридическое слово с переводом.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "kiracı tarafından karşılanır",
+              "right": "покрывается арендатором"
+            },
+            {
+              "left": "kusurundan kaynaklanan",
+              "right": "возникший по его вине"
+            },
+            {
+              "left": "belirtilmemiş olan hasarlar",
+              "right": "не указанные повреждения"
+            },
+            {
+              "left": "süresinden önce feshedilmesi",
+              "right": "досрочное расторжение"
+            },
+            {
+              "left": "mücbir sebep",
+              "right": "форс-мажор"
+            }
+          ],
+          "explanation": "tarafından — кем; -mIş olan — состояние; hâlinde — в случае."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.14.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Перескажи пункты 6.4 и 9 простым турецким (3–4 предложения), как объяснил бы другу.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Madde 6.4 ve 9'u bir arkadaşına sade bir dille anlat.",
+          "model": "Teslimde tutanağa yazılmayan her çizik senin sayılıyor, o yüzden arabayı görevliyle birlikte kontrol et ve fotoğraf çek. Arabayı erken getirirsen kalan günlerin yarısını yine ödüyorsun. Yani hem teslimde dikkatli ol hem de süreyi iyi planla.",
+          "answer": "Teslimde tutanağa yazılmayan her çizik senin sayılıyor, o yüzden arabayı görevliyle birlikte kontrol et ve fotoğraf çek. Arabayı erken getirirsen kalan günlerin yarısını yine ödüyorsun. Yani hem teslimde dikkatli ol hem de süreyi iyi planla.",
+          "explanation": "Пассив договора → актив и «ты»: kabul edilir → senin sayılıyor; tahsil edilir → ödüyorsun."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.14.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "mücbir sebep",
+          "options": [
+            "форс-мажор",
+            "залог",
+            "расторгнуть",
+            "договор"
+          ],
+          "answer": 0,
+          "explanation": "mücbir sebep — форс-мажор"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Hasar kiracı tarafından karşılanır.",
+          "options": [
+            "При выдаче нужно осмотреть машину вместе.",
+            "Ущерб покрывается арендатором.",
+            "залог",
+            "пункт"
+          ],
+          "answer": 1,
+          "explanation": "Hasar kiracı tarafından karşılanır. — Ущерб покрывается арендатором."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Sınır toplam mı, günlük mü hesaplanıyor?",
+          "options": [
+            "Лимит считается в сумме или по дням?",
+            "арендатор",
+            "договор",
+            "считаться"
+          ],
+          "answer": 0,
+          "explanation": "Sınır toplam mı, günlük mü hesaplanıyor? — Лимит считается в сумме или по дням?"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "feshetmek",
+          "options": [
+            "расторгнуть",
+            "Сколько платится при досрочном возврате?",
+            "форс-мажор",
+            "арендодатель"
+          ],
+          "answer": 0,
+          "explanation": "feshetmek — расторгнуть"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Erken iade hâlinde ne kadar ödenir?",
+          "options": [
+            "лимит",
+            "Повреждения, не указанные в акте, считаются моими.",
+            "Сколько платится при досрочном возврате?",
+            "Ущерб покрывается арендатором."
+          ],
+          "answer": 2,
+          "explanation": "Erken iade hâlinde ne kadar ödenir? — Сколько платится при досрочном возврате?"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.14.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Kiralama sözleşmesi: ne imzaladın",
+      "description": "Офис проката в Каваклыдере",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Buyurun, sözleşme hazır. Şuraya ve şuraya imza atmanız yeterli.",
+            "ru": "Пожалуйста, договор готов. Достаточно расписаться здесь и здесь."
+          },
+          "options": [
+            {
+              "tr": "Teşekkürler. İmzalamadan önce okumak için birkaç dakika alabilir miyim?",
+              "ru": "Спасибо. Можно мне несколько минут, чтобы прочитать перед подписью?"
+            },
+            {
+              "tr": "Tamam, nereye imza atıyorum?",
+              "ru": "Хорошо, где подписывать?",
+              "hint": "Именно так ты подписал в прошлый раз — и получил счёт на 14 000. Попроси время: okumak için birkaç dakika alabilir miyim?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Teşekkürler. İmzalamadan önce okumak için birkaç dakika alabilir miyim? — Спасибо. Можно мне несколько минут, чтобы прочитать перед подписью?"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Madde 6.4: Teslim tutanağında belirtilmemiş olan hasarların kiracı döneminde oluştuğu kabul edilir.",
+            "ru": "Пункт 6.4: повреждения, не указанные в акте выдачи, считаются возникшими в период аренды."
+          },
+          "options": [
+            {
+              "tr": "Tutanakta yazmayan her çizik benim sayılır. Teslimde aracı birlikte kontrol etmeliyiz.",
+              "ru": "Любая царапина, которой нет в акте, считается моей. При выдаче нужно осмотреть машину вместе."
+            },
+            {
+              "tr": "Önemli değil, standart bir madde.",
+              "ru": "Неважно, стандартный пункт.",
+              "hint": "Стандартный — не значит безопасный. Belirtilmemiş olan hasarlar … kiracı döneminde oluştuğu kabul edilir: всё, чего нет в акте, — твоё."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Tutanakta yazmayan her çizik benim sayılır. Teslimde aracı birlikte kontrol etmeliyiz. — Любая царапина, которой нет в акте, считается моей. При выдаче нужно осмотреть машину вместе."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Madde 9: Sözleşmenin kiracı tarafından süresinden önce feshedilmesi hâlinde kalan sürenin %50'si tahsil edilir.",
+            "ru": "Пункт 9: при досрочном расторжении договора арендатором взимается 50% за оставшийся срок."
+          },
+          "options": [
+            {
+              "tr": "Sınır günlük; en uzun günüm 300 km'yi geçmiyor. Yine de sınırın toplam mı, günlük mü hesaplandığını soracağım.",
+              "ru": "Лимит дневной; самый длинный мой день не больше 300 км. И всё же спрошу, считается лимит в сумме или по дням."
+            },
+            {
+              "tr": "Kilometreye bakmam, yola çıkarım.",
+              "ru": "На километры не смотрю, просто еду.",
+              "hint": "5 лир за километр быстро набегают: 100 лишних км — 500 лир. Посчитай маршрут и уточни, как считается лимит."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sınır günlük; en uzun günüm 300 km'yi geçmiyor. Yine de sınırın toplam mı, günlük mü hesaplandığını soracağım. — Лимит дневной; самый длинный мой день не больше 300 км. И всё же спрошу, считается лимит в сумме или по дням."
+        }
+      ],
+      "final": {
+        "tr": "Madde 9: Sözleşmenin kiracı tarafından süresinden önce feshedilmesi hâlinde kalan sürenin %50'si tahsil edilir.",
+        "ru": "Пункт 9: при досрочном расторжении договора арендатором взимается 50% за оставшийся срок."
+      },
+      "character": {
+        "name": "Araç kiralama ofisi, Kavaklıdere",
+        "role": "Офис проката в Каваклыдере"
+      }
+    },
+    {
+      "id": "d.b2.14.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«kiraya veren» — это…",
+          "options": [
+            "арендодатель",
+            "Ущерб покрывается арендатором.",
+            "лимит",
+            "Лимит считается в сумме или по дням?"
+          ],
+          "answer": 0,
+          "explanation": "kiraya veren — арендодатель"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Teslimde aracı birlikte kontrol etmeliyiz.» — это…",
+          "options": [
+            "При выдаче нужно осмотреть машину вместе.",
+            "расторгнуть",
+            "Можно несколько минут прочитать перед подписью?",
+            "возникать, вытекать"
+          ],
+          "answer": 0,
+          "explanation": "Teslimde aracı birlikte kontrol etmeliyiz. — При выдаче нужно осмотреть машину вместе."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«feshetmek» — это…",
+          "options": [
+            "расторгнуть",
+            "возникать, вытекать",
+            "Можно несколько минут прочитать перед подписью?",
+            "форс-мажор"
+          ],
+          "answer": 0,
+          "explanation": "feshetmek — расторгнуть"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «пункт»?",
+          "options": [
+            "mücbir sebep",
+            "madde",
+            "Tutanakta belirtilmemiş olan hasarlar benim sayılıyor.",
+            "feshetmek"
+          ],
+          "answer": 1,
+          "explanation": "madde — пункт"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«depozito» — это…",
+          "options": [
+            "договор",
+            "залог",
+            "покрывать (расходы)",
+            "лимит"
+          ],
+          "answer": 1,
+          "explanation": "depozito — залог"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.14.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по истории?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Toplam sınır aşılmadıkça ek ücret alınmıyor.",
+          "answer": true,
+          "explanation": "«Toplam kullanımın sınırı aşmadığı durumlarda ek ücret alınmıyor.»"
+        },
+        {
+          "id": "2",
+          "statement": "Kar maddesi baştan beri sözleşmede vardı.",
+          "answer": false,
+          "explanation": "Его добавили в пункт 10 после письма."
+        },
+        {
+          "id": "3",
+          "statement": "Kahraman aracı kontrol etmeden imzalıyor.",
+          "answer": false,
+          "explanation": "Сначала осмотр вместе, двенадцать фото, потом подпись."
+        },
+        {
+          "id": "4",
+          "statement": "Depozito araç tesliminde iade ediliyor.",
+          "answer": true,
+          "explanation": "Залог в 10 000 лир возвращают при сдаче без ущерба."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.14.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "build_sentence",
+      "instruction": "Собери предложение из слов.",
+      "description": "Cümle kuralım.",
+      "items": [
+        {
+          "id": "1",
+          "translation": "Подтвердите, пожалуйста, письменно то, что мы обсудили.",
+          "words": [
+            "Görüştüğümüz",
+            "konuları",
+            "yazılı",
+            "olarak",
+            "teyit",
+            "eder",
+            "misiniz?"
+          ],
+          "distractors": [
+            "görüşen"
+          ],
+          "explanation": "Görüştüğümüz konuları yazılı olarak teyit eder misiniz?"
+        },
+        {
+          "id": "2",
+          "translation": "Ущерб покрывается арендатором.",
+          "words": [
+            "Hasar",
+            "kiracı",
+            "tarafından",
+            "karşılanır."
+          ],
+          "distractors": [
+            "karşılar"
+          ],
+          "explanation": "Hasar kiracı tarafından karşılanır."
+        },
+        {
+          "id": "3",
+          "translation": "Повреждения, за которые я отвечаю.",
+          "words": [
+            "Sorumlu",
+            "olduğum",
+            "hasarlar"
+          ],
+          "distractors": [
+            "olan"
+          ],
+          "explanation": "Sorumlu olduğum hasarlar."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.14.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "yani",
+          "options": [
+            "подтвердить",
+            "То есть…, верно?",
+            "то есть",
+            "именно так"
+          ],
+          "answer": 2,
+          "explanation": "yani — то есть"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "yazılı olarak",
+          "options": [
+            "Подпишу, когда прочитаю изменённые пункты.",
+            "именно так",
+            "письменно",
+            "расписаться"
+          ],
+          "answer": 2,
+          "explanation": "yazılı olarak — письменно"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Kar nedeniyle yolların kapandığı günler mücbir sebep sayılıyor.",
+          "options": [
+            "Дни, когда дороги закрыты снегом, считаются форс-мажором.",
+            "Подтвердите, пожалуйста, письменно.",
+            "в сумме",
+            "зафиксировать"
+          ],
+          "answer": 0,
+          "explanation": "Kar nedeniyle yolların kapandığı günler mücbir sebep sayılıyor. — Дни, когда дороги закрыты снегом, считаются форс-мажором."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "yanıtlamak",
+          "options": [
+            "именно так",
+            "Дни, когда дороги закрыты снегом, считаются форс-мажором.",
+            "Пусть повреждения, которые мы зафиксируем вместе, внесут в акт.",
+            "ответить"
+          ],
+          "answer": 3,
+          "explanation": "yanıtlamak — ответить"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "toplam olarak",
+          "options": [
+            "зафиксировать",
+            "То есть…, верно?",
+            "рассчитываться",
+            "в сумме"
+          ],
+          "answer": 3,
+          "explanation": "toplam olarak — в сумме"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.14.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Kiralama sözleşmesi: ne imzaladın",
+      "description": "Офис проката в Каваклыдере",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Kilometre sınırı günlük olarak hesaplanıyor; ancak toplam kullanımın sınırı aşmadığı durumlarda ek ücret alınmıyor.",
+            "ru": "Лимит пробега считается по дням; но если общий пробег лимит не превышает, доплату не берут."
+          },
+          "options": [
+            {
+              "tr": "Yani bir gün 350 km yapsam bile toplamda 9.000 km'yi geçmediğim sürece ücret ödemiyorum, doğru mu?",
+              "ru": "То есть даже если в какой-то день я проеду 350 км, пока в сумме не больше 9000, я не плачу, верно?"
+            },
+            {
+              "tr": "Anladım.",
+              "ru": "Понял.",
+              "hint": "Если не уверен — не говори понял. Перескажи: yani …, doğru mu? Так ошибка выяснится сейчас, а не в счёте."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Yani bir gün 350 km yapsam bile toplamda 9.000 km'yi geçmediğim sürece ücret ödemiyorum, doğru mu? — То есть даже если в какой-то день я проеду 350 км, пока в сумме не больше 9000, я не плачу, верно?"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Her soru tek bir maddeye baksın. Madde numarasını da yaz.",
+            "ru": "Пусть каждый вопрос касается одного пункта. И номер пункта напиши."
+          },
+          "options": [
+            {
+              "tr": "Madde 6.4: Teslimde birlikte tespit ettiğimiz hasarların fotoğraflarla tutanağa eklenmesi mümkün müdür?",
+              "ru": "Пункт 6.4: можно ли приложить к акту фото повреждений, которые мы вместе зафиксируем при выдаче?"
+            },
+            {
+              "tr": "6.4 adil değil, değiştirin.",
+              "ru": "6.4 несправедлив, измените.",
+              "hint": "Требование без предложения легко отклонить. Спроси о конкретном шаге: fotoğrafların tutanağa eklenmesi mümkün müdür?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Madde 6.4: Teslimde birlikte tespit ettiğimiz hasarların fotoğraflarla tutanağa eklenmesi mümkün müdür? — Пункт 6.4: можно ли приложить к акту фото повреждений, которые мы вместе зафиксируем при выдаче?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Kar madde 10'a eklendi; kilometre sınırının toplam olarak hesaplandığı da yazıldı.",
+            "ru": "Снег добавлен в пункт 10; и записано, что лимит пробега считается в сумме."
+          },
+          "options": [
+            {
+              "tr": "Değişen maddeleri tekrar okuyup aracı birlikte kontrol ettikten sonra imzalayacağım.",
+              "ru": "Перечитаю изменённые пункты, осмотрю машину вместе с вами и потом подпишу."
+            },
+            {
+              "tr": "Evet, okumadan imzalıyorum, artık güveniyorum.",
+              "ru": "Да, подписываю не читая, теперь доверяю.",
+              "hint": "Доверяй, но проверяй: изменения могли записать иначе, чем обещали. Перечитай изменённые пункты."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Değişen maddeleri tekrar okuyup aracı birlikte kontrol ettikten sonra imzalayacağım. — Перечитаю изменённые пункты, осмотрю машину вместе с вами и потом подпишу."
+        }
+      ],
+      "final": {
+        "tr": "Kar madde 10'a eklendi; kilometre sınırının toplam olarak hesaplandığı da yazıldı.",
+        "ru": "Снег добавлен в пункт 10; и записано, что лимит пробега считается в сумме."
+      },
+      "character": {
+        "name": "Araç kiralama ofisi, Kavaklıdere",
+        "role": "Офис проката в Каваклыдере"
+      }
+    },
+    {
+      "id": "d.b2.14.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«tespit etmek» — это…",
+          "options": [
+            "ответить",
+            "Лимит пробега считается в сумме?",
+            "зафиксировать",
+            "именно так"
+          ],
+          "answer": 2,
+          "explanation": "tespit etmek — зафиксировать"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Yani…, doğru mu?» — это…",
+          "options": [
+            "Дни, когда дороги закрыты снегом, считаются форс-мажором.",
+            "именно так",
+            "письменно",
+            "То есть…, верно?"
+          ],
+          "answer": 3,
+          "explanation": "Yani…, doğru mu? — То есть…, верно?"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«imza atmak» — это…",
+          "options": [
+            "ответить",
+            "Дни, когда дороги закрыты снегом, считаются форс-мажором.",
+            "изменённый",
+            "расписаться"
+          ],
+          "answer": 3,
+          "explanation": "imza atmak — расписаться"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Kar nedeniyle yolların kapandığı günler mücbir sebep sayılıyor.» — это…",
+          "options": [
+            "Дни, когда дороги закрыты снегом, считаются форс-мажором.",
+            "доплата",
+            "Подпишу, когда прочитаю изменённые пункты.",
+            "рассчитываться"
+          ],
+          "answer": 0,
+          "explanation": "Kar nedeniyle yolların kapandığı günler mücbir sebep sayılıyor. — Дни, когда дороги закрыты снегом, считаются форс-мажором."
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«aynen öyle» — это…",
+          "options": [
+            "доплата",
+            "именно так",
+            "в сумме",
+            "добавить, приложить"
+          ],
+          "answer": 1,
+          "explanation": "aynen öyle — именно так"
+        }
+      ]
+    }
+  ]
+}

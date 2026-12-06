@@ -1,0 +1,1261 @@
+{
+  "id": "d.b2.14",
+  "day": 14,
+  "title_ru": "Договор проката: что ты подписал",
+  "title_tr": "Kiralama sözleşmesi: ne imzaladın",
+  "place_ru": "Офис проката в Каваклыдере",
+  "place_tr": "Araç kiralama ofisi, Kavaklıdere",
+  "can_do": "Я могу прочитать договор и обсудить его условия предметно.",
+  "design": {
+    "name": "b2-sozlesme",
+    "accent": "#8a2a5c"
+  },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Тебе нужна машина на месяц — поездка в Каппадокию и Конью. После истории с царапиной ты больше не подписываешь не читая. Четыре страницы, десять пунктов, мелкий шрифт.",
+      "can_do": "Я могу прочитать пункты договора и пересказать их простыми словами.",
+      "opener": {
+        "skills": [
+          "Найти главные пункты договора",
+          "Перевести юридический язык на обычный",
+          "Заметить ловушку в мелком шрифте"
+        ],
+        "grammar": [
+          "пассив: karşılanır, kabul edilir",
+          "причастие: belirtilmemiş olan",
+          "регистр: разговорный и юридический"
+        ],
+        "words": [
+          "стороны и сроки",
+          "ответственность и франшиза",
+          "расторжение и форс-мажор"
+        ]
+      },
+      "prep": {
+        "q": "Что важно в договоре проката? Нажми на знакомые слова.",
+        "chips": [
+          "fiyat",
+          "gün",
+          "kilometre",
+          "depozito",
+          "imza",
+          "sigorta"
+        ]
+      },
+      "culture": "В Турции договор проката дают подписать за минуту, пока очередь ждёт. Это нормально — попросить время: [[Okumak için birkaç dakika alabilir miyim?|можно мне несколько минут, чтобы прочитать?]] Никто не обидится.",
+      "chapters": [
+        {
+          "time": "Cuma 10:00 · Kiralama ofisi",
+          "title": "Четыре страницы",
+          "caption": "Другой прокат, другая сотрудница — Эдже. Договор лежит на стойке, ручка уже рядом.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Görevli Ece",
+                "ava": "GE",
+                "tr": "Buyurun, sözleşme hazır. Şuraya ve şuraya imza atmanız yeterli.",
+                "ru": "Пожалуйста, договор готов. Достаточно расписаться здесь и здесь."
+              }
+            },
+            {
+              "choice": {
+                "q": "Что ответить?",
+                "opts": [
+                  {
+                    "tr": "Teşekkürler. İmzalamadan önce okumak için birkaç dakika alabilir miyim?",
+                    "ru": "Спасибо. Можно мне несколько минут, чтобы прочитать перед подписью?",
+                    "ok": true,
+                    "then": "Эдже улыбается: «Tabii, acele yok.» Ты садишься у окна с договором и маркером."
+                  },
+                  {
+                    "tr": "Tamam, nereye imza atıyorum?",
+                    "ru": "Хорошо, где подписывать?",
+                    "ok": false,
+                    "then": "Именно так ты подписал в прошлый раз — и получил счёт на 14 000. Попроси время: *okumak için birkaç dakika alabilir miyim?*"
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Десять пунктов договора",
+                "unit": "п.",
+                "hint": "Больше всего пунктов — про ответственность. Туда и смотреть первым делом.",
+                "items": [
+                  [
+                    "Стороны и автомобиль",
+                    1,
+                    "Кто, что и на какой срок."
+                  ],
+                  [
+                    "Цена и залог",
+                    2,
+                    "Аренда и депозит."
+                  ],
+                  [
+                    "Ответственность и франшиза",
+                    4,
+                    "Кто и сколько платит за ущерб."
+                  ],
+                  [
+                    "Расторжение",
+                    2,
+                    "Что будет, если вернуть машину раньше."
+                  ],
+                  [
+                    "Форс-мажор",
+                    1,
+                    "Землетрясение, наводнение, снег."
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "пассив в договоре",
+                "text": "Договор не говорит «ты заплатишь»: [[kiracı tarafından karşılanır|покрывается арендатором]]. Пассив + *tarafından* — «кем». Ищи *tarafından*: там и ответ, кто платит.",
+                "ex": [
+                  [
+                    "Hasar kiracı tarafından karşılanır.",
+                    "Ущерб покрывается арендатором."
+                  ],
+                  [
+                    "Depozito araç tesliminde iade edilir.",
+                    "Залог возвращается при сдаче машины."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Kiracı* — арендатор (ты), *kiraya veren* — арендодатель (фирма). В договоре вместо «я» и «вы» всегда эти два слова."
+            }
+          ]
+        },
+        {
+          "time": "10:10 · Madde 6",
+          "title": "Ответственность",
+          "caption": "Ты обводишь шестой пункт маркером.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Sözleşme",
+                "ava": "SZ",
+                "tr": "Madde 6.2: Kiracının kusurundan kaynaklanan hasarlarda 7.500 TL'ye kadar olan kısım kiracı tarafından karşılanır.",
+                "ru": "Пункт 6.2: при ущербе по вине арендатора часть до 7500 лир покрывается арендатором."
+              }
+            },
+            {
+              "b": {
+                "who": "Sözleşme",
+                "ava": "SZ",
+                "tr": "Madde 6.4: Teslim tutanağında belirtilmemiş olan hasarların kiracı döneminde oluştuğu kabul edilir.",
+                "ru": "Пункт 6.4: повреждения, не указанные в акте выдачи, считаются возникшими в период аренды."
+              }
+            },
+            {
+              "choice": {
+                "q": "Что значит пункт 6.4?",
+                "opts": [
+                  {
+                    "tr": "Tutanakta yazmayan her çizik benim sayılır. Teslimde aracı birlikte kontrol etmeliyiz.",
+                    "ru": "Любая царапина, которой нет в акте, считается моей. При выдаче нужно осмотреть машину вместе.",
+                    "ok": true,
+                    "then": "Точно. Это та самая ловушка из прошлого раза. Теперь ты знаешь, что просить: совместный осмотр и фото в акте."
+                  },
+                  {
+                    "tr": "Önemli değil, standart bir madde.",
+                    "ru": "Неважно, стандартный пункт.",
+                    "ok": false,
+                    "then": "«Стандартный» — не значит безопасный. *Belirtilmemiş olan hasarlar … kiracı döneminde oluştuğu kabul edilir*: всё, чего нет в акте, — твоё."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Один пункт — три регистра",
+                "left": "разговорно",
+                "right": "юридически",
+                "items": [
+                  {
+                    "tr": "Arabayı çizersen sen ödersin.",
+                    "ru": "Поцарапаешь — заплатишь.",
+                    "pos": 6,
+                    "note": "Как скажет друг."
+                  },
+                  {
+                    "tr": "Kiracı verdiği zararı öder.",
+                    "ru": "Арендатор платит за ущерб, который причинил.",
+                    "pos": 40,
+                    "note": "Нейтрально."
+                  },
+                  {
+                    "tr": "Kiracının verdiği zarar kiracı tarafından karşılanır.",
+                    "ru": "Ущерб, причинённый арендатором, покрывается арендатором.",
+                    "pos": 72,
+                    "note": "Пассив + tarafından."
+                  },
+                  {
+                    "tr": "Kiracının kusurundan kaynaklanan hasarlar kiracı tarafından karşılanır.",
+                    "ru": "Ущерб, возникший по вине арендатора, покрывается арендатором.",
+                    "pos": 96,
+                    "note": "Язык договора."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "причастие: belirtilmemiş olan",
+                "text": "[[belirtilmemiş olan hasarlar|повреждения, которые не были указаны]]: *-mIş olan* — «которые (уже) были / не были сделаны». В договорах так описывают состояние.",
+                "ex": [
+                  [
+                    "Tutanakta belirtilmiş olan hasarlar",
+                    "повреждения, указанные в акте"
+                  ],
+                  [
+                    "Kiracının sorumlu olduğu hasarlar",
+                    "повреждения, за которые отвечает арендатор"
+                  ]
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "belirtilmemiş",
+                "ru": "не указанный",
+                "parts": [
+                  [
+                    "belirt",
+                    "указать",
+                    "корень"
+                  ],
+                  [
+                    "il",
+                    "кем-то",
+                    "пассив"
+                  ],
+                  [
+                    "me",
+                    "не",
+                    "отрицание"
+                  ],
+                  [
+                    "miş",
+                    "уже",
+                    "причастие/перфект"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "time": "10:20 · Madde 8–10",
+          "title": "Пробег, расторжение, форс-мажор",
+          "caption": "Последняя страница: самый мелкий шрифт.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Sözleşme",
+                "ava": "SZ",
+                "tr": "Madde 8: Günlük 300 km sınırı aşıldığında her kilometre için 5 TL ücret alınır.",
+                "ru": "Пункт 8: при превышении лимита 300 км в день взимается 5 лир за каждый километр."
+              }
+            },
+            {
+              "b": {
+                "who": "Sözleşme",
+                "ava": "SZ",
+                "tr": "Madde 9: Sözleşmenin kiracı tarafından süresinden önce feshedilmesi hâlinde kalan sürenin %50'si tahsil edilir.",
+                "ru": "Пункт 9: при досрочном расторжении договора арендатором взимается 50% за оставшийся срок."
+              }
+            },
+            {
+              "choice": {
+                "q": "Ты посчитал маршрут. Хватит лимита?",
+                "opts": [
+                  {
+                    "tr": "Sınır günlük; en uzun günüm 300 km'yi geçmiyor. Yine de sınırın toplam mı, günlük mü hesaplandığını soracağım.",
+                    "ru": "Лимит дневной; самый длинный мой день не больше 300 км. И всё же спрошу, считается лимит в сумме или по дням.",
+                    "ok": true,
+                    "then": "Хороший вопрос: если лимит суммарный (300 × 30 = 9000 км), ты точно в нём. Если дневной — длинный день может стоить денег."
+                  },
+                  {
+                    "tr": "Kilometreye bakmam, yola çıkarım.",
+                    "ru": "На километры не смотрю, просто еду.",
+                    "ok": false,
+                    "then": "5 лир за километр быстро набегают: 100 лишних км — 500 лир. Посчитай маршрут и уточни, как считается лимит."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "map",
+                "title": "Маршрут на месяц",
+                "hint": "нажми на точку",
+                "points": [
+                  {
+                    "id": "ankara",
+                    "tr": "Ankara",
+                    "ru": "Анкара",
+                    "x": 70,
+                    "y": 110,
+                    "note": "Выдача машины в Каваклыдере."
+                  },
+                  {
+                    "id": "kapadokya",
+                    "tr": "Kapadokya",
+                    "ru": "Каппадокия",
+                    "x": 250,
+                    "y": 300,
+                    "note": "≈300 км — ровно дневной лимит."
+                  },
+                  {
+                    "id": "konya",
+                    "tr": "Konya",
+                    "ru": "Конья",
+                    "x": 420,
+                    "y": 110,
+                    "note": "≈230 км от Каппадокии."
+                  },
+                  {
+                    "id": "donus",
+                    "tr": "Dönüş",
+                    "ru": "Возвращение",
+                    "x": 600,
+                    "y": 300,
+                    "note": "≈260 км обратно в Анкару."
+                  }
+                ],
+                "route": [
+                  "ankara",
+                  "kapadokya",
+                  "konya",
+                  "donus"
+                ],
+                "legs": [
+                  "300 km",
+                  "230 km",
+                  "260 km"
+                ],
+                "streets": [],
+                "areas": []
+              }
+            },
+            {
+              "note": {
+                "h": "расторжение и форс-мажор",
+                "text": "[[feshedilmesi hâlinde|в случае расторжения]] — *hâlinde* после номинализации: «в случае, если». [[mücbir sebep|форс-мажор]] — землетрясение, наводнение, перекрытые снегом дороги.",
+                "ex": [
+                  [
+                    "Mücbir sebep hâlinde taraflar sorumlu tutulmaz.",
+                    "При форс-мажоре стороны не несут ответственности."
+                  ],
+                  [
+                    "Erken iade hâlinde ücret iadesi yapılmaz.",
+                    "При досрочном возврате плата не возвращается."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Feshetmek* — расторгнуть договор. Слово арабское, как и многие юридические: *fesih*, *mücbir*, *kusur*."
+            }
+          ]
+        }
+      ],
+      "end": "Договор прочитан: пункт 6.4 — ловушка, пункт 8 — вопрос про лимит, пункт 9 — цена досрочного возврата. Во второй части — разговор с Эдже и пять вопросов письменно.",
+      "goals": [
+        [
+          "İmzalamadan önce okumak için birkaç dakika alabilir miyim?",
+          "Можно несколько минут прочитать перед подписью?"
+        ],
+        [
+          "Hasar kiracı tarafından karşılanır.",
+          "Ущерб покрывается арендатором."
+        ],
+        [
+          "Tutanakta belirtilmemiş olan hasarlar benim sayılıyor.",
+          "Повреждения, не указанные в акте, считаются моими."
+        ],
+        [
+          "Teslimde aracı birlikte kontrol etmeliyiz.",
+          "При выдаче нужно осмотреть машину вместе."
+        ],
+        [
+          "Sınır toplam mı, günlük mü hesaplanıyor?",
+          "Лимит считается в сумме или по дням?"
+        ],
+        [
+          "Erken iade hâlinde ne kadar ödenir?",
+          "Сколько платится при досрочном возврате?"
+        ]
+      ],
+      "words": [
+        [
+          "sözleşme",
+          "договор"
+        ],
+        [
+          "kiracı",
+          "арендатор"
+        ],
+        [
+          "kiraya veren",
+          "арендодатель"
+        ],
+        [
+          "madde",
+          "пункт"
+        ],
+        [
+          "kusur",
+          "вина"
+        ],
+        [
+          "kaynaklanmak",
+          "возникать, вытекать"
+        ],
+        [
+          "karşılamak",
+          "покрывать (расходы)"
+        ],
+        [
+          "kabul edilmek",
+          "считаться"
+        ],
+        [
+          "depozito",
+          "залог"
+        ],
+        [
+          "feshetmek",
+          "расторгнуть"
+        ],
+        [
+          "mücbir sebep",
+          "форс-мажор"
+        ],
+        [
+          "sınır",
+          "лимит"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Bir sözleşmeyi imzalamadan önce baştan sona okur musun?",
+        "ru": "Ты читаешь договор целиком, прежде чем подписать?",
+        "model": "Eskiden okumazdım. Artık en azından sorumluluk ve fesih maddelerini okurum; küçük yazılmış olan kısımlar en önemlisi."
+      },
+      "grammar": {
+        "title": "Пассив в договоре",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Кто платит — по-разному",
+            "steps": [
+              {
+                "label": "Актив",
+                "tr": "Kiracı hasarı öder.",
+                "hl": "öder",
+                "ru": "Арендатор оплачивает ущерб.",
+                "note": "Подлежащее — арендатор."
+              },
+              {
+                "label": "Пассив",
+                "tr": "Hasar ödenir.",
+                "hl": "ödenir",
+                "ru": "Ущерб оплачивается.",
+                "note": "Кто платит — не сказано."
+              },
+              {
+                "label": "+ tarafından",
+                "tr": "Hasar kiracı tarafından ödenir.",
+                "hl": "kiracı tarafından",
+                "ru": "Ущерб оплачивается арендатором.",
+                "note": "tarafından возвращает исполнителя."
+              },
+              {
+                "label": "Договор",
+                "tr": "Kusurdan kaynaklanan hasar kiracı tarafından karşılanır.",
+                "hl": "tarafından karşılanır",
+                "ru": "Ущерб, возникший по вине, покрывается арендатором.",
+                "note": "Причастие + пассив + tarafından."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Какой суффикс пассива?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Чем кончается основа?",
+                "opts": [
+                  {
+                    "label": "Согласным (кроме -l)",
+                    "to": "il"
+                  },
+                  {
+                    "label": "Гласным",
+                    "to": "n"
+                  },
+                  {
+                    "label": "На -l",
+                    "to": "in"
+                  },
+                  {
+                    "label": "etmek-глагол",
+                    "to": "edil"
+                  }
+                ]
+              },
+              "il": {
+                "tr": "yap → yapılır",
+                "ru": "делается",
+                "note": "-Il после согласного."
+              },
+              "n": {
+                "tr": "öde → ödenir",
+                "ru": "оплачивается",
+                "note": "-n после гласного."
+              },
+              "in": {
+                "tr": "bil → bilinir",
+                "ru": "известно",
+                "note": "-In после -l."
+              },
+              "edil": {
+                "tr": "kabul et → kabul edilir",
+                "ru": "считается, принимается",
+                "note": "et → edil: tahsil edilir, iade edilir."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Araç kiralama ofisi",
+        "seconds": 60,
+        "situation": "Эдже ждёт подписи. Ты прочитал договор и хочешь уточнить пункты.",
+        "goal": "Попросить время, пересказать пункт 6.4 и задать вопрос о лимите.",
+        "steps": [
+          "Попроси время прочитать.",
+          "Перескажи пункт 6.4 простыми словами.",
+          "Попроси совместный осмотр машины.",
+          "Спроси, как считается лимит пробега."
+        ],
+        "model": [
+          [
+            "Görevli Ece",
+            "Şuraya imza atmanız yeterli.",
+            "Достаточно расписаться здесь."
+          ],
+          [
+            "Sen",
+            "Önce okumak için birkaç dakika alabilir miyim?",
+            "Можно сначала несколько минут прочитать?"
+          ],
+          [
+            "Sen",
+            "6.4'e göre tutanakta belirtilmemiş olan her hasar benim sayılıyor, değil mi?",
+            "По 6.4 любое повреждение, не указанное в акте, считается моим, верно?"
+          ],
+          [
+            "Görevli Ece",
+            "Evet, teknik olarak öyle.",
+            "Да, формально так."
+          ],
+          [
+            "Sen",
+            "O zaman aracı birlikte kontrol edip fotoğrafları tutanağa ekleyelim.",
+            "Тогда давайте осмотрим машину вместе и приложим фото к акту."
+          ],
+          [
+            "Sen",
+            "Bir de: 300 km sınırı günlük mü, toplam mı hesaplanıyor?",
+            "И ещё: лимит 300 км считается по дням или в сумме?"
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Прочитать договор",
+          "items": [
+            [
+              "… tarafından karşılanır.",
+              "найти, кто платит"
+            ],
+            [
+              "Belirtilmemiş olan hasarlar…",
+              "найти ловушку"
+            ],
+            [
+              "Sınır günlük mü, toplam mı?",
+              "уточнить лимит"
+            ],
+            [
+              "… feshedilmesi hâlinde…",
+              "понять расторжение"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "match",
+          "rubric": "Eşleştirelim.",
+          "type": "matching",
+          "difficulty": 2,
+          "instruction": "Соедини юридическое слово с переводом.",
+          "items": [
+            {
+              "id": "1",
+              "pairs": [
+                {
+                  "left": "kiracı tarafından karşılanır",
+                  "right": "покрывается арендатором"
+                },
+                {
+                  "left": "kusurundan kaynaklanan",
+                  "right": "возникший по его вине"
+                },
+                {
+                  "left": "belirtilmemiş olan hasarlar",
+                  "right": "не указанные повреждения"
+                },
+                {
+                  "left": "süresinden önce feshedilmesi",
+                  "right": "досрочное расторжение"
+                },
+                {
+                  "left": "mücbir sebep",
+                  "right": "форс-мажор"
+                }
+              ],
+              "explanation": "tarafından — кем; -mIş olan — состояние; hâlinde — в случае."
+            }
+          ]
+        },
+        {
+          "kit": "write",
+          "rubric": "Yazalım.",
+          "type": "custom",
+          "difficulty": 3,
+          "instruction": "Перескажи пункты 6.4 и 9 простым турецким (3–4 предложения), как объяснил бы другу.",
+          "items": [
+            {
+              "id": "1",
+              "task": "Madde 6.4 ve 9'u bir arkadaşına sade bir dille anlat.",
+              "model": "Teslimde tutanağa yazılmayan her çizik senin sayılıyor, o yüzden arabayı görevliyle birlikte kontrol et ve fotoğraf çek. Arabayı erken getirirsen kalan günlerin yarısını yine ödüyorsun. Yani hem teslimde dikkatli ol hem de süreyi iyi planla.",
+              "answer": "Teslimde tutanağa yazılmayan her çizik senin sayılıyor, o yüzden arabayı görevliyle birlikte kontrol et ve fotoğraf çek. Arabayı erken getirirsen kalan günlerin yarısını yine ödüyorsun. Yani hem teslimde dikkatli ol hem de süreyi iyi planla.",
+              "explanation": "Пассив договора → актив и «ты»: kabul edilir → senin sayılıyor; tahsil edilir → ödüyorsun."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Эдже объясняет условия по телефону — быстро и на юридическом турецком. Твоя задача: переспросить, понять и отправить пять вопросов письменно, чтобы ответы остались в почте.",
+      "can_do": "Я могу понять объяснение условий на слух и сформулировать вопросы к договору письменно.",
+      "opener": {
+        "skills": [
+          "Понять условия на слух",
+          "Переспросить своими словами",
+          "Задать пять вопросов письменно"
+        ],
+        "grammar": [
+          "причастие: -DIğI / olduğu",
+          "пассив в вопросах",
+          "yani: то есть"
+        ],
+        "words": [
+          "условия и уточнения",
+          "вопросы к договору",
+          "изменения в договоре"
+        ]
+      },
+      "prep": {
+        "q": "Какие вопросы задать прокату? Нажми на знакомые слова.",
+        "chips": [
+          "kontrol",
+          "fotoğraf",
+          "kilometre",
+          "erken",
+          "kar",
+          "depozito"
+        ]
+      },
+      "culture": "Устные обещания в прокате ничего не стоят, если их нет в договоре. Поэтому после звонка — письмо: [[Görüştüğümüz konuları yazılı olarak teyit eder misiniz?|подтвердите письменно то, что мы обсудили?]]",
+      "chapters": [
+        {
+          "time": "Cuma 15:00 · Telefon",
+          "title": "Быстро и юридически",
+          "caption": "Ты попросил отложить подпись до понедельника. Эдже перезванивает.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Görevli Ece",
+                "ava": "GE",
+                "tr": "Kilometre sınırı günlük olarak hesaplanıyor; ancak toplam kullanımın sınırı aşmadığı durumlarda ek ücret alınmıyor.",
+                "ru": "Лимит пробега считается по дням; но если общий пробег лимит не превышает, доплату не берут."
+              }
+            },
+            {
+              "choice": {
+                "q": "Ты не уверен, что понял. Как переспросить?",
+                "opts": [
+                  {
+                    "tr": "Yani bir gün 350 km yapsam bile toplamda 9.000 km'yi geçmediğim sürece ücret ödemiyorum, doğru mu?",
+                    "ru": "То есть даже если в какой-то день я проеду 350 км, пока в сумме не больше 9000, я не плачу, верно?",
+                    "ok": true,
+                    "then": "«Aynen öyle.» *Yani …, doğru mu?* — пересказ своими словами. Лучший способ проверить, что понял."
+                  },
+                  {
+                    "tr": "Anladım.",
+                    "ru": "Понял.",
+                    "ok": false,
+                    "then": "Если не уверен — не говори «понял». Перескажи: *yani …, doğru mu?* Так ошибка выяснится сейчас, а не в счёте."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ece",
+                "ava": "GE",
+                "tr": "Kar nedeniyle yolların kapandığı günler mücbir sebep sayılıyor; o günler için ücret alınmıyor.",
+                "ru": "Дни, когда дороги закрыты из-за снега, считаются форс-мажором; за эти дни плату не берут."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Bunu sözleşmede göremedim. Yazılı olarak teyit eder misiniz?",
+                "ru": "Я не нашёл этого в договоре. Подтвердите, пожалуйста, письменно."
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Как переспросить",
+                "left": "рискованно",
+                "right": "надёжно",
+                "items": [
+                  {
+                    "tr": "Tamam.",
+                    "ru": "Хорошо.",
+                    "pos": 6,
+                    "note": "Непонятно, понял ли ты."
+                  },
+                  {
+                    "tr": "Pardon, tekrar eder misiniz?",
+                    "ru": "Простите, повторите?",
+                    "pos": 36,
+                    "note": "Услышишь то же самое ещё раз."
+                  },
+                  {
+                    "tr": "Yani…, doğru mu?",
+                    "ru": "То есть…, верно?",
+                    "pos": 70,
+                    "note": "Проверка своими словами."
+                  },
+                  {
+                    "tr": "Yani…, doğru mu? Bunu yazılı olarak teyit eder misiniz?",
+                    "ru": "То есть…, верно? Подтвердите письменно?",
+                    "pos": 96,
+                    "note": "Понял и закрепил."
+                  }
+                ]
+              }
+            },
+            {
+              "quirk": "*Aynen öyle* — «именно так». Если слышишь это после своего *yani…*, ты понял правильно."
+            }
+          ]
+        },
+        {
+          "time": "Cuma akşamı · Yazma",
+          "title": "Пять вопросов",
+          "caption": "Письмо в прокат: пять пронумерованных вопросов.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Deniz",
+                "ava": "ED",
+                "tr": "Her soru tek bir maddeye baksın. Madde numarasını da yaz.",
+                "ru": "Пусть каждый вопрос касается одного пункта. И номер пункта напиши."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как сформулировать вопрос к пункту 6.4?",
+                "opts": [
+                  {
+                    "tr": "Madde 6.4: Teslimde birlikte tespit ettiğimiz hasarların fotoğraflarla tutanağa eklenmesi mümkün müdür?",
+                    "ru": "Пункт 6.4: можно ли приложить к акту фото повреждений, которые мы вместе зафиксируем при выдаче?",
+                    "ok": true,
+                    "then": "Вопрос конкретный, с номером пункта и с предложением решения. На такой ответят «да» или «нет», а не общими словами."
+                  },
+                  {
+                    "tr": "6.4 adil değil, değiştirin.",
+                    "ru": "6.4 несправедлив, измените.",
+                    "ok": false,
+                    "then": "Требование без предложения легко отклонить. Спроси о конкретном шаге: *fotoğrafların tutanağa eklenmesi mümkün müdür?*"
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "причастие: -DIğImIz",
+                "text": "[[birlikte tespit ettiğimiz hasarlar|повреждения, которые мы вместе зафиксируем]]: *-DIk* + принадлежность — «которые мы…». С *olduğu* — для «быть»: *kiracının sorumlu olduğu*.",
+                "ex": [
+                  [
+                    "Görüştüğümüz konular",
+                    "вопросы, которые мы обсудили"
+                  ],
+                  [
+                    "Sorumlu olduğum hasarlar",
+                    "повреждения, за которые я отвечаю"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "time": "Pazartesi · İmza",
+          "title": "Изменённый договор",
+          "caption": "Ответ пришёл утром, договор переписан.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Görevli Ece",
+                "ava": "GE",
+                "tr": "Sorularınızı yanıtladık. Teslimde araç birlikte kontrol edilecek ve fotoğraflar tutanağa eklenecek.",
+                "ru": "Мы ответили на ваши вопросы. При выдаче машину осмотрят вместе, фото приложат к акту."
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ece",
+                "ava": "GE",
+                "tr": "Kar madde 10'a eklendi; kilometre sınırının toplam olarak hesaplandığı da yazıldı.",
+                "ru": "Снег добавлен в пункт 10; и записано, что лимит пробега считается в сумме."
+              }
+            },
+            {
+              "choice": {
+                "q": "Теперь можно подписывать?",
+                "opts": [
+                  {
+                    "tr": "Değişen maddeleri tekrar okuyup aracı birlikte kontrol ettikten sonra imzalayacağım.",
+                    "ru": "Перечитаю изменённые пункты, осмотрю машину вместе с вами и потом подпишу.",
+                    "ok": true,
+                    "then": "Осмотр — двенадцать фото, две старые царапины вписаны в акт. Подпись. На этот раз ты знаешь, что подписал."
+                  },
+                  {
+                    "tr": "Evet, okumadan imzalıyorum, artık güveniyorum.",
+                    "ru": "Да, подписываю не читая, теперь доверяю.",
+                    "ok": false,
+                    "then": "Доверяй, но проверяй: изменения могли записать иначе, чем обещали. Перечитай изменённые пункты."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Что платишь при выдаче",
+                "unit": "TL",
+                "hint": "43 000 при выдаче, из них 10 000 залога вернут при сдаче.",
+                "items": [
+                  [
+                    "Аренда: 30 дней × 1100",
+                    33000,
+                    "Плата за месяц."
+                  ],
+                  [
+                    "Залог",
+                    10000,
+                    "Вернут, если ущерба нет."
+                  ]
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "hesaplandığı",
+                "ru": "то, что (он) рассчитывается",
+                "parts": [
+                  [
+                    "hesap",
+                    "счёт",
+                    "корень"
+                  ],
+                  [
+                    "la",
+                    "делать",
+                    "глагол"
+                  ],
+                  [
+                    "n",
+                    "кем-то",
+                    "пассив"
+                  ],
+                  [
+                    "dığ",
+                    "то, что",
+                    "причастие -DIk"
+                  ],
+                  [
+                    "ı",
+                    "его",
+                    "принадлежность"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Teyit etmek* — подтвердить. *Yazılı teyit* — письменное подтверждение: в споре оно весит больше любого звонка."
+            }
+          ]
+        }
+      ],
+      "end": "Условия поняты на слух и переспрошены, пять вопросов отправлены письменно, договор исправлен. Подпись — после осмотра.",
+      "goals": [
+        [
+          "Yani…, doğru mu?",
+          "То есть…, верно?"
+        ],
+        [
+          "Bunu yazılı olarak teyit eder misiniz?",
+          "Подтвердите, пожалуйста, письменно."
+        ],
+        [
+          "Birlikte tespit ettiğimiz hasarlar tutanağa eklensin.",
+          "Пусть повреждения, которые мы зафиксируем вместе, внесут в акт."
+        ],
+        [
+          "Kilometre sınırı toplam olarak mı hesaplanıyor?",
+          "Лимит пробега считается в сумме?"
+        ],
+        [
+          "Kar nedeniyle yolların kapandığı günler mücbir sebep sayılıyor.",
+          "Дни, когда дороги закрыты снегом, считаются форс-мажором."
+        ],
+        [
+          "Değişen maddeleri okuduktan sonra imzalayacağım.",
+          "Подпишу, когда прочитаю изменённые пункты."
+        ]
+      ],
+      "words": [
+        [
+          "yani",
+          "то есть"
+        ],
+        [
+          "aynen öyle",
+          "именно так"
+        ],
+        [
+          "teyit etmek",
+          "подтвердить"
+        ],
+        [
+          "yazılı olarak",
+          "письменно"
+        ],
+        [
+          "tespit etmek",
+          "зафиксировать"
+        ],
+        [
+          "eklemek",
+          "добавить, приложить"
+        ],
+        [
+          "hesaplanmak",
+          "рассчитываться"
+        ],
+        [
+          "toplam olarak",
+          "в сумме"
+        ],
+        [
+          "ek ücret",
+          "доплата"
+        ],
+        [
+          "yanıtlamak",
+          "ответить"
+        ],
+        [
+          "değişen",
+          "изменённый"
+        ],
+        [
+          "imza atmak",
+          "расписаться"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Önemli bir konuyu telefonda konuştuktan sonra yazılı teyit ister misin?",
+        "ru": "После важного телефонного разговора ты просишь письменное подтверждение?",
+        "model": "Artık istiyorum. Telefonda söylenen şeyler unutuluyor; yazılı olarak teyit edilen şeyler ise kalıyor."
+      },
+      "grammar": {
+        "title": "Причастия в договоре",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Из фразы — в определение",
+            "steps": [
+              {
+                "label": "Фраза",
+                "tr": "Hasarları birlikte tespit ettik.",
+                "hl": "tespit ettik",
+                "ru": "Мы вместе зафиксировали повреждения.",
+                "note": "Обычное предложение."
+              },
+              {
+                "label": "-DIğImIz",
+                "tr": "birlikte tespit ettiğimiz hasarlar",
+                "hl": "ettiğimiz",
+                "ru": "повреждения, которые мы вместе зафиксировали",
+                "note": "Предложение стало определением."
+              },
+              {
+                "label": "olduğu",
+                "tr": "kiracının sorumlu olduğu hasarlar",
+                "hl": "olduğu",
+                "ru": "повреждения, за которые отвечает арендатор",
+                "note": "Для «быть» — olduğu."
+              },
+              {
+                "label": "Пассив + причастие",
+                "tr": "tutanakta belirtilmiş olan hasarlar",
+                "hl": "belirtilmiş olan",
+                "ru": "повреждения, указанные в акте",
+                "note": "Без исполнителя: -mIş olan."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "-An или -DIk?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Определяемое слово в фразе — кто?",
+                "opts": [
+                  {
+                    "label": "Подлежащее (делает само)",
+                    "to": "an"
+                  },
+                  {
+                    "label": "Объект (с ним делают)",
+                    "to": "dik"
+                  },
+                  {
+                    "label": "Связь через «быть»",
+                    "to": "oldugu"
+                  },
+                  {
+                    "label": "Состояние, без исполнителя",
+                    "to": "mis"
+                  }
+                ]
+              },
+              "an": {
+                "tr": "kusurdan kaynaklanan hasar",
+                "ru": "ущерб, который возникает по вине",
+                "note": "-An: ущерб сам возникает."
+              },
+              "dik": {
+                "tr": "kiraladığım araç",
+                "ru": "машина, которую я арендовал",
+                "note": "-DIk + принадлежность."
+              },
+              "oldugu": {
+                "tr": "sorumlu olduğum hasarlar",
+                "ru": "повреждения, за которые я отвечаю",
+                "note": "olduğu — «быть»."
+              },
+              "mis": {
+                "tr": "belirtilmemiş olan çizik",
+                "ru": "не указанная царапина",
+                "note": "-mIş olan — состояние."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Telefon · Kiralama ofisi",
+        "seconds": 60,
+        "situation": "Эдже быстро объясняет условия про пробег и снег.",
+        "goal": "Переспросить своими словами и попросить письменного подтверждения.",
+        "steps": [
+          "Перескажи условие о пробеге через yani.",
+          "Спроси, верно ли понял.",
+          "Скажи, что не нашёл условия о снеге в договоре.",
+          "Попроси подтвердить письменно."
+        ],
+        "model": [
+          [
+            "Görevli Ece",
+            "Toplam kullanım sınırı aşmadıkça ek ücret alınmıyor.",
+            "Пока общий пробег не превышает лимит, доплату не берут."
+          ],
+          [
+            "Sen",
+            "Yani bir gün 350 km yapsam bile toplam 9.000'i geçmediğim sürece ödemiyorum?",
+            "То есть даже если день 350 км, пока в сумме не больше 9000, я не плачу?"
+          ],
+          [
+            "Görevli Ece",
+            "Aynen öyle.",
+            "Именно так."
+          ],
+          [
+            "Görevli Ece",
+            "Kar nedeniyle yolların kapandığı günler de mücbir sebep sayılıyor.",
+            "И дни, когда дороги закрыты снегом, считаются форс-мажором."
+          ],
+          [
+            "Sen",
+            "Bunu sözleşmede göremedim.",
+            "Я не нашёл этого в договоре."
+          ],
+          [
+            "Sen",
+            "Görüştüğümüz konuları yazılı olarak teyit eder misiniz?",
+            "Подтвердите письменно то, что мы обсудили?"
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Вопросы к договору",
+          "items": [
+            [
+              "Yani…, doğru mu?",
+              "переспросить"
+            ],
+            [
+              "Yazılı olarak teyit eder misiniz?",
+              "закрепить"
+            ],
+            [
+              "Madde 6.4: … mümkün müdür?",
+              "вопрос по пункту"
+            ],
+            [
+              "Değişen maddeleri okuduktan sonra…",
+              "проверить перед подписью"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "listen",
+          "rubric": "Dinleyelim ve işaretleyelim.",
+          "type": "true_false",
+          "difficulty": 2,
+          "instruction": "Верно или нет по истории?",
+          "items": [
+            {
+              "id": "1",
+              "statement": "Toplam sınır aşılmadıkça ek ücret alınmıyor.",
+              "answer": true,
+              "explanation": "«Toplam kullanımın sınırı aşmadığı durumlarda ek ücret alınmıyor.»"
+            },
+            {
+              "id": "2",
+              "statement": "Kar maddesi baştan beri sözleşmede vardı.",
+              "answer": false,
+              "explanation": "Его добавили в пункт 10 после письма."
+            },
+            {
+              "id": "3",
+              "statement": "Kahraman aracı kontrol etmeden imzalıyor.",
+              "answer": false,
+              "explanation": "Сначала осмотр вместе, двенадцать фото, потом подпись."
+            },
+            {
+              "id": "4",
+              "statement": "Depozito araç tesliminde iade ediliyor.",
+              "answer": true,
+              "explanation": "Залог в 10 000 лир возвращают при сдаче без ущерба."
+            }
+          ]
+        },
+        {
+          "kit": "build",
+          "rubric": "Cümle kuralım.",
+          "type": "build_sentence",
+          "difficulty": 3,
+          "instruction": "Собери предложение из слов.",
+          "items": [
+            {
+              "id": "1",
+              "translation": "Подтвердите, пожалуйста, письменно то, что мы обсудили.",
+              "words": [
+                "Görüştüğümüz",
+                "konuları",
+                "yazılı",
+                "olarak",
+                "teyit",
+                "eder",
+                "misiniz?"
+              ],
+              "distractors": [
+                "görüşen"
+              ],
+              "explanation": "Görüştüğümüz konuları yazılı olarak teyit eder misiniz?"
+            },
+            {
+              "id": "2",
+              "translation": "Ущерб покрывается арендатором.",
+              "words": [
+                "Hasar",
+                "kiracı",
+                "tarafından",
+                "karşılanır."
+              ],
+              "distractors": [
+                "karşılar"
+              ],
+              "explanation": "Hasar kiracı tarafından karşılanır."
+            },
+            {
+              "id": "3",
+              "translation": "Повреждения, за которые я отвечаю.",
+              "words": [
+                "Sorumlu",
+                "olduğum",
+                "hasarlar"
+              ],
+              "distractors": [
+                "olan"
+              ],
+              "explanation": "Sorumlu olduğum hasarlar."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
