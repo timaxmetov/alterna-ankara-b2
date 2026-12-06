@@ -1,0 +1,610 @@
+{
+  "topic": "d.b2.36",
+  "exercises": [
+    {
+      "id": "d.b2.36.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по разговору и статье?",
+      "description": "Doğru mu, yanlış mı?",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Deniz, Ayşe'ye çok sinirlendi.",
+          "answer": false,
+          "explanation": "«Kızmadım aslında… ama kırıldım.»"
+        },
+        {
+          "id": "2",
+          "statement": "Deniz, Ayşe'ye küsmeyecek.",
+          "answer": true,
+          "explanation": "«Küsmeyeceğim ama, o kadar da değil.»"
+        },
+        {
+          "id": "3",
+          "statement": "Elif'e göre psikologlar duyguları hâlâ iyi ve kötü diye ayırıyor.",
+          "answer": false,
+          "explanation": "«Psikologlar artık duyguları … ikiye ayırmıyor.»"
+        },
+        {
+          "id": "4",
+          "statement": "Eğitimden sonra katılımcılar daha çok duygu kelimesi yazdı.",
+          "answer": true,
+          "explanation": "«…liste neredeyse iki katına çıktı.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.36.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "custom",
+      "instruction": "В каждом предложении одна ошибка. Напиши исправленный вариант.",
+      "description": "Hatayı düzeltelim.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Ayşe'yi biraz kırıldım.",
+          "model": "Ayşe'ye biraz kırıldım.",
+          "answer": "Ayşe'ye biraz kırıldım.",
+          "explanation": "Kırılmak требует дательного: kime? — Ayşe'ye."
+        },
+        {
+          "id": "2",
+          "task": "Bu durumu çok utandım.",
+          "model": "Bu durumdan çok utandım.",
+          "answer": "Bu durumdan çok utandım.",
+          "explanation": "Utanmak требует исходного: neden? — durumdan."
+        },
+        {
+          "id": "3",
+          "task": "Yüzü utançtan kırkırmızı oldu.",
+          "model": "Yüzü utançtan kıpkırmızı oldu.",
+          "answer": "Yüzü utançtan kıpkırmızı oldu.",
+          "explanation": "Усиленная форма — kıpkırmızı."
+        },
+        {
+          "id": "4",
+          "task": "Ayşe özür diledi, oysa artık kırgın değilim.",
+          "model": "Ayşe özür diledi, bu yüzden artık kırgın değilim.",
+          "answer": "Ayşe özür diledi, bu yüzden artık kırgın değilim.",
+          "explanation": "Здесь причина, а не контраст: bu yüzden, не oysa."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.36.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Gökyüzü masmavi, kuğular bembeyaz.",
+          "options": [
+            "Обидеться — очень естественно.",
+            "обидеться",
+            "Небо синее-синее, лебеди белоснежные.",
+            "белоснежный"
+          ],
+          "answer": 2,
+          "explanation": "Gökyüzü masmavi, kuğular bembeyaz. — Небо синее-синее, лебеди белоснежные."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "masmavi",
+          "options": [
+            "зрелый",
+            "перестать разговаривать",
+            "надуться",
+            "синий-синий"
+          ],
+          "answer": 3,
+          "explanation": "masmavi — синий-синий"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "kırılgan",
+          "options": [
+            "расстроиться",
+            "словарный запас",
+            "ранимый",
+            "Обидеться — очень естественно."
+          ],
+          "answer": 2,
+          "explanation": "kırılgan — ранимый"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Kızmadım ama kırıldım.",
+          "options": [
+            "А между тем словарь у нас бедный.",
+            "словарный запас",
+            "Я не разозлилась, но мне обидно.",
+            "синий-синий"
+          ],
+          "answer": 2,
+          "explanation": "Kızmadım ama kırıldım. — Я не разозлилась, но мне обидно."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "öfkelenmek",
+          "options": [
+            "прийти в ярость",
+            "надуться",
+            "обидеться",
+            "словарный запас"
+          ],
+          "answer": 0,
+          "explanation": "öfkelenmek — прийти в ярость"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.36.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Duyguların tonları",
+      "description": "Парк Кугулу в Чанкае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Sabah biraz bozuldum, şimdi daha çok kırgınım. Küsmeyeceğim ama, o kadar da değil.",
+            "ru": "Утром я немного расстроилась, а сейчас скорее обижена. Но ссориться не буду, не до такой степени."
+          },
+          "options": [
+            {
+              "tr": "Anlıyorum, kırılman çok doğal; on beş yıl az değil. Küsmemen de çok olgun. İstersen ona nasıl hissettiğini sakin bir dille söyleyebilirsin.",
+              "ru": "Понимаю, обидеться — очень естественно; пятнадцать лет — не шутка. И то, что ты не ссоришься, — очень зрело. Если хочешь, можешь спокойно сказать ей, что чувствуешь."
+            },
+            {
+              "tr": "Vay, çok sinirlenmişsin! Ben olsam küserdim.",
+              "ru": "Ого, ты очень разозлилась! Я бы на твоём месте перестал с ней разговаривать.",
+              "hint": "Дениз хмурится: Sinirlenmedim ki. Она сказала kırıldım, а не sinirlendim — повтори её слово, не усиливай."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Anlıyorum, kırılman çok doğal; on beş yıl az değil. Küsmemen de çok olgun. İstersen ona nasıl hissettiğini sakin bir dille söyleyebilirsin. — Понимаю, обидеться — очень естественно; пятнадцать лет — не шутка. И то, что ты не ссоришься, — очень зрело. Если хочешь, можешь спокойно сказать ей, что чувствуешь."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Küçük çalışmamızda katılımcılardan bir dakikada aklına gelen duygu kelimelerini yazmasını istedik. Kısa bir eğitimden sonra liste neredeyse iki katına çıktı.",
+            "ru": "В нашем небольшом исследовании мы просили участников за минуту записать все слова о чувствах, которые придут в голову. После короткого тренинга список почти удвоился."
+          },
+          "options": [
+            {
+              "tr": "Artık duyguları sadece iyi ve kötü diye ayırmıyoruz; oysa kelime dağarcığımız dar. Duygumuza doğru adı verince onu daha kolay yönetiyoruz.",
+              "ru": "Мы больше не делим чувства только на хорошие и плохие; а между тем словарь у нас бедный. Когда даём чувству точное имя, легче с ним справляемся."
+            },
+            {
+              "tr": "Psikologlar duyguların kötü olduğunu söylüyor.",
+              "ru": "Психологи говорят, что чувства — это плохо.",
+              "hint": "Наоборот: статья о том, что чувства важно точно называть. Перечитай: duygusuna doğru ismi verebilen kişi…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Artık duyguları sadece iyi ve kötü diye ayırmıyoruz; oysa kelime dağarcığımız dar. Duygumuza doğru adı verince onu daha kolay yönetiyoruz. — Мы больше не делим чувства только на хорошие и плохие; а между тем словарь у нас бедный. Когда даём чувству точное имя, легче с ним справляемся."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Bak, gökyüzü masmavi, kuğular bembeyaz. Sanki hiçbir şey olmamış gibi.",
+            "ru": "Смотри, небо синее-синее, лебеди белоснежные. Как будто ничего и не было."
+          },
+          "options": [
+            {
+              "tr": "Ağaçlar da yemyeşil. Belki Ayşe de şu an kıpkırmızı bir yüzle sana yazacak mesajı düşünüyordur.",
+              "ru": "И деревья зелёные-зелёные. Может, Айше сейчас, покраснев до ушей, обдумывает сообщение тебе."
+            },
+            {
+              "tr": "Evet, hava iyi.",
+              "ru": "Да, погода хорошая.",
+              "hint": "Можно ярче: подхвати её приём — ağaçlar da yemyeşil, kıpkırmızı bir yüzle…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ağaçlar da yemyeşil. Belki Ayşe de şu an kıpkırmızı bir yüzle sana yazacak mesajı düşünüyordur. — И деревья зелёные-зелёные. Может, Айше сейчас, покраснев до ушей, обдумывает сообщение тебе."
+        }
+      ],
+      "final": {
+        "tr": "Bak, gökyüzü masmavi, kuğular bembeyaz. Sanki hiçbir şey olmamış gibi.",
+        "ru": "Смотри, небо синее-синее, лебеди белоснежные. Как будто ничего и не было."
+      },
+      "character": {
+        "name": "Kuğulu Park",
+        "role": "Парк Кугулу в Чанкае"
+      }
+    },
+    {
+      "id": "d.b2.36.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«kıpkırmızı» — это…",
+          "options": [
+            "расстроиться",
+            "Небо синее-синее, лебеди белоснежные.",
+            "ярко-красный",
+            "побледнеть"
+          ],
+          "answer": 2,
+          "explanation": "kıpkırmızı — ярко-красный"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «побледнеть»?",
+          "options": [
+            "Artık duyguları iyi ve kötü diye ayırmıyoruz.",
+            "sapsarı kesilmek",
+            "bozulmak",
+            "öfkelenmek"
+          ],
+          "answer": 1,
+          "explanation": "sapsarı kesilmek — побледнеть"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«yönetmek» — это…",
+          "options": [
+            "управлять, справляться",
+            "Небо синее-синее, лебеди белоснежные.",
+            "зрелый",
+            "обиженный"
+          ],
+          "answer": 0,
+          "explanation": "yönetmek — управлять, справляться"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Artık duyguları iyi ve kötü diye ayırmıyoruz.» — это…",
+          "options": [
+            "Мы больше не делим чувства на хорошие и плохие.",
+            "синий-синий",
+            "обидеться",
+            "перестать разговаривать"
+          ],
+          "answer": 0,
+          "explanation": "Artık duyguları iyi ve kötü diye ayırmıyoruz. — Мы больше не делим чувства на хорошие и плохие."
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«masmavi» — это…",
+          "options": [
+            "обидеться",
+            "зрелый",
+            "словарный запас",
+            "синий-синий"
+          ],
+          "answer": 3,
+          "explanation": "masmavi — синий-синий"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.36.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по голосовому Айше и словам Дениз?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Ayşe o gün hastanedeydi.",
+          "answer": true,
+          "explanation": "«…bütün gün hastanedeydik.»"
+        },
+        {
+          "id": "2",
+          "statement": "Ayşe doğum gününü bilerek unuttu.",
+          "answer": false,
+          "explanation": "Мама попала в больницу, она даже в телефон не смотрела."
+        },
+        {
+          "id": "3",
+          "statement": "Deniz hâlâ Ayşe'ye çok kırgın.",
+          "answer": false,
+          "explanation": "«Artık kırgın değilim…»"
+        },
+        {
+          "id": "4",
+          "statement": "Deniz'in içi biraz buruk.",
+          "answer": true,
+          "explanation": "«…içim biraz buruk.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.36.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши дневниковую запись (4–5 предложений): три чувства за день, у каждого — причина. Используй artık или oysa.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Bir günlük sayfası yazın: üç duygu ve nedenleri.",
+          "model": "Sabah bir e-postaya cevap gelmeyince biraz huzursuz oldum. Öğlen cevap geldi ve rahatladım; oysa bütün sabah en kötüsünü düşünmüştüm. Akşam eski bir fotoğraf bulunca içim buruk ama sıcacık oldu. Artık küçük şeyleri bu kadar büyütmeyeceğim.",
+          "answer": "Sabah bir e-postaya cevap gelmeyince biraz huzursuz oldum. Öğlen cevap geldi ve rahatladım; oysa bütün sabah en kötüsünü düşünmüştüm. Akşam eski bir fotoğraf bulunca içim buruk ama sıcacık oldu. Artık küçük şeyleri bu kadar büyütmeyeceğim.",
+          "explanation": "Три точных чувства, причины, oysa и artık."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.36.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Artık kırgın değilim, ama içim buruk.",
+          "options": [
+            "успокоиться",
+            "Я больше не обижена, но на душе горько-сладко.",
+            "горько-сладкий",
+            "ходить мрачным"
+          ],
+          "answer": 1,
+          "explanation": "Artık kırgın değilim, ama içim buruk. — Я больше не обижена, но на душе горько-сладко."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Deniz'le konuşunca rahatladım.",
+          "options": [
+            "горько-сладкий",
+            "На душе было горько, но тепло.",
+            "уютно-тёплый",
+            "Поговорив с Дениз, я успокоился."
+          ],
+          "answer": 3,
+          "explanation": "Deniz'le konuşunca rahatladım. — Поговорив с Дениз, я успокоился."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "mahcup",
+          "options": [
+            "затаить обиду",
+            "На душе было горько, но тепло.",
+            "смущённый",
+            "беспокойный"
+          ],
+          "answer": 2,
+          "explanation": "mahcup — смущённый"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "sıcacık",
+          "options": [
+            "горько-сладкий",
+            "уютно-тёплый",
+            "не обессудь",
+            "На душе было горько, но тепло."
+          ],
+          "answer": 1,
+          "explanation": "sıcacık — уютно-тёплый"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "surat asmak",
+          "options": [
+            "затаить обиду",
+            "не обессудь",
+            "ходить мрачным",
+            "Я больше не обижена, но на душе горько-сладко."
+          ],
+          "answer": 2,
+          "explanation": "surat asmak — ходить мрачным"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.36.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Duyguların tonları",
+      "description": "Парк Кугулу в Чанкае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Artık kırgın değilim… ama tuhaf, içim biraz buruk. Annesi için endişelendim, bir de kendimi bencil hissettim.",
+            "ru": "Я больше не обижена… но странно, на душе как-то горько-сладко. За её маму я переживаю, а ещё чувствую себя эгоисткой."
+          },
+          "options": [
+            {
+              "tr": "Bencil değilsin; nedenini bilmeden kırılman çok doğaldı. Artık biliyorsun, kırgınlık geçti; buruk hissetmen de annesi için üzülmenden. Ona hem geçmiş olsun de hem de seni anladığını söyle.",
+              "ru": "Ты не эгоистка; обидеться, не зная причины, было вполне естественно. Теперь ты знаешь — обида прошла; а горечь — оттого, что переживаешь за её маму. Скажи ей и «скорейшего выздоровления», и что понимаешь её."
+            },
+            {
+              "tr": "Bak, haklıymışsın, Ayşe kötü bir arkadaş.",
+              "ru": "Видишь, ты была права: Айше — плохая подруга.",
+              "hint": "Наоборот: у Айше была серьёзная причина. Помоги назвать новое чувство: kırgınlık geçti, içim buruk."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bencil değilsin; nedenini bilmeden kırılman çok doğaldı. Artık biliyorsun, kırgınlık geçti; buruk hissetmen de annesi için üzülmenden. Ona hem geçmiş olsun de hem de seni anladığını söyle. — Ты не эгоистка; обидеться, не зная причины, было вполне естественно. Теперь ты знаешь — обида прошла; а горечь — оттого, что переживаешь за её маму. Скажи ей и «скорейшего выздоровления», и что понимаешь её."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Sen bu hafta toplantıdan sonra suratını asmıştın. Ne olmuştu?",
+            "ru": "Ты на этой неделе после совещания ходил мрачный. Что случилось?"
+          },
+          "options": [
+            {
+              "tr": "Selin Hanım benim fikrimi kendi fikri gibi sundu. Sinirlenmedim aslında; daha çok içerledim. Herkes onu tebrik etti, oysa ben bir hafta o fikir üzerinde çalışmıştım.",
+              "ru": "Селин-ханым представила мою идею как свою. Я, честно говоря, не разозлился; скорее затаил обиду. Все её поздравляли, а ведь я неделю над этой идеей работал."
+            },
+            {
+              "tr": "Çok kötüydü, öyle işte.",
+              "ru": "Было очень плохо, вот и всё.",
+              "hint": "Дениз не поймёт, что случилось. Назови и событие, и точное чувство: sinirlenmedim; daha çok içerledim."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Selin Hanım benim fikrimi kendi fikri gibi sundu. Sinirlenmedim aslında; daha çok içerledim. Herkes onu tebrik etti, oysa ben bir hafta o fikir üzerinde çalışmıştım. — Селин-ханым представила мою идею как свою. Я, честно говоря, не разозлился; скорее затаил обиду. Все её поздравляли, а ведь я неделю над этой идеей работал."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Günlükte \"iyiydi, kötüydü\" yazma. Her duyguya bir isim ve bir neden ver; bir hafta sonra farkı göreceksin.",
+            "ru": "В дневнике не пиши «было хорошо, было плохо». Дай каждому чувству имя и причину; через неделю увидишь разницу."
+          },
+          "options": [
+            {
+              "tr": "Sabah Selin Hanım'a içerlediğimi fark ettim; oysa dün sadece yorgun sandım. Öğlen Deniz'le konuşunca rahatladım. Akşam annemi arayınca içim buruk ama sıcacık oldu.",
+              "ru": "Утром я заметил, что затаил обиду на Селин-ханым, а вчера думал, что просто устал. Днём, поговорив с Дениз, я успокоился. Вечером, позвонив маме, почувствовал на душе горечь, но и тепло."
+            },
+            {
+              "tr": "Bugün bazen iyiydim, bazen kötüydüm.",
+              "ru": "Сегодня мне было то хорошо, то плохо.",
+              "hint": "Это как раз то, чего Элиф просила избегать. Назови чувства: içerledim, rahatladım, içim buruk…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sabah Selin Hanım'a içerlediğimi fark ettim; oysa dün sadece yorgun sandım. Öğlen Deniz'le konuşunca rahatladım. Akşam annemi arayınca içim buruk ama sıcacık oldu. — Утром я заметил, что затаил обиду на Селин-ханым, а вчера думал, что просто устал. Днём, поговорив с Дениз, я успокоился. Вечером, позвонив маме, почувствовал на душе горечь, но и тепло."
+        }
+      ],
+      "final": {
+        "tr": "Günlükte \"iyiydi, kötüydü\" yazma. Her duyguya bir isim ve bir neden ver; bir hafta sonra farkı göreceksin.",
+        "ru": "В дневнике не пиши «было хорошо, было плохо». Дай каждому чувству имя и причину; через неделю увидишь разницу."
+      },
+      "character": {
+        "name": "Kuğulu Park",
+        "role": "Парк Кугулу в Чанкае"
+      }
+    },
+    {
+      "id": "d.b2.36.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«surat asmak» — это…",
+          "options": [
+            "ходить мрачным",
+            "смущённый",
+            "успокоиться",
+            "горько-сладкий"
+          ],
+          "answer": 0,
+          "explanation": "surat asmak — ходить мрачным"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Sinirlenmedim; daha çok içerledim.» — это…",
+          "options": [
+            "горько-сладкий",
+            "Я не разозлился; скорее затаил обиду.",
+            "смущённый",
+            "затаить обиду"
+          ],
+          "answer": 1,
+          "explanation": "Sinirlenmedim; daha çok içerledim. — Я не разозлился; скорее затаил обиду."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«huzursuz» — это…",
+          "options": [
+            "беспокойный",
+            "не обессудь",
+            "успокоиться",
+            "разочарование"
+          ],
+          "answer": 0,
+          "explanation": "huzursuz — беспокойный"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «затаить обиду»?",
+          "options": [
+            "içerlemek",
+            "rahatlamak",
+            "endişelenmek",
+            "rahatsızlanmak"
+          ],
+          "answer": 0,
+          "explanation": "içerlemek — затаить обиду"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«buruk» — это…",
+          "options": [
+            "горько-сладкий",
+            "Я не разозлился; скорее затаил обиду.",
+            "беспокойный",
+            "ходить мрачным"
+          ],
+          "answer": 0,
+          "explanation": "buruk — горько-сладкий"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "id": "d.b2.36",
+  "day": 36,
+  "title_ru": "Оттенки чувств",
+  "title_tr": "Duyguların tonları",
+  "place_ru": "Парк Кугулу в Чанкае",
+  "place_tr": "Kuğulu Park",
+  "can_do": "Я могу различать близкие эмоции и выбирать точное слово.",
+  "design": { "name": "b2-duygu", "accent": "#9c3127" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Дениз сидит на лавочке в парке Кугулу и смотрит на лебедей. Подруга Айше забыла про её день рождения. «Kızmadım… ama kırıldım», — говорит Дениз. Ты хочешь поддержать её — и вдруг понимаешь, что твой турецкий знает только «üzgün».",
+      "can_do": "Я могу понять, чем отличаются близкие чувства, и выбрать точное слово.",
+      "opener": {
+        "skills": ["Различить kırılmak и bozulmak", "Поддержать точным словом", "Понять статью о чувствах"],
+        "grammar": ["artık: уже, больше не", "oysa: а между тем", "masmavi: усиленные прилагательные"],
+        "words": ["обида и досада", "сила чувства", "поведение"]
+      },
+      "prep": { "q": "Какие слова о чувствах ты знаешь? Нажми на знакомые.", "chips": ["mutlu", "üzgün", "kızgın", "korkmuş", "şaşkın", "yorgun"] },
+      "culture": "В турецком обиду различают тонко. [[Kırılmak|обидеться без ссоры]] — тебя задели, но ты молчишь. [[Bozulmak|расстроиться]] — испортилось настроение. [[Küsmek|перестать разговаривать]] — уже настоящая размолвка. Сказать *kırıldım* — честно, но без нападения.",
+      "chapters": [
+        {
+          "time": "Cumartesi 15:00 · Kuğulu Park",
+          "title": "На лавочке",
+          "caption": "Лебеди скользят по пруду, Дениз молчит.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Ayşe doğum günümü unutmuş. Kızmadım aslında… ama kırıldım. On beş yıllık arkadaşım.", "ru": "Айше забыла про мой день рождения. Я вообще-то не разозлилась… но мне обидно. Пятнадцать лет дружим." } },
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Sabah biraz bozuldum, şimdi daha çok kırgınım. Küsmeyeceğim ama, o kadar da değil.", "ru": "Утром я немного расстроилась, а сейчас скорее обижена. Но ссориться не буду, не до такой степени." } },
+            { "choice": {
+                "q": "Как поддержать Дениз точным словом?",
+                "opts": [
+                  { "tr": "Anlıyorum, kırılman çok doğal; on beş yıl az değil. Küsmemen de çok olgun. İstersen ona nasıl hissettiğini sakin bir dille söyleyebilirsin.", "ru": "Понимаю, обидеться — очень естественно; пятнадцать лет — не шутка. И то, что ты не ссоришься, — очень зрело. Если хочешь, можешь спокойно сказать ей, что чувствуешь.", "ok": true, "then": "Дениз впервые за день улыбается: «Sen beni anladın.» Ты повторил её точное слово — *kırılmak* — и не преувеличил." },
+                  { "tr": "Vay, çok sinirlenmişsin! Ben olsam küserdim.", "ru": "Ого, ты очень разозлилась! Я бы на твоём месте перестал с ней разговаривать.", "ok": false, "then": "Дениз хмурится: «Sinirlenmedim ki.» Она сказала *kırıldım*, а не *sinirlendim* — повтори её слово, не усиливай." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Обида по силе", "left": "слабо", "right": "сильно",
+                "items": [
+                  { "tr": "bozulmak", "ru": "расстроиться", "pos": 10, "note": "Настроение испортилось." },
+                  { "tr": "kırılmak", "ru": "обидеться (молча)", "pos": 34, "note": "Задели, но без ссоры." },
+                  { "tr": "darılmak", "ru": "надуться", "pos": 58, "note": "Обида видна." },
+                  { "tr": "küsmek", "ru": "перестать разговаривать", "pos": 80, "note": "Размолвка." },
+                  { "tr": "öfkelenmek", "ru": "прийти в ярость", "pos": 96, "note": "Гнев." }
+                ]
+            } },
+            { "note": { "h": "kırılmak или bozulmak", "text": "[[kırıldım|мне обидно]] — обида на человека: *Ayşe'ye kırıldım*. [[bozuldum|я расстроился]] — испортилось настроение, часто от ситуации: *maç kaybedilince bozuldum*.", "ex": [["Arkadaşıma kırıldım ama söylemedim.", "Я обиделся на друга, но не сказал."], ["Yağmur yağınca piknik iptal oldu, biraz bozuldum.", "Пошёл дождь, пикник отменили — я немного расстроился."]] } },
+            { "quirk": "*Kırgın* — «обиженный», от *kırılmak* «разбиться»: обида в турецком — как треснувшая чашка." }
+          ]
+        },
+        {
+          "time": "15:30 · Telefon",
+          "title": "Статья Элиф",
+          "caption": "Ты вспоминаешь статью, которую Элиф написала для научно-популярного сайта.",
+          "blocks": [
+            { "b": { "who": "Elif'in yazısı", "ava": "EL", "tr": "Psikologlar artık duyguları \"iyi\" ve \"kötü\" diye ikiye ayırmıyor; oysa çoğumuz hâlâ sadece \"üzgünüm\" ya da \"sinirliyim\" diyoruz. Duygusuna doğru ismi verebilen kişi onu daha kolay yönetiyor.", "ru": "Психологи больше не делят эмоции на «хорошие» и «плохие»; а между тем многие из нас по-прежнему говорят только «мне грустно» или «я злюсь». Тот, кто может дать своему чувству точное название, легче с ним справляется." } },
+            { "b": { "who": "Elif'in yazısı", "ava": "EL", "tr": "Küçük çalışmamızda katılımcılardan bir dakikada aklına gelen duygu kelimelerini yazmasını istedik. Kısa bir eğitimden sonra liste neredeyse iki katına çıktı.", "ru": "В нашем небольшом исследовании мы просили участников за минуту записать все слова о чувствах, которые придут в голову. После короткого тренинга список почти удвоился." } },
+            { "choice": {
+                "q": "Как пересказать главную мысль статьи?",
+                "opts": [
+                  { "tr": "Artık duyguları sadece iyi ve kötü diye ayırmıyoruz; oysa kelime dağarcığımız dar. Duygumuza doğru adı verince onu daha kolay yönetiyoruz.", "ru": "Мы больше не делим чувства только на хорошие и плохие; а между тем словарь у нас бедный. Когда даём чувству точное имя, легче с ним справляемся.", "ok": true, "then": "Дениз задумчиво: «Yani benimki kırgınlık, öfke değil. Bu bile rahatlatıyor.» Пересказ с *artık* и *oysa* лёг точно в её ситуацию." },
+                  { "tr": "Psikologlar duyguların kötü olduğunu söylüyor.", "ru": "Психологи говорят, что чувства — это плохо.", "ok": false, "then": "Наоборот: статья о том, что чувства важно точно *называть*. Перечитай: *duygusuna doğru ismi verebilen kişi…*" }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Слов о чувствах за минуту", "unit": "сл.", "total": false, "hint": "После короткого тренинга участники называли больше чем вдвое больше слов. Данные исследования Элиф — внутри истории.", "items": [["До тренинга", 6, "В основном mutlu, üzgün, kızgın."], ["После тренинга", 14, "Появились kırgın, buruk, mahcup."]] } },
+            { "note": { "h": "artık и oysa", "text": "[[artık|теперь уже, больше не]] отмечает перемену. [[oysa|а между тем]] сталкивает её с тем, что осталось по-старому.", "ex": [["Artık ona kırgın değilim.", "Я на неё больше не обижена."], ["Herkes güçlü olduğumu sanıyor; oysa içten içe çok kırılganım.", "Все думают, что я сильная; а на самом деле я очень ранимая."]] } },
+            { "quirk": "*Kelime dağarcığı* — словарный запас; *dağarcık* — старинная пастушья сумка." }
+          ]
+        },
+        {
+          "time": "16:00 · Göletin kenarı",
+          "title": "Небо masmavi",
+          "caption": "Солнце выходит, Дениз оттаивает.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Bak, gökyüzü masmavi, kuğular bembeyaz. Sanki hiçbir şey olmamış gibi.", "ru": "Смотри, небо синее-синее, лебеди белоснежные. Как будто ничего и не было." } },
+            { "choice": {
+                "q": "Как продолжить в её тоне?",
+                "opts": [
+                  { "tr": "Ağaçlar da yemyeşil. Belki Ayşe de şu an kıpkırmızı bir yüzle sana yazacak mesajı düşünüyordur.", "ru": "И деревья зелёные-зелёные. Может, Айше сейчас, покраснев до ушей, обдумывает сообщение тебе.", "ok": true, "then": "Дениз смеётся вслух: «Kıpkırmızı Ayşe, tam onu hayal ettim!» Усиленные прилагательные сделали картинку и шутку." },
+                  { "tr": "Evet, hava iyi.", "ru": "Да, погода хорошая.", "ok": false, "then": "Можно ярче: подхвати её приём — *ağaçlar da yemyeşil*, *kıpkırmızı bir yüzle*…" }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "masmavi", "ru": "синий-синий", "parts": [["mas", "совсем", "усилительный слог"], ["mavi", "синий", "прилагательное"]] } },
+            { "note": { "h": "усиленные прилагательные", "text": "[[masmavi|синий-синий]], [[bembeyaz|белоснежный]], [[kıpkırmızı|ярко-красный]] — первый слог повторяется и получает *m, p, r* или *s*. Форму каждого слова лучше запомнить.", "ex": [["Utançtan kıpkırmızı oldu.", "Он покраснел от стыда до ушей."], ["Haber karşısında sapsarı kesildi.", "Услышав новость, она побледнела как полотно."]] } },
+            { "quirk": "*Sapsarı kesilmek* — дословно «стать совсем жёлтым»: так в турецком бледнеют от страха." }
+          ]
+        }
+      ],
+      "end": "Ты понял разницу между *bozulmak*, *kırılmak* и *küsmek*, поддержал Дениз её же точным словом, пересказал статью с *artık* и *oysa* и раскрасил разговор усиленными прилагательными. Во второй части — голосовое от Айше и дневниковая запись.",
+      "goals": [
+        ["Kızmadım ama kırıldım.", "Я не разозлилась, но мне обидно."],
+        ["Kırılman çok doğal.", "Обидеться — очень естественно."],
+        ["Küsmemen çok olgun.", "То, что ты не ссоришься, — очень зрело."],
+        ["Artık duyguları iyi ve kötü diye ayırmıyoruz.", "Мы больше не делим чувства на хорошие и плохие."],
+        ["Oysa kelime dağarcığımız dar.", "А между тем словарь у нас бедный."],
+        ["Gökyüzü masmavi, kuğular bembeyaz.", "Небо синее-синее, лебеди белоснежные."]
+      ],
+      "words": [
+        ["kırılmak", "обидеться"],
+        ["kırgın", "обиженный"],
+        ["bozulmak", "расстроиться"],
+        ["darılmak", "надуться"],
+        ["küsmek", "перестать разговаривать"],
+        ["öfkelenmek", "прийти в ярость"],
+        ["olgun", "зрелый"],
+        ["kırılgan", "ранимый"],
+        ["yönetmek", "управлять, справляться"],
+        ["kelime dağarcığı", "словарный запас"],
+        ["masmavi", "синий-синий"],
+        ["bembeyaz", "белоснежный"],
+        ["kıpkırmızı", "ярко-красный"],
+        ["sapsarı kesilmek", "побледнеть"]
+      ],
+      "yasiz": {
+        "tr": "En son ne zaman birine kırıldın? Ona söyledin mi?",
+        "ru": "Когда ты в последний раз обиделся на кого-то? Ты ему сказал?",
+        "model": "Geçen ay bir arkadaşım planımızı son dakika iptal etti. Önce biraz bozuldum, sonra kırıldım; ama söyledim ve artık aramızda bir sorun yok."
+      },
+      "grammar": {
+        "title": "Точное слово для чувства",
+        "viz": [
+          { "type": "steps", "title": "Как назвать чувство точно", "steps": [
+            { "label": "Что случилось", "tr": "Ayşe doğum günümü unuttu.", "hl": "unuttu", "ru": "Айше забыла про мой день рождения.", "note": "Факт." },
+            { "label": "Чувство", "tr": "Kızmadım ama kırıldım.", "hl": "kırıldım", "ru": "Я не разозлилась, но обиделась.", "note": "Точное слово." },
+            { "label": "Перемена", "tr": "Artık o kadar kırgın değilim.", "hl": "Artık", "ru": "Теперь я уже не так обижена.", "note": "artık." },
+            { "label": "Контраст", "tr": "Oysa sabah çok bozulmuştum.", "hl": "Oysa", "ru": "А утром я была очень расстроена.", "note": "oysa." }
+          ] },
+          { "type": "flow", "title": "Какое слово выбрать?", "start": "q", "nodes": {
+            "q": { "q": "Что ты чувствуешь?", "opts": [{ "label": "Настроение испорчено", "to": "bozul" }, { "label": "Задели, молчу", "to": "kiril" }, { "label": "Не разговариваю", "to": "kus" }, { "label": "Стыдно", "to": "utan" }] },
+            "bozul": { "tr": "Maç kaybedilince biraz bozuldum.", "ru": "Когда матч проиграли, я немного расстроился.", "note": "bozulmak." },
+            "kiril": { "tr": "Sözlerine çok kırıldım.", "ru": "Меня очень задели её слова.", "note": "kırılmak + дательный." },
+            "kus": { "tr": "İki gündür birbirimize küsüz.", "ru": "Мы два дня не разговариваем.", "note": "küsmek." },
+            "utan": { "tr": "Yüzüm kıpkırmızı oldu, çok utandım.", "ru": "Я покраснел до ушей, было очень стыдно.", "note": "utanmak + исходный." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Kuğulu Park, bank", "seconds": 60,
+        "situation": "Дениз спрашивает, как бы ты поступил на её месте.",
+        "goal": "Поддержать точным словом и дать мягкий совет.",
+        "steps": ["Назови её чувство точно.", "Признай, что это нормально.", "Предложи спокойно сказать.", "Закончи на светлой ноте."],
+        "model": [
+          ["Deniz", "Sence ne yapmalıyım?", "Как думаешь, что мне делать?"],
+          ["Sen", "Bence sen kızgın değil, kırgınsın.", "По-моему, ты не злишься, а обижена."],
+          ["Sen", "Bu çok doğal; on beş yıl az değil.", "Это очень естественно; пятнадцать лет — не мало."],
+          ["Sen", "Ona sakin bir dille kırıldığını söyleyebilirsin.", "Можешь спокойно сказать ей, что тебе обидно."],
+          ["Deniz", "Haklısın, küsmek bana göre değil.", "Ты прав, ссориться — не моё."],
+          ["Sen", "Hem bak, gökyüzü masmavi; gün daha bitmedi.", "И смотри, небо синее-синее; день ещё не кончился."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Оттенки обиды", "items": [["bozulmak → kırılmak → küsmek", "сила"], ["… -A kırıldım", "на кого"], ["Artık …; oysa …", "перемена и контраст"], ["masmavi, bembeyaz", "усиление"]] }
+      ],
+      "practice": [
+        {
+          "kit": "tf", "rubric": "Doğru mu, yanlış mı?", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по разговору и статье?",
+          "items": [
+            { "id": "1", "statement": "Deniz, Ayşe'ye çok sinirlendi.", "answer": false, "explanation": "«Kızmadım aslında… ama kırıldım.»" },
+            { "id": "2", "statement": "Deniz, Ayşe'ye küsmeyecek.", "answer": true, "explanation": "«Küsmeyeceğim ama, o kadar da değil.»" },
+            { "id": "3", "statement": "Elif'e göre psikologlar duyguları hâlâ iyi ve kötü diye ayırıyor.", "answer": false, "explanation": "«Psikologlar artık duyguları … ikiye ayırmıyor.»" },
+            { "id": "4", "statement": "Eğitimden sonra katılımcılar daha çok duygu kelimesi yazdı.", "answer": true, "explanation": "«…liste neredeyse iki katına çıktı.»" }
+          ]
+        },
+        {
+          "kit": "fix", "rubric": "Hatayı düzeltelim.", "type": "custom", "difficulty": 2,
+          "instruction": "В каждом предложении одна ошибка. Напиши исправленный вариант.",
+          "items": [
+            { "id": "1", "task": "Ayşe'yi biraz kırıldım.", "model": "Ayşe'ye biraz kırıldım.", "answer": "Ayşe'ye biraz kırıldım.", "explanation": "Kırılmak требует дательного: kime? — Ayşe'ye." },
+            { "id": "2", "task": "Bu durumu çok utandım.", "model": "Bu durumdan çok utandım.", "answer": "Bu durumdan çok utandım.", "explanation": "Utanmak требует исходного: neden? — durumdan." },
+            { "id": "3", "task": "Yüzü utançtan kırkırmızı oldu.", "model": "Yüzü utançtan kıpkırmızı oldu.", "answer": "Yüzü utançtan kıpkırmızı oldu.", "explanation": "Усиленная форма — kıpkırmızı." },
+            { "id": "4", "task": "Ayşe özür diledi, oysa artık kırgın değilim.", "model": "Ayşe özür diledi, bu yüzden artık kırgın değilim.", "answer": "Ayşe özür diledi, bu yüzden artık kırgın değilim.", "explanation": "Здесь причина, а не контраст: bu yüzden, не oysa." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Вечером Дениз получает от Айше длинное голосовое. Она включает его на громкую связь: «Dinle, sen de duy». А потом, когда всё уляжется, ты садишься за дневник — Элиф советует записывать чувства точными словами.",
+      "can_do": "Я могу понять оттенки чувств на слух и описать свои чувства точно в письменном тексте.",
+      "opener": {
+        "skills": ["Понять извинение на слух", "Помочь ответить", "Описать свой день точными словами"],
+        "grammar": ["artık в примирении", "oysa в рассказе", "усиленные прилагательные в описании"],
+        "words": ["извинение и примирение", "смешанные чувства", "дневник"]
+      },
+      "prep": { "q": "Что говорят, когда извиняются? Нажми на знакомые слова.", "chips": ["özür", "affet", "kusura bakma", "haklısın", "üzgünüm", "söz"] },
+      "culture": "Турецкое извинение часто начинается с *kusura bakma* — «не обессудь» — и обязательно содержит объяснение. А смешанное чувство радости и грусти называют красивым словом *buruk* — как вкус незрелой хурмы.",
+      "chapters": [
+        {
+          "time": "Cumartesi 21:00 · Sesli mesaj",
+          "title": "Голосовое от Айше",
+          "caption": "Дениз включает громкую связь.",
+          "blocks": [
+            { "b": { "who": "Ayşe", "ava": "AY", "tr": "Deniz'ciğim, çok mahcubum. O gün annem rahatsızlandı, bütün gün hastanedeydik; telefonuma bakamadım bile. Kusura bakma, ne olur. Seni çok seviyorum.", "ru": "Дениз, дорогая, мне так стыдно. В тот день маме стало плохо, мы весь день были в больнице; я даже в телефон не смотрела. Не обижайся, пожалуйста. Я тебя очень люблю." } },
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Artık kırgın değilim… ama tuhaf, içim biraz buruk. Annesi için endişelendim, bir de kendimi bencil hissettim.", "ru": "Я больше не обижена… но странно, на душе как-то горько-сладко. За её маму я переживаю, а ещё чувствую себя эгоисткой." } },
+            { "choice": {
+                "q": "Как помочь Дениз разобраться в чувствах?",
+                "opts": [
+                  { "tr": "Bencil değilsin; nedenini bilmeden kırılman çok doğaldı. Artık biliyorsun, kırgınlık geçti; buruk hissetmen de annesi için üzülmenden. Ona hem geçmiş olsun de hem de seni anladığını söyle.", "ru": "Ты не эгоистка; обидеться, не зная причины, было вполне естественно. Теперь ты знаешь — обида прошла; а горечь — оттого, что переживаешь за её маму. Скажи ей и «скорейшего выздоровления», и что понимаешь её.", "ok": true, "then": "Дениз уже набирает ответ: «Geçmiş olsun canım, annene sevgiler…» Ты разложил смешанное чувство на части, и каждая получила имя." },
+                  { "tr": "Bak, haklıymışsın, Ayşe kötü bir arkadaş.", "ru": "Видишь, ты была права: Айше — плохая подруга.", "ok": false, "then": "Наоборот: у Айше была серьёзная причина. Помоги назвать новое чувство: *kırgınlık geçti, içim buruk*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Как менялось чувство Дениз", "left": "утро", "right": "вечер",
+                "items": [
+                  { "tr": "bozuldu", "ru": "расстроилась", "pos": 6, "note": "Утром: никто не поздравил." },
+                  { "tr": "kırıldı", "ru": "обиделась", "pos": 34, "note": "Днём, в парке." },
+                  { "tr": "endişelendi", "ru": "встревожилась", "pos": 70, "note": "После голосового." },
+                  { "tr": "buruk ama rahat", "ru": "горько-сладко, но спокойно", "pos": 96, "note": "Перед сном." }
+                ]
+            } },
+            { "quirk": "*Mahcup olmak* — «смутиться, испытывать неловкость»: мягче, чем *utanmak* «стыдиться»." }
+          ]
+        },
+        {
+          "time": "Pazar 10:00 · Kahvaltı",
+          "title": "А у тебя?",
+          "caption": "За завтраком Дениз спрашивает про твою неделю.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Sen bu hafta toplantıdan sonra suratını asmıştın. Ne olmuştu?", "ru": "Ты на этой неделе после совещания ходил мрачный. Что случилось?" } },
+            { "choice": {
+                "q": "Селин-ханым представила твою идею без упоминания тебя. Как сказать точно?",
+                "opts": [
+                  { "tr": "Selin Hanım benim fikrimi kendi fikri gibi sundu. Sinirlenmedim aslında; daha çok içerledim. Herkes onu tebrik etti, oysa ben bir hafta o fikir üzerinde çalışmıştım.", "ru": "Селин-ханым представила мою идею как свою. Я, честно говоря, не разозлился; скорее затаил обиду. Все её поздравляли, а ведь я неделю над этой идеей работал.", "ok": true, "then": "Дениз кивает: «İçerlemek tam doğru kelime. Ona söylemelisin.» *İçerlemek* — обида внутри, без вспышки; *oysa* показал несправедливость." },
+                  { "tr": "Çok kötüydü, öyle işte.", "ru": "Было очень плохо, вот и всё.", "ok": false, "then": "Дениз не поймёт, что случилось. Назови и событие, и точное чувство: *sinirlenmedim; daha çok içerledim*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "15 слов о чувствах по силе", "unit": "сл.", "hint": "Средних оттенков больше всего — именно они делают речь точной.", "items": [["Слабые", 5, "bozulmak, canı sıkılmak, mahcup, huzursuz, buruk"], ["Средние", 6, "kırılmak, içerlemek, darılmak, endişelenmek, utanmak, hayal kırıklığı"], ["Сильные", 4, "küsmek, öfkelenmek, nefret etmek, yıkılmak"]] } },
+            { "quirk": "*Surat asmak* — «надуть губы, ходить мрачным», дословно «повесить лицо»." }
+          ]
+        },
+        {
+          "time": "Pazar akşamı · Günlük",
+          "title": "Дневник точными словами",
+          "caption": "Элиф советует: три чувства за день, у каждого — причина.",
+          "blocks": [
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Günlükte \"iyiydi, kötüydü\" yazma. Her duyguya bir isim ve bir neden ver; bir hafta sonra farkı göreceksin.", "ru": "В дневнике не пиши «было хорошо, было плохо». Дай каждому чувству имя и причину; через неделю увидишь разницу." } },
+            { "choice": {
+                "q": "Какая запись точнее?",
+                "opts": [
+                  { "tr": "Sabah Selin Hanım'a içerlediğimi fark ettim; oysa dün sadece yorgun sandım. Öğlen Deniz'le konuşunca rahatladım. Akşam annemi arayınca içim buruk ama sıcacık oldu.", "ru": "Утром я заметил, что затаил обиду на Селин-ханым, а вчера думал, что просто устал. Днём, поговорив с Дениз, я успокоился. Вечером, позвонив маме, почувствовал на душе горечь, но и тепло.", "ok": true, "then": "Элиф ставит сердечко под фото страницы: «İşte bu! Üç duygu, üç neden.» Точное имя, причина и даже *sıcacık* — усиленное «тёплый»." },
+                  { "tr": "Bugün bazen iyiydim, bazen kötüydüm.", "ru": "Сегодня мне было то хорошо, то плохо.", "ok": false, "then": "Это как раз то, чего Элиф просила избегать. Назови чувства: *içerledim, rahatladım, içim buruk…*" }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "sıcacık", "ru": "тёпленький, уютно-тёплый", "parts": [["sıca", "тёпл-", "основа"], ["cık", "-енький", "уменьшительно-ласкательный"]] } },
+            { "quirk": "*Sıcacık* — не «горячий», а «уютно-тёплый»: *sıcacık bir ev*, *sıcacık bir gülümseme*." }
+          ]
+        }
+      ],
+      "end": "Ты понял извинение Айше на слух, помог Дениз разложить смешанное чувство на части, точно назвал своё — *içerlemek* — и написал дневниковую запись: три чувства, три причины.",
+      "goals": [
+        ["Çok mahcubum, kusura bakma.", "Мне так неловко, не обижайся."],
+        ["Artık kırgın değilim, ama içim buruk.", "Я больше не обижена, но на душе горько-сладко."],
+        ["Sinirlenmedim; daha çok içerledim.", "Я не разозлился; скорее затаил обиду."],
+        ["Oysa bir hafta o fikir üzerinde çalışmıştım.", "А ведь я неделю над этой идеей работал."],
+        ["Deniz'le konuşunca rahatladım.", "Поговорив с Дениз, я успокоился."],
+        ["İçim buruk ama sıcacık oldu.", "На душе было горько, но тепло."]
+      ],
+      "words": [
+        ["mahcup", "смущённый"],
+        ["kusura bakma", "не обессудь"],
+        ["rahatsızlanmak", "почувствовать себя плохо"],
+        ["buruk", "горько-сладкий"],
+        ["bencil", "эгоистичный"],
+        ["endişelenmek", "тревожиться"],
+        ["içerlemek", "затаить обиду"],
+        ["surat asmak", "ходить мрачным"],
+        ["hayal kırıklığı", "разочарование"],
+        ["huzursuz", "беспокойный"],
+        ["rahatlamak", "успокоиться"],
+        ["yıkılmak", "быть сломленным"],
+        ["günlük", "дневник"],
+        ["sıcacık", "уютно-тёплый"]
+      ],
+      "yasiz": {
+        "tr": "Bugünkü duygularını üç kelimeyle anlatır mısın? Nedenleriyle.",
+        "ru": "Опишешь свои чувства сегодня тремя словами? С причинами.",
+        "model": "Sabah biraz huzursuzdum, çünkü bir sınavım vardı. Sınavdan sonra rahatladım. Şimdi ise yorgunum ama içim sıcacık, çünkü akşam arkadaşlarla buluşacağım."
+      },
+      "grammar": {
+        "title": "Смешанные чувства",
+        "viz": [
+          { "type": "steps", "title": "Разложить чувство на части", "steps": [
+            { "label": "Было", "tr": "Dün Ayşe'ye kırgındım.", "hl": "kırgındım", "ru": "Вчера я была обижена на Айше.", "note": "Прошлое чувство." },
+            { "label": "Перемена", "tr": "Artık kırgın değilim.", "hl": "Artık", "ru": "Теперь я уже не обижена.", "note": "artık." },
+            { "label": "Новое", "tr": "İçim buruk, annesi için endişeliyim.", "hl": "buruk", "ru": "На душе горько, переживаю за её маму.", "note": "Точное слово." },
+            { "label": "Контраст", "tr": "Oysa sabah her şey çok farklıydı.", "hl": "Oysa", "ru": "А утром всё было совсем иначе.", "note": "oysa." }
+          ] },
+          { "type": "flow", "title": "Как назвать смешанное чувство?", "start": "q", "nodes": {
+            "q": { "q": "Что смешалось?", "opts": [{ "label": "Радость и грусть", "to": "buruk" }, { "label": "Обида внутри", "to": "icerle" }, { "label": "Неловкость", "to": "mahcup" }, { "label": "Облегчение", "to": "rahat" }] },
+            "buruk": { "tr": "Mezuniyette içim buruktu.", "ru": "На выпускном было горько-сладко.", "note": "buruk." },
+            "icerle": { "tr": "Söylemedim ama içerledim.", "ru": "Не сказал, но затаил обиду.", "note": "içerlemek." },
+            "mahcup": { "tr": "Geç kaldığım için mahcup oldum.", "ru": "Мне было неловко, что опоздал.", "note": "mahcup olmak." },
+            "rahat": { "tr": "Haberi duyunca rahatladım.", "ru": "Услышав новость, я успокоился.", "note": "rahatlamak." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Ev, kahvaltı masası", "seconds": 60,
+        "situation": "Дениз спрашивает, почему ты был мрачным после совещания.",
+        "goal": "Рассказать о чувстве точно и с причиной.",
+        "steps": ["Скажи, что случилось.", "Назови точное чувство.", "Противопоставь через oysa.", "Скажи, что будешь делать."],
+        "model": [
+          ["Deniz", "Neden suratını asmıştın?", "Почему ты ходил мрачный?"],
+          ["Sen", "Selin Hanım fikrimi kendi fikri gibi sundu.", "Селин-ханым представила мою идею как свою."],
+          ["Sen", "Sinirlenmedim; daha çok içerledim.", "Я не разозлился; скорее затаил обиду."],
+          ["Sen", "Herkes onu tebrik etti; oysa ben bir hafta çalışmıştım.", "Все её поздравляли, а ведь я неделю работал."],
+          ["Deniz", "Ona söyleyecek misin?", "Скажешь ей?"],
+          ["Sen", "Evet, sakin bir dille. Artık içimde tutmak istemiyorum.", "Да, спокойно. Больше не хочу держать это в себе."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Чувства точно", "items": [["kırgın → buruk → rahat", "смена"], ["içerlemek ≠ sinirlenmek", "оттенок"], ["… ; oysa …", "несправедливость"], ["isim + neden", "дневник"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по голосовому Айше и словам Дениз?",
+          "items": [
+            { "id": "1", "statement": "Ayşe o gün hastanedeydi.", "answer": true, "explanation": "«…bütün gün hastanedeydik.»" },
+            { "id": "2", "statement": "Ayşe doğum gününü bilerek unuttu.", "answer": false, "explanation": "Мама попала в больницу, она даже в телефон не смотрела." },
+            { "id": "3", "statement": "Deniz hâlâ Ayşe'ye çok kırgın.", "answer": false, "explanation": "«Artık kırgın değilim…»" },
+            { "id": "4", "statement": "Deniz'in içi biraz buruk.", "answer": true, "explanation": "«…içim biraz buruk.»" }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши дневниковую запись (4–5 предложений): три чувства за день, у каждого — причина. Используй artık или oysa.",
+          "items": [
+            { "id": "1", "task": "Bir günlük sayfası yazın: üç duygu ve nedenleri.", "model": "Sabah bir e-postaya cevap gelmeyince biraz huzursuz oldum. Öğlen cevap geldi ve rahatladım; oysa bütün sabah en kötüsünü düşünmüştüm. Akşam eski bir fotoğraf bulunca içim buruk ama sıcacık oldu. Artık küçük şeyleri bu kadar büyütmeyeceğim.", "answer": "Sabah bir e-postaya cevap gelmeyince biraz huzursuz oldum. Öğlen cevap geldi ve rahatladım; oysa bütün sabah en kötüsünü düşünmüştüm. Akşam eski bir fotoğraf bulunca içim buruk ama sıcacık oldu. Artık küçük şeyleri bu kadar büyütmeyeceğim.", "explanation": "Три точных чувства, причины, oysa и artık." }
+          ]
+        }
+      ]
+    }
+  ]
+}
