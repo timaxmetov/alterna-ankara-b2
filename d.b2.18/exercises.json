@@ -1,0 +1,608 @@
+{
+  "topic": "d.b2.18",
+  "exercises": [
+    {
+      "id": "d.b2.18.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини выражение с переводом.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "olay tarihindeki kur",
+              "right": "курс на дату события"
+            },
+            {
+              "left": "amortismandan dolayı",
+              "right": "из-за амортизации"
+            },
+            {
+              "left": "yaklaşık %13 daha az",
+              "right": "примерно на 13% меньше"
+            },
+            {
+              "left": "dört katı",
+              "right": "в четыре раза больше"
+            },
+            {
+              "left": "binlerce lira",
+              "right": "тысячи лир"
+            }
+          ],
+          "explanation": "dolayı — причина, katı — во сколько раз, -CA после числа — множество."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.18.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по истории?",
+      "description": "Doğru mu, yanlış mı?",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Zarar bugünkü kurdan hesaplanmalı.",
+          "answer": false,
+          "explanation": "Olay tarihindeki kur esas alınır."
+        },
+        {
+          "id": "2",
+          "statement": "Kulaklığa %40 amortisman uygulandı.",
+          "answer": true,
+          "explanation": "8.000 × 0,6 = 4.800 TL."
+        },
+        {
+          "id": "3",
+          "statement": "Yeni toplam ilk hesaptan daha yüksek.",
+          "answer": false,
+          "explanation": "23.800 < 27.300: примерно на 13% меньше."
+        },
+        {
+          "id": "4",
+          "statement": "Belgeler en büyük kalem.",
+          "answer": true,
+          "explanation": "8.300 TL — больше трети итога."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.18.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "-dan dolayı",
+          "options": [
+            "из-за",
+            "Из-за амортизации стоимость падает на 40%.",
+            "позиция, статья",
+            "сумма"
+          ],
+          "answer": 0,
+          "explanation": "-dan dolayı — из-за"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "yaklaşık",
+          "options": [
+            "тысячи",
+            "в … раз (больше)",
+            "около",
+            "примерно"
+          ],
+          "answer": 3,
+          "explanation": "yaklaşık — примерно"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Amortismandan dolayı değeri %40 düşer.",
+          "options": [
+            "Берётся курс на дату события.",
+            "150 евро × 36 = 5400 лир.",
+            "Из-за амортизации стоимость падает на 40%.",
+            "около"
+          ],
+          "answer": 2,
+          "explanation": "Amortismandan dolayı değeri %40 düşer. — Из-за амортизации стоимость падает на 40%."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "esas almak",
+          "options": [
+            "брать за основу",
+            "Новый итог примерно на 13% меньше первого.",
+            "примерно",
+            "около"
+          ],
+          "answer": 0,
+          "explanation": "esas almak — брать за основу"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "olay tarihi",
+          "options": [
+            "Из-за амортизации стоимость падает на 40%.",
+            "из-за",
+            "в … раз (больше)",
+            "дата события"
+          ],
+          "answer": 3,
+          "explanation": "olay tarihi — дата события"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.18.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Zarar rakamları",
+      "description": "Страховое агентство в Чанкае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Şüpheli yakalanmıştır. Uğradığınız zararın dökümünü belgeleriyle birlikte on gün içinde sunmanız rica olunur.",
+            "ru": "Подозреваемый задержан. Просим в течение десяти дней представить опись понесённого ущерба с документами."
+          },
+          "options": [
+            {
+              "tr": "Gökhan Bey, rakamlara bir göz atar mısınız? Kur ve eski eşyalar konusunda emin değilim.",
+              "ru": "Гёкхан-бей, не глянете на цифры? Я не уверен насчёт курса и старых вещей."
+            },
+            {
+              "tr": "Liste tamam, sadece imzalayın.",
+              "ru": "Список в порядке, просто подпишите.",
+              "hint": "Гёкхан не подписывает за тебя — и правильно: в прокуратуре спросят про каждую цифру. Попроси проверить: rakamlara bir göz atar mısınız?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Gökhan Bey, rakamlara bir göz atar mısınız? Kur ve eski eşyalar konusunda emin değilim. — Гёкхан-бей, не глянете на цифры? Я не уверен насчёт курса и старых вещей."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Kulaklık da iki yıllık. Kullanımdan dolayı değeri yaklaşık %40 düşer.",
+            "ru": "И наушникам два года. Из-за износа их стоимость падает примерно на 40%."
+          },
+          "options": [
+            {
+              "tr": "Yenisi 8.000 TL; %40 amortismandan dolayı 4.800 TL yazarım.",
+              "ru": "Новые стоят 8000 лир; из-за 40% амортизации напишу 4800."
+            },
+            {
+              "tr": "Yenisini alacağım, o yüzden 8.000 yazarım.",
+              "ru": "Я куплю новые, поэтому напишу 8000.",
+              "hint": "Возмещают стоимость украденной вещи, а не новой. Учти износ: amortismandan dolayı 4.800 TL."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Yenisi 8.000 TL; %40 amortismandan dolayı 4.800 TL yazarım. — Новые стоят 8000 лир; из-за 40% амортизации напишу 4800."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Yeni toplam 23.800 TL. İlk hesabınızdan yaklaşık %13 daha az, ama savunulabilir.",
+            "ru": "Новый итог — 23 800 лир. Примерно на 13% меньше первого подсчёта, но его можно отстоять."
+          },
+          "options": [
+            {
+              "tr": "Fark iki kalemden kaynaklanıyor: euro olay tarihindeki kurdan hesaplandı, kulaklığa %40 amortisman uygulandı.",
+              "ru": "Разница из-за двух позиций: евро пересчитаны по курсу на дату события, к наушникам применена амортизация 40%."
+            },
+            {
+              "tr": "Rakamları biraz düşürdüm.",
+              "ru": "Я немного снизил цифры.",
+              "hint": "Немного снизил звучит, будто первый список был выдуман. Назови причины: kur farkı ve amortisman."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Fark iki kalemden kaynaklanıyor: euro olay tarihindeki kurdan hesaplandı, kulaklığa %40 amortisman uygulandı. — Разница из-за двух позиций: евро пересчитаны по курсу на дату события, к наушникам применена амортизация 40%."
+        }
+      ],
+      "final": {
+        "tr": "Yeni toplam 23.800 TL. İlk hesabınızdan yaklaşık %13 daha az, ama savunulabilir.",
+        "ru": "Новый итог — 23 800 лир. Примерно на 13% меньше первого подсчёта, но его можно отстоять."
+      },
+      "character": {
+        "name": "Sigorta acentesi, Çankaya",
+        "role": "Страховое агентство в Чанкае"
+      }
+    },
+    {
+      "id": "d.b2.18.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Rakamlara bir göz atar mısınız?» — это…",
+          "options": [
+            "амортизация, износ",
+            "примерно",
+            "Разница возникла из-за двух позиций.",
+            "Не глянете на цифры?"
+          ],
+          "answer": 3,
+          "explanation": "Rakamlara bir göz atar mısınız? — Не глянете на цифры?"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «около»?",
+          "options": [
+            "150 € × 36 = 5.400 TL.",
+            "Amortismandan dolayı değeri %40 düşer.",
+            "Rakamlara bir göz atar mısınız?",
+            "civarında"
+          ],
+          "answer": 3,
+          "explanation": "civarında — около"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«150 € × 36 = 5.400 TL.» — это…",
+          "options": [
+            "в … раз (больше)",
+            "сумма",
+            "опись, разбивка",
+            "150 евро × 36 = 5400 лир."
+          ],
+          "answer": 3,
+          "explanation": "150 € × 36 = 5.400 TL. — 150 евро × 36 = 5400 лир."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «опись, разбивка»?",
+          "options": [
+            "Yeni toplam ilk hesaptan yaklaşık %13 daha az.",
+            "olay tarihi",
+            "Fark iki kalemden kaynaklanıyor.",
+            "döküm"
+          ],
+          "answer": 3,
+          "explanation": "döküm — опись, разбивка"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Yeni toplam ilk hesaptan yaklaşık %13 daha az.» — это…",
+          "options": [
+            "тысячи",
+            "курс валюты",
+            "Новый итог примерно на 13% меньше первого.",
+            "Из-за амортизации стоимость падает на 40%."
+          ],
+          "answer": 2,
+          "explanation": "Yeni toplam ilk hesaptan yaklaşık %13 daha az. — Новый итог примерно на 13% меньше первого."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.18.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по истории?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Kâtip iki liste arasındaki farkı soruyor.",
+          "answer": true,
+          "explanation": "«İlk beyanınızda 27.300 demişsiniz, şimdi 23.800. Fark neden?»"
+        },
+        {
+          "id": "2",
+          "statement": "Avukat 23.800 TL teklif ediyor.",
+          "answer": false,
+          "explanation": "Он предлагает 20 000."
+        },
+        {
+          "id": "3",
+          "statement": "Belgeler toplamın üçte birinden fazlası.",
+          "answer": true,
+          "explanation": "8.300 / 23.800 ≈ %35."
+        },
+        {
+          "id": "4",
+          "statement": "Sonunda 22.000 TL'de uzlaşıldı.",
+          "answer": true,
+          "explanation": "«22.000 kabul edildi.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.18.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши текст устного выступления (5–6 предложений): итог, крупная позиция, расхождение и причина, вывод.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Savcıya 3 dakikalık zarar hesabı sunumunun metnini yazın.",
+          "model": "Toplam zararım 23.800 TL'dir. En büyük kalem belgelerdir: 8.300 TL, yani toplamın üçte birinden fazlası. Nakit 150 euro olay tarihindeki 36 liralık kurdan 5.400 TL olarak hesaplanmıştır. Kulaklığa %40 amortisman uygulanmış ve değeri 4.800 TL olarak belirlenmiştir. İlk beyanımdan yaklaşık %13 daha az olmasının nedeni kur farkı ve amortismandır. Her kalem belgelidir ve ekler döküm sırasıyla sunulmuştur.",
+          "answer": "Toplam zararım 23.800 TL'dir. En büyük kalem belgelerdir: 8.300 TL, yani toplamın üçte birinden fazlası. Nakit 150 euro olay tarihindeki 36 liralık kurdan 5.400 TL olarak hesaplanmıştır. Kulaklığa %40 amortisman uygulanmış ve değeri 4.800 TL olarak belirlenmiştir. İlk beyanımdan yaklaşık %13 daha az olmasının nedeni kur farkı ve amortismandır. Her kalem belgelidir ve ekler döküm sırasıyla sunulmuştur.",
+          "explanation": "Итог → крупная позиция и доля → расчёт → причина расхождения → документы."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.18.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "fark",
+          "options": [
+            "треть",
+            "Общий ущерб — 23 800 лир.",
+            "медиатор",
+            "разница"
+          ],
+          "answer": 3,
+          "explanation": "fark — разница"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "uzlaştırmacı",
+          "options": [
+            "показания, заявление",
+            "Предложение примерно на 16% ниже моего требования.",
+            "медиатор",
+            "Поэтому итог снизился примерно на 13%."
+          ],
+          "answer": 2,
+          "explanation": "uzlaştırmacı — медиатор"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "belgeli",
+          "options": [
+            "показания, заявление",
+            "договориться",
+            "подтверждённый документами",
+            "четверть"
+          ],
+          "answer": 2,
+          "explanation": "belgeli — подтверждённый документами"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "dörtte bir",
+          "options": [
+            "четверть",
+            "треть",
+            "предложение",
+            "Документы — больше трети итога."
+          ],
+          "answer": 0,
+          "explanation": "dörtte bir — четверть"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "özetlemek",
+          "options": [
+            "Поэтому итог снизился примерно на 13%.",
+            "Документы — больше трети итога.",
+            "Предложение примерно на 16% ниже моего требования.",
+            "изложить коротко"
+          ],
+          "answer": 3,
+          "explanation": "özetlemek — изложить коротко"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.18.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Zarar rakamları",
+      "description": "Страховое агентство в Чанкае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "İlk beyanınızda 27.300 TL demişsiniz, şimdi 23.800. Fark neden?",
+            "ru": "В первых показаниях вы назвали 27 300 лир, сейчас 23 800. Почему разница?"
+          },
+          "options": [
+            {
+              "tr": "İlk hesapta bugünkü kuru kullanmıştım; oysa olay tarihindeki kur esas alınmalı. Ayrıca kulaklığa amortisman uyguladım. Bu nedenle toplam yaklaşık %13 düştü.",
+              "ru": "В первом подсчёте я брал сегодняшний курс, а нужно брать курс на дату события. Кроме того, к наушникам я применил амортизацию. Поэтому итог снизился примерно на 13%."
+            },
+            {
+              "tr": "Bilmiyorum, ilk liste aceleyle yapılmıştı.",
+              "ru": "Не знаю, первый список делали в спешке.",
+              "hint": "Не знаю о собственных цифрах вызывает подозрения. Назови причины: bugünkü kur … oysa olay tarihindeki kur; amortisman."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: İlk hesapta bugünkü kuru kullanmıştım; oysa olay tarihindeki kur esas alınmalı. Ayrıca kulaklığa amortisman uyguladım. Bu nedenle toplam yaklaşık %13 düştü. — В первом подсчёте я брал сегодняшний курс, а нужно брать курс на дату события. Кроме того, к наушникам я применил амортизацию. Поэтому итог снизился примерно на 13%."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Hesabınızı kısaca özetler misiniz?",
+            "ru": "Изложите коротко ваш расчёт."
+          },
+          "options": [
+            {
+              "tr": "Toplam zarar 23.800 TL. En büyük kalem belgeler: 8.300 TL, yani toplamın üçte birinden fazlası.",
+              "ru": "Общий ущерб — 23 800 лир. Самая большая позиция — документы: 8300, то есть больше трети итога."
+            },
+            {
+              "tr": "Önce cüzdandan başlayayım, deriydi, annem hediye etmişti…",
+              "ru": "Начну с кошелька, он был кожаный, мама подарила…",
+              "hint": "История кошелька не поможет. Начни с итога и главной позиции: toplam 23.800; en büyük kalem belgeler, üçte birinden fazlası."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Toplam zarar 23.800 TL. En büyük kalem belgeler: 8.300 TL, yani toplamın üçte birinden fazlası. — Общий ущерб — 23 800 лир. Самая большая позиция — документы: 8300, то есть больше трети итога."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Şüphelinin avukatı 20.000 TL teklif ediyor. Kabul ederseniz şikâyetinizi geri çekmiş olursunuz.",
+            "ru": "Адвокат подозреваемого предлагает 20 000 лир. Если вы согласитесь, ваша жалоба будет считаться отозванной."
+          },
+          "options": [
+            {
+              "tr": "Teklif talebimin yaklaşık %16 altında. Her kalem belgeli olduğundan dolayı 22.000 TL'de uzlaşabilirim.",
+              "ru": "Предложение примерно на 16% ниже моего требования. Так как каждая позиция подтверждена документами, могу согласиться на 22 000."
+            },
+            {
+              "tr": "Ya hepsi ya hiçbiri!",
+              "ru": "Или всё, или ничего!",
+              "hint": "Тогда дело пойдёт в суд и займёт месяцы. Назови разрыв и свою цифру: teklif %16 altında; 22.000'de uzlaşabilirim."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Teklif talebimin yaklaşık %16 altında. Her kalem belgeli olduğundan dolayı 22.000 TL'de uzlaşabilirim. — Предложение примерно на 16% ниже моего требования. Так как каждая позиция подтверждена документами, могу согласиться на 22 000."
+        }
+      ],
+      "final": {
+        "tr": "Şüphelinin avukatı 20.000 TL teklif ediyor. Kabul ederseniz şikâyetinizi geri çekmiş olursunuz.",
+        "ru": "Адвокат подозреваемого предлагает 20 000 лир. Если вы согласитесь, ваша жалоба будет считаться отозванной."
+      },
+      "character": {
+        "name": "Sigorta acentesi, Çankaya",
+        "role": "Страховое агентство в Чанкае"
+      }
+    },
+    {
+      "id": "d.b2.18.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«teklif» — это…",
+          "options": [
+            "предложение",
+            "Предложение примерно на 16% ниже моего требования.",
+            "подтверждённый документами",
+            "разница"
+          ],
+          "answer": 0,
+          "explanation": "teklif — предложение"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Toplam zarar 23.800 TL.» — это…",
+          "options": [
+            "Общий ущерб — 23 800 лир.",
+            "примирение",
+            "треть",
+            "Поэтому итог снизился примерно на 13%."
+          ],
+          "answer": 0,
+          "explanation": "Toplam zarar 23.800 TL. — Общий ущерб — 23 800 лир."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Oysa olay tarihindeki kur esas alınmalı.» — это…",
+          "options": [
+            "А нужно брать курс на дату события.",
+            "Предложение примерно на 16% ниже моего требования.",
+            "четверть",
+            "Так как каждая позиция подтверждена документами…"
+          ],
+          "answer": 0,
+          "explanation": "Oysa olay tarihindeki kur esas alınmalı. — А нужно брать курс на дату события."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «медиатор»?",
+          "options": [
+            "Bu nedenle toplam yaklaşık %13 düştü.",
+            "uzlaştırmacı",
+            "üçte bir",
+            "fark"
+          ],
+          "answer": 1,
+          "explanation": "uzlaştırmacı — медиатор"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«özetlemek» — это…",
+          "options": [
+            "подтверждённый документами",
+            "отозвать жалобу",
+            "разница",
+            "изложить коротко"
+          ],
+          "answer": 3,
+          "explanation": "özetlemek — изложить коротко"
+        }
+      ]
+    }
+  ]
+}
