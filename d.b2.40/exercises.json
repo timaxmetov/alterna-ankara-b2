@@ -1,0 +1,647 @@
+{
+  "topic": "d.b2.40",
+  "exercises": [
+    {
+      "id": "d.b2.40.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Сравни государственную больницу и частную клинику по трём критериям и сделай вывод (4–5 предложений).",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "İki seçeneği üç ölçüte göre karşılaştırın ve bir sonuca varın.",
+          "model": "Özel klinikte bir gün içinde muayene olabiliyorum; oysa devlet hastanesinde üç hafta beklemem gerekiyor. Ancak sigortam yalnızca devlet hastanelerinde geçerli, klinikte 4.500 lira ödeyeceğim. Klinikte İngilizce konuşan personel var, ama Ayşe bana eşlik edecek. Bence ağrı artmıyorsa devlet hastanesi daha mantıklı; artarsa pahalı olmasına rağmen kliniğe giderim.",
+          "answer": "Özel klinikte bir gün içinde muayene olabiliyorum; oysa devlet hastanesinde üç hafta beklemem gerekiyor. Ancak sigortam yalnızca devlet hastanelerinde geçerli, klinikte 4.500 lira ödeyeceğim. Klinikte İngilizce konuşan personel var, ama Ayşe bana eşlik edecek. Bence ağrı artmıyorsa devlet hastanesi daha mantıklı; artarsa pahalı olmasına rağmen kliniğe giderim.",
+          "explanation": "Три критерия, oysa, rağmen и вывод с условием."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.40.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "custom",
+      "instruction": "Ответь на вопросы по двум страницам полным предложением.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Devlet hastanesinde en erken randevu ne zaman?",
+          "model": "En erken randevu 21 gün sonra.",
+          "answer": "En erken randevu 21 gün sonra.",
+          "explanation": "«En erken uygun randevu: 21 gün sonra.»"
+        },
+        {
+          "id": "2",
+          "task": "Özel klinikte muayene ve MR toplam kaç lira?",
+          "model": "Toplam 4.500 lira.",
+          "answer": "Toplam 4.500 lira.",
+          "explanation": "«Muayene ve MR toplam 4.500 TL.»"
+        },
+        {
+          "id": "3",
+          "task": "Sigortan hangi hastanelerde geçerli?",
+          "model": "Sigortam yalnızca devlet hastanelerinde geçerli.",
+          "answer": "Sigortam yalnızca devlet hastanelerinde geçerli.",
+          "explanation": "«Teminat yalnızca devlet hastanelerinde geçerlidir.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.40.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "refakatçi",
+          "options": [
+            "Возьмём шесть критериев.",
+            "Моя страховка действует только в госбольницах.",
+            "диагноз",
+            "сопровождающий"
+          ],
+          "answer": 3,
+          "explanation": "refakatçi — сопровождающий"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Altı ölçüt koyalım.",
+          "options": [
+            "Возьмём шесть критериев.",
+            "частная клиника",
+            "страховка",
+            "Моя страховка действует только в госбольницах."
+          ],
+          "answer": 0,
+          "explanation": "Altı ölçüt koyalım. — Возьмём шесть критериев."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "teşhis",
+          "options": [
+            "В клинике — день, а в госбольнице — три недели.",
+            "сопровождающий",
+            "Вместо недель ожидания пойду в клинику.",
+            "диагноз"
+          ],
+          "answer": 3,
+          "explanation": "teşhis — диагноз"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "poliçe",
+          "options": [
+            "страховка",
+            "Вместо недель ожидания пойду в клинику.",
+            "покрытие",
+            "полис"
+          ],
+          "answer": 3,
+          "explanation": "poliçe — полис"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "devlet hastanesi",
+          "options": [
+            "Вместо недель ожидания пойду в клинику.",
+            "диагноз",
+            "Моя страховка действует только в госбольницах.",
+            "государственная больница"
+          ],
+          "answer": 3,
+          "explanation": "devlet hastanesi — государственная больница"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.40.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Yabancı için hastane",
+      "description": "Государственная больница и частная клиника",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Yarın saat 10:00'da muayene ve aynı gün MR. Muayene ve MR toplam 4.500 TL. İngilizce konuşan personelimiz mevcuttur.",
+            "ru": "Завтра в 10:00 осмотр и в тот же день МРТ. Осмотр и МРТ — всего 4 500 лир. У нас есть персонал, говорящий по-английски."
+          },
+          "options": [
+            {
+              "tr": "Özel klinikte bir gün içinde MR çektirebilirim; oysa devlet hastanesinde üç hafta beklemem gerekiyor.",
+              "ru": "В частной клинике я могу сделать МРТ за один день, а в государственной больнице нужно ждать три недели."
+            },
+            {
+              "tr": "Özel klinik çok daha iyi, devlet hastaneleri berbat.",
+              "ru": "Частная клиника намного лучше, государственные больницы ужасны.",
+              "hint": "Это оценка, а не сравнение. Возьмите данные из текстов: bir gün — üç hafta."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Özel klinikte bir gün içinde MR çektirebilirim; oysa devlet hastanesinde üç hafta beklemem gerekiyor. — В частной клинике я могу сделать МРТ за один день, а в государственной больнице нужно ждать три недели."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Poliçende ne yazıyor? Bazı sigortalar sadece devlet hastanelerinde geçerli.",
+            "ru": "Что написано в твоём полисе? Некоторые страховки действуют только в государственных больницах."
+          },
+          "options": [
+            {
+              "tr": "Özel klinik pahalı olmasına rağmen beklemeden teşhis koyuyor.",
+              "ru": "Несмотря на то что частная клиника дорогая, она ставит диагноз без ожидания."
+            },
+            {
+              "tr": "Özel klinik pahalı rağmen hızlı.",
+              "ru": "Частная клиника дорогая несмотря быстрая.",
+              "hint": "Перед rağmen нужен дательный: pahalı olmasına rağmen."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Özel klinik pahalı olmasına rağmen beklemeden teşhis koyuyor. — Несмотря на то что частная клиника дорогая, она ставит диагноз без ожидания."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Altı ölçüt koyalım: bekleme süresi, ücret, sigorta, dil, ulaşım ve takip. Sonra hangisi senin için önemli, ona bakarız.",
+            "ru": "Давай возьмём шесть критериев: срок ожидания, цена, страховка, язык, дорога и наблюдение после. Потом посмотрим, что важно именно тебе."
+          },
+          "options": [
+            {
+              "tr": "Ağrı artmıyorsa devlet hastanesi daha mantıklı, çünkü sigortam orada geçerli. Ağrı artarsa haftalarca beklemek yerine özel kliniğe giderim.",
+              "ru": "Если боль не усиливается, госбольница логичнее, потому что моя страховка действует там. Если боль усилится, я пойду в частную клинику, а не буду ждать неделями."
+            },
+            {
+              "tr": "Herkes özel kliniğe gitmeli.",
+              "ru": "Все должны ходить в частные клиники.",
+              "hint": "Слишком широко: у каждого свои страховка и бюджет. Вывод — для тебя и с условием: ağrı artmıyorsa… artarsa…."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ağrı artmıyorsa devlet hastanesi daha mantıklı, çünkü sigortam orada geçerli. Ağrı artarsa haftalarca beklemek yerine özel kliniğe giderim. — Если боль не усиливается, госбольница логичнее, потому что моя страховка действует там. Если боль усилится, я пойду в частную клинику, а не буду ждать неделями."
+        }
+      ],
+      "final": {
+        "tr": "Altı ölçüt koyalım: bekleme süresi, ücret, sigorta, dil, ulaşım ve takip. Sonra hangisi senin için önemli, ona bakarız.",
+        "ru": "Давай возьмём шесть критериев: срок ожидания, цена, страховка, язык, дорога и наблюдение после. Потом посмотрим, что важно именно тебе."
+      },
+      "character": {
+        "name": "Devlet hastanesi ve özel klinik",
+        "role": "Государственная больница и частная клиника"
+      }
+    },
+    {
+      "id": "d.b2.40.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«ölçüt» — это…",
+          "options": [
+            "государственная больница",
+            "критерий",
+            "Вместо недель ожидания пойду в клинику.",
+            "частная клиника"
+          ],
+          "answer": 1,
+          "explanation": "ölçüt — критерий"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «покрытие»?",
+          "options": [
+            "teminat",
+            "Pahalı olmasına rağmen beklemeden teşhis koyuyor.",
+            "özel klinik",
+            "acil servis"
+          ],
+          "answer": 0,
+          "explanation": "teminat — покрытие"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Pahalı olmasına rağmen beklemeden teşhis koyuyor.» — это…",
+          "options": [
+            "Вместо недель ожидания пойду в клинику.",
+            "срок ожидания",
+            "Хоть и дорого, диагноз без ожидания.",
+            "Если боль не растёт, госбольница логичнее."
+          ],
+          "answer": 2,
+          "explanation": "Pahalı olmasına rağmen beklemeden teşhis koyuyor. — Хоть и дорого, диагноз без ожидания."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «частная клиника»?",
+          "options": [
+            "bekleme süresi",
+            "randevu",
+            "acil servis",
+            "özel klinik"
+          ],
+          "answer": 3,
+          "explanation": "özel klinik — частная клиника"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«geçerli» — это…",
+          "options": [
+            "В клинике — день, а в госбольнице — три недели.",
+            "действительный",
+            "осмотр",
+            "страховка"
+          ],
+          "answer": 1,
+          "explanation": "geçerli — действительный"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.40.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по двум звонкам?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Randevu 24 Haziran saat 14:20'de.",
+          "answer": true,
+          "explanation": "«…24 Haziran, saat 14:20…»"
+        },
+        {
+          "id": "2",
+          "statement": "Randevudan yarım saat önce hastanede olmak gerekiyor.",
+          "answer": false,
+          "explanation": "«…on beş dakika önce…»"
+        },
+        {
+          "id": "3",
+          "statement": "Klinikte kontrol muayenesi on gün içinde ücretsiz.",
+          "answer": true,
+          "explanation": "«Kontrol muayenesi on gün içinde ücretsizdir.»"
+        },
+        {
+          "id": "4",
+          "statement": "Klinik her sigortayla anlaşmalı.",
+          "answer": false,
+          "explanation": "«…anlaşmalı olup olmadığımıza bakabiliriz.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.40.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь слово из банка.",
+      "description": "Uygun kelimeleri yerleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Klinik hızlı; ___ ücretli.",
+          "answers": [
+            [
+              "oysa"
+            ]
+          ],
+          "options": [
+            [
+              "oysa",
+              "çünkü",
+              "bence"
+            ]
+          ],
+          "explanation": "Противопоставление: oysa."
+        },
+        {
+          "id": "2",
+          "text": "Pahalı olmasına ___ kliniği seçtim.",
+          "answers": [
+            [
+              "rağmen"
+            ]
+          ],
+          "options": [
+            [
+              "rağmen",
+              "göre",
+              "kadar"
+            ]
+          ],
+          "explanation": "-mAsInA rağmen."
+        },
+        {
+          "id": "3",
+          "text": "___ devlet hastanesi daha mantıklı.",
+          "answers": [
+            [
+              "Bence"
+            ]
+          ],
+          "options": [
+            [
+              "Bence",
+              "Benim",
+              "Bana"
+            ]
+          ],
+          "explanation": "-CA: bence — «по-моему»."
+        },
+        {
+          "id": "4",
+          "text": "Gelemeyecekseniz randevunuzu ___ ediniz.",
+          "answers": [
+            [
+              "iptal"
+            ]
+          ],
+          "options": [
+            [
+              "iptal",
+              "teslim",
+              "talep"
+            ]
+          ],
+          "explanation": "iptal etmek — отменить."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.40.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "randevu almak",
+          "options": [
+            "отменять",
+            "бесплатный",
+            "записаться",
+            "боль"
+          ],
+          "answer": 2,
+          "explanation": "randevu almak — записаться"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Ağrı artarsa özel kliniğe giderim.",
+          "options": [
+            "частная медстраховка",
+            "Если боль усилится, пойду в клинику.",
+            "гибкий",
+            "отменять"
+          ],
+          "answer": 1,
+          "explanation": "Ağrı artarsa özel kliniğe giderim. — Если боль усилится, пойду в клинику."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "esnek",
+          "options": [
+            "пока что",
+            "записаться",
+            "гибкий",
+            "Хоть и надо ждать, оставляю запись."
+          ],
+          "answer": 2,
+          "explanation": "esnek — гибкий"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "rica olunur",
+          "options": [
+            "номер иностранца",
+            "просим",
+            "отменять",
+            "Если боль усилится, пойду в клинику."
+          ],
+          "answer": 1,
+          "explanation": "rica olunur — просим"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Kontrol muayenesi on gün içinde ücretsiz.",
+          "options": [
+            "Повторный осмотр в течение 10 дней бесплатный.",
+            "Хоть и надо ждать, оставляю запись.",
+            "гибкий",
+            "просим"
+          ],
+          "answer": 0,
+          "explanation": "Kontrol muayenesi on gün içinde ücretsiz. — Повторный осмотр в течение 10 дней бесплатный."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.40.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Yabancı için hastane",
+      "description": "Государственная больница и частная клиника",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Randevu saatinden on beş dakika önce hastanede olmanız rica olunur. Gelemeyecekseniz randevunuzu iptal ediniz.",
+            "ru": "Просим прийти в больницу за пятнадцать минут до записи. Если не сможете прийти, отмените запись."
+          },
+          "options": [
+            {
+              "tr": "24 Haziran, 14:20, Ankara Şehir Hastanesi, ortopedi; on beş dakika önce orada olmak gerekiyor.",
+              "ru": "24 июня, 14:20, Анкарская городская больница, ортопедия; нужно быть за пятнадцать минут."
+            },
+            {
+              "tr": "Yarın sabah, acil servis.",
+              "ru": "Завтра утром, приёмное отделение.",
+              "hint": "Оператор назвал плановую запись: 24 Haziran, saat 14:20. Приёмное отделение — только для экстренных случаев."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: 24 Haziran, 14:20, Ankara Şehir Hastanesi, ortopedi; on beş dakika önce orada olmak gerekiyor. — 24 июня, 14:20, Анкарская городская больница, ортопедия; нужно быть за пятнадцать минут."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Muayene ve MR toplam 4.500 lira. Özel sağlık sigortanız varsa anlaşmalı olup olmadığımıza bakabiliriz. Kontrol muayenesi on gün içinde ücretsizdir.",
+            "ru": "Осмотр и МРТ — всего 4 500 лир. Если у вас частная медицинская страховка, можем проверить, сотрудничаем ли мы с ней. Повторный осмотр в течение десяти дней бесплатный."
+          },
+          "options": [
+            {
+              "tr": "Kontrol muayenesi on gün içinde ücretsiz; yani takip ölçütünde klinik bir artı alıyor.",
+              "ru": "Повторный осмотр в течение десяти дней бесплатный — значит, по критерию «наблюдение» у клиники плюс."
+            },
+            {
+              "tr": "Klinik her sigortayı kabul ediyor.",
+              "ru": "Клиника принимает любую страховку.",
+              "hint": "Сказано иначе: anlaşmalı olup olmadığımıza bakabiliriz — только проверят. А твой полис всё равно действует лишь в госбольницах."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kontrol muayenesi on gün içinde ücretsiz; yani takip ölçütünde klinik bir artı alıyor. — Повторный осмотр в течение десяти дней бесплатный — значит, по критерию «наблюдение» у клиники плюс."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Sonucu tek cümleyle değil, gerekçesiyle yaz. Yarın ağrı artarsa planı değiştirirsin.",
+            "ru": "Напиши вывод не одним предложением, а с обоснованием. Если завтра боль усилится, поменяешь план."
+          },
+          "options": [
+            {
+              "tr": "Sonuç olarak, beklemek zorunda olmama rağmen 24 Haziran randevusunu tutuyorum: sigortam yalnızca devlet hastanesinde geçerli ve ağrım şimdilik hafif. Ağrı artarsa özel kliniğe ya da acile giderim.",
+              "ru": "В итоге, хоть мне и придётся ждать, я оставляю запись на 24 июня: страховка действует только в госбольнице, а боль пока слабая. Если боль усилится, пойду в частную клинику или в приёмное."
+            },
+            {
+              "tr": "Devlet hastanesi daha iyi, nokta.",
+              "ru": "Госбольница лучше, точка.",
+              "hint": "Нет ни критериев, ни условия. Добавьте çünkü… и запасной план: ağrı artarsa…."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sonuç olarak, beklemek zorunda olmama rağmen 24 Haziran randevusunu tutuyorum: sigortam yalnızca devlet hastanesinde geçerli ve ağrım şimdilik hafif. Ağrı artarsa özel kliniğe ya da acile giderim. — В итоге, хоть мне и придётся ждать, я оставляю запись на 24 июня: страховка действует только в госбольнице, а боль пока слабая. Если боль усилится, пойду в частную клинику или в приёмное."
+        }
+      ],
+      "final": {
+        "tr": "Sonucu tek cümleyle değil, gerekçesiyle yaz. Yarın ağrı artarsa planı değiştirirsin.",
+        "ru": "Напиши вывод не одним предложением, а с обоснованием. Если завтра боль усилится, поменяешь план."
+      },
+      "character": {
+        "name": "Devlet hastanesi ve özel klinik",
+        "role": "Государственная больница и частная клиника"
+      }
+    },
+    {
+      "id": "d.b2.40.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Ağrı artarsa özel kliniğe giderim.» — это…",
+          "options": [
+            "записаться",
+            "Если боль усилится, пойду в клинику.",
+            "Хоть и надо ждать, оставляю запись.",
+            "подтверждать"
+          ],
+          "answer": 1,
+          "explanation": "Ağrı artarsa özel kliniğe giderim. — Если боль усилится, пойду в клинику."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Anlaşmalı olup olmadıklarına bakacaklar.» — это…",
+          "options": [
+            "Проверят, есть ли договор.",
+            "гибкий",
+            "Ближайшая запись — 24 июня, 14:20.",
+            "подтверждать"
+          ],
+          "answer": 0,
+          "explanation": "Anlaşmalı olup olmadıklarına bakacaklar. — Проверят, есть ли договор."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«On beş dakika önce hastanede olmak gerekiyor.» — это…",
+          "options": [
+            "записаться",
+            "Нужно быть в больнице за 15 минут.",
+            "подтверждать",
+            "пока что"
+          ],
+          "answer": 1,
+          "explanation": "On beş dakika önce hastanede olmak gerekiyor. — Нужно быть в больнице за 15 минут."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «боль»?",
+          "options": [
+            "randevu almak",
+            "iptal etmek",
+            "gerekçe",
+            "ağrı"
+          ],
+          "answer": 3,
+          "explanation": "ağrı — боль"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«iptal etmek» — это…",
+          "options": [
+            "Повторный осмотр в течение 10 дней бесплатный.",
+            "отменять",
+            "Ближайшая запись — 24 июня, 14:20.",
+            "гибкий"
+          ],
+          "answer": 1,
+          "explanation": "iptal etmek — отменять"
+        }
+      ]
+    }
+  ]
+}

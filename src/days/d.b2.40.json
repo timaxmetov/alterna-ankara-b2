@@ -1,0 +1,325 @@
+{
+  "id": "d.b2.40",
+  "day": 40,
+  "title_ru": "Больница для приезжего",
+  "title_tr": "Yabancı için hastane",
+  "place_ru": "Государственная больница и частная клиника",
+  "place_tr": "Devlet hastanesi ve özel klinik",
+  "can_do": "Я могу сравнить две системы, опираясь на критерии, и сделать обоснованный вывод.",
+  "design": { "name": "b2-hastane", "accent": "#005f69" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "После пробежки у Эймира колено болит уже неделю. Айше открывает на телефоне две страницы: государственная больница и частная клиника. Диагноз нужен один, а правила, сроки и цены совсем разные.",
+      "can_do": "Я могу прочитать условия двух учреждений и сравнить их по критериям, а не по впечатлению.",
+      "opener": {
+        "skills": ["Найти данные в двух текстах", "Сравнить по критериям", "Сделать осторожный вывод"],
+        "grammar": ["oysa: а вот…", "-mAsInA rağmen: несмотря на", "-CA: bence, haftalarca"],
+        "words": ["запись к врачу", "страховка", "ожидание"]
+      },
+      "prep": { "q": "Какие слова о больнице ты знаешь? Нажми на знакомые.", "chips": ["randevu", "muayene", "sigorta", "acil", "reçete", "eczane"] },
+      "culture": "В турецкой больнице рядом с пациентом почти всегда кто-то из близких — *refakatçi*, «сопровождающий». Он ждёт в очередях, разговаривает с врачами и остаётся на ночь в палате. Это считается обязанностью семьи и друзей, а не услугой. Айше едет с тобой — и это само собой разумеется.",
+      "chapters": [
+        {
+          "time": "Pazartesi 19:00 · Ayşe'nin evi",
+          "title": "Две страницы",
+          "caption": "Айше читает вслух, ты смотришь в экран.",
+          "blocks": [
+            { "b": { "who": "Devlet hastanesi", "ava": "DH", "tr": "Ortopedi randevuları MHRS üzerinden alınır. En erken uygun randevu: 21 gün sonra. Acil durumlarda acil servise başvurunuz.", "ru": "Запись к ортопеду — через систему MHRS. Ближайшая свободная запись — через 21 день. В экстренных случаях обращайтесь в приёмное отделение." } },
+            { "b": { "who": "Özel klinik", "ava": "ÖK", "tr": "Yarın saat 10:00'da muayene ve aynı gün MR. Muayene ve MR toplam 4.500 TL. İngilizce konuşan personelimiz mevcuttur.", "ru": "Завтра в 10:00 осмотр и в тот же день МРТ. Осмотр и МРТ — всего 4 500 лир. У нас есть персонал, говорящий по-английски." } },
+            { "choice": {
+                "q": "Айше: «Peki, nasıl karşılaştırırız?» Что сказать?",
+                "opts": [
+                  { "tr": "Özel klinikte bir gün içinde MR çektirebilirim; oysa devlet hastanesinde üç hafta beklemem gerekiyor.", "ru": "В частной клинике я могу сделать МРТ за один день, а в государственной больнице нужно ждать три недели.", "ok": true, "then": "Айше: «Tamam, ilk ölçüt: bekleme süresi.» Ты сравнил по конкретной цифре и связал части через *oysa*." },
+                  { "tr": "Özel klinik çok daha iyi, devlet hastaneleri berbat.", "ru": "Частная клиника намного лучше, государственные больницы ужасны.", "ok": false, "then": "Это оценка, а не сравнение. Возьмите данные из текстов: *bir gün — üç hafta*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Сколько ждать осмотра", "unit": "дн.", "total": false, "hint": "Сроки — из двух страниц на телефоне Айше.", "items": [["Государственная больница", 21, "через MHRS"], ["Частная клиника", 1, "завтра в 10:00"]] } },
+            { "quirk": "*MR çektirmek* — «сделать МРТ», дословно «заставить снять». Понудительный залог: снимает аппарат, а ты «заставляешь»." }
+          ]
+        },
+        {
+          "time": "19:20 · Poliçe",
+          "title": "Сколько это стоит",
+          "caption": "Ты достаёшь свой страховой полис.",
+          "blocks": [
+            { "b": { "who": "Ayşe", "ava": "AY", "tr": "Poliçende ne yazıyor? Bazı sigortalar sadece devlet hastanelerinde geçerli.", "ru": "Что написано в твоём полисе? Некоторые страховки действуют только в государственных больницах." } },
+            { "b": { "who": "Sen", "ava": "SN", "tr": "Evet, benimki de öyle: \"Teminat yalnızca devlet hastanelerinde geçerlidir.\" Özel klinikte her şeyi kendim ödeyeceğim.", "ru": "Да, моя такая же: «Покрытие действует только в государственных больницах». В частной клинике за всё буду платить сам." } },
+            { "viz": { "type": "bars", "title": "Сколько заплатишь сам", "unit": "₺", "total": false, "hint": "По условиям твоего полиса. Цены — из истории.", "items": [["Государственная больница", 0, "покрывает полис"], ["Частная клиника", 4500, "осмотр и МРТ"]] } },
+            { "choice": {
+                "q": "Как связать цену и скорость в одном предложении?",
+                "opts": [
+                  { "tr": "Özel klinik pahalı olmasına rağmen beklemeden teşhis koyuyor.", "ru": "Несмотря на то что частная клиника дорогая, она ставит диагноз без ожидания.", "ok": true, "then": "Айше: «Güzel, iki ölçüt bir cümlede.» *-mAsInA rağmen* признаёт минус и показывает плюс." },
+                  { "tr": "Özel klinik pahalı rağmen hızlı.", "ru": "Частная клиника дорогая несмотря быстрая.", "ok": false, "then": "Перед *rağmen* нужен дательный: *pahalı olmasına rağmen*." }
+                ]
+            } },
+            { "note": { "h": "-mAsInA rağmen: несмотря на то что", "text": "[[pahalı olmasına rağmen|несмотря на то что дорого]] — признаём минус, но вывод другой. С существительным: [[yağmura rağmen|несмотря на дождь]].", "ex": [["Randevu geç olmasına rağmen devlet hastanesini seçtim.", "Несмотря на позднюю запись, я выбрал госбольницу."], ["Ücretsiz olmasına rağmen beklemek zor.", "Хоть и бесплатно, ждать тяжело."]] } },
+            { "quirk": "*Teminat* — «покрытие» в страховке и «залог» в аренде. Одно слово — гарантия, что заплатят." }
+          ]
+        },
+        {
+          "time": "19:40 · Ölçütler",
+          "title": "Шесть критериев",
+          "caption": "Айше рисует таблицу на салфетке.",
+          "blocks": [
+            { "b": { "who": "Ayşe", "ava": "AY", "tr": "Altı ölçüt koyalım: bekleme süresi, ücret, sigorta, dil, ulaşım ve takip. Sonra hangisi senin için önemli, ona bakarız.", "ru": "Давай возьмём шесть критериев: срок ожидания, цена, страховка, язык, дорога и наблюдение после. Потом посмотрим, что важно именно тебе." } },
+            { "viz": {
+                "type": "scale", "title": "Оценка или критерий?", "left": "оценка", "right": "критерий",
+                "items": [
+                  { "tr": "Devlet hastaneleri berbat.", "ru": "Госбольницы ужасны.", "pos": 4, "note": "Обобщение." },
+                  { "tr": "Bence özel daha rahat.", "ru": "По-моему, частная удобнее.", "pos": 32, "note": "Мнение с bence." },
+                  { "tr": "Özel klinikte İngilizce konuşan personel var.", "ru": "В клинике есть персонал с английским.", "pos": 72, "note": "Проверяемо." },
+                  { "tr": "Bekleme: 1 gün — 21 gün.", "ru": "Ожидание: 1 день — 21 день.", "pos": 96, "note": "Цифра." }
+                ]
+            } },
+            { "choice": {
+                "q": "Какой вывод осторожный и обоснованный?",
+                "opts": [
+                  { "tr": "Ağrı artmıyorsa devlet hastanesi daha mantıklı, çünkü sigortam orada geçerli. Ağrı artarsa haftalarca beklemek yerine özel kliniğe giderim.", "ru": "Если боль не усиливается, госбольница логичнее, потому что моя страховка действует там. Если боль усилится, я пойду в частную клинику, а не буду ждать неделями.", "ok": true, "then": "Айше: «İşte bu: koşullu ve gerekçeli.» Вывод зависит от условия и опирается на критерии." },
+                  { "tr": "Herkes özel kliniğe gitmeli.", "ru": "Все должны ходить в частные клиники.", "ok": false, "then": "Слишком широко: у каждого свои страховка и бюджет. Вывод — для тебя и с условием: *ağrı artmıyorsa… artarsa…*." }
+                ]
+            } },
+            { "note": { "h": "-CA: по-моему, неделями", "text": "[[bence|по-моему]] — мнение говорящего. [[haftalarca|неделями]] — долгая длительность. [[doktorlarca|врачами]] — деятель в пассиве.", "ex": [["Bence önce sigortaya bakmalısın.", "По-моему, сначала посмотри страховку."], ["Saatlerce acilde bekledik.", "Мы часами ждали в приёмном."]] } },
+            { "quirk": "*Takip* — «наблюдение, контроль»: *takip randevusu* — повторный приём, а в соцсетях *takip etmek* — «подписаться»." }
+          ]
+        }
+      ],
+      "end": "Ты нашёл данные на двух страницах, сравнил срок и цену через *oysa* и *-mAsInA rağmen*, выбрал шесть критериев и сделал вывод с условием, а не общую оценку. Во второй части — звонок в 182, голос клиники и твой текст.",
+      "goals": [
+        ["Özel klinikte bir gün; oysa devlet hastanesinde üç hafta.", "В клинике — день, а в госбольнице — три недели."],
+        ["Sigortam yalnızca devlet hastanelerinde geçerli.", "Моя страховка действует только в госбольницах."],
+        ["Pahalı olmasına rağmen beklemeden teşhis koyuyor.", "Хоть и дорого, диагноз без ожидания."],
+        ["Altı ölçüt koyalım.", "Возьмём шесть критериев."],
+        ["Ağrı artmıyorsa devlet hastanesi daha mantıklı.", "Если боль не растёт, госбольница логичнее."],
+        ["Haftalarca beklemek yerine özel kliniğe giderim.", "Вместо недель ожидания пойду в клинику."]
+      ],
+      "words": [
+        ["devlet hastanesi", "государственная больница"],
+        ["özel klinik", "частная клиника"],
+        ["randevu", "запись (к врачу)"],
+        ["muayene", "осмотр"],
+        ["teşhis", "диагноз"],
+        ["sigorta", "страховка"],
+        ["poliçe", "полис"],
+        ["teminat", "покрытие"],
+        ["geçerli", "действительный"],
+        ["acil servis", "приёмное отделение"],
+        ["bekleme süresi", "срок ожидания"],
+        ["ölçüt", "критерий"],
+        ["takip", "наблюдение"],
+        ["refakatçi", "сопровождающий"]
+      ],
+      "yasiz": {
+        "tr": "Senin ülkende devlet hastanesi mi, özel klinik mi tercih edilir?",
+        "ru": "В твоей стране предпочитают госбольницы или частные клиники?",
+        "model": "Bizde ikisi de var. Acil bir durum değilse çoğu kişi devlet hastanesine gider; oysa hızlı sonuç gerekiyorsa pahalı olmasına rağmen özel kliniği seçenler de çok."
+      },
+      "grammar": {
+        "title": "Сравнение без оценок",
+        "viz": [
+          { "type": "steps", "title": "От данных к выводу", "steps": [
+            { "label": "Данные", "tr": "Bekleme: 1 gün ve 21 gün.", "hl": "21 gün", "ru": "Ожидание: 1 день и 21 день.", "note": "Цифры из текста." },
+            { "label": "Контраст", "tr": "Klinik hızlı; oysa ücretli.", "hl": "oysa", "ru": "Клиника быстрая, а вот платная.", "note": "oysa." },
+            { "label": "Уступка", "tr": "Pahalı olmasına rağmen hızlı.", "hl": "olmasına rağmen", "ru": "Хоть и дорого, быстро.", "note": "-mAsInA rağmen." },
+            { "label": "Вывод", "tr": "Bence ağrı artmıyorsa devlet hastanesi.", "hl": "Bence", "ru": "По-моему, если боль не растёт — госбольница.", "note": "С условием." }
+          ] },
+          { "type": "flow", "title": "Куда идти?", "start": "q", "nodes": {
+            "q": { "q": "Какая ситуация?", "opts": [{ "label": "Сильная боль сейчас", "to": "acil" }, { "label": "Можно подождать", "to": "devlet" }, { "label": "Нужно быстро и есть бюджет", "to": "ozel" }, { "label": "Нужен английский", "to": "dil" }] },
+            "acil": { "tr": "Hemen acil servise gidelim.", "ru": "Сразу едем в приёмное отделение.", "note": "Экстренно." },
+            "devlet": { "tr": "MHRS'den randevu alırım.", "ru": "Запишусь через MHRS.", "note": "Госбольница." },
+            "ozel": { "tr": "Pahalı olmasına rağmen özel kliniğe giderim.", "ru": "Хоть и дорого, пойду в клинику.", "note": "Частная." },
+            "dil": { "tr": "İngilizce konuşan personel var mı, sorarım.", "ru": "Спрошу, есть ли персонал с английским.", "note": "Уточнить." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Ayşe'nin evi", "seconds": 60,
+        "situation": "Айше просит коротко сравнить два варианта и сказать, что ты выбираешь.",
+        "goal": "Сравнить по трём критериям и сделать вывод с условием.",
+        "steps": ["Сравни сроки.", "Сравни цену и страховку.", "Назови ещё один критерий.", "Сделай вывод с условием."],
+        "model": [
+          ["Ayşe", "Eee, karar verdin mi?", "Ну что, решил?"],
+          ["Sen", "Klinikte bir gün içinde MR çekiliyor; oysa devlet hastanesinde üç hafta beklemem gerekiyor.", "В клинике МРТ делают за день, а в госбольнице надо ждать три недели."],
+          ["Sen", "Ama sigortam yalnızca devlet hastanelerinde geçerli; klinikte 4.500 lira ödeyeceğim.", "Но страховка действует только в госбольницах; в клинике я заплачу 4 500 лир."],
+          ["Ayşe", "Dil sorun olur mu?", "Язык будет проблемой?"],
+          ["Sen", "Klinikte İngilizce konuşan personel var, ama sen yanımda olacaksın.", "В клинике есть персонал с английским, но ты будешь рядом."],
+          ["Sen", "Bence ağrı artmıyorsa devlet hastanesi daha mantıklı.", "По-моему, если боль не усиливается, госбольница логичнее."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Как сравнивать", "items": [["1 gün / 21 gün", "данные"], ["oysa", "контраст"], ["pahalı olmasına rağmen", "уступка"], ["… artmıyorsa …", "вывод с условием"]] }
+      ],
+      "practice": [
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Сравни государственную больницу и частную клинику по трём критериям и сделай вывод (4–5 предложений).",
+          "items": [
+            { "id": "1", "task": "İki seçeneği üç ölçüte göre karşılaştırın ve bir sonuca varın.", "model": "Özel klinikte bir gün içinde muayene olabiliyorum; oysa devlet hastanesinde üç hafta beklemem gerekiyor. Ancak sigortam yalnızca devlet hastanelerinde geçerli, klinikte 4.500 lira ödeyeceğim. Klinikte İngilizce konuşan personel var, ama Ayşe bana eşlik edecek. Bence ağrı artmıyorsa devlet hastanesi daha mantıklı; artarsa pahalı olmasına rağmen kliniğe giderim.", "answer": "Özel klinikte bir gün içinde muayene olabiliyorum; oysa devlet hastanesinde üç hafta beklemem gerekiyor. Ancak sigortam yalnızca devlet hastanelerinde geçerli, klinikte 4.500 lira ödeyeceğim. Klinikte İngilizce konuşan personel var, ama Ayşe bana eşlik edecek. Bence ağrı artmıyorsa devlet hastanesi daha mantıklı; artarsa pahalı olmasına rağmen kliniğe giderim.", "explanation": "Три критерия, oysa, rağmen и вывод с условием." }
+          ]
+        },
+        {
+          "kit": "answer", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 2,
+          "instruction": "Ответь на вопросы по двум страницам полным предложением.",
+          "items": [
+            { "id": "1", "task": "Devlet hastanesinde en erken randevu ne zaman?", "model": "En erken randevu 21 gün sonra.", "answer": "En erken randevu 21 gün sonra.", "explanation": "«En erken uygun randevu: 21 gün sonra.»" },
+            { "id": "2", "task": "Özel klinikte muayene ve MR toplam kaç lira?", "model": "Toplam 4.500 lira.", "answer": "Toplam 4.500 lira.", "explanation": "«Muayene ve MR toplam 4.500 TL.»" },
+            { "id": "3", "task": "Sigortan hangi hastanelerde geçerli?", "model": "Sigortam yalnızca devlet hastanelerinde geçerli.", "answer": "Sigortam yalnızca devlet hastanelerinde geçerli.", "explanation": "«Teminat yalnızca devlet hastanelerinde geçerlidir.»" }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Утром ты звонишь в справочную MHRS по номеру 182, а потом в частную клинику — уточнить детали. Айше включает громкую связь и записывает цифры. Вечером ты пишешь короткое сравнение, чтобы принять решение спокойно.",
+      "can_do": "Я могу понять условия на слух и письменно обосновать выбор по критериям.",
+      "opener": {
+        "skills": ["Выписать данные на слух", "Сравнить письменно", "Обосновать выбор"],
+        "grammar": ["oysa в сравнении", "-mAsInA rağmen в выводе", "-CA: bence"],
+        "words": ["запись по телефону", "договорная клиника", "повторный приём"]
+      },
+      "prep": { "q": "Что спрашивают при записи? Нажми на знакомые слова.", "chips": ["T.C. kimlik no", "yabancı kimlik no", "bölüm", "tarih", "saat", "adres"] },
+      "culture": "У иностранцев с видом на жительство есть свой идентификационный номер, он начинается с 99. По нему записываются к врачу через MHRS — на сайте, в приложении или по телефону 182, так же как граждане по номеру T.C.",
+      "chapters": [
+        {
+          "time": "Salı 09:00 · Telefon 182",
+          "title": "Запись по телефону",
+          "caption": "Громкая связь, Айше с ручкой.",
+          "blocks": [
+            { "b": { "who": "Operatör", "ava": "OP", "tr": "Yabancı kimlik numaranızı alabilir miyim? … Teşekkürler. Ortopedi için en erken randevu 24 Haziran, saat 14:20, Ankara Şehir Hastanesi. Onaylıyor musunuz?", "ru": "Можно ваш идентификационный номер иностранца? … Спасибо. Ближайшая запись к ортопеду — 24 июня в 14:20, Анкарская городская больница. Подтверждаете?" } },
+            { "b": { "who": "Operatör", "ava": "OP", "tr": "Randevu saatinden on beş dakika önce hastanede olmanız rica olunur. Gelemeyecekseniz randevunuzu iptal ediniz.", "ru": "Просим прийти в больницу за пятнадцать минут до записи. Если не сможете прийти, отмените запись." } },
+            { "choice": {
+                "q": "Что записала Айше?",
+                "opts": [
+                  { "tr": "24 Haziran, 14:20, Ankara Şehir Hastanesi, ortopedi; on beş dakika önce orada olmak gerekiyor.", "ru": "24 июня, 14:20, Анкарская городская больница, ортопедия; нужно быть за пятнадцать минут.", "ok": true, "then": "Айше показывает салфетку: все цифры на месте. Ты выписал дату, время, место и условие." },
+                  { "tr": "Yarın sabah, acil servis.", "ru": "Завтра утром, приёмное отделение.", "ok": false, "then": "Оператор назвал плановую запись: *24 Haziran, saat 14:20*. Приёмное отделение — только для экстренных случаев." }
+                ]
+            } },
+            { "viz": { "type": "scale", "title": "Просьба: от прямой к безличной", "left": "прямо", "right": "безлично", "items": [ { "tr": "Erken gel.", "ru": "Приходи пораньше.", "pos": 6, "note": "Другу." }, { "tr": "Erken gelin.", "ru": "Приходите пораньше.", "pos": 36, "note": "Вежливо." }, { "tr": "Erken gelmeniz rica edilir.", "ru": "Просим вас прийти пораньше.", "pos": 70, "note": "Официально." }, { "tr": "Erken gelinmesi rica olunur.", "ru": "Просьба приходить заранее.", "pos": 96, "note": "Безличный пассив." } ] } },
+            { "quirk": "*Rica olunur* — «просим», безличный пассив вежливой просьбы. Так звучат объявления и автоответчики." }
+          ]
+        },
+        {
+          "time": "09:15 · Klinik",
+          "title": "Голос клиники",
+          "caption": "Администратор частной клиники отвечает на вопросы.",
+          "blocks": [
+            { "b": { "who": "Sekreter", "ava": "SK", "tr": "Muayene ve MR toplam 4.500 lira. Özel sağlık sigortanız varsa anlaşmalı olup olmadığımıza bakabiliriz. Kontrol muayenesi on gün içinde ücretsizdir.", "ru": "Осмотр и МРТ — всего 4 500 лир. Если у вас частная медицинская страховка, можем проверить, сотрудничаем ли мы с ней. Повторный осмотр в течение десяти дней бесплатный." } },
+            { "choice": {
+                "q": "Что важного добавила клиника?",
+                "opts": [
+                  { "tr": "Kontrol muayenesi on gün içinde ücretsiz; yani takip ölçütünde klinik bir artı alıyor.", "ru": "Повторный осмотр в течение десяти дней бесплатный — значит, по критерию «наблюдение» у клиники плюс.", "ok": true, "then": "Айше: «Doğru, takip sütununa yazıyorum.» Ты связал новую деталь с критерием." },
+                  { "tr": "Klinik her sigortayı kabul ediyor.", "ru": "Клиника принимает любую страховку.", "ok": false, "then": "Сказано иначе: *anlaşmalı olup olmadığımıza bakabiliriz* — только проверят. А твой полис всё равно действует лишь в госбольницах." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Критерии: важность для тебя", "unit": "из 10", "total": false, "hint": "Твоя оценка: насколько важен каждый критерий именно сейчас.", "items": [["Срок ожидания", 6, "боль терпимая"], ["Цена", 9, "бюджет студента"], ["Страховка", 9, "только госбольницы"], ["Язык", 3, "Айше рядом"], ["Дорога", 5, "обе на метро"], ["Наблюдение", 6, "контроль через 10 дней"]] } },
+            { "quirk": "*Anlaşmalı* — «договорной»: *anlaşmalı kurum* — учреждение, у которого есть договор со страховой." }
+          ]
+        },
+        {
+          "time": "Akşam · Yazma",
+          "title": "Обоснованный выбор",
+          "caption": "Ты пишешь заметку на телефоне.",
+          "blocks": [
+            { "b": { "who": "Ayşe", "ava": "AY", "tr": "Sonucu tek cümleyle değil, gerekçesiyle yaz. Yarın ağrı artarsa planı değiştirirsin.", "ru": "Напиши вывод не одним предложением, а с обоснованием. Если завтра боль усилится, поменяешь план." } },
+            { "choice": {
+                "q": "Какой финал заметки лучше?",
+                "opts": [
+                  { "tr": "Sonuç olarak, beklemek zorunda olmama rağmen 24 Haziran randevusunu tutuyorum: sigortam yalnızca devlet hastanesinde geçerli ve ağrım şimdilik hafif. Ağrı artarsa özel kliniğe ya da acile giderim.", "ru": "В итоге, хоть мне и придётся ждать, я оставляю запись на 24 июня: страховка действует только в госбольнице, а боль пока слабая. Если боль усилится, пойду в частную клинику или в приёмное.", "ok": true, "then": "Айше: «Mantıklı ve esnek.» Уступка, два обоснования и запасной план." },
+                  { "tr": "Devlet hastanesi daha iyi, nokta.", "ru": "Госбольница лучше, точка.", "ok": false, "then": "Нет ни критериев, ни условия. Добавьте *çünkü…* и запасной план: *ağrı artarsa…*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "olmama", "ru": "что я (+ rağmen)", "parts": [["ol", "быть", "корень"], ["ma", "-ние", "имя действия"], ["m", "моё", "принадлежность"], ["a", "к", "дательный перед rağmen"]] } },
+            { "quirk": "*Nokta* — «точка». *…nokta!* в споре — «и точка!», а в навигаторе *nokta* — точка на карте." }
+          ]
+        }
+      ],
+      "end": "Ты выписал дату, время и условие из звонка в 182, связал бесплатный повторный осмотр клиники с критерием «наблюдение», взвесил шесть критериев и написал вывод с уступкой, обоснованием и запасным планом.",
+      "goals": [
+        ["En erken randevu 24 Haziran, saat 14:20.", "Ближайшая запись — 24 июня, 14:20."],
+        ["On beş dakika önce hastanede olmak gerekiyor.", "Нужно быть в больнице за 15 минут."],
+        ["Kontrol muayenesi on gün içinde ücretsiz.", "Повторный осмотр в течение 10 дней бесплатный."],
+        ["Anlaşmalı olup olmadıklarına bakacaklar.", "Проверят, есть ли договор."],
+        ["Beklemek zorunda olmama rağmen randevuyu tutuyorum.", "Хоть и надо ждать, оставляю запись."],
+        ["Ağrı artarsa özel kliniğe giderim.", "Если боль усилится, пойду в клинику."]
+      ],
+      "words": [
+        ["yabancı kimlik numarası", "номер иностранца"],
+        ["randevu almak", "записаться"],
+        ["onaylamak", "подтверждать"],
+        ["iptal etmek", "отменять"],
+        ["rica olunur", "просим"],
+        ["özel sağlık sigortası", "частная медстраховка"],
+        ["anlaşmalı", "договорной"],
+        ["kontrol muayenesi", "повторный осмотр"],
+        ["ücretsiz", "бесплатный"],
+        ["gerekçe", "обоснование"],
+        ["esnek", "гибкий"],
+        ["ağrı", "боль"],
+        ["şimdilik", "пока что"],
+        ["eşlik etmek", "сопровождать"]
+      ],
+      "yasiz": {
+        "tr": "Önemli bir karar verirken neye bakarsın?",
+        "ru": "На что ты смотришь, принимая важное решение?",
+        "model": "Önce ölçütleri yazarım: süre, para, risk. Sonra hangisi benim için daha önemli, ona bakarım. Bir de B planı hazırlarım; işler değişirse hemen uygularım."
+      },
+      "grammar": {
+        "title": "Письменное сравнение",
+        "viz": [
+          { "type": "steps", "title": "Абзац-сравнение", "steps": [
+            { "label": "Контраст", "tr": "Klinik bir gün; oysa devlet üç hafta.", "hl": "oysa", "ru": "Клиника — день, а госбольница — три недели.", "note": "Данные." },
+            { "label": "Деталь", "tr": "Kontrol on gün içinde ücretsiz.", "hl": "ücretsiz", "ru": "Повторный осмотр — бесплатно 10 дней.", "note": "Новый критерий." },
+            { "label": "Уступка", "tr": "Beklemek zorunda olmama rağmen…", "hl": "olmama rağmen", "ru": "Хоть мне и надо ждать…", "note": "Признаём минус." },
+            { "label": "План Б", "tr": "Ağrı artarsa kliniğe giderim.", "hl": "artarsa", "ru": "Если боль усилится, пойду в клинику.", "note": "Условие." }
+          ] },
+          { "type": "flow", "title": "Чем связать?", "start": "q", "nodes": {
+            "q": { "q": "Что нужно сказать?", "opts": [{ "label": "Противопоставить", "to": "oysa" }, { "label": "Признать минус", "to": "ragmen" }, { "label": "Своё мнение", "to": "bence" }, { "label": "Запасной план", "to": "sart" }] },
+            "oysa": { "tr": "Klinik hızlı; oysa ücretli.", "ru": "Клиника быстрая, а вот платная.", "note": "oysa." },
+            "ragmen": { "tr": "Pahalı olmasına rağmen hızlı.", "ru": "Хоть и дорого, но быстро.", "note": "-mAsInA rağmen." },
+            "bence": { "tr": "Bence devlet hastanesi daha mantıklı.", "ru": "По-моему, госбольница логичнее.", "note": "-CA." },
+            "sart": { "tr": "Ağrı artarsa acile giderim.", "ru": "Если боль усилится, поеду в приёмное.", "note": "-sA." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Telefon", "seconds": 60,
+        "situation": "Ты перезваниваешь в клинику и уточняешь детали перед решением.",
+        "goal": "Уточнить цену, страховку и повторный осмотр.",
+        "steps": ["Спроси общую цену.", "Спроси про страховку.", "Спроси про повторный осмотр.", "Поблагодари и скажи, что решишь позже."],
+        "model": [
+          ["Sekreter", "Özel Klinik, buyurun.", "Частная клиника, слушаю."],
+          ["Sen", "Merhaba, muayene ve MR toplam ne kadar?", "Здравствуйте, сколько стоят осмотр и МРТ вместе?"],
+          ["Sekreter", "Toplam 4.500 lira.", "Всего 4 500 лир."],
+          ["Sen", "Sigortam yalnızca devlet hastanelerinde geçerli; yine de anlaşmanız var mı, bakabilir misiniz?", "Моя страховка действует только в госбольницах; всё же можете проверить, есть ли у вас договор?"],
+          ["Sekreter", "Bakarım. Kontrol muayenesi on gün içinde ücretsiz.", "Посмотрю. Повторный осмотр в течение десяти дней бесплатный."],
+          ["Sen", "Teşekkür ederim, karar verince tekrar ararım.", "Спасибо, когда решу, перезвоню."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Решение", "items": [["24 Haziran 14:20", "запись"], ["kontrol 10 gün ücretsiz", "деталь клиники"], ["olmama rağmen", "уступка"], ["ağrı artarsa…", "план Б"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по двум звонкам?",
+          "items": [
+            { "id": "1", "statement": "Randevu 24 Haziran saat 14:20'de.", "answer": true, "explanation": "«…24 Haziran, saat 14:20…»" },
+            { "id": "2", "statement": "Randevudan yarım saat önce hastanede olmak gerekiyor.", "answer": false, "explanation": "«…on beş dakika önce…»" },
+            { "id": "3", "statement": "Klinikte kontrol muayenesi on gün içinde ücretsiz.", "answer": true, "explanation": "«Kontrol muayenesi on gün içinde ücretsizdir.»" },
+            { "id": "4", "statement": "Klinik her sigortayla anlaşmalı.", "answer": false, "explanation": "«…anlaşmalı olup olmadığımıza bakabiliriz.»" }
+          ]
+        },
+        {
+          "kit": "bank", "rubric": "Uygun kelimeleri yerleştirelim.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь слово из банка.",
+          "items": [
+            { "id": "1", "text": "Klinik hızlı; ___ ücretli.", "answers": [["oysa"]], "options": [["oysa", "çünkü", "bence"]], "explanation": "Противопоставление: oysa." },
+            { "id": "2", "text": "Pahalı olmasına ___ kliniği seçtim.", "answers": [["rağmen"]], "options": [["rağmen", "göre", "kadar"]], "explanation": "-mAsInA rağmen." },
+            { "id": "3", "text": "___ devlet hastanesi daha mantıklı.", "answers": [["Bence"]], "options": [["Bence", "Benim", "Bana"]], "explanation": "-CA: bence — «по-моему»." },
+            { "id": "4", "text": "Gelemeyecekseniz randevunuzu ___ ediniz.", "answers": [["iptal"]], "options": [["iptal", "teslim", "talep"]], "explanation": "iptal etmek — отменить." }
+          ]
+        }
+      ]
+    }
+  ]
+}
