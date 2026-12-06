@@ -1,0 +1,324 @@
+{
+  "id": "d.b2.42",
+  "day": 42,
+  "title_ru": "Остановка: как Анкара стала столицей",
+  "title_tr": "Durak: Ankara nasıl başkent oldu",
+  "place_ru": "Улус",
+  "place_tr": "Ulus",
+  "can_do": "Я могу понять сложный исторический текст и обсудить его аргументацию.",
+  "design": { "name": "b2-baskent", "accent": "#8a3324" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Доцент Джерен Аксой даёт тебе две страницы из академической статьи: «Ankara nasıl başkent oldu?». Читать вы садитесь напротив здания первого Меджлиса в Улусе — того самого, где это решение приняли.",
+      "can_do": "Я могу найти в академическом тексте тезис, аргументы и контраргумент.",
+      "opener": {
+        "skills": ["Найти тезис", "Отделить аргументы от фактов", "Заметить контраргумент"],
+        "grammar": ["номинализация: seçilmesi", "-DIğI: bulunduğu", "oysa: однако на деле"],
+        "words": ["столица", "Национальная борьба", "обоснование"]
+      },
+      "prep": { "q": "Какие слова об истории ты знаешь? Нажми на знакомые.", "chips": ["başkent", "meclis", "cumhuriyet", "savaş", "karar", "kanun"] },
+      "culture": "Здание в Улусе, где 23 апреля 1920 года открылось Великое национальное собрание Турции, сегодня — Музей освободительной войны. Его строили как клуб политической партии, а не как парламент. В соседнем здании, куда Меджлис переехал в 1924 году, теперь Музей Республики.",
+      "chapters": [
+        {
+          "time": "Cumartesi 11:00 · Ulus, Birinci Meclis karşısı",
+          "title": "Тезис",
+          "caption": "Первый абзац статьи.",
+          "blocks": [
+            { "b": { "who": "Makale", "ava": "MK", "tr": "Ankara'nın başkent olarak seçilmesi çoğu zaman tek bir kararın sonucu olarak anlatılır. Oysa bu karar, 1919'dan itibaren yaşanan bir sürecin ürünüdür.", "ru": "Выбор Анкары столицей часто описывают как результат одного решения. Однако на деле это решение — плод процесса, шедшего с 1919 года." } },
+            { "choice": {
+                "q": "Джерен Ханым: «Tez ne?»",
+                "opts": [
+                  { "tr": "Yazara göre Ankara'nın başkent olması tek bir karar değil, 1919'da başlayan bir sürecin sonucu.", "ru": "По мнению автора, то, что Анкара стала столицей, — не одно решение, а итог процесса, начавшегося в 1919 году.", "ok": true, "then": "Джерен Ханым: «Evet. Ve 'oysa'ya dikkat: yazar yaygın görüşe itiraz ediyor.» Тезис спорит с распространённым мнением." },
+                  { "tr": "Ankara 1923'te başkent oldu.", "ru": "Анкара стала столицей в 1923 году.", "ok": false, "then": "Это факт, а не тезис. Тезис — мысль автора, с которой можно спорить: *tek bir karar değil, bir süreç*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "От приезда до Республики", "unit": "дн.", "total": false, "hint": "Три отрезка процесса, о котором говорит автор.", "items": [["27.12.1919 → 23.04.1920", 118, "приезд Мустафы Кемаля → открытие Меджлиса"], ["23.04.1920 → 13.10.1923", 1268, "Меджлис → закон о столице"], ["13.10.1923 → 29.10.1923", 16, "столица → Республика"]] } },
+            { "note": { "h": "номинализация: seçilmesi", "text": "[[Ankara'nın seçilmesi|выбор Анкары]] — целое событие превращается в существительное и становится подлежащим. Это главный приём академического турецкого.", "ex": [["Meclis'in açılması şehri değiştirdi.", "Открытие Меджлиса изменило город."], ["Kararın alınması kolay olmadı.", "Принять решение было непросто."]] } },
+            { "quirk": "*Başkent* — «столица»: дословно «главный город», от *baş* — «голова» и *kent* — «город»." }
+          ]
+        },
+        {
+          "time": "11:20 · Gerekçeler",
+          "title": "Аргументы",
+          "caption": "Второй и третий абзацы.",
+          "blocks": [
+            { "b": { "who": "Makale", "ava": "MK", "tr": "Tarihçilerin öne sürdüğü gerekçeler üç başlıkta toplanabilir: şehrin Anadolu'nun ortasında yer alması, demiryoluyla İstanbul'a bağlı olması ve denizden gelebilecek saldırılara karşı güvenli olması. Bunlara ek olarak, İstanbul'un 1918'in sonundan itibaren İtilaf Devletleri'nin denetiminde bulunduğu da hatırlanmalıdır.", "ru": "Обоснования, которые выдвигают историки, можно свести к трём пунктам: город находится в центре Анатолии, связан железной дорогой со Стамбулом и защищён от возможных нападений с моря. Кроме того, нужно помнить, что Стамбул с конца 1918 года находился под контролем держав Антанты." } },
+            { "choice": {
+                "q": "Сколько аргументов и какие?",
+                "opts": [
+                  { "tr": "Üç ana gerekçe: merkezî konum, demiryolu bağlantısı ve denizden uzaklık. Bir de ek bağlam: İstanbul'un denetim altında bulunduğu.", "ru": "Три главных обоснования: центральное положение, железная дорога и удалённость от моря. И дополнительный контекст: Стамбул находился под контролем.", "ok": true, "then": "Джерен Ханым: «Güzel ayırdın: üç gerekçe artı bir bağlam.» *Bunlara ek olarak* отделяет контекст от списка." },
+                  { "tr": "Tek gerekçe var: Ankara güzel bir şehir.", "ru": "Обоснование одно: Анкара красивый город.", "ok": false, "then": "Такого в тексте нет. Автор перечисляет *üç başlık*: положение, железная дорога, безопасность." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "bulunduğu", "ru": "(то, что он) находился", "parts": [["bulun", "находиться", "корень"], ["duğ", "что", "причастие -DIk"], ["u", "его", "принадлежность"]] } },
+            { "note": { "h": "-DIğI как «то, что»", "text": "[[İstanbul'un denetimde bulunduğu|то, что Стамбул был под контролем]] — придаточное превращается в объект: *…bulunduğu hatırlanmalıdır*.", "ex": [["Şehrin demiryoluyla bağlı olduğu biliniyor.", "Известно, что город был связан железной дорогой."], ["Kararın tartışıldığı unutulmamalı.", "Нельзя забывать, что решение обсуждалось."]] } },
+            { "quirk": "*İtilaf Devletleri* — «державы Антанты». *İtilaf* по-арабски — «согласие», как и французское *entente*." }
+          ]
+        },
+        {
+          "time": "11:40 · Karşı görüş",
+          "title": "Контраргумент",
+          "caption": "Четвёртый абзац — и финал.",
+          "blocks": [
+            { "b": { "who": "Makale", "ava": "MK", "tr": "Öte yandan kararın tartışmasız olduğu söylenemez. Bazı milletvekilleri ve İstanbul basını, İstanbul'un tarihî ve ekonomik ağırlığını öne sürmüştür; yabancı elçilikler de Ankara'ya ancak yıllar içinde taşınmıştır. 13 Ekim 1923'te kabul edilen kanunla Ankara resmen başkent ilan edilmiştir.", "ru": "С другой стороны, нельзя сказать, что решение было бесспорным. Часть депутатов и стамбульская пресса указывали на историческую и экономическую значимость Стамбула; иностранные посольства переезжали в Анкару лишь годами. Законом, принятым 13 октября 1923 года, Анкара была официально объявлена столицей." } },
+            { "choice": {
+                "q": "Зачем автор приводит возражения?",
+                "opts": [
+                  { "tr": "Karşı görüşü göstererek tezini güçlendiriyor: karar bir anda değil, tartışmalarla ve zamanla kabul görmüş.", "ru": "Показывая возражения, он усиливает свой тезис: решение было принято не сразу, а через споры и со временем.", "ok": true, "then": "Джерен Ханым: «Tam olarak. Karşı görüş tezi çürütmüyor, destekliyor.» Контраргумент работает на идею процесса." },
+                  { "tr": "Yazar aslında İstanbul'un başkent olması gerektiğini düşünüyor.", "ru": "На самом деле автор считает, что столицей должен быть Стамбул.", "ok": false, "then": "Автор передаёт чужие мнения: *bazı milletvekilleri… öne sürmüştür*. Его собственный тезис — о процессе." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Насколько уверенно сказано", "left": "осторожно", "right": "категорично",
+                "items": [
+                  { "tr": "…söylenemez", "ru": "нельзя сказать, что…", "pos": 10, "note": "Осторожная оговорка." },
+                  { "tr": "…toplanabilir", "ru": "можно свести к…", "pos": 34, "note": "Мягкая классификация." },
+                  { "tr": "…hatırlanmalıdır", "ru": "нужно помнить", "pos": 66, "note": "Призыв к читателю." },
+                  { "tr": "…ilan edilmiştir", "ru": "был объявлен", "pos": 94, "note": "Установленный факт." }
+                ]
+            } },
+            { "quirk": "*Elçilik* — «посольство», от *elçi* — «посол», дословно «человек от народа (*el*)»." }
+          ]
+        }
+      ],
+      "end": "Ты нашёл тезис, который спорит с привычным «одним решением», разделил три аргумента и дополнительный контекст, понял роль контраргумента и разобрал номинализацию *seçilmesi* и причастие *bulunduğu*. Во второй части — экскурсия в самом здании Меджлиса и твой разбор.",
+      "goals": [
+        ["Ankara'nın seçilmesi bir sürecin ürünüdür.", "Выбор Анкары — итог процесса."],
+        ["Oysa yazar yaygın görüşe itiraz ediyor.", "А автор спорит с распространённым мнением."],
+        ["Üç gerekçe: konum, demiryolu, güvenlik.", "Три обоснования: положение, железная дорога, безопасность."],
+        ["İstanbul'un denetim altında bulunduğu hatırlanmalı.", "Нужно помнить, что Стамбул был под контролем."],
+        ["Kararın tartışmasız olduğu söylenemez.", "Нельзя сказать, что решение было бесспорным."],
+        ["13 Ekim 1923'te Ankara başkent ilan edildi.", "13 октября 1923 года Анкару объявили столицей."]
+      ],
+      "words": [
+        ["başkent", "столица"],
+        ["Millî Mücadele", "Национальная борьба"],
+        ["Büyük Millet Meclisi", "Великое национальное собрание"],
+        ["süreç", "процесс"],
+        ["ürün", "плод, продукт"],
+        ["gerekçe", "обоснование"],
+        ["öne sürmek", "выдвигать"],
+        ["konum", "положение"],
+        ["demiryolu", "железная дорога"],
+        ["denetim", "контроль"],
+        ["karşı görüş", "контраргумент"],
+        ["tartışmasız", "бесспорный"],
+        ["elçilik", "посольство"],
+        ["ilan etmek", "объявлять"]
+      ],
+      "yasiz": {
+        "tr": "Senin ülkenin başkenti neden orası? Hiç düşündün mü?",
+        "ru": "Почему столица твоей страны именно там? Ты когда-нибудь задумывался?",
+        "model": "Açıkçası pek düşünmemiştim. Ama Ankara'yı okuyunca anladım ki başkentin seçilmesi çoğu zaman konum, güvenlik ve siyasetle ilgili. Bizde de benzer gerekçeler olduğunu sanıyorum."
+      },
+      "grammar": {
+        "title": "Как устроен академический абзац",
+        "viz": [
+          { "type": "steps", "title": "Аргументация статьи", "steps": [
+            { "label": "Тезис", "tr": "Oysa bu karar bir sürecin ürünüdür.", "hl": "Oysa", "ru": "Однако это решение — плод процесса.", "note": "Спор с мнением." },
+            { "label": "Аргументы", "tr": "Gerekçeler üç başlıkta toplanabilir.", "hl": "üç başlıkta", "ru": "Обоснования можно свести к трём пунктам.", "note": "Список." },
+            { "label": "Контекст", "tr": "İstanbul'un denetimde bulunduğu hatırlanmalıdır.", "hl": "bulunduğu", "ru": "Нужно помнить, что Стамбул был под контролем.", "note": "-DIğI." },
+            { "label": "Контраргумент", "tr": "Kararın tartışmasız olduğu söylenemez.", "hl": "söylenemez", "ru": "Нельзя сказать, что решение было бесспорным.", "note": "Оговорка." }
+          ] },
+          { "type": "flow", "title": "Что это за фраза?", "start": "q", "nodes": {
+            "q": { "q": "Что делает фраза?", "opts": [{ "label": "Спорит с мнением", "to": "tez" }, { "label": "Перечисляет причины", "to": "gerekce" }, { "label": "Добавляет контекст", "to": "ek" }, { "label": "Признаёт возражения", "to": "karsi" }] },
+            "tez": { "tr": "Oysa bu karar bir sürecin ürünüdür.", "ru": "Однако это решение — итог процесса.", "note": "Тезис." },
+            "gerekce": { "tr": "Gerekçeler üç başlıkta toplanabilir.", "ru": "Обоснования — три пункта.", "note": "Аргументы." },
+            "ek": { "tr": "Bunlara ek olarak…", "ru": "Кроме того…", "note": "Контекст." },
+            "karsi": { "tr": "Öte yandan… söylenemez.", "ru": "С другой стороны, нельзя сказать…", "note": "Контраргумент." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Ulus, bank", "seconds": 60,
+        "situation": "Джерен Ханым просит пересказать структуру статьи.",
+        "goal": "Назвать тезис, аргументы и контраргумент.",
+        "steps": ["Назови тезис.", "Перечисли три аргумента.", "Назови контекст.", "Объясни роль возражений."],
+        "model": [
+          ["Ceren Hanım", "Makalenin yapısını özetler misin?", "Можешь кратко описать структуру статьи?"],
+          ["Sen", "Tez şu: Ankara'nın seçilmesi tek bir karar değil, bir süreç.", "Тезис такой: выбор Анкары — не одно решение, а процесс."],
+          ["Sen", "Üç gerekçe var: merkezî konum, demiryolu ve denizden uzaklık.", "Три обоснования: центральное положение, железная дорога и удалённость от моря."],
+          ["Sen", "Ek olarak İstanbul'un denetim altında bulunduğu hatırlatılıyor.", "Кроме того, напоминается, что Стамбул был под контролем."],
+          ["Ceren Hanım", "Peki karşı görüş?", "А контраргумент?"],
+          ["Sen", "Kararın tartışmasız olmadığı gösteriliyor; bu da süreç tezini destekliyor.", "Показано, что решение не было бесспорным, и это поддерживает тезис о процессе."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Скелет статьи", "items": [["oysa … süreç", "тезис"], ["üç başlık", "аргументы"], ["bunlara ek olarak", "контекст"], ["öte yandan … söylenemez", "контраргумент"]] }
+      ],
+      "practice": [
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 3,
+          "instruction": "Вставь нужную форму.",
+          "items": [
+            { "id": "1", "text": "Ankara'nın başkent olarak seçil___ bir sürecin ürünüdür.", "answers": [["mesi"]], "explanation": "Номинализация: seçilmesi." },
+            { "id": "2", "text": "İstanbul'un denetim altında bulun___ hatırlanmalıdır.", "answers": [["duğu"]], "explanation": "-DIğI как «то, что»: bulunduğu." },
+            { "id": "3", "text": "Kararın tartışmasız olduğu söylen___.", "answers": [["emez"]], "explanation": "Осторожная оговорка: söylenemez." },
+            { "id": "4", "text": "Meclis'in 1920'de Ankara'da açıl___ şehri değiştirdi.", "answers": [["ması"]], "explanation": "Номинализация: açılması." }
+          ]
+        },
+        {
+          "kit": "complete", "rubric": "Cümleyi tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Выбери подходящую связку.",
+          "items": [
+            { "id": "1", "text": "Çoğu kişi tek bir karar sanır; ___ bu bir süreçtir.", "answers": [["oysa"]], "options": [["oysa", "çünkü", "üstelik"]], "explanation": "Противопоставление мнению: oysa." },
+            { "id": "2", "text": "___ olarak, İstanbul denetim altındaydı.", "answers": [["Bunlara ek"]], "options": [["Bunlara ek", "Sonuç", "Örnek"]], "explanation": "Добавление контекста." },
+            { "id": "3", "text": "___ yandan kararın tartışmasız olduğu söylenemez.", "answers": [["Öte"]], "options": [["Öte", "Bu", "Her"]], "explanation": "Öte yandan — с другой стороны." },
+            { "id": "4", "text": "Ankara 13 Ekim 1923'te başkent ilan ___.", "answers": [["edilmiştir"]], "options": [["edilmiştir", "etmiştir", "edecektir"]], "explanation": "Пассив, установленный факт." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 6,
+      "hook": "После чтения Волкан Бей проводит тебя по залу первого Меджлиса. Потом Джерен Ханым спрашивает, какой аргумент статьи кажется тебе самым сильным, а вечером ты пишешь короткий разбор аргументации.",
+      "can_do": "Я могу понять экскурсию на слух, обсудить силу аргументов и письменно разобрать текст.",
+      "opener": {
+        "skills": ["Выписать факты экскурсии", "Оценить силу аргумента", "Написать разбор текста"],
+        "grammar": ["номинализация в оценке", "-DIğI в пересказе", "oysa в возражении"],
+        "words": ["экскурсия", "довод", "разбор"]
+      },
+      "prep": { "q": "Какие слова о музее ты знаешь? Нажми на знакомые.", "chips": ["rehber", "salon", "bina", "sergi", "fotoğraf", "giriş"] },
+      "culture": "23 апреля, день открытия Меджлиса в 1920 году, в Турции отмечают как *Ulusal Egemenlik ve Çocuk Bayramı* — праздник национального суверенитета и детей. В этот день дети символически «занимают» кресла депутатов и чиновников.",
+      "chapters": [
+        {
+          "time": "13:00 · Birinci Meclis binası",
+          "title": "Экскурсия",
+          "caption": "Волкан Бей стоит у деревянных скамей зала.",
+          "blocks": [
+            { "b": { "who": "Volkan Bey", "ava": "VB", "tr": "Bu bina aslında Meclis için değil, bir parti kulübü olarak yapılmıştı. 23 Nisan 1920'de Meclis burada toplandı ve 1924'e kadar burada çalıştı; sonra hemen yandaki yeni binaya taşındı.", "ru": "Это здание строили вообще-то не для Меджлиса, а как клуб партии. 23 апреля 1920 года Меджлис собрался здесь и работал до 1924 года, а потом переехал в новое здание прямо по соседству." } },
+            { "b": { "who": "Volkan Bey", "ava": "VB", "tr": "Başkent kanunu da bu salonda, 13 Ekim 1923'te kabul edildi.", "ru": "И закон о столице приняли в этом зале, 13 октября 1923 года." } },
+            { "choice": {
+                "q": "Что ты записал?",
+                "opts": [
+                  { "tr": "Bina parti kulübü olarak yapılmış; Meclis 1920–1924 arasında burada çalışmış ve başkent kanunu bu salonda kabul edilmiş.", "ru": "Здание построили как партийный клуб; Меджлис работал здесь в 1920–1924 годах, а закон о столице приняли в этом зале.", "ok": true, "then": "Волкан Бей: «Not almak böyle olur.» Три факта, и все с датами." },
+                  { "tr": "Bina 1924'te Meclis için yapılmış.", "ru": "Здание построили для Меджлиса в 1924 году.", "ok": false, "then": "Наоборот: строили как *parti kulübü*, а в 1924 году Меджлис отсюда *переехал*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Сколько лет Меджлис работал в Улусе", "unit": "лет", "hint": "Первое здание — всего четыре года, второе — гораздо дольше.", "items": [["Первое здание", 4, "1920–1924, сейчас Музей освободительной войны"], ["Второе здание", 36, "1924–1960, сейчас Музей Республики"]] } },
+            { "quirk": "*Toplanmak* — «собираться»: о людях, о парламенте и о дождевых тучах — *bulutlar toplanıyor*." }
+          ]
+        },
+        {
+          "time": "14:00 · Ceren Hanım ile",
+          "title": "Какой аргумент сильнее",
+          "caption": "Вы снова на скамейке в Улусе.",
+          "blocks": [
+            { "b": { "who": "Ceren Hanım", "ava": "CA", "tr": "Sence en güçlü gerekçe hangisi? Ama \"bence\" deyip geçme, nedenini söyle.", "ru": "Какое обоснование, по-твоему, самое сильное? Только не ограничивайся «по-моему», скажи почему." } },
+            { "choice": {
+                "q": "Как ответить по-академически?",
+                "opts": [
+                  { "tr": "Bence en güçlüsü İstanbul'un denetim altında bulunması; çünkü diğer gerekçeler Ankara'nın neden uygun olduğunu, bu ise İstanbul'un neden mümkün olmadığını açıklıyor.", "ru": "По-моему, самое сильное — то, что Стамбул был под контролем: остальные доводы объясняют, почему Анкара подходила, а этот — почему Стамбул был невозможен.", "ok": true, "then": "Джерен Ханым: «Çok iyi bir ayrım.» Ты не просто выбрал, а показал логику: «почему здесь» и «почему не там»." },
+                  { "tr": "Demiryolu, çünkü trenleri severim.", "ru": "Железная дорога, потому что я люблю поезда.", "ok": false, "then": "Личный вкус — не довод. Объясни, что именно аргумент доказывает в тексте." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Сила доводов: твоя оценка", "unit": "из 10", "total": false, "hint": "Твоя оценка после разговора с Джерен Ханым.", "items": [["Центр Анатолии", 6, "почему подходит"], ["Железная дорога", 7, "связь и снабжение"], ["Защита от моря", 8, "безопасность"], ["Стамбул под контролем", 9, "почему не Стамбул"]] } },
+            { "quirk": "*Deyip geçmek* — «сказать и пройти мимо», то есть отделаться словом." }
+          ]
+        },
+        {
+          "time": "Akşam · Yazma",
+          "title": "Разбор аргументации",
+          "caption": "Ты пишешь абзац для Джерен Ханым.",
+          "blocks": [
+            { "b": { "who": "Ceren Hanım", "ava": "CA", "tr": "Bir paragraf yeter: tez, gerekçeler, karşı görüş ve senin değerlendirmen.", "ru": "Хватит одного абзаца: тезис, обоснования, контраргумент и твоя оценка." } },
+            { "choice": {
+                "q": "Какое начало разбора лучше?",
+                "opts": [
+                  { "tr": "Makalede Ankara'nın başkent olarak seçilmesinin tek bir kararın değil, bir sürecin sonucu olduğu savunuluyor.", "ru": "В статье отстаивается мысль, что выбор Анкары столицей — итог не одного решения, а процесса.", "ok": true, "then": "Номинализация *seçilmesinin* и причастие *olduğu* — тезис пересказан одним академичным предложением." },
+                  { "tr": "Makale çok güzel ve ilginçti.", "ru": "Статья была очень красивая и интересная.", "ok": false, "then": "Это впечатление, а не разбор. Начните с тезиса: *…olduğu savunuluyor*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "seçilmesinin", "ru": "(того, что её) выбрали", "parts": [["seç", "выбирать", "корень"], ["il", "быть", "страдательный"], ["me", "-ние", "имя действия"], ["si", "её", "принадлежность"], ["nin", "чего", "родительный"]] } },
+            { "quirk": "*Savunmak* — «защищать» и «отстаивать мысль». *Tez savunması* — защита диссертации." }
+          ]
+        }
+      ],
+      "end": "Ты выписал факты экскурсии в первом Меджлисе, объяснил, почему довод о Стамбуле под контролем сильнее остальных, и начал академический разбор с номинализации — *seçilmesinin… olduğu savunuluyor*.",
+      "goals": [
+        ["Bina parti kulübü olarak yapılmıştı.", "Здание построили как партийный клуб."],
+        ["Meclis 1924'e kadar burada çalıştı.", "Меджлис работал здесь до 1924 года."],
+        ["Başkent kanunu bu salonda kabul edildi.", "Закон о столице приняли в этом зале."],
+        ["En güçlü gerekçe İstanbul'un denetim altında bulunması.", "Самый сильный довод — Стамбул под контролем."],
+        ["Bu, İstanbul'un neden mümkün olmadığını açıklıyor.", "Это объясняет, почему Стамбул был невозможен."],
+        ["Makalede bir sürecin sonucu olduğu savunuluyor.", "Статья отстаивает идею процесса."]
+      ],
+      "words": [
+        ["rehber", "гид"],
+        ["salon", "зал"],
+        ["kulüp", "клуб"],
+        ["toplanmak", "собираться"],
+        ["taşınmak", "переезжать"],
+        ["kabul edilmek", "быть принятым"],
+        ["güçlü", "сильный"],
+        ["ayrım", "различение"],
+        ["mümkün", "возможный"],
+        ["değerlendirme", "оценка"],
+        ["savunmak", "отстаивать"],
+        ["paragraf", "абзац"],
+        ["ulusal egemenlik", "национальный суверенитет"],
+        ["not almak", "записывать"]
+      ],
+      "yasiz": {
+        "tr": "Bir metni okurken yazarın tezini nasıl bulursun?",
+        "ru": "Как ты находишь тезис автора, когда читаешь текст?",
+        "model": "Önce \"oysa\", \"ancak\" gibi bağlaçlara bakarım; yazar çoğu zaman tezini bir görüşe itiraz ederken söyler. Sonra gerekçelerin bu teze nasıl hizmet ettiğini kontrol ederim."
+      },
+      "grammar": {
+        "title": "Разбор текста",
+        "viz": [
+          { "type": "steps", "title": "Абзац-разбор", "steps": [
+            { "label": "Тезис", "tr": "Bir sürecin sonucu olduğu savunuluyor.", "hl": "olduğu", "ru": "Отстаивается мысль, что это итог процесса.", "note": "-DIğI." },
+            { "label": "Доводы", "tr": "Yazar üç gerekçe öne sürüyor.", "hl": "öne sürüyor", "ru": "Автор выдвигает три довода.", "note": "Пересказ." },
+            { "label": "Возражение", "tr": "Kararın tartışıldığı da kabul ediliyor.", "hl": "tartışıldığı", "ru": "Признаётся и то, что решение обсуждалось.", "note": "Контраргумент." },
+            { "label": "Оценка", "tr": "Bence en güçlüsü İstanbul'un durumu, çünkü…", "hl": "çünkü", "ru": "По-моему, сильнее всего положение Стамбула, потому что…", "note": "С причиной." }
+          ] },
+          { "type": "flow", "title": "Как пересказать?", "start": "q", "nodes": {
+            "q": { "q": "Что пересказываешь?", "opts": [{ "label": "Тезис", "to": "tez" }, { "label": "Довод", "to": "gerekce" }, { "label": "Чужое мнение", "to": "karsi" }, { "label": "Свою оценку", "to": "deger" }] },
+            "tez": { "tr": "…olduğu savunuluyor.", "ru": "…отстаивается, что…", "note": "Тезис." },
+            "gerekce": { "tr": "Yazar … öne sürüyor.", "ru": "Автор выдвигает…", "note": "Довод." },
+            "karsi": { "tr": "Bazı milletvekilleri … öne sürmüştür.", "ru": "Часть депутатов указывала…", "note": "Чужая позиция." },
+            "deger": { "tr": "Bence …, çünkü …", "ru": "По-моему…, потому что…", "note": "Оценка." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Ulus", "seconds": 60,
+        "situation": "Джерен Ханым спрашивает твоё мнение об аргументах статьи.",
+        "goal": "Выбрать самый сильный довод и обосновать выбор.",
+        "steps": ["Назови самый сильный довод.", "Объясни, что он доказывает.", "Сравни с другим доводом.", "Оцени статью в целом."],
+        "model": [
+          ["Ceren Hanım", "En güçlü gerekçe sence hangisi?", "Какой довод, по-твоему, самый сильный?"],
+          ["Sen", "İstanbul'un denetim altında bulunması.", "То, что Стамбул был под контролем."],
+          ["Sen", "Çünkü bu, İstanbul'un neden mümkün olmadığını açıklıyor.", "Потому что это объясняет, почему Стамбул был невозможен."],
+          ["Ceren Hanım", "Diğerleri?", "А остальные?"],
+          ["Sen", "Onlar Ankara'nın neden uygun olduğunu gösteriyor; oysa tek başına yeterli değiller.", "Они показывают, почему Анкара подходила, но поодиночке их недостаточно."],
+          ["Sen", "Karşı görüşe yer verilmesi de makaleyi daha inandırıcı yapıyor.", "А то, что дано место контраргументу, делает статью убедительнее."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Твой разбор", "items": [["… olduğu savunuluyor", "тезис"], ["üç gerekçe", "доводы"], ["tartışıldığı kabul ediliyor", "возражение"], ["bence …, çünkü …", "оценка"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по рассказу Волкана Бея?",
+          "items": [
+            { "id": "1", "statement": "Bina en başta Meclis için yapılmıştı.", "answer": false, "explanation": "«…Meclis için değil, bir parti kulübü olarak yapılmıştı.»" },
+            { "id": "2", "statement": "Meclis bu binada ilk kez 23 Nisan 1920'de toplandı.", "answer": true, "explanation": "«23 Nisan 1920'de Meclis burada toplandı…»" },
+            { "id": "3", "statement": "Meclis 1930'a kadar burada çalıştı.", "answer": false, "explanation": "«…1924'e kadar burada çalıştı…»" },
+            { "id": "4", "statement": "Başkent kanunu bu salonda kabul edildi.", "answer": true, "explanation": "«Başkent kanunu da bu salonda… kabul edildi.»" }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши абзац-разбор статьи (5–6 предложений): тезис, доводы, контраргумент, твоя оценка.",
+          "items": [
+            { "id": "1", "task": "Makalenin argümanını bir paragrafta değerlendirin.", "model": "Makalede Ankara'nın başkent olarak seçilmesinin tek bir kararın değil, bir sürecin sonucu olduğu savunuluyor. Yazar üç gerekçe öne sürüyor: merkezî konum, demiryolu bağlantısı ve denizden uzaklık. Bunlara ek olarak İstanbul'un denetim altında bulunduğunu hatırlatıyor. Kararın tartışıldığı da kabul ediliyor; bu da süreç tezini destekliyor. Bence en güçlü gerekçe İstanbul'un durumu, çünkü diğerleri Ankara'nın neden uygun olduğunu, bu ise İstanbul'un neden mümkün olmadığını açıklıyor.", "answer": "Makalede Ankara'nın başkent olarak seçilmesinin tek bir kararın değil, bir sürecin sonucu olduğu savunuluyor. Yazar üç gerekçe öne sürüyor: merkezî konum, demiryolu bağlantısı ve denizden uzaklık. Bunlara ek olarak İstanbul'un denetim altında bulunduğunu hatırlatıyor. Kararın tartışıldığı da kabul ediliyor; bu da süreç tezini destekliyor. Bence en güçlü gerekçe İstanbul'un durumu, çünkü diğerleri Ankara'nın neden uygun olduğunu, bu ise İstanbul'un neden mümkün olmadığını açıklıyor.", "explanation": "Тезис, доводы, контекст, контраргумент и оценка с причиной." }
+          ]
+        }
+      ]
+    }
+  ]
+}
