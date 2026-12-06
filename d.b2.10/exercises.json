@@ -1,0 +1,674 @@
+{
+  "topic": "d.b2.10",
+  "exercises": [
+    {
+      "id": "d.b2.10.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини турецкую фразу с переводом.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "fotoğraf çekmeme rağmen",
+              "right": "несмотря на то что я сфотографировал"
+            },
+            {
+              "left": "dikkatli kullandığım hâlde",
+              "right": "хотя я ездил аккуратно"
+            },
+            {
+              "left": "aksini göstermek",
+              "right": "говорить об обратном"
+            },
+            {
+              "left": "kartınızdan tahsil edilecektir",
+              "right": "будет списано с вашей карты"
+            },
+            {
+              "left": "teslim formu",
+              "right": "акт выдачи"
+            }
+          ],
+          "explanation": "rağmen — нейтральная уступка, hâlde — уступка с упрёком."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.10.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Выбери верный ответ по истории.",
+      "description": "Sorulara cevap verelim.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Çizik ne zaman fotoğrafa çekildi?",
+          "options": [
+            "Cumartesi 09.12, teslim alırken",
+            "Pazar akşamı, teslim ederken",
+            "Pazartesi, e-postadan sonra"
+          ],
+          "answer": 0,
+          "explanation": "Cumartesi 09.12, aracı teslim alırken."
+        },
+        {
+          "id": "2",
+          "prompt": "Teslim formunda çizik neden yok?",
+          "options": [
+            "Form acele imzalatıldı",
+            "Çizik yoktu",
+            "Form kayboldu"
+          ],
+          "answer": 0,
+          "explanation": "Formu acele imzalattılar, kontrol edilemedi."
+        },
+        {
+          "id": "3",
+          "prompt": "Hangi cümle kibar ama sert?",
+          "options": [
+            "Formda yer almadığını kabul ediyorum; ancak fotoğraflar aksini göstermektedir.",
+            "Siz dolandırıcısınız!",
+            "Form önemli değil."
+          ],
+          "answer": 0,
+          "explanation": "Признание факта + ancak + доказательство."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.10.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "ek",
+          "options": [
+            "приложение",
+            "получить (машину)",
+            "говорить об обратном",
+            "Царапина была, ещё когда я брал машину."
+          ],
+          "answer": 0,
+          "explanation": "ek — приложение"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "teslim almak",
+          "options": [
+            "Царапина была, ещё когда я брал машину.",
+            "получить (машину)",
+            "прокат машин",
+            "говорить об обратном"
+          ],
+          "answer": 1,
+          "explanation": "teslim almak — получить (машину)"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "tahsil etmek",
+          "options": [
+            "сумма ущерба",
+            "потеря стоимости",
+            "сдать (машину)",
+            "взыскать, списать"
+          ],
+          "answer": 3,
+          "explanation": "tahsil etmek — взыскать, списать"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "çizik",
+          "options": [
+            "Фото, сделанные при выдаче, приложены.",
+            "царапина",
+            "потеря стоимости",
+            "Приложение 1: фото от 12 декабря, 09:12."
+          ],
+          "answer": 1,
+          "explanation": "çizik — царапина"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Ek 1: 12 Aralık 09.12 tarihli fotoğraf.",
+          "options": [
+            "потеря стоимости",
+            "Приложение 1: фото от 12 декабря, 09:12.",
+            "Фото, сделанные при выдаче, приложены.",
+            "приложение"
+          ],
+          "answer": 1,
+          "explanation": "Ek 1: 12 Aralık 09.12 tarihli fotoğraf. — Приложение 1: фото от 12 декабря, 09:12."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.10.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Kiralama şirketine şikâyet",
+      "description": "Офис проката в Каваклыдере",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Aracın arka tamponunda tespit edilen çizik nedeniyle 14.000 TL hasar bedeli kartınızdan tahsil edilecektir.",
+            "ru": "За царапину, обнаруженную на заднем бампере, с вашей карты будет списано 14 000 лир."
+          },
+          "options": [
+            {
+              "tr": "Ama o çizik aracı aldığımda da vardı!",
+              "ru": "Но эта царапина была, ещё когда я брал машину!"
+            },
+            {
+              "tr": "Buldum: cumartesi 09.12. Çizik fotoğrafta açıkça görünüyor.",
+              "ru": "Нашёл: суббота, 09:12. Царапина на фото хорошо видна.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Değil. Formu acele imzalattılar, kontrol edemedim.",
+              "ru": "Нет. Акт дали подписать в спешке, я не успел проверить.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ama o çizik aracı aldığımda da vardı! — Но эта царапина была, ещё когда я брал машину!"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Aracın arka tamponunda tespit edilen çizik nedeniyle 14.000 TL hasar bedeli kartınızdan tahsil edilecektir.",
+            "ru": "За царапину, обнаруженную на заднем бампере, с вашей карты будет списано 14 000 лир."
+          },
+          "options": [
+            {
+              "tr": "Teslim alırken çektiğim fotoğrafları tarih ve saatiyle bulayım.",
+              "ru": "Найду фото, которые сделал при выдаче, — с датой и временем."
+            },
+            {
+              "tr": "Hemen arayıp bağırayım.",
+              "ru": "Сразу позвоню и накричу.",
+              "hint": "Крик ничего не докажет, а звонок не оставит следа. Сначала доказательства: фото с датой — teslim alırken çektiğim fotoğraflar."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Teslim alırken çektiğim fotoğrafları tarih ve saatiyle bulayım. — Найду фото, которые сделал при выдаче, — с датой и временем."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Teslim formunda çizik işaretli mi?",
+            "ru": "На акте выдачи царапина отмечена?"
+          },
+          "options": [
+            {
+              "tr": "Buldum: cumartesi 09.12. Çizik fotoğrafta açıkça görünüyor.",
+              "ru": "Нашёл: суббота, 09:12. Царапина на фото хорошо видна.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Değil. Formu acele imzalattılar, kontrol edemedim.",
+              "ru": "Нет. Акт дали подписать в спешке, я не успел проверить."
+            },
+            {
+              "tr": "Ama o çizik aracı aldığımda da vardı!",
+              "ru": "Но эта царапина была, ещё когда я брал машину!",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Değil. Formu acele imzalattılar, kontrol edemedim. — Нет. Акт дали подписать в спешке, я не успел проверить."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "O zaman bunu kabul et, ama fotoğrafa dayan. Sert ama kibar ol.",
+            "ru": "Тогда признай это, но опирайся на фото. Твёрдо, но вежливо."
+          },
+          "options": [
+            {
+              "tr": "Çiziğin teslim formunda yer almadığını kabul ediyorum; ancak fotoğraflar çiziğin teslimden önce de bulunduğunu göstermektedir.",
+              "ru": "Признаю, что царапина не отмечена в акте; однако фото показывают, что она была ещё до выдачи."
+            },
+            {
+              "tr": "Form önemli değil, siz yalan söylüyorsunuz.",
+              "ru": "Акт не важен, вы врёте.",
+              "hint": "Обвинение во лжи закрывает разговор. Признай факт — formda yer almadığını kabul ediyorum — и сразу дай довод: ancak fotoğraflar…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Çiziğin teslim formunda yer almadığını kabul ediyorum; ancak fotoğraflar çiziğin teslimden önce de bulunduğunu göstermektedir. — Признаю, что царапина не отмечена в акте; однако фото показывают, что она была ещё до выдачи."
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Her fotoğrafın saatini yaz. Üstelik kilometre fotoğrafı da var mı?",
+            "ru": "Запиши время каждого снимка. А фото пробега тоже есть?"
+          },
+          "options": [
+            {
+              "tr": "Ama o çizik aracı aldığımda da vardı!",
+              "ru": "Но эта царапина была, ещё когда я брал машину!",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Buldum: cumartesi 09.12. Çizik fotoğrafta açıkça görünüyor.",
+              "ru": "Нашёл: суббота, 09:12. Царапина на фото хорошо видна.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Var. Teslim alırken 48.210, teslim ederken 48.530.",
+              "ru": "Есть. При выдаче 48 210, при сдаче 48 530."
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Var. Teslim alırken 48.210, teslim ederken 48.530. — Есть. При выдаче 48 210, при сдаче 48 530."
+        }
+      ],
+      "final": {
+        "tr": "Her fotoğrafın saatini yaz. Üstelik kilometre fotoğrafı da var mı?",
+        "ru": "Запиши время каждого снимка. А фото пробега тоже есть?"
+      },
+      "character": {
+        "name": "Araç kiralama ofisi, Kavaklıdere",
+        "role": "Офис проката в Каваклыдере"
+      }
+    },
+    {
+      "id": "d.b2.10.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«araç kiralama» — это…",
+          "options": [
+            "взыскать, списать",
+            "приложение",
+            "прокат машин",
+            "имеющийся"
+          ],
+          "answer": 2,
+          "explanation": "araç kiralama — прокат машин"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «сумма ущерба»?",
+          "options": [
+            "çizik",
+            "hasar bedeli",
+            "araç kiralama",
+            "aksini göstermek"
+          ],
+          "answer": 1,
+          "explanation": "hasar bedeli — сумма ущерба"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Aracı dikkatli kullandığım hâlde bana fatura kesildi.» — это…",
+          "options": [
+            "Хотя я ездил аккуратно, мне выставили счёт.",
+            "Хотя я сфотографировал, выставили счёт.",
+            "Фото, сделанные при выдаче, приложены.",
+            "бампер"
+          ],
+          "answer": 0,
+          "explanation": "Aracı dikkatli kullandığım hâlde bana fatura kesildi. — Хотя я ездил аккуратно, мне выставили счёт."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «потеря стоимости»?",
+          "options": [
+            "araç kiralama",
+            "aksini göstermek",
+            "değer kaybı",
+            "teslim almak"
+          ],
+          "answer": 2,
+          "explanation": "değer kaybı — потеря стоимости"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«aksini göstermek» — это…",
+          "options": [
+            "Признаю, что в акте этого нет; однако…",
+            "говорить об обратном",
+            "Приложение 1: фото от 12 декабря, 09:12.",
+            "бампер"
+          ],
+          "answer": 1,
+          "explanation": "aksini göstermek — говорить об обратном"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.10.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по истории?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Müdür, formda çizik olmadığını söylüyor.",
+          "answer": true,
+          "explanation": "«Formda çizik yok; demek ki çizik sonradan oluşmuş.»"
+        },
+        {
+          "id": "2",
+          "statement": "Kahraman formu imzalamadığını söylüyor.",
+          "answer": false,
+          "explanation": "Он признаёт: «Formu imzaladığım doğru.»"
+        },
+        {
+          "id": "3",
+          "statement": "Şirket 14.000 TL'nin yarısını iptal ediyor.",
+          "answer": false,
+          "explanation": "Отменена вся сумма: «14.000 TL tutarındaki tahsilat iptal edilmiştir.»"
+        },
+        {
+          "id": "4",
+          "statement": "Kahraman şikâyeti yazılı olarak gönderiyor.",
+          "answer": true,
+          "explanation": "Менеджер попросил письменную претензию, и он отправил её в тот же день."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.10.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши ядро претензии (5–6 предложений): факт, уступка, üstelik, требование, следующий шаг.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Kiralama şirketine şikâyet e-postasının ana bölümünü yazın.",
+          "model": "2026-KV-3317 numaralı sözleşmeyle 12-13 Aralık tarihlerinde kiraladığım araç için tarafıma 14.000 TL hasar bedeli kesilmiştir. Çiziğin teslim formunda yer almadığını kabul ediyorum; ancak form acele imzalatılmış ve kontrol için zaman verilmemiştir. Üstelik 12 Aralık 09.12 tarihli fotoğrafta (Ek 1) çizik açıkça görünmektedir. Bu nedenle hasar bedelinin iptal edilmesini talep ediyorum. Aksi hâlde Tüketici Hakem Heyeti'ne başvuracağımı bilgilerinize sunarım.",
+          "answer": "2026-KV-3317 numaralı sözleşmeyle 12-13 Aralık tarihlerinde kiraladığım araç için tarafıma 14.000 TL hasar bedeli kesilmiştir. Çiziğin teslim formunda yer almadığını kabul ediyorum; ancak form acele imzalatılmış ve kontrol için zaman verilmemiştir. Üstelik 12 Aralık 09.12 tarihli fotoğrafta (Ek 1) çizik açıkça görünmektedir. Bu nedenle hasar bedelinin iptal edilmesini talep ediyorum. Aksi hâlde Tüketici Hakem Heyeti'ne başvuracağımı bilgilerinize sunarım.",
+          "explanation": "Факт → kabul ediyorum; ancak → üstelik → bu nedenle talep ediyorum → aksi hâlde."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.10.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "İptalin yazılı onayını saklıyorum.",
+          "options": [
+            "в противном случае",
+            "Сохраняю письменное подтверждение отмены.",
+            "В противном случае обращусь в комиссию.",
+            "к тому же"
+          ],
+          "answer": 1,
+          "explanation": "İptalin yazılı onayını saklıyorum. — Сохраняю письменное подтверждение отмены."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "kanıt",
+          "options": [
+            "доказательство",
+            "жалоба, претензия",
+            "В противном случае обращусь в комиссию.",
+            "быть отменённым"
+          ],
+          "answer": 0,
+          "explanation": "kanıt — доказательство"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "ancak",
+          "options": [
+            "в противном случае",
+            "Прошу не списывать деньги до конца рассмотрения.",
+            "К тому же на фото царапина хорошо видна.",
+            "однако"
+          ],
+          "answer": 3,
+          "explanation": "ancak — однако"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "ayrıca",
+          "options": [
+            "кроме того",
+            "однако",
+            "Сохраняю письменное подтверждение отмены.",
+            "Прошу не списывать деньги до конца рассмотрения."
+          ],
+          "answer": 0,
+          "explanation": "ayrıca — кроме того"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "şikâyet",
+          "options": [
+            "доказательство",
+            "жалоба, претензия",
+            "к тому же",
+            "однако"
+          ],
+          "answer": 1,
+          "explanation": "şikâyet — жалоба, претензия"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.10.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Kiralama şirketine şikâyet",
+      "description": "Офис проката в Каваклыдере",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Teslim formunu imzaladınız. Formda çizik yok; demek ki çizik sonradan oluşmuş.",
+            "ru": "Вы подписали акт. Царапины в нём нет — значит, она появилась позже."
+          },
+          "options": [
+            {
+              "tr": "Formu imzaladığım doğru. Ancak bana kontrol için zaman verilmedi; üstelik saat 09.12'de çektiğim fotoğrafta çizik açıkça görünüyor.",
+              "ru": "Что я подписал акт — правда. Но мне не дали времени проверить; к тому же на фото, снятом в 09:12, царапина хорошо видна."
+            },
+            {
+              "tr": "İmzalamadım.",
+              "ru": "Я не подписывал.",
+              "hint": "Подпись есть, отрицать её — потерять доверие. Признай: imzaladığım doğru, и добавь довод: üstelik fotoğrafta…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Formu imzaladığım doğru. Ancak bana kontrol için zaman verilmedi; üstelik saat 09.12'de çektiğim fotoğrafta çizik açıkça görünüyor. — Что я подписал акт — правда. Но мне не дали времени проверить; к тому же на фото, снятом в 09:12, царапина хорошо видна."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Önce konu satırı. Sonra olay, kanıt, uyarı ve talep. Duyguları değil, tarihleri yaz.",
+            "ru": "Сначала тема. Потом событие, доказательство, уступка и требование. Пиши не эмоции, а даты."
+          },
+          "options": [
+            {
+              "tr": "Hasar bedelinin iptal edilmesini talep ediyorum; aksi hâlde Tüketici Hakem Heyeti'ne başvuracağım.",
+              "ru": "Требую отменить счёт за ущерб; в противном случае обращусь в комиссию по защите прав потребителей."
+            },
+            {
+              "tr": "Lütfen biraz indirim yapın.",
+              "ru": "Сделайте, пожалуйста, скидку.",
+              "hint": "Скидка — значит, ты признаёшь царапину. Требуй отмены: hasar bedelinin iptal edilmesini talep ediyorum."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Hasar bedelinin iptal edilmesini talep ediyorum; aksi hâlde Tüketici Hakem Heyeti'ne başvuracağım. — Требую отменить счёт за ущерб; в противном случае обращусь в комиссию по защите прав потребителей."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "14.000 TL tutarındaki tahsilat iptal edilmiştir. Yaşanan durum için özür dileriz.",
+            "ru": "Списание на 14 000 лир отменено. Приносим извинения."
+          },
+          "options": [
+            {
+              "tr": "İlginiz için teşekkür ederim. İptalin yazılı onayını kayıtlarım için saklıyorum.",
+              "ru": "Спасибо за внимание. Сохраню письменное подтверждение отмены для своих записей."
+            },
+            {
+              "tr": "Baştan söylemiştim!",
+              "ru": "Я же с самого начала говорил!",
+              "hint": "Дело выиграно, торжество ни к чему. Поблагодари и сохрани письмо: iptalin yazılı onayını saklıyorum."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: İlginiz için teşekkür ederim. İptalin yazılı onayını kayıtlarım için saklıyorum. — Спасибо за внимание. Сохраню письменное подтверждение отмены для своих записей."
+        }
+      ],
+      "final": {
+        "tr": "14.000 TL tutarındaki tahsilat iptal edilmiştir. Yaşanan durum için özür dileriz.",
+        "ru": "Списание на 14 000 лир отменено. Приносим извинения."
+      },
+      "character": {
+        "name": "Araç kiralama ofisi, Kavaklıdere",
+        "role": "Офис проката в Каваклыдере"
+      }
+    },
+    {
+      "id": "d.b2.10.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«haklı bulunmak» — это…",
+          "options": [
+            "значит",
+            "Сохраняю письменное подтверждение отмены.",
+            "быть признанным правым",
+            "К тому же на фото царапина хорошо видна."
+          ],
+          "answer": 2,
+          "explanation": "haklı bulunmak — быть признанным правым"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «возражение»?",
+          "options": [
+            "itiraz",
+            "İnceleme bitene kadar tahsilat yapılmamasını rica ediyorum.",
+            "aksi hâlde",
+            "demek ki"
+          ],
+          "answer": 0,
+          "explanation": "itiraz — возражение"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Üstelik fotoğrafta çizik açıkça görünüyor.» — это…",
+          "options": [
+            "доказательство",
+            "К тому же на фото царапина хорошо видна.",
+            "В противном случае обращусь в комиссию.",
+            "письменное подтверждение"
+          ],
+          "answer": 1,
+          "explanation": "Üstelik fotoğrafta çizik açıkça görünüyor. — К тому же на фото царапина хорошо видна."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «доказательство»?",
+          "options": [
+            "ancak",
+            "iptal edilmek",
+            "itiraz",
+            "kanıt"
+          ],
+          "answer": 3,
+          "explanation": "kanıt — доказательство"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Hasar bedelinin iptal edilmesini talep ediyorum.» — это…",
+          "options": [
+            "к тому же",
+            "Прошу не списывать деньги до конца рассмотрения.",
+            "кроме того",
+            "Требую отменить счёт за ущерб."
+          ],
+          "answer": 3,
+          "explanation": "Hasar bedelinin iptal edilmesini talep ediyorum. — Требую отменить счёт за ущерб."
+        }
+      ]
+    }
+  ]
+}

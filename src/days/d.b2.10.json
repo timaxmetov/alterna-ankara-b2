@@ -1,0 +1,350 @@
+{
+  "id": "d.b2.10",
+  "day": 10,
+  "title_ru": "Претензия в прокатную фирму",
+  "title_tr": "Kiralama şirketine şikâyet",
+  "place_ru": "Офис проката в Каваклыдере",
+  "place_tr": "Araç kiralama ofisi, Kavaklıdere",
+  "can_do": "Я могу написать претензию с уступительными конструкциями.",
+  "design": { "name": "b2-kiralama", "accent": "#9a4a0c" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "На выходных ты брал машину напрокат, чтобы съездить в Бейпазары. В понедельник письмо: 14 000 лир за царапину на бампере. Но царапина была ещё при выдаче — и у тебя есть фото.",
+      "can_do": "Я могу разобрать счёт, собрать доказательства и признать факт, не уступая по сути.",
+      "opener": {
+        "skills": ["Разобрать счёт за повреждение", "Опереться на фото с датой", "Признать факт и всё равно возразить"],
+        "grammar": ["-mAsInA rağmen: несмотря на", "-DIğI hâlde: хотя", "уступка в претензии"],
+        "words": ["прокат и выдача машины", "ущерб и счёт", "доводы и доказательства"]
+      },
+      "prep": { "q": "Что нужно, чтобы оспорить счёт? Нажми на знакомые слова.", "chips": ["fotoğraf", "tarih", "saat", "fatura", "araba", "anahtar"] },
+      "culture": "В Турции машину часто сдают без сотрудника — ключи бросают в *anahtar teslim kutusu*. Тогда осмотр проводят без тебя. Фото при выдаче и при сдаче — твоя единственная защита: [[Teslim sırasında fotoğraf çektim|я сфотографировал при сдаче]].",
+      "chapters": [
+        {
+          "time": "Pazartesi 09:30 · E-posta",
+          "title": "Счёт за царапину",
+          "caption": "Письмо от прокатной фирмы, во вложении — счёт.",
+          "blocks": [
+            { "b": { "who": "Kiralama şirketi", "ava": "KŞ", "tr": "Aracın arka tamponunda tespit edilen çizik nedeniyle 14.000 TL hasar bedeli kartınızdan tahsil edilecektir.", "ru": "За царапину, обнаруженную на заднем бампере, с вашей карты будет списано 14 000 лир." } },
+            { "b": { "who": "Sen", "tr": "Ama o çizik aracı aldığımda da vardı!", "ru": "Но эта царапина была, ещё когда я брал машину!" } },
+            { "choice": {
+                "q": "Что сделать первым делом?",
+                "opts": [
+                  { "tr": "Teslim alırken çektiğim fotoğrafları tarih ve saatiyle bulayım.", "ru": "Найду фото, которые сделал при выдаче, — с датой и временем.", "ok": true, "then": "Галерея: суббота, 09:12. На заднем бампере — та же царапина. Фото с датой и временем — главный довод в претензии." },
+                  { "tr": "Hemen arayıp bağırayım.", "ru": "Сразу позвоню и накричу.", "ok": false, "then": "Крик ничего не докажет, а звонок не оставит следа. Сначала доказательства: фото с датой — *teslim alırken çektiğim fotoğraflar*." }
+                ]
+            } },
+            { "b": { "who": "Sen", "tr": "Buldum: cumartesi 09.12. Çizik fotoğrafta açıkça görünüyor.", "ru": "Нашёл: суббота, 09:12. Царапина на фото хорошо видна." } },
+            { "viz": { "type": "bars", "title": "Из чего сложились 14 000", "unit": "TL", "hint": "Три строки счёта. Самая спорная — «потеря стоимости»: её начисляют, даже если машину ещё не красили.", "items": [["Boya: покраска бампера", 9000, "Покраска всего заднего бампера."], ["İşçilik: работа", 3500, "Снять, покрасить и поставить бампер."], ["Değer kaybı: потеря стоимости", 1500, "Машина с ремонтом стоит дешевле."]] } },
+            { "note": { "h": "несмотря на: -mAsInA rağmen", "text": "[[fotoğraf çekmeme rağmen|несмотря на то что я сфотографировал]]: глагол + *-mA* + принадлежность + *-nA* + *rağmen*. Для письма самая нейтральная уступка.", "ex": [["Çiziğin teslimden önce de bulunmasına rağmen fatura kesildi.", "Хотя царапина была ещё до выдачи, выставили счёт."], ["Aracı zamanında teslim etmeme rağmen ek ücret istendi.", "Хотя я сдал машину вовремя, потребовали доплату."]] } },
+            { "quirk": "*Tahsil etmek* — «взыскать, списать». Если в письме *kartınızdan tahsil edilecektir* — у тебя есть время оспорить до списания." }
+          ]
+        },
+        {
+          "time": "10:00 · Fotoğraflar",
+          "title": "Признать факт, не уступить",
+          "caption": "Кухня. Соседка Дениз смотрит фото на твоём телефоне.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Teslim formunda çizik işaretli mi?", "ru": "На акте выдачи царапина отмечена?" } },
+            { "b": { "who": "Sen", "tr": "Değil. Formu acele imzalattılar, kontrol edemedim.", "ru": "Нет. Акт дали подписать в спешке, я не успел проверить." } },
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "O zaman bunu kabul et, ama fotoğrafa dayan. Sert ama kibar ol.", "ru": "Тогда признай это, но опирайся на фото. Твёрдо, но вежливо." } },
+            { "choice": {
+                "q": "Как начать главную фразу претензии?",
+                "opts": [
+                  { "tr": "Çiziğin teslim formunda yer almadığını kabul ediyorum; ancak fotoğraflar çiziğin teslimden önce de bulunduğunu göstermektedir.", "ru": "Признаю, что царапина не отмечена в акте; однако фото показывают, что она была ещё до выдачи.", "ok": true, "then": "Дениз кивает: «Mükemmel.» Ты признал слабое место, и поэтому сильный довод звучит честно. Это и есть уступка." },
+                  { "tr": "Form önemli değil, siz yalan söylüyorsunuz.", "ru": "Акт не важен, вы врёте.", "ok": false, "then": "Обвинение во лжи закрывает разговор. Признай факт — *formda yer almadığını kabul ediyorum* — и сразу дай довод: *ancak fotoğraflar…*" }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "От грубости к твёрдой вежливости", "left": "грубо", "right": "твёрдо и вежливо",
+                "items": [
+                  { "tr": "Siz dolandırıcısınız!", "ru": "Вы мошенники!", "pos": 4, "note": "Обвинение: письмо отложат." },
+                  { "tr": "Bu fatura haksız.", "ru": "Этот счёт несправедлив.", "pos": 32, "note": "Позиция есть, довода нет." },
+                  { "tr": "Formda yer almamasına rağmen çizik teslimde mevcuttu.", "ru": "Хотя в акте этого нет, царапина при выдаче была.", "pos": 66, "note": "Уступка и факт." },
+                  { "tr": "Formda yer almadığını kabul ediyorum; ancak fotoğraflar aksini göstermektedir.", "ru": "Признаю, что в акте этого нет; однако фото говорят об обратном.", "pos": 96, "note": "Признание, «однако» и доказательство." }
+                ]
+            } },
+            { "note": { "h": "хотя: -DIğI hâlde", "text": "[[dikkatli kullandığım hâlde|хотя я ездил аккуратно]]: *-DIk* + принадлежность + *hâlde*. В отличие от *rağmen*, тут слышен упрёк: «хотя… а всё равно».", "ex": [["Aracı dikkatli kullandığım hâlde bana fatura kesildi.", "Хотя я ездил аккуратно, мне выставили счёт."], ["Fotoğrafları gönderdiğim hâlde cevap gelmedi.", "Хотя я отправил фото, ответа нет."]] } },
+            { "viz": { "type": "anatomy", "word": "olmasına", "ru": "тому, что (он) есть", "parts": [["ol", "быть", "корень"], ["ma", "-ние", "имя действия"], ["sı", "его", "принадлежность"], ["n", "соединитель", "связка"], ["a", "кому? чему?", "дательный: для rağmen"]] } }
+          ]
+        },
+        {
+          "time": "11:00 · Kanıtlar",
+          "title": "Осмотр по кругу",
+          "caption": "Ты листаешь снимки субботнего утра: обход машины по кругу.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Her fotoğrafın saatini yaz. Üstelik kilometre fotoğrafı da var mı?", "ru": "Запиши время каждого снимка. А фото пробега тоже есть?" } },
+            { "b": { "who": "Sen", "tr": "Var. Teslim alırken 48.210, teslim ederken 48.530.", "ru": "Есть. При выдаче 48 210, при сдаче 48 530." } },
+            { "choice": {
+                "q": "Как назвать фото в претензии?",
+                "opts": [
+                  { "tr": "Ek 1: 12 Aralık 09.12 tarihli arka tampon fotoğrafı.", "ru": "Приложение 1: фото заднего бампера от 12 декабря, 09:12.", "ok": true, "then": "Так и делают: номер приложения, дата, время, что на снимке. Сотрудник найдёт нужное фото за секунду." },
+                  { "tr": "Fotoğraflar ekte.", "ru": "Фото во вложении.", "ok": false, "then": "Двадцать безымянных фото никто не будет смотреть. Пронумеруй: *Ek 1: … tarihli arka tampon fotoğrafı*." }
+                ]
+            } },
+            { "viz": {
+                "type": "map", "title": "Обход машины при выдаче", "hint": "нажми на точку",
+                "points": [
+                  { "id": "on", "tr": "Ön tampon", "ru": "Передний бампер", "x": 70, "y": 90, "note": "09:10 — чисто." },
+                  { "id": "sag", "tr": "Sağ kapı", "ru": "Правая дверь", "x": 230, "y": 300, "note": "09:11 — чисто." },
+                  { "id": "arka", "tr": "Arka tampon", "ru": "Задний бампер", "x": 380, "y": 110, "note": "09:12 — царапина уже есть. Это Ek 1." },
+                  { "id": "km", "tr": "Kilometre", "ru": "Пробег", "x": 600, "y": 300, "note": "09:14 — 48 210 км. Это Ek 2." }
+                ],
+                "route": ["on", "sag", "arka", "km"], "legs": ["1 dk", "1 dk", "2 dk"],
+                "streets": [],
+                "areas": []
+            } },
+            { "viz": { "type": "anatomy", "word": "üstelik", "ru": "к тому же, вдобавок", "parts": [["üst", "верх", "корень"], ["e", "на", "дательный"], ["lik", "-ость", "существительное"]] } },
+            { "quirk": "Фото в телефоне хранят дату, время и иногда место. Если фирма спорит, это можно показать в свойствах файла." }
+          ]
+        }
+      ],
+      "end": "Счёт разобран, фото найдены, главная фраза готова: признать, что в акте этого нет, и показать снимок с датой. Во второй части — звонок менеджера и письменная претензия.",
+      "goals": [
+        ["Çizik aracı aldığımda da vardı.", "Царапина была, ещё когда я брал машину."],
+        ["Teslim alırken çektiğim fotoğraflar ektedir.", "Фото, сделанные при выдаче, приложены."],
+        ["Fotoğraf çekmeme rağmen fatura kesildi.", "Хотя я сфотографировал, выставили счёт."],
+        ["Aracı dikkatli kullandığım hâlde bana fatura kesildi.", "Хотя я ездил аккуратно, мне выставили счёт."],
+        ["Formda yer almadığını kabul ediyorum; ancak…", "Признаю, что в акте этого нет; однако…"],
+        ["Ek 1: 12 Aralık 09.12 tarihli fotoğraf.", "Приложение 1: фото от 12 декабря, 09:12."]
+      ],
+      "words": [
+        ["araç kiralama", "прокат машин"],
+        ["teslim almak", "получить (машину)"],
+        ["teslim etmek", "сдать (машину)"],
+        ["teslim formu", "акт выдачи"],
+        ["çizik", "царапина"],
+        ["tampon", "бампер"],
+        ["hasar bedeli", "сумма ущерба"],
+        ["tahsil etmek", "взыскать, списать"],
+        ["değer kaybı", "потеря стоимости"],
+        ["mevcut", "имеющийся"],
+        ["aksini göstermek", "говорить об обратном"],
+        ["ek", "приложение"]
+      ],
+      "yasiz": {
+        "tr": "Hiç haksız bir faturaya itiraz ettin mi? Sonuç ne oldu?",
+        "ru": "Ты когда-нибудь оспаривал несправедливый счёт? Чем кончилось?",
+        "model": "Bir kez ettim. Hizmeti kullanmamama rağmen ücret almışlardı. Ekran görüntüsü gönderdim ve paramı iade ettiler."
+      },
+      "grammar": {
+        "title": "Уступка: rağmen и hâlde",
+        "viz": [
+          { "type": "steps", "title": "Две фразы — одна уступка", "steps": [
+            { "label": "Две фразы", "tr": "Fotoğraf çektim. Yine de fatura geldi.", "hl": "Yine de", "ru": "Я сфотографировал. И всё равно пришёл счёт.", "note": "Разговорно: две фразы и «всё равно»." },
+            { "label": "-mAsInA rağmen", "tr": "Fotoğraf çekmeme rağmen fatura geldi.", "hl": "çekmeme rağmen", "ru": "Несмотря на то что я сфотографировал, пришёл счёт.", "note": "-mA + -m + -A + rağmen: нейтрально, для письма." },
+            { "label": "-DIğI hâlde", "tr": "Fotoğraf çektiğim hâlde fatura geldi.", "hl": "çektiğim hâlde", "ru": "Хотя я сфотографировал, пришёл счёт.", "note": "-DIk + -im + hâlde: с упрёком." },
+            { "label": "В претензии", "tr": "Teslimde fotoğraf çekmiş olmama rağmen tarafıma 14.000 TL fatura kesilmiştir.", "hl": "çekmiş olmama rağmen", "ru": "Несмотря на то что при выдаче я всё сфотографировал, мне выставили счёт на 14 000 лир.", "note": "-mIş olmak подчёркивает, что действие уже было сделано." }
+          ] },
+          { "type": "flow", "title": "Какую связку взять?", "start": "q", "nodes": {
+            "q": { "q": "Что нужно сказать?", "opts": [{ "label": "Несмотря на — нейтрально", "to": "ragmen" }, { "label": "Хотя — с упрёком", "to": "halde" }, { "label": "Даже если", "to": "sa" }, { "label": "Да ещё и", "to": "ustelik" }] },
+            "ragmen": { "tr": "Formda olmamasına rağmen çizik vardı.", "ru": "Хотя в акте этого нет, царапина была.", "note": "-mAsInA rağmen: официальные письма." },
+            "halde": { "tr": "Fotoğrafları gönderdiğim hâlde cevap vermediniz.", "ru": "Хотя я отправил фото, вы не ответили.", "note": "-DIğI hâlde: ожидание не сбылось." },
+            "sa": { "tr": "Formu imzalamış olsam da çizik bana ait değil.", "ru": "Даже если я подписал акт, царапина не моя.", "note": "-sA da: уступка гипотезе." },
+            "ustelik": { "tr": "Çizik eskiydi; üstelik formda yeri bile yoktu.", "ru": "Царапина старая; к тому же её даже нет в акте.", "note": "üstelik — не уступка, а добавление довода." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Telefon · Kiralama ofisi", "seconds": 60,
+        "situation": "Ты звонишь в офис проката, пока деньги ещё не списали.",
+        "goal": "Назвать номер договора, сказать, что царапина была при выдаче, и попросить остановить списание.",
+        "steps": ["Назови себя и номер договора.", "Скажи, что царапина была при выдаче.", "Признай, что в акте её нет, и сошлись на фото.", "Попроси остановить списание до разбора."],
+        "model": [
+          ["Sen", "Merhaba, 2026-KV-3317 numaralı sözleşme hakkında arıyorum.", "Здравствуйте, звоню по договору номер 2026-KV-3317."],
+          ["Ofis", "Buyurun, hasar bedeli için mi?", "Слушаю, по поводу суммы ущерба?"],
+          ["Sen", "Evet. Çizik aracı teslim aldığımda da vardı.", "Да. Царапина была, ещё когда я получал машину."],
+          ["Sen", "Formda yer almadığını kabul ediyorum; ancak saatli fotoğraflarım var.", "Признаю, что в акте её нет; но у меня есть фото со временем."],
+          ["Ofis", "Fotoğrafları e-postayla gönderin.", "Пришлите фото по почте."],
+          ["Sen", "Gönderiyorum. İnceleme bitene kadar tahsilatı durdurabilir misiniz?", "Отправляю. Можете остановить списание до конца проверки?"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Доводы для претензии", "items": [["Çizik aracı aldığımda da vardı.", "заявить факт"], ["Ek 1: 09.12 tarihli fotoğraf", "назвать доказательство"], ["Formda yer almadığını kabul ediyorum; ancak…", "сделать уступку"], ["Tahsilatı durdurabilir misiniz?", "остановить списание"]] }
+      ],
+      "practice": [
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини турецкую фразу с переводом.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "fotoğraf çekmeme rağmen", "right": "несмотря на то что я сфотографировал" },
+              { "left": "dikkatli kullandığım hâlde", "right": "хотя я ездил аккуратно" },
+              { "left": "aksini göstermek", "right": "говорить об обратном" },
+              { "left": "kartınızdan tahsil edilecektir", "right": "будет списано с вашей карты" },
+              { "left": "teslim formu", "right": "акт выдачи" }
+            ], "explanation": "rağmen — нейтральная уступка, hâlde — уступка с упрёком." }
+          ]
+        },
+        {
+          "kit": "choose", "rubric": "Sorulara cevap verelim.", "type": "multiple_choice", "difficulty": 2,
+          "instruction": "Выбери верный ответ по истории.",
+          "items": [
+            { "id": "1", "prompt": "Çizik ne zaman fotoğrafa çekildi?", "options": ["Cumartesi 09.12, teslim alırken", "Pazar akşamı, teslim ederken", "Pazartesi, e-postadan sonra"], "answer": 0, "explanation": "Cumartesi 09.12, aracı teslim alırken." },
+            { "id": "2", "prompt": "Teslim formunda çizik neden yok?", "options": ["Form acele imzalatıldı", "Çizik yoktu", "Form kayboldu"], "answer": 0, "explanation": "Formu acele imzalattılar, kontrol edilemedi." },
+            { "id": "3", "prompt": "Hangi cümle kibar ama sert?", "options": ["Formda yer almadığını kabul ediyorum; ancak fotoğraflar aksini göstermektedir.", "Siz dolandırıcısınız!", "Form önemli değil."], "answer": 0, "explanation": "Признание факта + ancak + доказательство." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Менеджер проката перезванивает: «Вы же подписали акт». Не спорь с фактом — уступи и добавь довод. А потом письменная претензия на 300 слов: она останется в деле, даже если разговор забудут.",
+      "can_do": "Я могу выдержать спор по телефону и написать претензию с уступкой и требованием.",
+      "opener": {
+        "skills": ["Ответить на «вы же подписали»", "Выстроить претензию", "Сформулировать требование"],
+        "grammar": ["üstelik: к тому же", "-mAsInA rağmen в письме", "требование: talep ediyorum"],
+        "words": ["доводы и связки", "структура претензии", "ответ фирмы"]
+      },
+      "prep": { "q": "Из чего состоит претензия? Нажми на знакомые слова.", "chips": ["konu", "tarih", "talep", "ek", "imza", "adres"] },
+      "culture": "Если фирма не отвечает на претензию, следующий шаг в Турции — *Tüketici Hakem Heyeti*, комиссия по защите прав потребителей. Фраза [[aksi hâlde Tüketici Hakem Heyeti'ne başvuracağım|в противном случае я обращусь в комиссию]] обычно ускоряет ответ.",
+      "chapters": [
+        {
+          "time": "Pazartesi 15:00 · Telefon",
+          "title": "«Вы же подписали»",
+          "caption": "Звонит менеджер проката Серкан.",
+          "blocks": [
+            { "b": { "who": "Müdür Serkan", "ava": "MS", "tr": "Teslim formunu imzaladınız. Formda çizik yok; demek ki çizik sonradan oluşmuş.", "ru": "Вы подписали акт. Царапины в нём нет — значит, она появилась позже." } },
+            { "choice": {
+                "q": "Как ответить?",
+                "opts": [
+                  { "tr": "Formu imzaladığım doğru. Ancak bana kontrol için zaman verilmedi; üstelik saat 09.12'de çektiğim fotoğrafta çizik açıkça görünüyor.", "ru": "Что я подписал акт — правда. Но мне не дали времени проверить; к тому же на фото, снятом в 09:12, царапина хорошо видна.", "ok": true, "then": "Серкан молчит секунду: «Fotoğrafı görmem lazım.» Ты признал подпись, но добавил два довода через *üstelik*. Спор перешёл на твою почву." },
+                  { "tr": "İmzalamadım.", "ru": "Я не подписывал.", "ok": false, "then": "Подпись есть, отрицать её — потерять доверие. Признай: *imzaladığım doğru*, и добавь довод: *üstelik fotoğrafta…*" }
+                ]
+            } },
+            { "b": { "who": "Müdür Serkan", "ava": "MS", "tr": "Fotoğrafları yazılı bir şikâyetle gönderin, inceleyelim.", "ru": "Пришлите фото вместе с письменной претензией, мы рассмотрим." } },
+            { "b": { "who": "Sen", "tr": "Bugün gönderiyorum. İnceleme bitene kadar tahsilat yapılmamasını rica ediyorum.", "ru": "Сегодня отправлю. Прошу не проводить списание до конца рассмотрения." } },
+            { "viz": {
+                "type": "scale", "title": "Связки: от слабой к сильной", "left": "довод слабеет", "right": "довод крепнет",
+                "items": [
+                  { "tr": "ama", "ru": "но", "pos": 10, "note": "Разговорное «но»." },
+                  { "tr": "ancak", "ru": "однако", "pos": 38, "note": "Письменное «однако» после уступки." },
+                  { "tr": "ayrıca", "ru": "кроме того", "pos": 66, "note": "Добавляет ещё один довод." },
+                  { "tr": "üstelik", "ru": "к тому же, вдобавок", "pos": 94, "note": "Добавляет довод сильнее предыдущего." }
+                ]
+            } },
+            { "quirk": "*Demek ki* — «значит». Так собеседник делает вывод. Не соглашайся с выводом, если не согласен с фактом: *Bu sonuca katılmıyorum*." }
+          ]
+        },
+        {
+          "time": "Pazartesi akşamı · Yazma",
+          "title": "Претензия на 300 слов",
+          "caption": "Ноутбук Дениз, шаблон претензии и пять фото во вложении.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Önce konu satırı. Sonra olay, kanıt, uyarı ve talep. Duyguları değil, tarihleri yaz.", "ru": "Сначала тема. Потом событие, доказательство, уступка и требование. Пиши не эмоции, а даты." } },
+            { "viz": { "type": "bars", "title": "Сколько слов на каждую часть", "unit": "слов", "hint": "300 слов: больше всего — на событие и доказательства.", "items": [["Giriş: кто и по какому договору", 40, "Имя, номер договора, даты проката."], ["Olay: что случилось", 90, "Выдача, поездка, сдача, письмо со счётом."], ["Kanıt: доказательства", 80, "Фото с датами и пробегом, номера приложений."], ["Talep: требование", 60, "Отменить счёт, иначе — комиссия."], ["Kapanış: подпись", 30, "Вежливое завершение и контакты."]] } },
+            { "choice": {
+                "q": "Как сформулировать требование?",
+                "opts": [
+                  { "tr": "Hasar bedelinin iptal edilmesini talep ediyorum; aksi hâlde Tüketici Hakem Heyeti'ne başvuracağım.", "ru": "Требую отменить счёт за ущерб; в противном случае обращусь в комиссию по защите прав потребителей.", "ok": true, "then": "Твёрдо и по закону: конкретное требование и следующий шаг. Угрозы нет — только порядок действий." },
+                  { "tr": "Lütfen biraz indirim yapın.", "ru": "Сделайте, пожалуйста, скидку.", "ok": false, "then": "Скидка — значит, ты признаёшь царапину. Требуй отмены: *hasar bedelinin iptal edilmesini talep ediyorum*." }
+                ]
+            } },
+            { "note": { "h": "к тому же: üstelik", "text": "[[üstelik|к тому же, вдобавок]] — добавляет довод, и обычно сильнее предыдущего. В претензии хорошо идёт после первого довода.", "ex": [["Çizik teslimden önce de vardı; üstelik aracı 320 km gibi kısa bir mesafede kullandım.", "Царапина была ещё до выдачи; к тому же я проехал всего 320 км."], ["Form acele imzalatıldı; üstelik araç kontrolü yapılmadı.", "Акт дали подписать в спешке; к тому же машину не осматривали."]] } },
+            { "viz": { "type": "anatomy", "word": "imzalamış olmama", "ru": "тому, что я подписал", "parts": [["imzala", "подписать", "корень"], ["mış", "уже сделано", "перфект"], ["ol", "быть", "вспомогательный"], ["ma", "-ние", "имя действия"], ["m", "моё", "принадлежность"], ["a", "кому? чему?", "дательный"]] } }
+          ]
+        },
+        {
+          "time": "Üç gün sonra · Cevap",
+          "title": "Ответ фирмы",
+          "caption": "Письмо из проката.",
+          "blocks": [
+            { "b": { "who": "Kiralama şirketi", "ava": "KŞ", "tr": "Gönderdiğiniz fotoğraflar incelenmiş, itirazınız haklı bulunmuştur.", "ru": "Присланные фото рассмотрены, ваше возражение признано обоснованным." } },
+            { "b": { "who": "Kiralama şirketi", "ava": "KŞ", "tr": "14.000 TL tutarındaki tahsilat iptal edilmiştir. Yaşanan durum için özür dileriz.", "ru": "Списание на 14 000 лир отменено. Приносим извинения." } },
+            { "choice": {
+                "q": "Что ответить напоследок?",
+                "opts": [
+                  { "tr": "İlginiz için teşekkür ederim. İptalin yazılı onayını kayıtlarım için saklıyorum.", "ru": "Спасибо за внимание. Сохраню письменное подтверждение отмены для своих записей.", "ok": true, "then": "Коротко и вежливо, а письмо с отменой остаётся у тебя — на случай, если списание всё-таки пройдёт." },
+                  { "tr": "Baştan söylemiştim!", "ru": "Я же с самого начала говорил!", "ok": false, "then": "Дело выиграно, торжество ни к чему. Поблагодари и сохрани письмо: *iptalin yazılı onayını saklıyorum*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Чем кончилось", "unit": "TL", "hint": "Из 14 000 списано ноль: всё отменено.", "items": [["Отменено", 14000, "Вся сумма снята со счёта."], ["Списано с карты", 0, "Ни одной лиры."]] } },
+            { "quirk": "*Haklı bulunmak* — «быть признанным правым». Если в ответе фирмы есть *itirazınız haklı bulunmuştur*, ты выиграл спор." }
+          ]
+        }
+      ],
+      "end": "Подпись признана, но довод сильнее: фото со временем. Претензия ушла с уступкой и требованием, и фирма отменила 14 000 лир.",
+      "goals": [
+        ["Formu imzaladığım doğru; ancak…", "Что я подписал акт — правда; однако…"],
+        ["Üstelik fotoğrafta çizik açıkça görünüyor.", "К тому же на фото царапина хорошо видна."],
+        ["İnceleme bitene kadar tahsilat yapılmamasını rica ediyorum.", "Прошу не списывать деньги до конца рассмотрения."],
+        ["Hasar bedelinin iptal edilmesini talep ediyorum.", "Требую отменить счёт за ущерб."],
+        ["Aksi hâlde Tüketici Hakem Heyeti'ne başvuracağım.", "В противном случае обращусь в комиссию."],
+        ["İptalin yazılı onayını saklıyorum.", "Сохраняю письменное подтверждение отмены."]
+      ],
+      "words": [
+        ["şikâyet", "жалоба, претензия"],
+        ["itiraz", "возражение"],
+        ["demek ki", "значит"],
+        ["üstelik", "к тому же"],
+        ["ayrıca", "кроме того"],
+        ["ancak", "однако"],
+        ["kanıt", "доказательство"],
+        ["talep etmek", "требовать"],
+        ["iptal edilmek", "быть отменённым"],
+        ["aksi hâlde", "в противном случае"],
+        ["haklı bulunmak", "быть признанным правым"],
+        ["yazılı onay", "письменное подтверждение"]
+      ],
+      "yasiz": {
+        "tr": "Bir şikâyeti telefonla mı, yazılı mı yaparsın? Neden?",
+        "ru": "Жалобу ты подаёшь по телефону или письменно? Почему?",
+        "model": "Yazılı yaparım. Telefon daha hızlı olmasına rağmen yazılı şikâyet kayıtta kalır; üstelik tarih de bellidir."
+      },
+      "grammar": {
+        "title": "üstelik и уступка в письме",
+        "viz": [
+          { "type": "steps", "title": "Как растёт довод", "steps": [
+            { "label": "Факт", "tr": "Çizik teslimden önce de vardı.", "hl": "vardı", "ru": "Царапина была ещё до выдачи.", "note": "Главный довод." },
+            { "label": "Уступка", "tr": "Formda yer almamasına rağmen çizik teslimden önce de vardı.", "hl": "almamasına rağmen", "ru": "Хотя в акте её нет, царапина была ещё до выдачи.", "note": "Признаём слабое место." },
+            { "label": "+ üstelik", "tr": "…; üstelik 09.12 tarihli fotoğrafta açıkça görünüyor.", "hl": "üstelik", "ru": "…; к тому же она хорошо видна на фото от 09:12.", "note": "Добавляем довод сильнее." },
+            { "label": "+ требование", "tr": "Bu nedenle hasar bedelinin iptal edilmesini talep ediyorum.", "hl": "talep ediyorum", "ru": "Поэтому требую отменить счёт за ущерб.", "note": "Вывод: bu nedenle + talep ediyorum." }
+          ] },
+          { "type": "flow", "title": "Какую связку поставить?", "start": "q", "nodes": {
+            "q": { "q": "Что делает следующая фраза?", "opts": [{ "label": "Возражает после уступки", "to": "ancak" }, { "label": "Добавляет ещё довод", "to": "ayrica" }, { "label": "Добавляет довод сильнее", "to": "ustelik" }, { "label": "Делает вывод", "to": "nedenle" }] },
+            "ancak": { "tr": "Formu imzaladım; ancak kontrol için zaman verilmedi.", "ru": "Я подписал акт; однако времени на проверку не дали.", "note": "ancak: письменное «однако»." },
+            "ayrica": { "tr": "Ayrıca kilometre fotoğrafı da ektedir.", "ru": "Кроме того, приложено фото пробега.", "note": "ayrıca: ещё один пункт в списке." },
+            "ustelik": { "tr": "Üstelik çizik fotoğrafta açıkça görünüyor.", "ru": "К тому же царапина хорошо видна на фото.", "note": "üstelik: довод сильнее предыдущего." },
+            "nedenle": { "tr": "Bu nedenle faturanın iptalini talep ediyorum.", "ru": "Поэтому требую отменить счёт.", "note": "bu nedenle: переход к требованию." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Telefon · Müdür", "seconds": 60,
+        "situation": "Менеджер настаивает: акт подписан, значит, царапина твоя.",
+        "goal": "Признать подпись, добавить два довода и договориться о письменной претензии.",
+        "steps": ["Признай, что подписал акт.", "Скажи, что времени на проверку не дали.", "Добавь через üstelik довод с фото.", "Попроси не списывать деньги до ответа."],
+        "model": [
+          ["Müdür Serkan", "Formu imzaladınız, demek ki çizik sonradan oluşmuş.", "Вы подписали акт — значит, царапина появилась позже."],
+          ["Sen", "Formu imzaladığım doğru, ama bu sonuca katılmıyorum.", "Что я подписал — правда, но с выводом не согласен."],
+          ["Sen", "Kontrol için zaman verilmedi; üstelik 09.12'de çektiğim fotoğrafta çizik görünüyor.", "Проверить не дали; к тому же на фото в 09:12 царапина видна."],
+          ["Müdür Serkan", "Yazılı şikâyetle gönderin.", "Пришлите с письменной претензией."],
+          ["Sen", "Bugün gönderiyorum.", "Отправляю сегодня."],
+          ["Sen", "İnceleme bitene kadar tahsilat yapılmamasını rica ediyorum.", "Прошу не списывать деньги до конца рассмотрения."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Претензия", "items": [["Formu imzaladığım doğru; ancak…", "уступить"], ["Üstelik fotoğrafta…", "добавить довод"], ["… iptal edilmesini talep ediyorum.", "потребовать"], ["Aksi hâlde Tüketici Hakem Heyeti'ne başvuracağım.", "назвать следующий шаг"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по истории?",
+          "items": [
+            { "id": "1", "statement": "Müdür, formda çizik olmadığını söylüyor.", "answer": true, "explanation": "«Formda çizik yok; demek ki çizik sonradan oluşmuş.»" },
+            { "id": "2", "statement": "Kahraman formu imzalamadığını söylüyor.", "answer": false, "explanation": "Он признаёт: «Formu imzaladığım doğru.»" },
+            { "id": "3", "statement": "Şirket 14.000 TL'nin yarısını iptal ediyor.", "answer": false, "explanation": "Отменена вся сумма: «14.000 TL tutarındaki tahsilat iptal edilmiştir.»" },
+            { "id": "4", "statement": "Kahraman şikâyeti yazılı olarak gönderiyor.", "answer": true, "explanation": "Менеджер попросил письменную претензию, и он отправил её в тот же день." }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши ядро претензии (5–6 предложений): факт, уступка, üstelik, требование, следующий шаг.",
+          "items": [
+            { "id": "1", "task": "Kiralama şirketine şikâyet e-postasının ana bölümünü yazın.", "model": "2026-KV-3317 numaralı sözleşmeyle 12-13 Aralık tarihlerinde kiraladığım araç için tarafıma 14.000 TL hasar bedeli kesilmiştir. Çiziğin teslim formunda yer almadığını kabul ediyorum; ancak form acele imzalatılmış ve kontrol için zaman verilmemiştir. Üstelik 12 Aralık 09.12 tarihli fotoğrafta (Ek 1) çizik açıkça görünmektedir. Bu nedenle hasar bedelinin iptal edilmesini talep ediyorum. Aksi hâlde Tüketici Hakem Heyeti'ne başvuracağımı bilgilerinize sunarım.", "answer": "2026-KV-3317 numaralı sözleşmeyle 12-13 Aralık tarihlerinde kiraladığım araç için tarafıma 14.000 TL hasar bedeli kesilmiştir. Çiziğin teslim formunda yer almadığını kabul ediyorum; ancak form acele imzalatılmış ve kontrol için zaman verilmemiştir. Üstelik 12 Aralık 09.12 tarihli fotoğrafta (Ek 1) çizik açıkça görünmektedir. Bu nedenle hasar bedelinin iptal edilmesini talep ediyorum. Aksi hâlde Tüketici Hakem Heyeti'ne başvuracağımı bilgilerinize sunarım.", "explanation": "Факт → kabul ediyorum; ancak → üstelik → bu nedenle talep ediyorum → aksi hâlde." }
+          ]
+        }
+      ]
+    }
+  ]
+}
