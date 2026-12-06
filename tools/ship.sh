@@ -6,7 +6,7 @@ ID="$1"; DESC="$2"
 HUB="/c/Users/Hp/claudee/alterna-ankara-b2"
 cd "$HUB"
 NN="${ID##*.}"; PREV=$(printf "d.b2.%02d" $((10#$NN - 1)))
-node tools/build.mjs "$ID" | tail -1
+node tools/build.mjs "$ID" "$PREV" | tail -1
 node tools/export.mjs "$ID" "$PREV" | grep "→"
 MSG="День $((10#$NN)): ${DESC}
 
