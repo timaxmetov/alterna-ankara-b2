@@ -1,0 +1,557 @@
+{
+  "topic": "d.b2.44",
+  "exercises": [
+    {
+      "id": "d.b2.44.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши сопроводительное письмо (4–5 предложений): номер дела, что прилагается, новый адрес, просьба об ответе, концовка.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Sigorta şirketine kısa bir üst yazı yazın.",
+          "model": "Sayın Gökhan Bey, 2026/4417 numaralı hasar dosyama ilişkin olarak, uzlaşma tutanağının onaylı örneği ekte sunulmuştur. Bugünden itibaren Samsun'a taşındığımı ve yeni adresimin Atakum, Samsun olduğunu bildiririm. Dosyanın kapatıldığına dair yazının bu adrese gönderilmesini rica ederim. Ayrıca e-posta adresim değişmemektedir. Saygılarımla.",
+          "answer": "Sayın Gökhan Bey, 2026/4417 numaralı hasar dosyama ilişkin olarak, uzlaşma tutanağının onaylı örneği ekte sunulmuştur. Bugünden itibaren Samsun'a taşındığımı ve yeni adresimin Atakum, Samsun olduğunu bildiririm. Dosyanın kapatıldığına dair yazının bu adrese gönderilmesini rica ederim. Ayrıca e-posta adresim değişmemektedir. Saygılarımla.",
+          "explanation": "Номер дела, ekte sunulmuştur, olduğunu bildiririm, просьба и концовка."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.44.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь нужную форму.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Onaylı örnek ekte sunul___.",
+          "answers": [
+            [
+              "muştur"
+            ]
+          ],
+          "explanation": "Официальный пассив: sunulmuştur."
+        },
+        {
+          "id": "2",
+          "text": "Yeni adresimin Samsun ol___ bildiririm.",
+          "answers": [
+            [
+              "duğunu"
+            ]
+          ],
+          "explanation": "Придаточное «что…»: olduğunu."
+        },
+        {
+          "id": "3",
+          "text": "Yazışmaların bu adrese yapıl___ rica ederim.",
+          "answers": [
+            [
+              "masını"
+            ]
+          ],
+          "explanation": "Номинализация + винительный: yapılmasını."
+        },
+        {
+          "id": "4",
+          "text": "Bilet pahalı, ___ sefer gecikmeli.",
+          "answers": [
+            [
+              "üstelik"
+            ]
+          ],
+          "explanation": "Добавление с нажимом: üstelik."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.44.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Uzlaşma tutanağının onaylı örneği ekte sunulmuştur.",
+          "options": [
+            "Заверенная копия протокола прилагается.",
+            "Сообщаю, что мой новый адрес — Атакум, Самсун.",
+            "касательно",
+            "переезжать"
+          ],
+          "answer": 0,
+          "explanation": "Uzlaşma tutanağının onaylı örneği ekte sunulmuştur. — Заверенная копия протокола прилагается."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "ekte sunulmuştur",
+          "options": [
+            "кроме того",
+            "прилагается",
+            "о, касательно",
+            "Кроме того, мой e-mail не меняется."
+          ],
+          "answer": 1,
+          "explanation": "ekte sunulmuştur — прилагается"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "yazışma",
+          "options": [
+            "переписка",
+            "заверенная копия",
+            "страховое дело",
+            "сопроводительное письмо"
+          ],
+          "answer": 0,
+          "explanation": "yazışma — переписка"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Yazışmaların aşağıdaki adrese yapılmasını rica ederim.",
+          "options": [
+            "Прошу вести переписку по адресу ниже.",
+            "сопроводительное письмо",
+            "страховое дело",
+            "более того"
+          ],
+          "answer": 0,
+          "explanation": "Yazışmaların aşağıdaki adrese yapılmasını rica ederim. — Прошу вести переписку по адресу ниже."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "hasar dosyası",
+          "options": [
+            "Билет дорогой, к тому же рейс задерживается.",
+            "кроме того",
+            "сопроводительное письмо",
+            "страховое дело"
+          ],
+          "answer": 3,
+          "explanation": "hasar dosyası — страховое дело"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.44.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Ayrılış: dosyayı kapatıp yola çıkmak",
+      "description": "Консульство и автовокзал",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Hasar dosyanızın kapatılabilmesi için uzlaşma tutanağının onaylı bir örneğinin, bir üst yazıyla birlikte tarafımıza gönderilmesi gerekmektedir. Şehir değiştireceğinizi belirttiğiniz için yazışmaların hangi adrese yapılacağını da bildirmenizi rica ederiz.",
+            "ru": "Чтобы закрыть ваше страховое дело, необходимо направить нам заверенную копию протокола о примирении вместе с сопроводительным письмом. Поскольку вы сообщили, что переезжаете в другой город, просим также указать, на какой адрес вести переписку."
+          },
+          "options": [
+            {
+              "tr": "Uzlaşma tutanağının onaylı örneğini ve bir üst yazı göndermem gerekiyor; üst yazıda yeni adresimi de belirtmeliyim.",
+              "ru": "Мне нужно отправить заверенную копию протокола о примирении и сопроводительное письмо; в письме надо указать и новый адрес."
+            },
+            {
+              "tr": "Gökhan dosyayı kapattığını haber veriyor.",
+              "ru": "Гёкхан сообщает, что закрыл дело.",
+              "hint": "Наоборот: kapatılabilmesi için — чтобы его можно было закрыть. Сначала нужен документ."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Uzlaşma tutanağının onaylı örneğini ve bir üst yazı göndermem gerekiyor; üst yazıda yeni adresimi de belirtmeliyim. — Мне нужно отправить заверенную копию протокола о примирении и сопроводительное письмо; в письме надо указать и новый адрес."
+        }
+      ],
+      "final": {
+        "tr": "Hasar dosyanızın kapatılabilmesi için uzlaşma tutanağının onaylı bir örneğinin, bir üst yazıyla birlikte tarafımıza gönderilmesi gerekmektedir. Şehir değiştireceğinizi belirttiğiniz için yazışmaların hangi adrese yapılacağını da bildirmenizi rica ederiz.",
+        "ru": "Чтобы закрыть ваше страховое дело, необходимо направить нам заверенную копию протокола о примирении вместе с сопроводительным письмом. Поскольку вы сообщили, что переезжаете в другой город, просим также указать, на какой адрес вести переписку."
+      },
+      "character": {
+        "name": "Konsolosluk ve AŞTİ",
+        "role": "Консульство и автовокзал"
+      }
+    },
+    {
+      "id": "d.b2.44.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«ilişkin olarak» — это…",
+          "options": [
+            "Сообщаю, что мой новый адрес — Атакум, Самсун.",
+            "касательно",
+            "прилагается",
+            "сообщать"
+          ],
+          "answer": 1,
+          "explanation": "ilişkin olarak — касательно"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Uzlaşma tutanağının onaylı örneği ekte sunulmuştur.» — это…",
+          "options": [
+            "о, касательно",
+            "Нужно отправить заверенную копию.",
+            "Заверенная копия протокола прилагается.",
+            "протокол о примирении"
+          ],
+          "answer": 2,
+          "explanation": "Uzlaşma tutanağının onaylı örneği ekte sunulmuştur. — Заверенная копия протокола прилагается."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«yazışma» — это…",
+          "options": [
+            "Нужно отправить заверенную копию.",
+            "протокол о примирении",
+            "переписка",
+            "заверенная копия"
+          ],
+          "answer": 2,
+          "explanation": "yazışma — переписка"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «сопроводительное письмо»?",
+          "options": [
+            "Bilet pahalı, üstelik sefer gecikmeli.",
+            "üst yazı",
+            "Uzlaşma tutanağının onaylı örneği ekte sunulmuştur.",
+            "dair"
+          ],
+          "answer": 1,
+          "explanation": "üst yazı — сопроводительное письмо"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«uzlaşma tutanağı» — это…",
+          "options": [
+            "кроме того",
+            "нам, в наш адрес",
+            "страховое дело",
+            "протокол о примирении"
+          ],
+          "answer": 3,
+          "explanation": "uzlaşma tutanağı — протокол о примирении"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.44.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по консульству и вокзалу?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Konsoloslukta sadece bir form doldurmak yeterli.",
+          "answer": true,
+          "explanation": "«…bu formu doldurmanız yeterli.»"
+        },
+        {
+          "id": "2",
+          "statement": "Onay posta yoluyla gönderilecek.",
+          "answer": false,
+          "explanation": "«…onay e-postayla gönderilir.»"
+        },
+        {
+          "id": "3",
+          "statement": "Samsun seferi 42 numaralı perondan kalkıyor.",
+          "answer": true,
+          "explanation": "«…42 numaralı perondan kalkacaktır.»"
+        },
+        {
+          "id": "4",
+          "statement": "Otobüs 17:30'da hareket ediyor.",
+          "answer": false,
+          "explanation": "«…saat 16:30'da Samsun'a hareket edecek…»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.44.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини фразу и ситуацию.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Ekte sunulmuştur.",
+              "right": "сопроводительное письмо"
+            },
+            {
+              "left": "Formu doldurmanız yeterli.",
+              "right": "окно консульства"
+            },
+            {
+              "left": "Bagajlarını teslim etmeleri rica olunur.",
+              "right": "объявление на вокзале"
+            },
+            {
+              "left": "Gösterdiğiniz güven için teşekkür ederim.",
+              "right": "прощальное письмо руководителю"
+            }
+          ],
+          "explanation": "Каждой ситуации — своя формула."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.44.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "itibarıyla",
+          "options": [
+            "Подтверждение высылается по e-mail.",
+            "Надеюсь, наши пути пересекутся.",
+            "с (такого-то момента)",
+            "достаточный"
+          ],
+          "answer": 2,
+          "explanation": "itibarıyla — с (такого-то момента)"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Yolunuz açık olsun",
+          "options": [
+            "Счастливого пути",
+            "отправляться",
+            "обновление регистрации",
+            "рейс"
+          ],
+          "answer": 0,
+          "explanation": "Yolunuz açık olsun — Счастливого пути"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "sefer",
+          "options": [
+            "рейс",
+            "отправляться",
+            "доверие",
+            "платформа"
+          ],
+          "answer": 0,
+          "explanation": "sefer — рейс"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "muavin",
+          "options": [
+            "рейс",
+            "стюард в автобусе",
+            "обновление регистрации",
+            "Просим сдать багаж."
+          ],
+          "answer": 1,
+          "explanation": "muavin — стюард в автобусе"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "yeterli",
+          "options": [
+            "быть уверенным",
+            "Счастливого пути",
+            "достаточный",
+            "Подтверждение высылается по e-mail."
+          ],
+          "answer": 2,
+          "explanation": "yeterli — достаточный"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.44.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Ayrılış: dosyayı kapatıp yola çıkmak",
+      "description": "Консульство и автовокзал",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Kayıt güncellemesi için bu formu doldurmanız yeterli. Yeni pasaport numaranız sistemde zaten görünüyor. İşlem iki iş günü içinde tamamlanır; onay e-postayla gönderilir.",
+            "ru": "Для обновления регистрации достаточно заполнить эту форму. Ваш новый номер паспорта в системе уже отображается. Процедура завершается в течение двух рабочих дней; подтверждение высылается по e-mail."
+          },
+          "options": [
+            {
+              "tr": "Sadece formu dolduracağım; pasaport numaram zaten kayıtlı. Onay iki iş günü içinde e-postayla gelecek.",
+              "ru": "Мне нужно только заполнить форму; номер паспорта уже есть. Подтверждение придёт на e-mail в течение двух рабочих дней."
+            },
+            {
+              "tr": "Yeni pasaport numaramı tekrar kaydettirmem gerekiyor.",
+              "ru": "Мне нужно заново регистрировать номер паспорта.",
+              "hint": "Сказано: sistemde zaten görünüyor — уже отображается. Нужна только форма."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sadece formu dolduracağım; pasaport numaram zaten kayıtlı. Onay iki iş günü içinde e-postayla gelecek. — Мне нужно только заполнить форму; номер паспорта уже есть. Подтверждение придёт на e-mail в течение двух рабочих дней."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Sayın yolcularımız, saat 16:30'da Samsun'a hareket edecek seferimiz 42 numaralı perondan kalkacaktır. Yolcularımızın bagajlarını teslim etmeleri rica olunur.",
+            "ru": "Уважаемые пассажиры, наш рейс на Самсун, отправляющийся в 16:30, отправится с платформы № 42. Просим пассажиров сдать багаж."
+          },
+          "options": [
+            {
+              "tr": "42 numaralı perona; önce bagajımı teslim etmeliyim.",
+              "ru": "На платформу № 42; сначала нужно сдать багаж."
+            },
+            {
+              "tr": "24 numaralı perona, bagaj gerekmiyor.",
+              "ru": "На платформу № 24, багаж не нужен.",
+              "hint": "Прозвучало 42 numaralı peron и bagajlarını teslim etmeleri rica olunur."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: 42 numaralı perona; önce bagajımı teslim etmeliyim. — На платформу № 42; сначала нужно сдать багаж."
+        }
+      ],
+      "final": {
+        "tr": "Aralık'ta çantan çalındığı geceyi hatırlıyor musun? Polisle konuşurken yarısını anlamıyordun. Üstelik şimdi Samsun'a benden iyi Türkçeyle gidiyorsun!",
+        "ru": "Помнишь ту ночь в декабре, когда украли рюкзак? Ты не понимал половины того, что говорила полиция. А теперь ещё и едешь в Самсун с турецким лучше моего!"
+      },
+      "character": {
+        "name": "Konsolosluk ve AŞTİ",
+        "role": "Консульство и автовокзал"
+      }
+    },
+    {
+      "id": "d.b2.44.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«hareket etmek» — это…",
+          "options": [
+            "отправляться",
+            "Счастливого пути",
+            "багаж",
+            "Просим сдать багаж."
+          ],
+          "answer": 0,
+          "explanation": "hareket etmek — отправляться"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Formu doldurmanız yeterli.» — это…",
+          "options": [
+            "Подтверждение высылается по e-mail.",
+            "с (такого-то момента)",
+            "Рейс отправляется с платформы № 42.",
+            "Вам достаточно заполнить форму."
+          ],
+          "answer": 3,
+          "explanation": "Formu doldurmanız yeterli. — Вам достаточно заполнить форму."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«onay» — это…",
+          "options": [
+            "платформа",
+            "подтверждение",
+            "отправляться",
+            "доверие"
+          ],
+          "answer": 1,
+          "explanation": "onay — подтверждение"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «быть уверенным»?",
+          "options": [
+            "Gösterdiğiniz güven için teşekkür ederim.",
+            "yeterli",
+            "Onay e-postayla gönderilir.",
+            "emin olmak"
+          ],
+          "answer": 3,
+          "explanation": "emin olmak — быть уверенным"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Yolunuz açık olsun» — это…",
+          "options": [
+            "Благодарю за оказанное доверие.",
+            "Счастливого пути",
+            "быть уверенным",
+            "Вам достаточно заполнить форму."
+          ],
+          "answer": 1,
+          "explanation": "Yolunuz açık olsun — Счастливого пути"
+        }
+      ]
+    }
+  ]
+}

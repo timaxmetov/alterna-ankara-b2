@@ -1,0 +1,24 @@
+<svg viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#eceef6"/>
+  <rect x="0" y="520" width="1280" height="200" fill="#d5d9e8"/>
+  <rect x="0" y="560" width="1280" height="8" fill="#ffffff" opacity=".7"/>
+  <path d="M80 300 h1120 v-30 l-560 -90 l-560 90z" fill="#3b4a8a"/>
+  <g fill="#c7cde2"><rect x="140" y="300" width="14" height="220"/><rect x="420" y="300" width="14" height="220"/><rect x="846" y="300" width="14" height="220"/><rect x="1126" y="300" width="14" height="220"/></g>
+  <g class="an-drive">
+    <g transform="translate(470 540)">
+      <rect x="0" y="-150" width="360" height="130" rx="22" fill="#ffffff" stroke="#c7cde2" stroke-width="3"/>
+      <rect x="0" y="-60" width="360" height="18" fill="#3b4a8a"/>
+      <g fill="#cfd7ef"><rect x="24" y="-130" width="60" height="50" rx="6"/><rect x="96" y="-130" width="60" height="50" rx="6"/><rect x="168" y="-130" width="60" height="50" rx="6"/><rect x="240" y="-130" width="60" height="50" rx="6"/></g>
+      <rect x="312" y="-130" width="36" height="90" rx="6" fill="#a9b6dd"/>
+      <circle cx="80" cy="-18" r="24" fill="#2b2f3f"/><circle cx="80" cy="-18" r="9" fill="#c7cde2"/>
+      <circle cx="290" cy="-18" r="24" fill="#2b2f3f"/><circle cx="290" cy="-18" r="9" fill="#c7cde2"/>
+    </g>
+  </g>
+  <g class="an-pop">
+    <g transform="translate(200 350) rotate(-6)">
+      <rect width="150" height="96" rx="8" fill="#ffffff" stroke="#c7cde2" stroke-width="3"/>
+      <path d="M4 6 l71 50 l71 -50" fill="none" stroke="#3b4a8a" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g class="an-drift"><circle cx="1080" cy="200" r="36" fill="#f0b45a"/></g>
+</svg>

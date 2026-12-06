@@ -1,0 +1,331 @@
+{
+  "id": "d.b2.44",
+  "day": 44,
+  "title_ru": "Отправление: закрыть дело и уехать",
+  "title_tr": "Ayrılış: dosyayı kapatıp yola çıkmak",
+  "place_ru": "Консульство и автовокзал",
+  "place_tr": "Konsolosluk ve AŞTİ",
+  "can_do": "Я могу закрыть дело письменно, оставить контакты для ответа и попрощаться в официальном регистре.",
+  "design": { "name": "b2-ayrilis", "accent": "#3b4a8a" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Последний день в Анкаре. Автобус в Самсун уходит из AŞTİ в 16:30, а до этого надо закрыть два хвоста: отправить в страховую последний документ и сообщить консульству новый адрес. Утром приходит письмо от Гёкхана.",
+      "can_do": "Я могу понять, какой документ от меня ждут, и написать сопроводительное письмо с новым адресом.",
+      "opener": {
+        "skills": ["Понять, что требуется", "Написать сопроводительное письмо", "Оставить адрес для ответа"],
+        "grammar": ["пассив: gönderilmesi gerekmektedir", "-DIğI: olduğunu", "üstelik: более того"],
+        "words": ["сопроводительное письмо", "заверенная копия", "новый адрес"]
+      },
+      "prep": { "q": "Какие слова о письмах и адресах ты знаешь? Нажми на знакомые.", "chips": ["adres", "e-posta", "ek", "imza", "kargo", "posta kodu"] },
+      "culture": "К любому пакету документов в турецкое учреждение прикладывают *üst yazı* — сопроводительное письмо: кому, что прилагается и чего вы просите. Без него бумаги могут «потеряться» между отделами. А *AŞTİ* — главный автовокзал Анкары: отсюда автобусы идут во все концы страны.",
+      "chapters": [
+        {
+          "time": "Cuma 08:30 · Gökhan'dan e-posta",
+          "title": "Последний документ",
+          "caption": "Ты читаешь письмо за чаем.",
+          "blocks": [
+            { "b": { "who": "Acente Gökhan", "ava": "AG", "tr": "Hasar dosyanızın kapatılabilmesi için uzlaşma tutanağının onaylı bir örneğinin, bir üst yazıyla birlikte tarafımıza gönderilmesi gerekmektedir. Şehir değiştireceğinizi belirttiğiniz için yazışmaların hangi adrese yapılacağını da bildirmenizi rica ederiz.", "ru": "Чтобы закрыть ваше страховое дело, необходимо направить нам заверенную копию протокола о примирении вместе с сопроводительным письмом. Поскольку вы сообщили, что переезжаете в другой город, просим также указать, на какой адрес вести переписку." } },
+            { "choice": {
+                "q": "Что от тебя ждут?",
+                "opts": [
+                  { "tr": "Uzlaşma tutanağının onaylı örneğini ve bir üst yazı göndermem gerekiyor; üst yazıda yeni adresimi de belirtmeliyim.", "ru": "Мне нужно отправить заверенную копию протокола о примирении и сопроводительное письмо; в письме надо указать и новый адрес.", "ok": true, "then": "Два действия — документ и адрес — и оба в одном конверте. Ты нашёл суть за длинным пассивом." },
+                  { "tr": "Gökhan dosyayı kapattığını haber veriyor.", "ru": "Гёкхан сообщает, что закрыл дело.", "ok": false, "then": "Наоборот: *kapatılabilmesi için* — «чтобы его *можно было* закрыть». Сначала нужен документ." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "До автобуса — четыре часа", "unit": "мин", "hint": "План на утро: каждое дело с запасом. Время — из твоего плана.", "items": [["Нотариус: заверенная копия", 60, "Kızılay"], ["Страховая: письмо и копия", 60, "Gökhan'ın ofisi"], ["Консульство: новый адрес", 90, "Çankaya"], ["Дорога до AŞTİ", 30, "metro"]] } },
+            { "quirk": "*Tarafımıza* — «в наш адрес, нам»: канцелярское вежливое «мы», от *taraf* — «сторона»." }
+          ]
+        },
+        {
+          "time": "09:00 · Üst yazı",
+          "title": "Сопроводительное письмо",
+          "caption": "Ты пишешь письмо в кафе у нотариуса.",
+          "blocks": [
+            { "choice": {
+                "q": "Какое начало сопроводительного письма правильное?",
+                "opts": [
+                  { "tr": "Sayın Gökhan Bey, 2026/4417 numaralı hasar dosyama ilişkin olarak, uzlaşma tutanağının onaylı örneği ekte sunulmuştur.", "ru": "Уважаемый Гёкхан Бей, по моему страховому делу № 2026/4417 заверенная копия протокола о примирении прилагается.", "ok": true, "then": "Номер дела, документ, пассив *sunulmuştur* — отдел сразу поймёт, куда положить бумагу." },
+                  { "tr": "Gökhan Bey selam, tutanağı attım.", "ru": "Гёкхан Бей, привет, протокол скинул.", "ok": false, "then": "Без номера дела бумага может уйти не туда. Нужны: обращение, номер дела, *ekte sunulmuştur*." }
+                ]
+            } },
+            { "b": { "who": "Sen", "ava": "SN", "tr": "Bugünden itibaren Samsun'a taşınıyorum. Yazışmaların aşağıdaki adrese yapılmasını rica ederim. Üstelik e-posta adresim değişmiyor; acil durumlarda bana oradan da ulaşabilirsiniz.", "ru": "С сегодняшнего дня я переезжаю в Самсун. Прошу направлять корреспонденцию по указанному ниже адресу. Более того, мой e-mail не меняется: в срочных случаях можете писать и туда." } },
+            { "choice": {
+                "q": "Уместно ли здесь «üstelik»?",
+                "opts": [
+                  { "tr": "Uygun ama biraz vurgulu; resmî yazıda \"ayrıca\" daha nötr. İkisi de bilgi ekler, \"üstelik\" ise \"daha da önemlisi\" tonu taşır.", "ru": "Уместно, но с нажимом; в официальном письме «ayrıca» нейтральнее. Оба добавляют информацию, а «üstelik» звучит как «более того».", "ok": true, "then": "Ты меняешь на *Ayrıca* — тон ровнее. А *üstelik* приберегаешь для спора." },
+                  { "tr": "\"Üstelik\" yerine \"ama\" gerekir.", "ru": "Вместо «üstelik» нужно «ama».", "ok": false, "then": "*Ama* противопоставляет, а здесь информация добавляется. Подходит *ayrıca* или, с нажимом, *üstelik*." }
+                ]
+            } },
+            { "note": { "h": "üstelik и ayrıca", "text": "[[ayrıca|кроме того]] — нейтрально добавляет пункт. [[üstelik|более того, к тому же]] — добавляет с нажимом, часто в споре.", "ex": [["Ayrıca e-posta adresim değişmiyor.", "Кроме того, мой e-mail не меняется."], ["Bilet pahalı, üstelik sefer gecikmeli.", "Билет дорогой, да к тому же рейс задерживается."]] } },
+            { "quirk": "*Ekte sunulmuştur* — «прилагается», дословно «представлено в приложении». Формула, без которой не обходится ни одно сопроводительное письмо." }
+          ]
+        },
+        {
+          "time": "09:30 · Adres",
+          "title": "Адрес для ответа",
+          "caption": "Последний абзац письма.",
+          "blocks": [
+            { "b": { "who": "Sen", "ava": "SN", "tr": "Yeni adresimin Atakum, Samsun olduğunu ve dosyamın kapatıldığına dair yazının bu adrese gönderilmesini rica ederim.", "ru": "Сообщаю, что мой новый адрес — Атакум, Самсун, и прошу направить письмо о закрытии моего дела по этому адресу." } },
+            { "choice": {
+                "q": "Как правильно сказать «сообщаю, что мой новый адрес…»?",
+                "opts": [
+                  { "tr": "Yeni adresimin Atakum, Samsun olduğunu bildiririm.", "ru": "Сообщаю, что мой новый адрес — Атакум, Самсун.", "ok": true, "then": "*-In … olduğunu bildiririm* — придаточное «что…» в форме причастия. Официально и точно." },
+                  { "tr": "Yeni adresim Atakum, Samsun olduğunu bildiririm.", "ru": "Мой новый адрес Атакум, Самсун, что сообщаю.", "ok": false, "then": "Подлежащее придаточного — в родительном: *adres-im-in … olduğunu*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "olduğunu", "ru": "(то,) что (он) есть", "parts": [["ol", "быть", "корень"], ["duğ", "что", "причастие -DIk"], ["u", "его", "принадлежность"], ["nu", "", "винительный"]] } },
+            { "note": { "h": "-In … olduğunu: что…", "text": "[[adresimin Samsun olduğunu|что мой адрес — Самсун]] — подлежащее в родительном, глагол-связка в причастии.", "ex": [["Dosyanın kapatıldığını öğrendim.", "Я узнал, что дело закрыто."], ["Pasaport numaramın değiştiğini bildiririm.", "Сообщаю, что номер паспорта изменился."]] } },
+            { "quirk": "*Atakum* — приморский район Самсуна. Туда ты и поедешь на такси с автовокзала — уже на следующем уровне." }
+          ]
+        }
+      ],
+      "end": "Ты понял, что от тебя ждёт страховая, начал сопроводительное письмо с номера дела и *ekte sunulmuştur*, выбрал между *ayrıca* и *üstelik* и указал адрес для ответа через *olduğunu*. Во второй части — консульство, вокзал и прощальное письмо.",
+      "goals": [
+        ["Onaylı örneğin gönderilmesi gerekmektedir.", "Нужно отправить заверенную копию."],
+        ["Uzlaşma tutanağının onaylı örneği ekte sunulmuştur.", "Заверенная копия протокола прилагается."],
+        ["Yazışmaların aşağıdaki adrese yapılmasını rica ederim.", "Прошу вести переписку по адресу ниже."],
+        ["Ayrıca e-posta adresim değişmiyor.", "Кроме того, мой e-mail не меняется."],
+        ["Bilet pahalı, üstelik sefer gecikmeli.", "Билет дорогой, к тому же рейс задерживается."],
+        ["Yeni adresimin Atakum, Samsun olduğunu bildiririm.", "Сообщаю, что мой новый адрес — Атакум, Самсун."]
+      ],
+      "words": [
+        ["hasar dosyası", "страховое дело"],
+        ["uzlaşma tutanağı", "протокол о примирении"],
+        ["onaylı örnek", "заверенная копия"],
+        ["üst yazı", "сопроводительное письмо"],
+        ["tarafımıza", "нам, в наш адрес"],
+        ["yazışma", "переписка"],
+        ["ilişkin olarak", "касательно"],
+        ["ekte sunulmuştur", "прилагается"],
+        ["rica etmek", "просить"],
+        ["ayrıca", "кроме того"],
+        ["üstelik", "более того"],
+        ["bildirmek", "сообщать"],
+        ["dair", "о, касательно"],
+        ["taşınmak", "переезжать"]
+      ],
+      "yasiz": {
+        "tr": "Bir şehirden ayrılırken neleri halletmen gerekir?",
+        "ru": "Что тебе нужно уладить, когда уезжаешь из города?",
+        "model": "Önce açık dosyaları kapatırım: sigorta, banka, kira. Sonra yeni adresimi ilgili kurumlara bildiririm. Üstelik herkese e-posta adresimi bırakırım ki cevap bana ulaşsın."
+      },
+      "grammar": {
+        "title": "Сопроводительное письмо",
+        "viz": [
+          { "type": "steps", "title": "Четыре строки", "steps": [
+            { "label": "Дело", "tr": "2026/4417 numaralı dosyama ilişkin olarak…", "hl": "ilişkin olarak", "ru": "По моему делу № 2026/4417…", "note": "Номер." },
+            { "label": "Документ", "tr": "…onaylı örnek ekte sunulmuştur.", "hl": "ekte sunulmuştur", "ru": "…заверенная копия прилагается.", "note": "Пассив." },
+            { "label": "Адрес", "tr": "Yeni adresimin Samsun olduğunu bildiririm.", "hl": "olduğunu", "ru": "Сообщаю, что мой адрес — Самсун.", "note": "-DIğI." },
+            { "label": "Добавка", "tr": "Ayrıca e-posta adresim değişmiyor.", "hl": "Ayrıca", "ru": "Кроме того, e-mail не меняется.", "note": "Нейтрально." }
+          ] },
+          { "type": "flow", "title": "ayrıca или üstelik?", "start": "q", "nodes": {
+            "q": { "q": "Какой текст?", "opts": [{ "label": "Официальное письмо", "to": "ayrica" }, { "label": "Спор, жалоба", "to": "ustelik" }, { "label": "Противопоставление", "to": "ama" }, { "label": "Перечень документов", "to": "ek" }] },
+            "ayrica": { "tr": "Ayrıca e-posta adresim değişmiyor.", "ru": "Кроме того, e-mail не меняется.", "note": "Нейтрально." },
+            "ustelik": { "tr": "Geç geldiler, üstelik özür dilemediler.", "ru": "Опоздали, да ещё и не извинились.", "note": "С нажимом." },
+            "ama": { "tr": "Taşınıyorum, ama e-postam aynı.", "ru": "Переезжаю, но e-mail тот же.", "note": "Контраст." },
+            "ek": { "tr": "Ek: Uzlaşma tutanağının onaylı örneği.", "ru": "Приложение: заверенная копия протокола.", "note": "Список." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Gökhan'ın ofisi", "seconds": 60,
+        "situation": "Ты отдаёшь Гёкхану конверт и коротко объясняешь, что внутри.",
+        "goal": "Назвать документ, новый адрес и способ связи.",
+        "steps": ["Назови номер дела.", "Скажи, что прилагается.", "Назови новый адрес.", "Предложи способ связи."],
+        "model": [
+          ["Acente Gökhan", "Hoş geldiniz. Bugün yolcusunuz, değil mi?", "Добро пожаловать. Вы ведь сегодня уезжаете?"],
+          ["Sen", "Evet. 2026/4417 numaralı dosya için uzlaşma tutanağının onaylı örneğini getirdim.", "Да. Я принёс заверенную копию протокола о примирении по делу № 2026/4417."],
+          ["Sen", "Üst yazıda yeni adresimi belirttim: Atakum, Samsun.", "В сопроводительном письме я указал новый адрес: Атакум, Самсун."],
+          ["Acente Gökhan", "Kapanış yazısını oraya göndeririz.", "Письмо о закрытии отправим туда."],
+          ["Sen", "Ayrıca e-posta adresim değişmiyor; acil bir durumda oradan da yazabilirsiniz.", "Кроме того, мой e-mail не меняется; в срочном случае можете писать туда."],
+          ["Acente Gökhan", "Harika. Yolunuz açık olsun.", "Отлично. Счастливого пути."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Закрыть дело", "items": [["… ilişkin olarak", "номер дела"], ["ekte sunulmuştur", "документ"], ["… olduğunu bildiririm", "адрес"], ["ayrıca / üstelik", "добавка"]] }
+      ],
+      "practice": [
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши сопроводительное письмо (4–5 предложений): номер дела, что прилагается, новый адрес, просьба об ответе, концовка.",
+          "items": [
+            { "id": "1", "task": "Sigorta şirketine kısa bir üst yazı yazın.", "model": "Sayın Gökhan Bey, 2026/4417 numaralı hasar dosyama ilişkin olarak, uzlaşma tutanağının onaylı örneği ekte sunulmuştur. Bugünden itibaren Samsun'a taşındığımı ve yeni adresimin Atakum, Samsun olduğunu bildiririm. Dosyanın kapatıldığına dair yazının bu adrese gönderilmesini rica ederim. Ayrıca e-posta adresim değişmemektedir. Saygılarımla.", "answer": "Sayın Gökhan Bey, 2026/4417 numaralı hasar dosyama ilişkin olarak, uzlaşma tutanağının onaylı örneği ekte sunulmuştur. Bugünden itibaren Samsun'a taşındığımı ve yeni adresimin Atakum, Samsun olduğunu bildiririm. Dosyanın kapatıldığına dair yazının bu adrese gönderilmesini rica ederim. Ayrıca e-posta adresim değişmemektedir. Saygılarımla.", "explanation": "Номер дела, ekte sunulmuştur, olduğunu bildiririm, просьба и концовка." }
+          ]
+        },
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь нужную форму.",
+          "items": [
+            { "id": "1", "text": "Onaylı örnek ekte sunul___.", "answers": [["muştur"]], "explanation": "Официальный пассив: sunulmuştur." },
+            { "id": "2", "text": "Yeni adresimin Samsun ol___ bildiririm.", "answers": [["duğunu"]], "explanation": "Придаточное «что…»: olduğunu." },
+            { "id": "3", "text": "Yazışmaların bu adrese yapıl___ rica ederim.", "answers": [["masını"]], "explanation": "Номинализация + винительный: yapılmasını." },
+            { "id": "4", "text": "Bilet pahalı, ___ sefer gecikmeli.", "answers": [["üstelik"]], "explanation": "Добавление с нажимом: üstelik." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Конверт у Гёкхана. Теперь — консульство в Чанкае, потом метро до AŞTİ. На вокзале объявляют платформу, а в автобусе ты пишешь последнее письмо из Анкары — прощальное, Селин Ханым.",
+      "can_do": "Я могу понять официальные указания и объявления на слух и попрощаться в официальном регистре.",
+      "opener": {
+        "skills": ["Понять указания в консульстве", "Расслышать объявление на вокзале", "Написать прощальное письмо"],
+        "grammar": ["пассив в указаниях", "-DIğI в благодарности", "üstelik в рассказе"],
+        "words": ["регистрация в консульстве", "платформа", "прощание"]
+      },
+      "prep": { "q": "Что звучит на автовокзале? Нажми на знакомые слова.", "chips": ["sefer", "peron", "bilet", "bagaj", "kalkış", "mola"] },
+      "culture": "В турецком междугороднем автобусе есть *muavin* — стюард: он разносит чай, воду и одеколон. А на прощание турки говорят *Yolunuz açık olsun* — «пусть дорога будет открытой» — и иногда выплёскивают вслед уезжающему воду, чтобы путь был лёгким, «как вода».",
+      "chapters": [
+        {
+          "time": "11:30 · Konsolosluk",
+          "title": "Окно консульства",
+          "caption": "Сотрудница консульства говорит быстро.",
+          "blocks": [
+            { "b": { "who": "Görevli", "ava": "GR", "tr": "Kayıt güncellemesi için bu formu doldurmanız yeterli. Yeni pasaport numaranız sistemde zaten görünüyor. İşlem iki iş günü içinde tamamlanır; onay e-postayla gönderilir.", "ru": "Для обновления регистрации достаточно заполнить эту форму. Ваш новый номер паспорта в системе уже отображается. Процедура завершается в течение двух рабочих дней; подтверждение высылается по e-mail." } },
+            { "choice": {
+                "q": "Что ты понял?",
+                "opts": [
+                  { "tr": "Sadece formu dolduracağım; pasaport numaram zaten kayıtlı. Onay iki iş günü içinde e-postayla gelecek.", "ru": "Мне нужно только заполнить форму; номер паспорта уже есть. Подтверждение придёт на e-mail в течение двух рабочих дней.", "ok": true, "then": "Ты заполняешь форму за пять минут. Хорошо, что e-mail не меняется — подтверждение найдёт тебя и в Самсуне." },
+                  { "tr": "Yeni pasaport numaramı tekrar kaydettirmem gerekiyor.", "ru": "Мне нужно заново регистрировать номер паспорта.", "ok": false, "then": "Сказано: *sistemde zaten görünüyor* — «уже отображается». Нужна только форма." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Сколько от тебя требуется", "left": "ничего", "right": "много",
+                "items": [
+                  { "tr": "zaten görünüyor", "ru": "уже отображается", "pos": 6, "note": "Ничего делать не надо." },
+                  { "tr": "formu doldurmanız yeterli", "ru": "достаточно заполнить форму", "pos": 32, "note": "Одно действие." },
+                  { "tr": "belge sunulmalıdır", "ru": "документ должен быть представлен", "pos": 70, "note": "Нужна бумага." },
+                  { "tr": "randevu alınması zorunludur", "ru": "обязательна запись", "pos": 94, "note": "Отдельный визит." }
+                ]
+            } },
+            { "quirk": "*Yeterli* — «достаточно». *…manız yeterli* — любимая фраза окон: «вам достаточно…», то есть «и всё»." }
+          ]
+        },
+        {
+          "time": "15:50 · AŞTİ",
+          "title": "Объявление на вокзале",
+          "caption": "Ты с рюкзаком у табло. Дениз пришёл проводить.",
+          "blocks": [
+            { "b": { "who": "Anons", "ava": "AN", "tr": "Sayın yolcularımız, saat 16:30'da Samsun'a hareket edecek seferimiz 42 numaralı perondan kalkacaktır. Yolcularımızın bagajlarını teslim etmeleri rica olunur.", "ru": "Уважаемые пассажиры, наш рейс на Самсун, отправляющийся в 16:30, отправится с платформы № 42. Просим пассажиров сдать багаж." } },
+            { "choice": {
+                "q": "Куда идти?",
+                "opts": [
+                  { "tr": "42 numaralı perona; önce bagajımı teslim etmeliyim.", "ru": "На платформу № 42; сначала нужно сдать багаж.", "ok": true, "then": "Дениз несёт твою сумку к 42-й платформе: «Hadi, son bir çay?»" },
+                  { "tr": "24 numaralı perona, bagaj gerekmiyor.", "ru": "На платформу № 24, багаж не нужен.", "ok": false, "then": "Прозвучало *42 numaralı peron* и *bagajlarını teslim etmeleri rica olunur*." }
+                ]
+            } },
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Aralık'ta çantan çalındığı geceyi hatırlıyor musun? Polisle konuşurken yarısını anlamıyordun. Üstelik şimdi Samsun'a benden iyi Türkçeyle gidiyorsun!", "ru": "Помнишь ту ночь в декабре, когда украли рюкзак? Ты не понимал половины того, что говорила полиция. А теперь ещё и едешь в Самсун с турецким лучше моего!" } },
+            { "quirk": "*Peron* — платформа на вокзале. Слово пришло из французского *perron* — «крыльцо»." }
+          ]
+        },
+        {
+          "time": "16:45 · Otobüste",
+          "title": "Прощальное письмо",
+          "caption": "Муавин разносит чай. Ты открываешь почту.",
+          "blocks": [
+            { "b": { "who": "Sen", "ava": "SN", "tr": "Sayın Selin Hanım, bugün itibarıyla Ankara'dan ayrılıyorum. Ekibinizde çalıştığım süre boyunca gösterdiğiniz güven için teşekkür ederim.", "ru": "Уважаемая Селин Ханым, с сегодняшнего дня я покидаю Анкару. Благодарю вас за доверие, которое вы оказывали мне всё время работы в вашей команде." } },
+            { "choice": {
+                "q": "Как закончить письмо?",
+                "opts": [
+                  { "tr": "Samsun'da burada öğrendiklerimi kullanacağımdan eminim. Yollarımızın yeniden kesişmesini dilerim. Saygılarımla.", "ru": "Уверен, что в Самсуне я буду применять то, чему научился здесь. Надеюсь, наши пути ещё пересекутся. С уважением.", "ok": true, "then": "Через минуту ответ: *Yolunuz açık olsun. Kapımız her zaman açık.* Автобус выезжает на трассу. Анкара — позади, Чёрное море — впереди." },
+                  { "tr": "Bay bay Selin, görüşürüz!", "ru": "Пока, Селин, увидимся!", "ok": false, "then": "Руководителю — официально: благодарность, пожелание, *Saygılarımla*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "öğrendiklerimi", "ru": "то, чему я научился", "parts": [["öğren", "учиться", "корень"], ["dik", "что", "причастие -DIk"], ["ler", "-ы", "множественное"], ["im", "моё", "принадлежность"], ["i", "", "винительный"]] } },
+            { "quirk": "*Yollarımız kesişsin* — «пусть наши пути пересекутся»: так прощаются, когда хотят встретиться снова." }
+          ]
+        }
+      ],
+      "end": "Ты обновил регистрацию в консульстве одной формой, расслышал платформу и багаж в объявлении, попрощался с Денизом и написал Селин Ханым официальное прощальное письмо. Уровень B2 в Анкаре закрыт. Впереди Самсун и C1.",
+      "goals": [
+        ["Formu doldurmanız yeterli.", "Вам достаточно заполнить форму."],
+        ["Onay e-postayla gönderilir.", "Подтверждение высылается по e-mail."],
+        ["Sefer 42 numaralı perondan kalkacaktır.", "Рейс отправляется с платформы № 42."],
+        ["Bagajlarını teslim etmeleri rica olunur.", "Просим сдать багаж."],
+        ["Gösterdiğiniz güven için teşekkür ederim.", "Благодарю за оказанное доверие."],
+        ["Yollarımızın yeniden kesişmesini dilerim.", "Надеюсь, наши пути пересекутся."]
+      ],
+      "words": [
+        ["konsolosluk", "консульство"],
+        ["kayıt güncellemesi", "обновление регистрации"],
+        ["yeterli", "достаточный"],
+        ["onay", "подтверждение"],
+        ["sefer", "рейс"],
+        ["peron", "платформа"],
+        ["hareket etmek", "отправляться"],
+        ["bagaj", "багаж"],
+        ["muavin", "стюард в автобусе"],
+        ["itibarıyla", "с (такого-то момента)"],
+        ["güven", "доверие"],
+        ["emin olmak", "быть уверенным"],
+        ["kesişmek", "пересекаться"],
+        ["Yolunuz açık olsun", "Счастливого пути"]
+      ],
+      "yasiz": {
+        "tr": "Bir yerden ayrılırken insanlara nasıl veda edersin?",
+        "ru": "Как ты прощаешься с людьми, когда уезжаешь?",
+        "model": "Yakın arkadaşlarımla yüz yüze vedalaşırım. Birlikte çalıştığım kişilere ise kısa ve resmî bir e-posta yazarım: teşekkür ederim, iletişim bilgilerimi bırakırım ve yollarımızın yeniden kesişmesini dilerim."
+      },
+      "grammar": {
+        "title": "Прощание в официальном регистре",
+        "viz": [
+          { "type": "steps", "title": "Прощальное письмо", "steps": [
+            { "label": "Повод", "tr": "Bugün itibarıyla Ankara'dan ayrılıyorum.", "hl": "itibarıyla", "ru": "С сегодняшнего дня я покидаю Анкару.", "note": "Дата." },
+            { "label": "Благодарность", "tr": "Gösterdiğiniz güven için teşekkür ederim.", "hl": "Gösterdiğiniz", "ru": "Благодарю за оказанное доверие.", "note": "-DIğI." },
+            { "label": "Будущее", "tr": "Öğrendiklerimi kullanacağımdan eminim.", "hl": "Öğrendiklerimi", "ru": "Уверен, что применю то, чему научился.", "note": "-DIk + множественное." },
+            { "label": "Пожелание", "tr": "Yollarımızın yeniden kesişmesini dilerim.", "hl": "kesişmesini", "ru": "Надеюсь, наши пути пересекутся.", "note": "Номинализация." }
+          ] },
+          { "type": "flow", "title": "Как попрощаться?", "start": "q", "nodes": {
+            "q": { "q": "С кем прощаешься?", "opts": [{ "label": "С другом", "to": "dost" }, { "label": "С руководителем", "to": "yonetici" }, { "label": "С учреждением", "to": "kurum" }, { "label": "Провожают тебя", "to": "yolcu" }] },
+            "dost": { "tr": "Kendine iyi bak, görüşürüz!", "ru": "Береги себя, увидимся!", "note": "Дружески." },
+            "yonetici": { "tr": "Gösterdiğiniz güven için teşekkür ederim. Saygılarımla.", "ru": "Благодарю за доверие. С уважением.", "note": "Официально." },
+            "kurum": { "tr": "Yazışmaların yeni adresime yapılmasını rica ederim.", "ru": "Прошу вести переписку по новому адресу.", "note": "Деловой." },
+            "yolcu": { "tr": "Yolunuz açık olsun!", "ru": "Счастливого пути!", "note": "Пожелание уезжающему." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "AŞTİ, 42. peron", "seconds": 60,
+        "situation": "Дениз провожает тебя к автобусу.",
+        "goal": "Попрощаться, поблагодарить и оставить контакт.",
+        "steps": ["Скажи, что вспомнишь первый день.", "Поблагодари за помощь.", "Скажи, как с тобой связаться.", "Попрощайся."],
+        "model": [
+          ["Deniz", "Eee, Samsun'a hazır mısın?", "Ну что, готов к Самсуну?"],
+          ["Sen", "Hazırım. Aralık'ta polis merkezinde yarısını anlamıyordum, hatırlıyor musun?", "Готов. В декабре в участке я не понимал половины, помнишь?"],
+          ["Sen", "Her adımda yanımda olduğun için çok teşekkür ederim.", "Спасибо огромное, что был рядом на каждом шагу."],
+          ["Deniz", "Ne demek! Samsun'dan yaz ama.", "Да брось! Только пиши из Самсуна."],
+          ["Sen", "E-postam ve numaram aynı; üstelik Atakum'da misafir odası var, gel!", "Почта и номер те же; к тому же в Атакуме есть гостевая комната, приезжай!"],
+          ["Deniz", "Yolun açık olsun!", "Счастливого пути!"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Отъезд", "items": [["formu doldurmanız yeterli", "консульство"], ["42 numaralı peron", "вокзал"], ["gösterdiğiniz güven", "благодарность"], ["Yolunuz açık olsun", "прощание"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по консульству и вокзалу?",
+          "items": [
+            { "id": "1", "statement": "Konsoloslukta sadece bir form doldurmak yeterli.", "answer": true, "explanation": "«…bu formu doldurmanız yeterli.»" },
+            { "id": "2", "statement": "Onay posta yoluyla gönderilecek.", "answer": false, "explanation": "«…onay e-postayla gönderilir.»" },
+            { "id": "3", "statement": "Samsun seferi 42 numaralı perondan kalkıyor.", "answer": true, "explanation": "«…42 numaralı perondan kalkacaktır.»" },
+            { "id": "4", "statement": "Otobüs 17:30'da hareket ediyor.", "answer": false, "explanation": "«…saat 16:30'da Samsun'a hareket edecek…»" }
+          ]
+        },
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини фразу и ситуацию.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "Ekte sunulmuştur.", "right": "сопроводительное письмо" },
+              { "left": "Formu doldurmanız yeterli.", "right": "окно консульства" },
+              { "left": "Bagajlarını teslim etmeleri rica olunur.", "right": "объявление на вокзале" },
+              { "left": "Gösterdiğiniz güven için teşekkür ederim.", "right": "прощальное письмо руководителю" }
+            ], "explanation": "Каждой ситуации — своя формула." }
+          ]
+        }
+      ]
+    }
+  ]
+}
