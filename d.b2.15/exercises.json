@@ -1,0 +1,781 @@
+{
+  "topic": "d.b2.15",
+  "exercises": [
+    {
+      "id": "d.b2.15.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Выбери верный ответ по истории.",
+      "description": "Sorulara cevap verelim.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Gün hangi belgeyle başlıyor?",
+          "options": [
+            "Emniyetten çalıntı belgesi",
+            "Konsolosluk yazısı",
+            "Noter onayı"
+          ],
+          "answer": 0,
+          "explanation": "Без справки о краже консульство не свяжет старый и новый паспорт."
+        },
+        {
+          "id": "2",
+          "prompt": "Konsolosluk yazısı nasıl kırk dakikada hazırlandı?",
+          "options": [
+            "Acil işlem için ek harç ödendi",
+            "Görevli tanıdıktı",
+            "Sıra boştu"
+          ],
+          "answer": 0,
+          "explanation": "Acil işlem için ek harç ödenirse yazı kırk dakikada hazırlanıyor."
+        },
+        {
+          "id": "3",
+          "prompt": "Noterde 12.15'ten sonra ne oluyor?",
+          "options": [
+            "Artık yeni dosya alınmıyor",
+            "Ücret artıyor",
+            "Tercüman gidiyor"
+          ],
+          "answer": 0,
+          "explanation": "12.15'ten sonra artık yeni dosya almıyoruz."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.15.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Составь на завтра записку себе: пять вопросов, которые задашь в незнакомом окне (по-турецки).",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Yarın gideceğin bir gişe için beş soru yaz.",
+          "model": "1. Sırasıyla hangi belgeler gerekiyor? 2. Harcı nerede ödeyebilirim? 3. İşlem ne kadar sürer? 4. Öğle arasına kadar yetişir mi? 5. Acil işlem mümkün mü, ücreti ne kadar?",
+          "answer": "1. Sırasıyla hangi belgeler gerekiyor? 2. Harcı nerede ödeyebilirim? 3. İşlem ne kadar sürer? 4. Öğle arasına kadar yetişir mi? 5. Acil işlem mümkün mü, ücreti ne kadar?",
+          "explanation": "Документы, оплата, срок, обед, срочность — пять вопросов, которые экономят день."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.15.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "güncellemek",
+          "options": [
+            "обновить",
+            "Система сейчас обновляется.",
+            "присяжный перевод",
+            "Есть способ быстрее?"
+          ],
+          "answer": 0,
+          "explanation": "güncellemek — обновить"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "çalıntı belgesi",
+          "options": [
+            "Успеет до обеда?",
+            "справка о краже",
+            "госпошлина, сбор",
+            "присяжный перевод"
+          ],
+          "answer": 1,
+          "explanation": "çalıntı belgesi — справка о краже"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "gişe",
+          "options": [
+            "Успеет до обеда?",
+            "Не могли бы помедленнее? Я записываю.",
+            "Подскажете, куда идти и в каком порядке?",
+            "окно, касса"
+          ],
+          "answer": 3,
+          "explanation": "gişe — окно, касса"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Öğle arasına kadar yetişir mi?",
+          "options": [
+            "Успеет до обеда?",
+            "срочное оформление",
+            "Не могли бы помедленнее? Я записываю.",
+            "обеденный перерыв"
+          ],
+          "answer": 0,
+          "explanation": "Öğle arasına kadar yetişir mi? — Успеет до обеда?"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "harç",
+          "options": [
+            "Подскажете, куда идти и в каком порядке?",
+            "Если нет, во сколько мне прийти?",
+            "госпошлина, сбор",
+            "учреждение"
+          ],
+          "answer": 2,
+          "explanation": "harç — госпошлина, сбор"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.15.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Bir günde altı gişe",
+      "description": "Площадь Кызылай",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Sistem şu anda güncellenmekte. Birkaç dakika beklemeniz gerekiyor.",
+            "ru": "Система сейчас обновляется. Вам нужно подождать несколько минут."
+          },
+          "options": [
+            {
+              "tr": "Tabii. Bu arada sorayım: pasaport numaramı her yerde güncellemek için hangi belgeyle başlamalıyım?",
+              "ru": "Конечно. Пока спрошу: чтобы обновить номер паспорта везде, с какого документа мне начать?"
+            },
+            {
+              "tr": "İki saat mi? Saat 12.30'dan önce notere yetişmem gerekiyor. Daha hızlı bir yolu var mı?",
+              "ru": "Два часа? Мне нужно успеть к нотариусу до 12:30. Есть способ быстрее?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Aynen öyle. Öğleden sonra banka, sigorta ve heyet var.",
+              "ru": "Именно так. После обеда банк, страховая и комиссия.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Tabii. Bu arada sorayım: pasaport numaramı her yerde güncellemek için hangi belgeyle başlamalıyım? — Конечно. Пока спрошу: чтобы обновить номер паспорта везде, с какого документа мне начать?"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Sistem şu anda güncellenmekte. Birkaç dakika beklemeniz gerekiyor.",
+            "ru": "Система сейчас обновляется. Вам нужно подождать несколько минут."
+          },
+          "options": [
+            {
+              "tr": "Sırasıyla hangi kurumlara gitmem gerektiğini söyler misiniz? Not alıyorum.",
+              "ru": "Не подскажете, в какие учреждения мне идти и в каком порядке? Я записываю."
+            },
+            {
+              "tr": "Nereye gideyim?",
+              "ru": "Куда мне идти?",
+              "hint": "Один адрес не поможет: нужен порядок. Спроси: sırasıyla hangi kurumlara gitmem gerektiğini söyler misiniz?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sırasıyla hangi kurumlara gitmem gerektiğini söyler misiniz? Not alıyorum. — Не подскажете, в какие учреждения мне идти и в каком порядке? Я записываю."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Eski pasaportun çalıntı belgesi, yeni pasaportun aslı ve fotokopisi, dilekçe, harç makbuzu; yazı iki saat içinde hazırlanır.",
+            "ru": "Справка о краже старого паспорта, оригинал и копия нового, заявление, квитанция об оплате сбора; письмо готовится в течение двух часов."
+          },
+          "options": [
+            {
+              "tr": "Biraz daha yavaş söyler misiniz? Not alıyorum: çalıntı belgesi, pasaportun aslı ve fotokopisi…",
+              "ru": "Не могли бы вы помедленнее? Я записываю: справка о краже, оригинал и копия паспорта…"
+            },
+            {
+              "tr": "Ne? Anlamadım.",
+              "ru": "Что? Не понял.",
+              "hint": "Ne? звучит грубовато, и тебе повторят так же быстро. Попроси медленнее и покажи, что пишешь: biraz daha yavaş söyler misiniz? Not alıyorum."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Biraz daha yavaş söyler misiniz? Not alıyorum: çalıntı belgesi, pasaportun aslı ve fotokopisi… — Не могли бы вы помедленнее? Я записываю: справка о краже, оригинал и копия паспорта…"
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Saat 12.30'da öğle arası. 12.15'ten sonra artık yeni dosya almıyoruz.",
+            "ru": "В 12:30 обед. После 12:15 мы уже не берём новые дела."
+          },
+          "options": [
+            {
+              "tr": "Yeminli tercüme ve onay öğle arasına kadar yetişir mi? Yetişmezse saat kaçta gelebilirim?",
+              "ru": "Присяжный перевод и заверение успеют до обеда? Если нет, во сколько мне прийти?"
+            },
+            {
+              "tr": "Lütfen, çok acil, hemen yapın!",
+              "ru": "Пожалуйста, очень срочно, сделайте сразу!",
+              "hint": "Давление не ускорит работу. Спроси прямо, успеют ли, и что будет, если нет: yetişir mi? Yetişmezse saat kaçta gelebilirim?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Yeminli tercüme ve onay öğle arasına kadar yetişir mi? Yetişmezse saat kaçta gelebilirim? — Присяжный перевод и заверение успеют до обеда? Если нет, во сколько мне прийти?"
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Sanki her yere bugün gitmeye karar vermişsiniz!",
+            "ru": "Похоже, вы решили сегодня обойти всё!"
+          },
+          "options": [
+            {
+              "tr": "Tabii. Bu arada sorayım: pasaport numaramı her yerde güncellemek için hangi belgeyle başlamalıyım?",
+              "ru": "Конечно. Пока спрошу: чтобы обновить номер паспорта везде, с какого документа мне начать?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "İki saat mi? Saat 12.30'dan önce notere yetişmem gerekiyor. Daha hızlı bir yolu var mı?",
+              "ru": "Два часа? Мне нужно успеть к нотариусу до 12:30. Есть способ быстрее?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Aynen öyle. Öğleden sonra banka, sigorta ve heyet var.",
+              "ru": "Именно так. После обеда банк, страховая и комиссия."
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Aynen öyle. Öğleden sonra banka, sigorta ve heyet var. — Именно так. После обеда банк, страховая и комиссия."
+        }
+      ],
+      "final": {
+        "tr": "Sanki her yere bugün gitmeye karar vermişsiniz!",
+        "ru": "Похоже, вы решили сегодня обойти всё!"
+      },
+      "character": {
+        "name": "Kızılay Meydanı",
+        "role": "Площадь Кызылай"
+      }
+    },
+    {
+      "id": "d.b2.15.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Sistem şu anda güncellenmekte.» — это…",
+          "options": [
+            "успеть",
+            "Система сейчас обновляется.",
+            "по порядку",
+            "обновить"
+          ],
+          "answer": 1,
+          "explanation": "Sistem şu anda güncellenmekte. — Система сейчас обновляется."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «справка о краже»?",
+          "options": [
+            "Sırasıyla hangi kurumlara gitmem gerektiğini söyler misiniz?",
+            "Biraz daha yavaş söyler misiniz? Not alıyorum.",
+            "harç",
+            "çalıntı belgesi"
+          ],
+          "answer": 3,
+          "explanation": "çalıntı belgesi — справка о краже"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«harç» — это…",
+          "options": [
+            "срочное оформление",
+            "госпошлина, сбор",
+            "Есть способ быстрее?",
+            "успеть"
+          ],
+          "answer": 1,
+          "explanation": "harç — госпошлина, сбор"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «обеденный перерыв»?",
+          "options": [
+            "Sırasıyla hangi kurumlara gitmem gerektiğini söyler misiniz?",
+            "makbuz",
+            "Biraz daha yavaş söyler misiniz? Not alıyorum.",
+            "öğle arası"
+          ],
+          "answer": 3,
+          "explanation": "öğle arası — обеденный перерыв"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«güncellemek» — это…",
+          "options": [
+            "Не могли бы помедленнее? Я записываю.",
+            "учреждение",
+            "присяжный перевод",
+            "обновить"
+          ],
+          "answer": 3,
+          "explanation": "güncellemek — обновить"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.15.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Закончи фразу.",
+      "description": "Cümleleri tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Başka bir belge ___ mu?",
+          "answers": [
+            [
+              "gerekiyor"
+            ]
+          ],
+          "options": [
+            [
+              "gerekiyor",
+              "gerekti",
+              "gerekecek",
+              "gereken"
+            ]
+          ],
+          "explanation": "Başka bir belge gerekiyor mu?"
+        },
+        {
+          "id": "2",
+          "text": "Onayın bir kopyasını ___ miyim?",
+          "answers": [
+            [
+              "alabilir"
+            ]
+          ],
+          "options": [
+            [
+              "alabilir",
+              "alır",
+              "aldı",
+              "alacak"
+            ]
+          ],
+          "explanation": "alabilir miyim — можно мне…?"
+        },
+        {
+          "id": "3",
+          "text": "Bilgileriniz ___.",
+          "answers": [
+            [
+              "güncellenmektedir"
+            ]
+          ],
+          "options": [
+            [
+              "güncellenmektedir",
+              "güncelledi",
+              "güncellesin",
+              "güncellemek"
+            ]
+          ],
+          "explanation": "-mAktAdIr: процесс идёт."
+        },
+        {
+          "id": "4",
+          "text": "Yeni numaramı poliçeye ___ misiniz?",
+          "answers": [
+            [
+              "işler"
+            ]
+          ],
+          "options": [
+            [
+              "işler",
+              "işledi",
+              "işlemek",
+              "işlenen"
+            ]
+          ],
+          "explanation": "işler misiniz — внесёте?"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.15.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Выбери верный ответ про турецкие окна.",
+      "description": "Kültür notu.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Во сколько государственные окна уходят на обед?",
+          "options": [
+            "В 12:30, на час",
+            "В 13:00, на полчаса",
+            "Когда очередь кончится"
+          ],
+          "answer": 0,
+          "explanation": "Обед с 12:30 до 13:30 — жёстко."
+        },
+        {
+          "id": "2",
+          "prompt": "Что разумно спросить, прежде чем отойти от окна?",
+          "options": [
+            "Başka bir şey gerekiyor mu?",
+            "Kaç yaşındasınız?",
+            "Öğle yemeği ne?"
+          ],
+          "answer": 0,
+          "explanation": "Нужно ли что-то ещё — чтобы не вернуться завтра."
+        },
+        {
+          "id": "3",
+          "prompt": "Когда лучше прийти к нотариусу с новым делом?",
+          "options": [
+            "Не позже 12:15",
+            "В 12:29",
+            "В 12:45"
+          ],
+          "answer": 0,
+          "explanation": "За 15 минут до обеда новые дела часто уже не берут."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.15.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "bildirim",
+          "options": [
+            "Внесёте новый номер паспорта в полис?",
+            "завершиться",
+            "актуальный",
+            "уведомление"
+          ],
+          "answer": 3,
+          "explanation": "bildirim — уведомление"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Ödemeler de yeni numarayla eşleşiyor mu?",
+          "options": [
+            "внести в систему",
+            "завершиться",
+            "подтверждение",
+            "Выплаты привязаны к новому номеру?"
+          ],
+          "answer": 3,
+          "explanation": "Ödemeler de yeni numarayla eşleşiyor mu? — Выплаты привязаны к новому номеру?"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "noter onaylı",
+          "options": [
+            "внести в систему",
+            "уладить, сделать",
+            "закрытие",
+            "заверенный нотариусом"
+          ],
+          "answer": 3,
+          "explanation": "noter onaylı — заверенный нотариусом"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "güncel",
+          "options": [
+            "внести в систему",
+            "актуальный",
+            "подтверждение",
+            "уладить, сделать"
+          ],
+          "answer": 1,
+          "explanation": "güncel — актуальный"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "kopya",
+          "options": [
+            "копия",
+            "внести в систему",
+            "Можно копию подтверждения?",
+            "подтверждение"
+          ],
+          "answer": 0,
+          "explanation": "kopya — копия"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.15.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Bir günde altı gişe",
+      "description": "Площадь Кызылай",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Yeni pasaport numaranızı sisteme girmek için noter onaylı yazı gerekiyor.",
+            "ru": "Чтобы внести новый номер паспорта в систему, нужно письмо, заверенное нотариусом."
+          },
+          "options": [
+            {
+              "tr": "Burada: konsolosluk yazısı ve yeminli tercümesi, noter onaylı.",
+              "ru": "Вот: письмо консульства и его присяжный перевод, заверенный нотариусом."
+            },
+            {
+              "tr": "Bu sefer kolay: yeni pasaport numaramı poliçeye işler misiniz?",
+              "ru": "На этот раз просто: внесёте новый номер паспорта в полис?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Evet, bugün aldım. Ödeme ne zaman yapılır?",
+              "ru": "Да, получил сегодня. Когда будет выплата?",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Burada: konsolosluk yazısı ve yeminli tercümesi, noter onaylı. — Вот: письмо консульства и его присяжный перевод, заверенный нотариусом."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Yeni pasaport numaranızı sisteme girmek için noter onaylı yazı gerekiyor.",
+            "ru": "Чтобы внести новый номер паспорта в систему, нужно письмо, заверенное нотариусом."
+          },
+          "options": [
+            {
+              "tr": "Güncelleme tamamlandı mı? Başka bir belge gerekiyor mu, yoksa artık her hesapta yeni numara mı görünüyor?",
+              "ru": "Обновление завершено? Нужен ещё какой-то документ или новый номер уже во всех счетах?"
+            },
+            {
+              "tr": "Tamam, teşekkürler, görüşürüz.",
+              "ru": "Хорошо, спасибо, до свидания.",
+              "hint": "А если обновили только один счёт из двух? Спроси перед уходом: güncelleme tamamlandı mı? Başka bir belge gerekiyor mu?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Güncelleme tamamlandı mı? Başka bir belge gerekiyor mu, yoksa artık her hesapta yeni numara mı görünüyor? — Обновление завершено? Нужен ещё какой-то документ или новый номер уже во всех счетах?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Yine siz! Sanki bu ay bütün sigorta işlerini siz yapmışsınız gibi.",
+            "ru": "Снова вы! Будто в этом месяце все страховые дела — ваши."
+          },
+          "options": [
+            {
+              "tr": "Evet, bugün aldım. Ödeme ne zaman yapılır?",
+              "ru": "Да, получил сегодня. Когда будет выплата?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Bu sefer kolay: yeni pasaport numaramı poliçeye işler misiniz?",
+              "ru": "На этот раз просто: внесёте новый номер паспорта в полис?"
+            },
+            {
+              "tr": "Burada: konsolosluk yazısı ve yeminli tercümesi, noter onaylı.",
+              "ru": "Вот: письмо консульства и его присяжный перевод, заверенный нотариусом.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Bu sefer kolay: yeni pasaport numaramı poliçeye işler misiniz? — На этот раз просто: внесёте новый номер паспорта в полис?"
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Yine siz! Sanki bu ay bütün sigorta işlerini siz yapmışsınız gibi.",
+            "ru": "Снова вы! Будто в этом месяце все страховые дела — ваши."
+          },
+          "options": [
+            {
+              "tr": "Ödemeler de yeni numarayla eşleşiyor mu? Güncel poliçeyi e-postayla gönderir misiniz?",
+              "ru": "Выплаты тоже привязаны к новому номеру? Пришлёте обновлённый полис по почте?"
+            },
+            {
+              "tr": "Bitti mi? Koşmam lazım.",
+              "ru": "Всё? Мне надо бежать.",
+              "hint": "Спешка понятна, но один вопрос сэкономит день: ödemeler yeni numarayla eşleşiyor mu? Poliçeyi gönderir misiniz?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ödemeler de yeni numarayla eşleşiyor mu? Güncel poliçeyi e-postayla gönderir misiniz? — Выплаты тоже привязаны к новому номеру? Пришлёте обновлённый полис по почте?"
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Kararınızdaki ödeme için kimlik bilgileriniz güncellenmeli. Banka onayı yanınızda mı?",
+            "ru": "Для выплаты по вашему решению нужно обновить ваши данные. Подтверждение из банка при вас?"
+          },
+          "options": [
+            {
+              "tr": "Burada: konsolosluk yazısı ve yeminli tercümesi, noter onaylı.",
+              "ru": "Вот: письмо консульства и его присяжный перевод, заверенный нотариусом.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Bu sefer kolay: yeni pasaport numaramı poliçeye işler misiniz?",
+              "ru": "На этот раз просто: внесёте новый номер паспорта в полис?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Evet, bugün aldım. Ödeme ne zaman yapılır?",
+              "ru": "Да, получил сегодня. Когда будет выплата?"
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Evet, bugün aldım. Ödeme ne zaman yapılır? — Да, получил сегодня. Когда будет выплата?"
+        }
+      ],
+      "final": {
+        "tr": "Bilgileriniz güncellenmektedir. Ödeme, mağazaya bildirimden itibaren yedi gün içinde yapılır.",
+        "ru": "Ваши данные обновляются. Выплата — в течение семи дней после уведомления магазина."
+      },
+      "character": {
+        "name": "Kızılay Meydanı",
+        "role": "Площадь Кызылай"
+      }
+    },
+    {
+      "id": "d.b2.15.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Güncelleme tamamlandı mı?» — это…",
+          "options": [
+            "Обновление завершено?",
+            "подтверждение",
+            "совпадать, быть привязанным",
+            "копия"
+          ],
+          "answer": 0,
+          "explanation": "Güncelleme tamamlandı mı? — Обновление завершено?"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Başka bir belge gerekiyor mu?» — это…",
+          "options": [
+            "уведомление",
+            "копия",
+            "Можно документ, что данные обновлены?",
+            "Нужен ещё какой-то документ?"
+          ],
+          "answer": 3,
+          "explanation": "Başka bir belge gerekiyor mu? — Нужен ещё какой-то документ?"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Ödemeler de yeni numarayla eşleşiyor mu?» — это…",
+          "options": [
+            "уведомление",
+            "Выплаты привязаны к новому номеру?",
+            "завершиться",
+            "уладить, сделать"
+          ],
+          "answer": 1,
+          "explanation": "Ödemeler de yeni numarayla eşleşiyor mu? — Выплаты привязаны к новому номеру?"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «завершиться»?",
+          "options": [
+            "onay",
+            "Onayın bir kopyasını alabilir miyim?",
+            "tamamlanmak",
+            "işlemek"
+          ],
+          "answer": 2,
+          "explanation": "tamamlanmak — завершиться"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«halletmek» — это…",
+          "options": [
+            "личные данные",
+            "уведомление",
+            "совпадать, быть привязанным",
+            "уладить, сделать"
+          ],
+          "answer": 3,
+          "explanation": "halletmek — уладить, сделать"
+        }
+      ]
+    }
+  ]
+}

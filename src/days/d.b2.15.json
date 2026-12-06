@@ -1,0 +1,347 @@
+{
+  "id": "d.b2.15",
+  "day": 15,
+  "title_ru": "Шесть окон за один день",
+  "title_tr": "Bir günde altı gişe",
+  "place_ru": "Площадь Кызылай",
+  "place_tr": "Kızılay Meydanı",
+  "can_do": "Я могу ориентироваться в незнакомой процедуре и уточнять порядок действий.",
+  "design": { "name": "b2-kizilay", "accent": "#b3261e" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Новый паспорт — новый номер. Теперь его надо внести везде, а каждое окно требует бумагу из предыдущего. Полиция, консульство, нотариус, банк, страховая, комиссия — и всё до 17:00, с обедом ровно в 12:30.",
+      "can_do": "Я могу выяснить порядок шагов и переспросить, когда говорят быстро.",
+      "opener": {
+        "skills": ["Выяснить порядок шагов", "Попросить говорить медленнее", "Успеть до обеда"],
+        "grammar": ["-mAktA: yapılmaktadır", "artık: уже не", "просьба аористом"],
+        "words": ["окна и очереди", "документы и печати", "время и перерывы"]
+      },
+      "prep": { "q": "Что спросить в незнакомом окне? Нажми на знакомые слова.", "chips": ["sıra", "belge", "imza", "saat", "kaçta", "nerede"] },
+      "culture": "Государственные окна в Турции уходят на обед в 12:30 — ровно на час, и это жёстко. За десять минут до перерыва новые дела часто уже не берут: [[Öğle arasına kadar yetişir mi?|успеем до обеда?]] — первый вопрос в очереди.",
+      "chapters": [
+        {
+          "time": "08:45 · Emniyet",
+          "title": "С чего начать",
+          "caption": "Полиция на Кызылае открывается в 8:30. Ты третий в очереди.",
+          "blocks": [
+            { "b": { "who": "Memur", "ava": "ME", "tr": "Sistem şu anda güncellenmekte. Birkaç dakika beklemeniz gerekiyor.", "ru": "Система сейчас обновляется. Вам нужно подождать несколько минут." } },
+            { "b": { "who": "Sen", "tr": "Tabii. Bu arada sorayım: pasaport numaramı her yerde güncellemek için hangi belgeyle başlamalıyım?", "ru": "Конечно. Пока спрошу: чтобы обновить номер паспорта везде, с какого документа мне начать?" } },
+            { "choice": {
+                "q": "Как попросить, чтобы объяснили порядок?",
+                "opts": [
+                  { "tr": "Sırasıyla hangi kurumlara gitmem gerektiğini söyler misiniz? Not alıyorum.", "ru": "Не подскажете, в какие учреждения мне идти и в каком порядке? Я записываю.", "ok": true, "then": "Полицейский перечисляет: «Önce bizden çalıntı belgesi, sonra konsolosluk, sonra noter.» Ты пишешь цепочку на листке — она пригодится весь день." },
+                  { "tr": "Nereye gideyim?", "ru": "Куда мне идти?", "ok": false, "then": "Один адрес не поможет: нужен порядок. Спроси: *sırasıyla hangi kurumlara gitmem gerektiğini söyler misiniz?*" }
+                ]
+            } },
+            { "viz": {
+                "type": "map", "title": "Шесть окон на Кызылае", "hint": "нажми на точку",
+                "points": [
+                  { "id": "emniyet", "tr": "Emniyet", "ru": "Полиция", "x": 50, "y": 90, "note": "8:45 — справка о краже старого паспорта." },
+                  { "id": "konsolosluk", "tr": "Konsolosluk", "ru": "Консульство", "x": 160, "y": 300, "note": "10:00 — письмо: старый и новый номер паспорта." },
+                  { "id": "noter", "tr": "Noter", "ru": "Нотариус", "x": 270, "y": 90, "note": "11:40 — заверенный перевод письма. Успеть до 12:30!" },
+                  { "id": "banka", "tr": "Banka", "ru": "Банк", "x": 380, "y": 300, "note": "13:30 — новый номер в счетах." },
+                  { "id": "sigorta", "tr": "Sigorta", "ru": "Страховая", "x": 490, "y": 90, "note": "15:00 — новый номер в полисе." },
+                  { "id": "heyet", "tr": "Heyet", "ru": "Комиссия", "x": 600, "y": 300, "note": "16:40 — реквизиты для выплаты. Закрывается в 17:00." }
+                ],
+                "route": ["emniyet", "konsolosluk", "noter", "banka", "sigorta", "heyet"], "legs": ["", "", "öğle", "", ""],
+                "streets": [],
+                "areas": []
+            } },
+            { "note": { "h": "сейчас идёт: -mAktA", "text": "[[güncellenmekte|обновляется]] — *-mAktA* без лица: процесс идёт прямо сейчас. Официальнее, чем *-Iyor*. В окнах слышишь постоянно.", "ex": [["İşleminiz yapılmaktadır.", "Ваша операция выполняется."], ["Sistem güncellenmekte.", "Система обновляется."]] } },
+            { "quirk": "*Çalıntı belgesi* — справка о краже документа. Её дают в полиции по номеру протокола — без неё консульство не свяжет старый и новый паспорт." }
+          ]
+        },
+        {
+          "time": "10:00 · Konsolosluk",
+          "title": "Говорят быстро",
+          "caption": "Окно консульства. Сотрудница перечисляет условия на одном дыхании.",
+          "blocks": [
+            { "b": { "who": "Görevli", "ava": "GV", "tr": "Eski pasaportun çalıntı belgesi, yeni pasaportun aslı ve fotokopisi, dilekçe, harç makbuzu; yazı iki saat içinde hazırlanır.", "ru": "Справка о краже старого паспорта, оригинал и копия нового, заявление, квитанция об оплате сбора; письмо готовится в течение двух часов." } },
+            { "choice": {
+                "q": "Ты не успел записать. Что сказать?",
+                "opts": [
+                  { "tr": "Biraz daha yavaş söyler misiniz? Not alıyorum: çalıntı belgesi, pasaportun aslı ve fotokopisi…", "ru": "Не могли бы вы помедленнее? Я записываю: справка о краже, оригинал и копия паспорта…", "ok": true, "then": "Сотрудница повторяет медленно и ждёт, пока ты допишешь. Ты повторил начало списка — она сразу поняла, где ты остановился." },
+                  { "tr": "Ne? Anlamadım.", "ru": "Что? Не понял.", "ok": false, "then": "«Ne?» звучит грубовато, и тебе повторят так же быстро. Попроси медленнее и покажи, что пишешь: *biraz daha yavaş söyler misiniz? Not alıyorum.*" }
+                ]
+            } },
+            { "b": { "who": "Sen", "tr": "İki saat mi? Saat 12.30'dan önce notere yetişmem gerekiyor. Daha hızlı bir yolu var mı?", "ru": "Два часа? Мне нужно успеть к нотариусу до 12:30. Есть способ быстрее?" } },
+            { "b": { "who": "Görevli", "ava": "GV", "tr": "Acil işlem için ek harç ödenirse yazı kırk dakikada hazırlanıyor.", "ru": "Если оплатить дополнительный сбор за срочность, письмо готовят за сорок минут." } },
+            { "viz": {
+                "type": "scale", "title": "Как переспросить в окне", "left": "грубо", "right": "вежливо и полезно",
+                "items": [
+                  { "tr": "Ne?", "ru": "Что?", "pos": 4, "note": "Резко, повторят так же быстро." },
+                  { "tr": "Anlamadım.", "ru": "Не понял.", "pos": 32, "note": "Честно, но непонятно, что именно." },
+                  { "tr": "Tekrar eder misiniz?", "ru": "Повторите, пожалуйста?", "pos": 64, "note": "Вежливо." },
+                  { "tr": "Biraz daha yavaş söyler misiniz? Not alıyorum.", "ru": "Не могли бы помедленнее? Я записываю.", "pos": 96, "note": "Вежливо, и видно, что нужно." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Сколько ушло в консульстве", "unit": "мин", "hint": "Срочный сбор сэкономил час двадцать: 75 минут вместо двух с половиной часов.", "items": [["Очередь", 25, "Талон, табло, ожидание."], ["Подача документов", 10, "Заявление и квитанция."], ["Срочное письмо", 40, "С дополнительным сбором."]] } },
+            { "quirk": "*Harç makbuzu* — квитанция об оплате госпошлины. Платят в банке или в кассе рядом с окном — и только потом подают документы." }
+          ]
+        },
+        {
+          "time": "11:40 · Noter",
+          "title": "Гонка с обедом",
+          "caption": "Нотариус в двух кварталах. На часах 11:40.",
+          "blocks": [
+            { "b": { "who": "Noter katibi", "ava": "NK", "tr": "Saat 12.30'da öğle arası. 12.15'ten sonra artık yeni dosya almıyoruz.", "ru": "В 12:30 обед. После 12:15 мы уже не берём новые дела." } },
+            { "choice": {
+                "q": "Как уточнить, успеваешь ли?",
+                "opts": [
+                  { "tr": "Yeminli tercüme ve onay öğle arasına kadar yetişir mi? Yetişmezse saat kaçta gelebilirim?", "ru": "Присяжный перевод и заверение успеют до обеда? Если нет, во сколько мне прийти?", "ok": true, "then": "«Yetişir, tercüman burada.» В 12:20 у тебя заверенный перевод. Второй вопрос — запасной план — тоже был правильным." },
+                  { "tr": "Lütfen, çok acil, hemen yapın!", "ru": "Пожалуйста, очень срочно, сделайте сразу!", "ok": false, "then": "Давление не ускорит работу. Спроси прямо, успеют ли, и что будет, если нет: *yetişir mi? Yetişmezse saat kaçta gelebilirim?*" }
+                ]
+            } },
+            { "b": { "who": "Noter katibi", "ava": "NK", "tr": "Sanki her yere bugün gitmeye karar vermişsiniz!", "ru": "Похоже, вы решили сегодня обойти всё!" } },
+            { "b": { "who": "Sen", "tr": "Aynen öyle. Öğleden sonra banka, sigorta ve heyet var.", "ru": "Именно так. После обеда банк, страховая и комиссия." } },
+            { "note": { "h": "уже не: artık", "text": "[[artık yeni dosya almıyoruz|уже не берём новые дела]] — *artık* с отрицанием: граница пройдена. В окнах так говорят о времени: после этого часа — нет.", "ex": [["12.15'ten sonra artık dosya alınmıyor.", "После 12:15 дела уже не принимают."], ["Bugün artık sıra numarası verilmiyor.", "Сегодня талоны уже не выдают."]] } },
+            { "viz": { "type": "anatomy", "word": "yapılmaktadır", "ru": "выполняется", "parts": [["yap", "делать", "корень"], ["ıl", "кем-то", "пассив"], ["makta", "сейчас идёт", "-mAktA"], ["dır", "официально", "утверждение"]] } }
+          ]
+        }
+      ],
+      "end": "Три окна до обеда: справка о краже, письмо консульства, заверенный перевод. Во второй части — банк, страховая и комиссия до 17:00.",
+      "goals": [
+        ["Sırasıyla hangi kurumlara gitmem gerektiğini söyler misiniz?", "Подскажете, куда идти и в каком порядке?"],
+        ["Biraz daha yavaş söyler misiniz? Not alıyorum.", "Не могли бы помедленнее? Я записываю."],
+        ["Daha hızlı bir yolu var mı?", "Есть способ быстрее?"],
+        ["Öğle arasına kadar yetişir mi?", "Успеет до обеда?"],
+        ["Yetişmezse saat kaçta gelebilirim?", "Если нет, во сколько мне прийти?"],
+        ["Sistem şu anda güncellenmekte.", "Система сейчас обновляется."]
+      ],
+      "words": [
+        ["gişe", "окно, касса"],
+        ["kurum", "учреждение"],
+        ["sırasıyla", "по порядку"],
+        ["güncellemek", "обновить"],
+        ["çalıntı belgesi", "справка о краже"],
+        ["harç", "госпошлина, сбор"],
+        ["makbuz", "квитанция"],
+        ["dilekçe", "заявление"],
+        ["acil işlem", "срочное оформление"],
+        ["öğle arası", "обеденный перерыв"],
+        ["yetişmek", "успеть"],
+        ["yeminli tercüme", "присяжный перевод"]
+      ],
+      "yasiz": {
+        "tr": "Bir günde en çok kaç resmî iş hallettin?",
+        "ru": "Сколько официальных дел ты успевал сделать за один день?",
+        "model": "Bir keresinde dört iş hallettim. Sanki bütün şehir aynı gün aynı gişedeydi; ama sırayı önceden öğrendiğim için yetiştim."
+      },
+      "grammar": {
+        "title": "Язык окна",
+        "viz": [
+          { "type": "steps", "title": "Что сейчас происходит", "steps": [
+            { "label": "Разговорно", "tr": "Sistemi güncelliyoruz.", "hl": "güncelliyoruz", "ru": "Мы обновляем систему.", "note": "-Iyor с лицом." },
+            { "label": "Пассив", "tr": "Sistem güncelleniyor.", "hl": "güncelleniyor", "ru": "Система обновляется.", "note": "Без «мы»." },
+            { "label": "-mAktA", "tr": "Sistem güncellenmekte.", "hl": "güncellenmekte", "ru": "Система обновляется.", "note": "Книжно: так говорят в окнах." },
+            { "label": "-mAktAdIr", "tr": "İşleminiz yapılmaktadır.", "hl": "yapılmaktadır", "ru": "Ваша операция выполняется.", "note": "Самое официальное: табло, письма." }
+          ] },
+          { "type": "flow", "title": "Что спросить в окне?", "start": "q", "nodes": {
+            "q": { "q": "Что тебе нужно?", "opts": [{ "label": "Порядок шагов", "to": "sira" }, { "label": "Повторить медленнее", "to": "yavas" }, { "label": "Успеть ко времени", "to": "yetis" }, { "label": "Список документов", "to": "belge" }] },
+            "sira": { "tr": "Sırasıyla hangi kurumlara gitmeliyim?", "ru": "В какие учреждения идти и в каком порядке?", "note": "sırasıyla — по порядку." },
+            "yavas": { "tr": "Biraz daha yavaş söyler misiniz?", "ru": "Не могли бы помедленнее?", "note": "Аорист + mı: вежливая просьба." },
+            "yetis": { "tr": "Öğle arasına kadar yetişir mi?", "ru": "Успеет до обеда?", "note": "yetişmek — успеть." },
+            "belge": { "tr": "Başka bir belge gerekiyor mu?", "ru": "Нужен ещё какой-то документ?", "note": "Задай до очереди, а не после." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Konsolosluk gişesi", "seconds": 60,
+        "situation": "Сотрудница быстро перечисляет документы, а тебе нужно успеть к нотариусу до обеда.",
+        "goal": "Попросить говорить медленнее, повторить список и найти способ быстрее.",
+        "steps": ["Попроси говорить медленнее.", "Повтори список документов.", "Скажи, что торопишься к нотариусу до 12:30.", "Спроси о срочном оформлении."],
+        "model": [
+          ["Görevli", "Çalıntı belgesi, pasaportun aslı ve fotokopisi, dilekçe, harç makbuzu.", "Справка о краже, оригинал и копия паспорта, заявление, квитанция."],
+          ["Sen", "Biraz daha yavaş söyler misiniz? Not alıyorum.", "Не могли бы помедленнее? Я записываю."],
+          ["Sen", "Çalıntı belgesi, pasaportun aslı ve fotokopisi… sonra?", "Справка о краже, оригинал и копия паспорта… а дальше?"],
+          ["Görevli", "Dilekçe ve harç makbuzu. Yazı iki saatte hazır.", "Заявление и квитанция. Письмо готово через два часа."],
+          ["Sen", "12.30'dan önce notere yetişmem gerekiyor.", "Мне нужно успеть к нотариусу до 12:30."],
+          ["Sen", "Acil işlem mümkün mü?", "Срочное оформление возможно?"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Утро: три окна", "items": [["Sırasıyla hangi kurumlara…?", "узнать порядок"], ["Biraz daha yavaş söyler misiniz?", "попросить медленнее"], ["Acil işlem mümkün mü?", "ускорить"], ["Öğle arasına kadar yetişir mi?", "успеть до обеда"]] }
+      ],
+      "practice": [
+        {
+          "kit": "choose", "rubric": "Sorulara cevap verelim.", "type": "multiple_choice", "difficulty": 2,
+          "instruction": "Выбери верный ответ по истории.",
+          "items": [
+            { "id": "1", "prompt": "Gün hangi belgeyle başlıyor?", "options": ["Emniyetten çalıntı belgesi", "Konsolosluk yazısı", "Noter onayı"], "answer": 0, "explanation": "Без справки о краже консульство не свяжет старый и новый паспорт." },
+            { "id": "2", "prompt": "Konsolosluk yazısı nasıl kırk dakikada hazırlandı?", "options": ["Acil işlem için ek harç ödendi", "Görevli tanıdıktı", "Sıra boştu"], "answer": 0, "explanation": "Acil işlem için ek harç ödenirse yazı kırk dakikada hazırlanıyor." },
+            { "id": "3", "prompt": "Noterde 12.15'ten sonra ne oluyor?", "options": ["Artık yeni dosya alınmıyor", "Ücret artıyor", "Tercüman gidiyor"], "answer": 0, "explanation": "12.15'ten sonra artık yeni dosya almıyoruz." }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Составь на завтра записку себе: пять вопросов, которые задашь в незнакомом окне (по-турецки).",
+          "items": [
+            { "id": "1", "task": "Yarın gideceğin bir gişe için beş soru yaz.", "model": "1. Sırasıyla hangi belgeler gerekiyor? 2. Harcı nerede ödeyebilirim? 3. İşlem ne kadar sürer? 4. Öğle arasına kadar yetişir mi? 5. Acil işlem mümkün mü, ücreti ne kadar?", "answer": "1. Sırasıyla hangi belgeler gerekiyor? 2. Harcı nerede ödeyebilirim? 3. İşlem ne kadar sürer? 4. Öğle arasına kadar yetişir mi? 5. Acil işlem mümkün mü, ücreti ne kadar?", "explanation": "Документы, оплата, срок, обед, срочность — пять вопросов, которые экономят день." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "13:30, обед кончился. Три окна осталось, и каждое хочет бумагу из утренних. Последнее закрывается в 17:00 — не раньше и не позже.",
+      "can_do": "Я могу пройти процедуру до конца: уточнить, что ещё нужно, и закрыть дело до закрытия окна.",
+      "opener": {
+        "skills": ["Спросить, всё ли в порядке", "Уточнить, нужно ли что-то ещё", "Закрыть дело до 17:00"],
+        "grammar": ["-mAktA в ответах окна", "sanki … -mIş gibi", "просьба аористом"],
+        "words": ["обновление данных", "подтверждение", "конец рабочего дня"]
+      },
+      "prep": { "q": "Что спросить, прежде чем уйти от окна? Нажми на знакомые слова.", "chips": ["tamam", "başka", "belge", "onay", "SMS", "kopya"] },
+      "culture": "Прежде чем отойти от окна, турки спрашивают [[Başka bir şey gerekiyor mu?|нужно что-нибудь ещё?]] и просят копию: [[Bir kopyasını alabilir miyim?|можно мне копию?]] Вернуться завтра за забытой печатью — значит потерять ещё полдня.",
+      "chapters": [
+        {
+          "time": "13:30 · Banka",
+          "title": "Банк",
+          "caption": "Тот же банк, что блокировал карту в первые дни.",
+          "blocks": [
+            { "b": { "who": "Banka görevlisi", "ava": "BG", "tr": "Yeni pasaport numaranızı sisteme girmek için noter onaylı yazı gerekiyor.", "ru": "Чтобы внести новый номер паспорта в систему, нужно письмо, заверенное нотариусом." } },
+            { "b": { "who": "Sen", "tr": "Burada: konsolosluk yazısı ve yeminli tercümesi, noter onaylı.", "ru": "Вот: письмо консульства и его присяжный перевод, заверенный нотариусом." } },
+            { "choice": {
+                "q": "Сотрудник вносит данные. Что спросить перед уходом?",
+                "opts": [
+                  { "tr": "Güncelleme tamamlandı mı? Başka bir belge gerekiyor mu, yoksa artık her hesapta yeni numara mı görünüyor?", "ru": "Обновление завершено? Нужен ещё какой-то документ или новый номер уже во всех счетах?", "ok": true, "then": "«Tamamlandı, iki hesabınızda da güncel.» Сотрудник распечатывает подтверждение. Один вопрос — и не придётся возвращаться." },
+                  { "tr": "Tamam, teşekkürler, görüşürüz.", "ru": "Хорошо, спасибо, до свидания.", "ok": false, "then": "А если обновили только один счёт из двух? Спроси перед уходом: *güncelleme tamamlandı mı? Başka bir belge gerekiyor mu?*" }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Перед тем как уйти от окна", "left": "рискуешь вернуться", "right": "всё закрыто",
+                "items": [
+                  { "tr": "Teşekkürler.", "ru": "Спасибо.", "pos": 6, "note": "Ушёл — и не знаешь, всё ли сделано." },
+                  { "tr": "Tamam mı?", "ru": "Всё?", "pos": 34, "note": "Ответят «да», не вникая." },
+                  { "tr": "Başka bir belge gerekiyor mu?", "ru": "Нужен ещё документ?", "pos": 66, "note": "Конкретный вопрос." },
+                  { "tr": "Başka bir şey gerekiyor mu? Onayın bir kopyasını alabilir miyim?", "ru": "Нужно что-то ещё? Можно копию подтверждения?", "pos": 96, "note": "И вопрос, и доказательство на руках." }
+                ]
+            } },
+            { "quirk": "Копия подтверждения пригодится в следующем окне: страховая и комиссия часто спрашивают, обновлены ли данные в банке." }
+          ]
+        },
+        {
+          "time": "15:00 · Sigorta",
+          "title": "Страховая",
+          "caption": "Гёкхан узнаёт тебя с порога.",
+          "blocks": [
+            { "b": { "who": "Acente Gökhan", "ava": "AG", "tr": "Yine siz! Sanki bu ay bütün sigorta işlerini siz yapmışsınız gibi.", "ru": "Снова вы! Будто в этом месяце все страховые дела — ваши." } },
+            { "b": { "who": "Sen", "tr": "Bu sefer kolay: yeni pasaport numaramı poliçeye işler misiniz?", "ru": "На этот раз просто: внесёте новый номер паспорта в полис?" } },
+            { "choice": {
+                "q": "Гёкхан внёс номер. Что ещё уточнить?",
+                "opts": [
+                  { "tr": "Ödemeler de yeni numarayla eşleşiyor mu? Güncel poliçeyi e-postayla gönderir misiniz?", "ru": "Выплаты тоже привязаны к новому номеру? Пришлёте обновлённый полис по почте?", "ok": true, "then": "«Eşleşiyor, gönderdim bile.» Через минуту в почте PDF. Ещё одно окно закрыто." },
+                  { "tr": "Bitti mi? Koşmam lazım.", "ru": "Всё? Мне надо бежать.", "ok": false, "then": "Спешка понятна, но один вопрос сэкономит день: *ödemeler yeni numarayla eşleşiyor mu? Poliçeyi gönderir misiniz?*" }
+                ]
+            } },
+            { "note": { "h": "будто: sanki … -mIş gibi", "text": "[[sanki … yapmışsınız gibi|будто вы сделали]] — шутливое преувеличение. Ответь в том же тоне: *Aynen öyle!*", "ex": [["Sanki her yere bugün gitmişsiniz gibi.", "Будто вы сегодня везде побывали."], ["Sanki Ankara'nın bütün gişelerini tanıyorsunuz.", "Будто вы знаете все окна Анкары."]] } },
+            { "quirk": "*Eşleşmek* — совпадать, быть привязанным. *Numara eşleşiyor mu?* — данные везде одинаковые?" }
+          ]
+        },
+        {
+          "time": "16:40 · Heyet",
+          "title": "Последнее окно",
+          "caption": "Комиссия закрывает приём в 17:00. На часах 16:40.",
+          "blocks": [
+            { "b": { "who": "Heyet görevlisi", "ava": "HG", "tr": "Kararınızdaki ödeme için kimlik bilgileriniz güncellenmeli. Banka onayı yanınızda mı?", "ru": "Для выплаты по вашему решению нужно обновить ваши данные. Подтверждение из банка при вас?" } },
+            { "b": { "who": "Sen", "tr": "Evet, bugün aldım. Ödeme ne zaman yapılır?", "ru": "Да, получил сегодня. Когда будет выплата?" } },
+            { "b": { "who": "Heyet görevlisi", "ava": "HG", "tr": "Bilgileriniz güncellenmektedir. Ödeme, mağazaya bildirimden itibaren yedi gün içinde yapılır.", "ru": "Ваши данные обновляются. Выплата — в течение семи дней после уведомления магазина." } },
+            { "choice": {
+                "q": "16:55. Что сказать?",
+                "opts": [
+                  { "tr": "Teşekkür ederim. Güncellemenin yapıldığını gösteren bir belge alabilir miyim?", "ru": "Спасибо. Можно мне документ, что данные обновлены?", "ok": true, "then": "Печать, подпись, 16:58. Шесть окон, шесть бумаг, один день. Ты выходишь на площадь, когда жалюзи опускаются." },
+                  { "tr": "Yarın tekrar gelirim, belge sonra.", "ru": "Завтра приду ещё раз, документ потом.", "ok": false, "then": "Завтра — новая очередь. Попроси подтверждение сейчас: *güncellemenin yapıldığını gösteren bir belge alabilir miyim?*" }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Куда ушёл день", "unit": "мин", "hint": "Больше всего времени — очереди. Сами операции заняли чуть больше часа.", "items": [["Очереди", 190, "Шесть окон, шесть табло."], ["Операции у окон", 75, "Подача, проверка, печати."], ["Дорога между окнами", 60, "Пешком по Кызылаю."], ["Обед", 60, "12:30–13:30, без исключений."]] } },
+            { "viz": { "type": "anatomy", "word": "güncellenmektedir", "ru": "обновляется", "parts": [["güncel", "актуальный", "корень"], ["le", "делать", "глагол"], ["n", "кем-то", "пассив"], ["mekte", "сейчас идёт", "-mAktA"], ["dir", "официально", "утверждение"]] } }
+          ]
+        }
+      ],
+      "end": "Шесть окон за день: в каждом ты уточнял, что ещё нужно, и уносил подтверждение. Новый номер паспорта теперь везде.",
+      "goals": [
+        ["Güncelleme tamamlandı mı?", "Обновление завершено?"],
+        ["Başka bir belge gerekiyor mu?", "Нужен ещё какой-то документ?"],
+        ["Onayın bir kopyasını alabilir miyim?", "Можно копию подтверждения?"],
+        ["Yeni pasaport numaramı poliçeye işler misiniz?", "Внесёте новый номер паспорта в полис?"],
+        ["Ödemeler de yeni numarayla eşleşiyor mu?", "Выплаты привязаны к новому номеру?"],
+        ["Güncellemenin yapıldığını gösteren bir belge alabilir miyim?", "Можно документ, что данные обновлены?"]
+      ],
+      "words": [
+        ["sisteme girmek", "внести в систему"],
+        ["noter onaylı", "заверенный нотариусом"],
+        ["tamamlanmak", "завершиться"],
+        ["güncel", "актуальный"],
+        ["işlemek", "внести (данные)"],
+        ["eşleşmek", "совпадать, быть привязанным"],
+        ["kimlik bilgileri", "личные данные"],
+        ["bildirim", "уведомление"],
+        ["onay", "подтверждение"],
+        ["kopya", "копия"],
+        ["kapanış", "закрытие"],
+        ["halletmek", "уладить, сделать"]
+      ],
+      "yasiz": {
+        "tr": "Bürokraside en çok neye sinirlenirsin?",
+        "ru": "Что тебя больше всего раздражает в бюрократии?",
+        "model": "Bir belge yüzünden ertesi gün tekrar gitmek zorunda kalmaya. Artık her gişeden çıkmadan önce «Başka bir şey gerekiyor mu?» diye soruyorum."
+      },
+      "grammar": {
+        "title": "Закрыть дело у окна",
+        "viz": [
+          { "type": "steps", "title": "Три вопроса перед уходом", "steps": [
+            { "label": "Готово?", "tr": "Güncelleme tamamlandı mı?", "hl": "tamamlandı mı", "ru": "Обновление завершено?", "note": "Пассив прошедшего: сделано или нет." },
+            { "label": "Что-то ещё?", "tr": "Başka bir belge gerekiyor mu?", "hl": "gerekiyor mu", "ru": "Нужен ещё документ?", "note": "Чтобы не вернуться завтра." },
+            { "label": "Доказательство", "tr": "Bir kopyasını alabilir miyim?", "hl": "alabilir miyim", "ru": "Можно мне копию?", "note": "-Abil + mI: просьба о себе." },
+            { "label": "Ответ окна", "tr": "Bilgileriniz güncellenmektedir.", "hl": "güncellenmektedir", "ru": "Ваши данные обновляются.", "note": "-mAktAdIr: процесс идёт." }
+          ] },
+          { "type": "flow", "title": "Просьба: о них или о себе?", "start": "q", "nodes": {
+            "q": { "q": "Кто должен действовать?", "opts": [{ "label": "Сотрудник", "to": "siz" }, { "label": "Я сам", "to": "ben" }, { "label": "Очень официально", "to": "rica" }, { "label": "Мягко, на «вы» и с возможностью", "to": "abil" }] },
+            "siz": { "tr": "Poliçeyi gönderir misiniz?", "ru": "Пришлёте полис?", "note": "Аорист + mısınız." },
+            "ben": { "tr": "Kopyasını alabilir miyim?", "ru": "Можно мне копию?", "note": "-Abil + miyim." },
+            "rica": { "tr": "Belgenin tarafıma iletilmesini rica ederim.", "ru": "Прошу передать мне документ.", "note": "Для письма." },
+            "abil": { "tr": "Poliçeyi gönderebilir misiniz?", "ru": "Не могли бы вы прислать полис?", "note": "-Abil + misiniz: вежливее." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Banka şubesi", "seconds": 60,
+        "situation": "Сотрудник банка вносит новый номер паспорта.",
+        "goal": "Отдать документы, уточнить, что обновлены все счета, и получить подтверждение.",
+        "steps": ["Отдай заверенное письмо.", "Спроси, завершено ли обновление.", "Спроси, нужен ли ещё документ.", "Попроси копию подтверждения."],
+        "model": [
+          ["Banka görevlisi", "Noter onaylı yazı gerekiyor.", "Нужно заверенное письмо."],
+          ["Sen", "Burada: konsolosluk yazısı ve yeminli tercümesi.", "Вот: письмо консульства и присяжный перевод."],
+          ["Banka görevlisi", "Numaranızı giriyorum.", "Ввожу ваш номер."],
+          ["Sen", "Güncelleme tamamlandı mı? İki hesabımda da mı?", "Обновление завершено? В обоих счетах?"],
+          ["Banka görevlisi", "Evet, ikisinde de güncel.", "Да, в обоих актуально."],
+          ["Sen", "Başka bir şey gerekiyor mu? Onayın bir kopyasını alabilir miyim?", "Нужно что-то ещё? Можно копию подтверждения?"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "После обеда: три окна", "items": [["Güncelleme tamamlandı mı?", "проверить"], ["Başka bir belge gerekiyor mu?", "не вернуться завтра"], ["… gönderir misiniz?", "попросить документ"], ["Bir kopyasını alabilir miyim?", "уйти с подтверждением"]] }
+      ],
+      "practice": [
+        {
+          "kit": "complete", "rubric": "Cümleleri tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Закончи фразу.",
+          "items": [
+            { "id": "1", "text": "Başka bir belge ___ mu?", "answers": [["gerekiyor"]], "options": [["gerekiyor", "gerekti", "gerekecek", "gereken"]], "explanation": "Başka bir belge gerekiyor mu?" },
+            { "id": "2", "text": "Onayın bir kopyasını ___ miyim?", "answers": [["alabilir"]], "options": [["alabilir", "alır", "aldı", "alacak"]], "explanation": "alabilir miyim — можно мне…?" },
+            { "id": "3", "text": "Bilgileriniz ___.", "answers": [["güncellenmektedir"]], "options": [["güncellenmektedir", "güncelledi", "güncellesin", "güncellemek"]], "explanation": "-mAktAdIr: процесс идёт." },
+            { "id": "4", "text": "Yeni numaramı poliçeye ___ misiniz?", "answers": [["işler"]], "options": [["işler", "işledi", "işlemek", "işlenen"]], "explanation": "işler misiniz — внесёте?" }
+          ]
+        },
+        {
+          "kit": "culture", "rubric": "Kültür notu.", "type": "multiple_choice", "difficulty": 1,
+          "instruction": "Выбери верный ответ про турецкие окна.",
+          "items": [
+            { "id": "1", "prompt": "Во сколько государственные окна уходят на обед?", "options": ["В 12:30, на час", "В 13:00, на полчаса", "Когда очередь кончится"], "answer": 0, "explanation": "Обед с 12:30 до 13:30 — жёстко." },
+            { "id": "2", "prompt": "Что разумно спросить, прежде чем отойти от окна?", "options": ["Başka bir şey gerekiyor mu?", "Kaç yaşındasınız?", "Öğle yemeği ne?"], "answer": 0, "explanation": "Нужно ли что-то ещё — чтобы не вернуться завтра." },
+            { "id": "3", "prompt": "Когда лучше прийти к нотариусу с новым делом?", "options": ["Не позже 12:15", "В 12:29", "В 12:45"], "answer": 0, "explanation": "За 15 минут до обеда новые дела часто уже не берут." }
+          ]
+        }
+      ]
+    }
+  ]
+}
