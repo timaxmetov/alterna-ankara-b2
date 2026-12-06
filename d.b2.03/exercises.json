@@ -1,0 +1,801 @@
+{
+  "topic": "d.b2.03",
+  "exercises": [
+    {
+      "id": "d.b2.03.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини вопрос дежурного и ответ.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Kimliğinizi alabilir miyim?",
+              "right": "Pasaportum da çantadaydı."
+            },
+            {
+              "left": "Olay ne zaman meydana geldi?",
+              "right": "Saat yedi buçuk sularında."
+            },
+            {
+              "left": "Şüpheliyi gördünüz mü?",
+              "right": "Hayır, fark etmedim."
+            },
+            {
+              "left": "Şikâyetçi misiniz?",
+              "right": "Evet, şikâyetçiyim."
+            }
+          ],
+          "explanation": "Kimliğinizi alabilir miyim? — Pasaportum da çantadaydı.; Olay ne zaman meydana geldi? — Saat yedi buçuk sularında.; Şüpheliyi gördünüz mü? — Hayır, fark etmedim.; Şikâyetçi misiniz? — Evet, şikâyetçiyim."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.03.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "custom",
+      "instruction": "Ответь на вопросы по сценам одним-двумя предложениями.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Neden tutanakta «kayıp» değil «hırsızlık» yazmalı?",
+          "model": "Çünkü çantamı kaybetmedim, çantam çalındı. Sigorta hırsızlığı karşılıyor.",
+          "answer": "Çünkü çantamı kaybetmedim, çantam çalındı. Sigorta hırsızlığı karşılıyor.",
+          "explanation": "Можно так: Çünkü çantamı kaybetmedim, çantam çalındı. Sigorta hırsızlığı karşılıyor."
+        },
+        {
+          "id": "2",
+          "task": "Pasaport yoksa kimlik nasıl tespit edilir?",
+          "model": "Telefondaki fotoğrafla ve konsolosluğun teyidiyle.",
+          "answer": "Telefondaki fotoğrafla ve konsolosluğun teyidiyle.",
+          "explanation": "Можно так: Telefondaki fotoğrafla ve konsolosluğun teyidiyle."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.03.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "teyit etmek",
+          "options": [
+            "подозреваемый",
+            "У меня украли рюкзак.",
+            "установление личности",
+            "подтвердить"
+          ],
+          "answer": 3,
+          "explanation": "teyit etmek — подтвердить"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Telefonumda fotoğrafı var, konsolosluk teyit edebilir.",
+          "options": [
+            "Да, я подаю жалобу.",
+            "подтвердить",
+            "Фото есть в телефоне, консульство может подтвердить.",
+            "протокол"
+          ],
+          "answer": 2,
+          "explanation": "Telefonumda fotoğrafı var, konsolosluk teyit edebilir. — Фото есть в телефоне, консульство может подтвердить."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "kimlik tespiti",
+          "options": [
+            "установление личности",
+            "произойти",
+            "Паспорт тоже был в рюкзаке.",
+            "дежурный"
+          ],
+          "answer": 0,
+          "explanation": "kimlik tespiti — установление личности"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "ifade",
+          "options": [
+            "кража",
+            "заявление о преступлении",
+            "быть украденным",
+            "показания"
+          ],
+          "answer": 3,
+          "explanation": "ifade — показания"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "ihbar",
+          "options": [
+            "У меня украли рюкзак.",
+            "заявление о преступлении",
+            "подтвердить",
+            "дежурный"
+          ],
+          "answer": 1,
+          "explanation": "ihbar — заявление о преступлении"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.03.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Polise ihbar ve tutanak",
+      "description": "Отделение полиции на Кызылае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Sakin olun. Neredesiniz?",
+            "ru": "Успокойтесь. Где вы находитесь?"
+          },
+          "options": [
+            {
+              "tr": "Kızılay'da, Sakarya Caddesi'ndeyim.",
+              "ru": "На Кызылае, на улице Сакарья."
+            },
+            {
+              "tr": "Alo, 112 mi? Çantam çalındı, içinde pasaportum vardı.",
+              "ru": "Алло, это 112? У меня украли рюкзак, в нём был паспорт.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "İyi akşamlar. Hırsızlık ihbarında bulunmak istiyorum.",
+              "ru": "Добрый вечер. Я хочу заявить о краже.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kızılay'da, Sakarya Caddesi'ndeyim. — На Кызылае, на улице Сакарья."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "En yakın polis merkezi beş dakika uzaklıkta. Oraya gidip ihbarda bulunun.",
+            "ru": "Ближайшее отделение в пяти минутах. Идите туда и подайте заявление."
+          },
+          "options": [
+            {
+              "tr": "Çantam çalındı.",
+              "ru": "У меня украли рюкзак."
+            },
+            {
+              "tr": "Çantamı kaybettim.",
+              "ru": "Я потерял рюкзак.",
+              "hint": "Оператор пишет: kayıp, потеря. Но рюкзак открыли, ты ничего не терял. Страховая платит за кражу, а не за потерю: нужно çalındı."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Çantam çalındı. — У меня украли рюкзак."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Buyurun. Kimliğinizi alabilir miyim?",
+            "ru": "Слушаю. Можно ваше удостоверение?"
+          },
+          "options": [
+            {
+              "tr": "Kızılay'da, Sakarya Caddesi'ndeyim.",
+              "ru": "На Кызылае, на улице Сакарья.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Pasaportum da çantadaydı, onu da çaldılar.",
+              "ru": "Паспорт был в рюкзаке, его тоже украли."
+            },
+            {
+              "tr": "Alo, 112 mi? Çantam çalındı, içinde pasaportum vardı.",
+              "ru": "Алло, это 112? У меня украли рюкзак, в нём был паспорт.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Pasaportum da çantadaydı, onu da çaldılar. — Паспорт был в рюкзаке, его тоже украли."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "O hâlde kimlik tespiti gerekiyor. Dijital nüshanız var mı?",
+            "ru": "Тогда нужно установить личность. Есть цифровая копия?"
+          },
+          "options": [
+            {
+              "tr": "Telefonumda fotoğrafı var, konsolosluk da teyit edebilir.",
+              "ru": "Фото есть в телефоне, и консульство может подтвердить."
+            },
+            {
+              "tr": "Alo, 112 mi? Çantam çalındı, içinde pasaportum vardı.",
+              "ru": "Алло, это 112? У меня украли рюкзак, в нём был паспорт.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Kızılay'da, Sakarya Caddesi'ndeyim.",
+              "ru": "На Кызылае, на улице Сакарья.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Telefonumda fotoğrafı var, konsolosluk da teyit edebilir. — Фото есть в телефоне, и консульство может подтвердить."
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Olay ne zaman ve nerede meydana geldi?",
+            "ru": "Когда и где произошло событие?"
+          },
+          "options": [
+            {
+              "tr": "Alo, 112 mi? Çantam çalındı, içinde pasaportum vardı.",
+              "ru": "Алло, это 112? У меня украли рюкзак, в нём был паспорт.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Kızılay'da, Sakarya Caddesi'ndeyim.",
+              "ru": "На Кызылае, на улице Сакарья.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Saat yedi buçuk sularında, Sakarya Caddesi'nde.",
+              "ru": "Около половины восьмого, на улице Сакарья."
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Saat yedi buçuk sularında, Sakarya Caddesi'nde. — Около половины восьмого, на улице Сакарья."
+        }
+      ],
+      "final": {
+        "tr": "Tamam. İfadeniz tutanağa geçirilecek.",
+        "ru": "Хорошо. Ваши показания внесут в протокол."
+      },
+      "character": {
+        "name": "Polis merkezi, Kızılay",
+        "role": "Отделение полиции на Кызылае"
+      }
+    },
+    {
+      "id": "d.b2.03.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«şikâyetçi olmak» — это…",
+          "options": [
+            "подавать жалобу на виновного",
+            "подтвердить",
+            "протокол",
+            "Паспорт тоже был в рюкзаке."
+          ],
+          "answer": 0,
+          "explanation": "şikâyetçi olmak — подавать жалобу на виновного"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Hırsızlık ihbarında bulunmak istiyorum.» — это…",
+          "options": [
+            "Я хочу заявить о краже.",
+            "Да, я подаю жалобу.",
+            "подавать жалобу на виновного",
+            "подозреваемый"
+          ],
+          "answer": 0,
+          "explanation": "Hırsızlık ihbarında bulunmak istiyorum. — Я хочу заявить о краже."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«şüpheli» — это…",
+          "options": [
+            "протокол",
+            "У меня украли рюкзак.",
+            "подозреваемый",
+            "Фото есть в телефоне, консульство может подтвердить."
+          ],
+          "answer": 2,
+          "explanation": "şüpheli — подозреваемый"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «протокол»?",
+          "options": [
+            "şikâyetçi olmak",
+            "nüsha",
+            "tutanak",
+            "şüpheli"
+          ],
+          "answer": 2,
+          "explanation": "tutanak — протокол"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«ihbar» — это…",
+          "options": [
+            "показания",
+            "Фото есть в телефоне, консульство может подтвердить.",
+            "заявление о преступлении",
+            "экземпляр, копия"
+          ],
+          "answer": 2,
+          "explanation": "ihbar — заявление о преступлении"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.03.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь слово из банка.",
+      "description": "Uygun kelimeleri yerleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Formu ___ lütfen.",
+          "answers": [
+            [
+              "doldurun"
+            ]
+          ],
+          "options": [
+            [
+              "doldurun",
+              "imzalayın",
+              "düzeltin",
+              "okuyun"
+            ]
+          ],
+          "explanation": "Formu doldurun lütfen."
+        },
+        {
+          "id": "2",
+          "text": "Bilgisayarın ___ e-postamda.",
+          "answers": [
+            [
+              "faturası"
+            ]
+          ],
+          "options": [
+            [
+              "nüshası",
+              "faturası",
+              "adedi",
+              "formu"
+            ]
+          ],
+          "explanation": "Bilgisayarın faturası e-postamda."
+        },
+        {
+          "id": "3",
+          "text": "Okumadan ___ istemiyorum.",
+          "answers": [
+            [
+              "imzalamak"
+            ]
+          ],
+          "options": [
+            [
+              "doldurmak",
+              "düzeltmek",
+              "imzalamak",
+              "yazmak"
+            ]
+          ],
+          "explanation": "Okumadan imzalamak istemiyorum."
+        },
+        {
+          "id": "4",
+          "text": "Burada yanlış yazıyor, ___ misiniz?",
+          "answers": [
+            [
+              "düzeltebilir"
+            ]
+          ],
+          "options": [
+            [
+              "imzalayabilir",
+              "doldurabilir",
+              "okuyabilir",
+              "düzeltebilir"
+            ]
+          ],
+          "explanation": "Burada yanlış yazıyor, düzeltebilir misiniz?"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.03.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Заполни пропуски языком протокола.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Tutanak ___.",
+          "answers": [
+            [
+              "düzenlenmiştir"
+            ]
+          ],
+          "explanation": "Tutanak düzenlenmiştir."
+        },
+        {
+          "id": "2",
+          "text": "Çanta kaybolmadı, ___.",
+          "answers": [
+            [
+              "çalındı",
+              "çalınmıştır"
+            ]
+          ],
+          "explanation": "Çanta kaybolmadı, çalındı."
+        },
+        {
+          "id": "3",
+          "text": "1 ___ dizüstü bilgisayar.",
+          "answers": [
+            [
+              "adet"
+            ]
+          ],
+          "explanation": "1 adet dizüstü bilgisayar."
+        },
+        {
+          "id": "4",
+          "text": "Bir ___ bugün alabilir miyim?",
+          "answers": [
+            [
+              "örneğini",
+              "nüshasını"
+            ]
+          ],
+          "explanation": "Bir örneğini bugün alabilir miyim?"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.03.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "1 adet dizüstü bilgisayar, tahmini değeri 30.000 TL.",
+          "options": [
+            "1 ноутбук, примерная стоимость 30 000 лир.",
+            "Я не хочу подписывать не читая.",
+            "примерная стоимость",
+            "исправить"
+          ],
+          "answer": 0,
+          "explanation": "1 adet dizüstü bilgisayar, tahmini değeri 30.000 TL. — 1 ноутбук, примерная стоимость 30 000 лир."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "düzeltmek",
+          "options": [
+            "Я не хочу подписывать не читая.",
+            "исправить",
+            "как произошло",
+            "бланк"
+          ],
+          "answer": 1,
+          "explanation": "düzeltmek — исправить"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Burada yanlış yazıyor, düzeltebilir misiniz?",
+          "options": [
+            "заполнить",
+            "Наличных было около двух тысяч лир.",
+            "Здесь написано неправильно, можете исправить?",
+            "Что мне писать в графе «как всё произошло»?"
+          ],
+          "answer": 2,
+          "explanation": "Burada yanlış yazıyor, düzeltebilir misiniz? — Здесь написано неправильно, можете исправить?"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Olayın oluş şekli kısmına ne yazmam gerekiyor?",
+          "options": [
+            "как произошло",
+            "Что мне писать в графе «как всё произошло»?",
+            "подписать",
+            "заполнить"
+          ],
+          "answer": 1,
+          "explanation": "Olayın oluş şekli kısmına ne yazmam gerekiyor? — Что мне писать в графе «как всё произошло»?"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "adet",
+          "options": [
+            "1 ноутбук, примерная стоимость 30 000 лир.",
+            "наличные",
+            "штука (при счёте)",
+            "Наличных было около двух тысяч лир."
+          ],
+          "answer": 2,
+          "explanation": "adet — штука (при счёте)"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.03.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Polise ihbar ve tutanak",
+      "description": "Отделение полиции на Кызылае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Formu doldurun lütfen: adınız, uyruğunuz ve olayın oluş şekli.",
+            "ru": "Заполните, пожалуйста, бланк: имя, гражданство и как всё произошло."
+          },
+          "options": [
+            {
+              "tr": "Olayın oluş şekli kısmına ne yazmam gerekiyor?",
+              "ru": "Что мне писать в графе «как всё произошло»?"
+            },
+            {
+              "tr": "Bilgisayarın faturası e-postamda, seri numarası orada yazıyor.",
+              "ru": "Чек на ноутбук у меня в почте, серийный номер там.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Yaklaşık iki bin lira.",
+              "ru": "Около двух тысяч лир.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Olayın oluş şekli kısmına ne yazmam gerekiyor? — Что мне писать в графе «как всё произошло»?"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Çalınan eşyaları tek tek yazın. Değerli olanların seri numarası var mı?",
+            "ru": "Перечислите украденные вещи по одной. У ценных есть серийные номера?"
+          },
+          "options": [
+            {
+              "tr": "Olayın oluş şekli kısmına ne yazmam gerekiyor?",
+              "ru": "Что мне писать в графе «как всё произошло»?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Yaklaşık iki bin lira.",
+              "ru": "Около двух тысяч лир.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Bilgisayarın faturası e-postamda, seri numarası orada yazıyor.",
+              "ru": "Чек на ноутбук у меня в почте, серийный номер там."
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Bilgisayarın faturası e-postamda, seri numarası orada yazıyor. — Чек на ноутбук у меня в почте, серийный номер там."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Çalınan eşyaları tek tek yazın. Değerli olanların seri numarası var mı?",
+            "ru": "Перечислите украденные вещи по одной. У ценных есть серийные номера?"
+          },
+          "options": [
+            {
+              "tr": "1 adet dizüstü bilgisayar, seri numarası faturada, tahmini değeri 30.000 TL.",
+              "ru": "1 ноутбук, серийный номер в чеке, примерная стоимость 30 000 лир."
+            },
+            {
+              "tr": "Galiba bir bilgisayar da vardı.",
+              "ru": "Кажется, был ещё компьютер.",
+              "hint": "Galiba mı? Протокол не любит кажется. Вещь без количества, номера и цены страховая не возместит."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: 1 adet dizüstü bilgisayar, seri numarası faturada, tahmini değeri 30.000 TL. — 1 ноутбук, серийный номер в чеке, примерная стоимость 30 000 лир."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Nakit para ne kadardı?",
+            "ru": "Сколько было наличных?"
+          },
+          "options": [
+            {
+              "tr": "Yaklaşık iki bin lira.",
+              "ru": "Около двух тысяч лир."
+            },
+            {
+              "tr": "Olayın oluş şekli kısmına ne yazmam gerekiyor?",
+              "ru": "Что мне писать в графе «как всё произошло»?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Bilgisayarın faturası e-postamda, seri numarası orada yazıyor.",
+              "ru": "Чек на ноутбук у меня в почте, серийный номер там.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Yaklaşık iki bin lira. — Около двух тысяч лир."
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Tutanak düzenlenmiştir. Burayı imzalayın.",
+            "ru": "Протокол составлен. Подпишите здесь."
+          },
+          "options": [
+            {
+              "tr": "Olayın oluş şekli kısmına ne yazmam gerekiyor?",
+              "ru": "Что мне писать в графе «как всё произошло»?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Bilgisayarın faturası e-postamda, seri numarası orada yazıyor.",
+              "ru": "Чек на ноутбук у меня в почте, серийный номер там.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Okumadan imzalamak istemiyorum. Bir dakika bakabilir miyim?",
+              "ru": "Я не хочу подписывать не читая. Можно минуту посмотреть?"
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Okumadan imzalamak istemiyorum. Bir dakika bakabilir miyim? — Я не хочу подписывать не читая. Можно минуту посмотреть?"
+        }
+      ],
+      "final": {
+        "tr": "İmzaladıktan sonra bir nüshasını size veriyoruz.",
+        "ru": "После подписи мы выдаём вам один экземпляр."
+      },
+      "character": {
+        "name": "Polis merkezi, Kızılay",
+        "role": "Отделение полиции на Кызылае"
+      }
+    },
+    {
+      "id": "d.b2.03.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«nakit» — это…",
+          "options": [
+            "копия (документа)",
+            "гражданство",
+            "как произошло",
+            "наличные"
+          ],
+          "answer": 3,
+          "explanation": "nakit — наличные"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «бланк»?",
+          "options": [
+            "nakit",
+            "oluş şekli",
+            "form",
+            "uyruk"
+          ],
+          "answer": 2,
+          "explanation": "form — бланк"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«1 adet dizüstü bilgisayar, tahmini değeri 30.000 TL.» — это…",
+          "options": [
+            "исправить",
+            "1 ноутбук, примерная стоимость 30 000 лир.",
+            "заполнить",
+            "наличные"
+          ],
+          "answer": 1,
+          "explanation": "1 adet dizüstü bilgisayar, tahmini değeri 30.000 TL. — 1 ноутбук, примерная стоимость 30 000 лир."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Yaklaşık iki bin lira nakit vardı.» — это…",
+          "options": [
+            "Наличных было около двух тысяч лир.",
+            "бланк",
+            "примерная стоимость",
+            "копия (документа)"
+          ],
+          "answer": 0,
+          "explanation": "Yaklaşık iki bin lira nakit vardı. — Наличных было около двух тысяч лир."
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Burada yanlış yazıyor, düzeltebilir misiniz?» — это…",
+          "options": [
+            "Что мне писать в графе «как всё произошло»?",
+            "подписать",
+            "штука (при счёте)",
+            "Здесь написано неправильно, можете исправить?"
+          ],
+          "answer": 3,
+          "explanation": "Burada yanlış yazıyor, düzeltebilir misiniz? — Здесь написано неправильно, можете исправить?"
+        }
+      ]
+    }
+  ]
+}

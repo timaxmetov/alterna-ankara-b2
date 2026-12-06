@@ -346,3 +346,5 @@ html:has(.lx[data-design="b2-cankaya"]) { scroll-padding-top: 140px; }
 .lx .lx-dlg .vz { box-shadow: none; background: var(--lx-surf2); margin: 16px 0 0; }
 .lx .lx-dlg .vz-more { box-shadow: none; background: var(--lx-surf2); }
 .lx .lx-learn { flex-wrap: wrap; row-gap: 8px; }
+.lx .lx-hero__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.lx .vz-part { padding: 3px 10px; border-radius: 999px; background: var(--lx-soft); color: var(--lx-accent); font-weight: 600; font-size: 13px; }

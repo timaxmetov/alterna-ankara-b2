@@ -1,0 +1,344 @@
+{
+  "id": "d.b2.03",
+  "day": 3,
+  "title_ru": "Заявление в полицию",
+  "title_tr": "Polise ihbar ve tutanak",
+  "place_ru": "Отделение полиции на Кызылае",
+  "place_tr": "Polis merkezi, Kızılay",
+  "can_do": "Я могу заполнить официальную форму и понять требования к документам.",
+  "design": { "name": "b2-polis", "accent": "#2c4a7a" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Вечер на Кызылае: рюкзак с паспортом пропал. В участке говорят официально и быстро, а от формулировок зависит страховка.",
+      "can_do": "Я могу заявить о краже в полиции и ответить на вопросы дежурного официальным языком.",
+      "opener": {
+        "skills": ["Назвать кражу кражей, а не потерей", "Подтвердить личность без паспорта", "Ответить на вопросы дежурного"],
+        "grammar": ["пассив: çalındı", "-dı / -mış", "-dığı beyan edilmiştir"],
+        "words": ["полиция и протокол", "кража и вещи", "официальный регистр"]
+      },
+      "prep": { "q": "Что ты скажешь первым делом, если у тебя украли рюкзак? Нажми на знакомые слова.", "chips": ["polis", "çanta", "pasaport", "cüzdan", "çalmak", "yardım"] },
+      "culture": "В окне учреждения слышат официальный регистр. [[Hırsızlık ihbarında bulunmak istiyorum|я хочу заявить о краже]] сработает лучше, чем *çantamı çaldılar*: смысл тот же, но так говорит человек, который знает процедуру.",
+      "chapters": [
+        {
+          "time": "19:40 · Sakarya Caddesi",
+          "title": "Молния открыта",
+          "caption": "Пешеходная улица у Кызылая. Рюкзак лёгкий — слишком лёгкий.",
+          "blocks": [
+            { "b": { "who": "Sen", "tr": "Alo, 112 mi? Çantam çalındı, içinde pasaportum vardı.", "ru": "Алло, это 112? У меня украли рюкзак, в нём был паспорт." } },
+            { "b": { "who": "Operatör", "ava": "Op", "tr": "Sakin olun. Neredesiniz?", "ru": "Успокойтесь. Где вы находитесь?" } },
+            { "b": { "who": "Sen", "tr": "Kızılay'da, Sakarya Caddesi'ndeyim.", "ru": "На Кызылае, на улице Сакарья." } },
+            { "b": { "who": "Operatör", "ava": "Op", "tr": "En yakın polis merkezi beş dakika uzaklıkta. Oraya gidip ihbarda bulunun.", "ru": "Ближайшее отделение в пяти минутах. Идите туда и подайте заявление." } },
+            { "choice": {
+                "q": "Ты рассказываешь, что случилось. Как сказать точно?",
+                "opts": [
+                  { "tr": "Çantam çalındı.", "ru": "У меня украли рюкзак.", "ok": true, "then": "Оператор записывает: hırsızlık, кража. Пассив *çalındı*: кто украл, неизвестно, поэтому вора в предложении нет." },
+                  { "tr": "Çantamı kaybettim.", "ru": "Я потерял рюкзак.", "ok": false, "then": "Оператор пишет: kayıp, потеря. Но рюкзак открыли, ты ничего не терял. Страховая платит за кражу, а не за потерю: нужно *çalındı*." }
+                ]
+            } },
+            { "note": { "h": "кража без вора", "text": "[[çalındı|украли]]: глагол *çalmak* в пассиве. Кто украл, неизвестно, поэтому подлежащее — сама вещь: *çantam çalındı*. А [[kaybettim|я потерял]] значит, что виноват ты сам.", "ex": [["Cüzdanım çalındı.", "У меня украли кошелёк."], ["Telefonumu kaybettim.", "Я потерял телефон."]] } },
+            { "viz": {
+                "type": "map", "title": "Где это случилось", "hint": "нажми на точку",
+                "points": [
+                  { "id": "sakarya", "tr": "Sakarya Caddesi", "ru": "Улица Сакарья", "x": 170, "y": 150, "note": "Пешеходная улица с кафе и лотками: здесь открыли рюкзак." },
+                  { "id": "meydan", "tr": "Kızılay Meydanı", "ru": "Площадь Кызылай", "x": 330, "y": 230, "note": "Главная площадь: метро, автобусы, толпа." },
+                  { "id": "polis", "tr": "Polis merkezi", "ru": "Отделение полиции", "x": 480, "y": 130, "note": "Отделение, куда направил оператор 112." },
+                  { "id": "guven", "tr": "Güvenpark", "ru": "Парк Гювен", "x": 300, "y": 330, "note": "Парк у площади. Сегодня туда не нужно." }
+                ],
+                "route": ["sakarya", "meydan", "polis"], "legs": ["3 dk", "5 dk"],
+                "streets": ["M60 190 L620 190", "M330 30 L330 370", "M120 110 L560 290"],
+                "areas": []
+            } },
+            { "quirk": "Номер 112 — единый для полиции, скорой и пожарных. Звонок бесплатный, оператор сам переключит или подскажет ближайшее отделение." }
+          ]
+        },
+        {
+          "time": "20:05 · Polis merkezi",
+          "title": "Удостоверение, которого нет",
+          "caption": "Дежурный за стеклом, табличка «Nöbetçi Memur».",
+          "blocks": [
+            { "b": { "who": "Sen", "tr": "İyi akşamlar. Hırsızlık ihbarında bulunmak istiyorum.", "ru": "Добрый вечер. Я хочу заявить о краже." } },
+            { "b": { "who": "Nöbetçi Memur", "ava": "NM", "tr": "Buyurun. Kimliğinizi alabilir miyim?", "ru": "Слушаю. Можно ваше удостоверение?" } },
+            { "b": { "who": "Sen", "tr": "Pasaportum da çantadaydı, onu da çaldılar.", "ru": "Паспорт был в рюкзаке, его тоже украли." } },
+            { "b": { "who": "Nöbetçi Memur", "ava": "NM", "tr": "O hâlde kimlik tespiti gerekiyor. Dijital nüshanız var mı?", "ru": "Тогда нужно установить личность. Есть цифровая копия?" } },
+            { "b": { "who": "Sen", "tr": "Telefonumda fotoğrafı var, konsolosluk da teyit edebilir.", "ru": "Фото есть в телефоне, и консульство может подтвердить." } },
+            { "b": { "who": "Nöbetçi Memur", "ava": "NM", "tr": "Olur. Tutanağı yine de bugün düzenleriz.", "ru": "Хорошо. Протокол всё равно оформим сегодня." } },
+            { "viz": {
+                "type": "scale", "title": "Как заявить о краже", "left": "разговорно", "right": "официально",
+                "items": [
+                  { "tr": "Çantamı çaldılar!", "ru": "Рюкзак украли!", "pos": 6, "note": "Эмоция, а не заявление. Так говорят друзьям, но не дежурному." },
+                  { "tr": "Çantam çalındı.", "ru": "У меня украли рюкзак.", "pos": 35, "note": "Точно и нейтрально: пассив, без вора." },
+                  { "tr": "Çantamın çalındığını bildirmek istiyorum.", "ru": "Я хочу сообщить, что у меня украли рюкзак.", "pos": 68, "note": "Официальнее: факт стал существительным через -dığı." },
+                  { "tr": "Hırsızlık ihbarında bulunmak istiyorum.", "ru": "Я хочу заявить о краже.", "pos": 96, "note": "Формула учреждения. С неё разговор у окна идёт быстрее всего." }
+                ]
+            } },
+            { "note": { "h": "официальная формула", "text": "[[ihbarda bulunmak|подать заявление]]: не «делать заявление», а буквально «находиться в заявлении». В учреждениях глагол часто заменяют такой связкой: *ihbarda bulunmak*, *başvuruda bulunmak*, *talepte bulunmak*.", "ex": [["Hırsızlık ihbarında bulunmak istiyorum.", "Я хочу заявить о краже."], ["Konsolosluğa başvuruda bulundum.", "Я подал заявление в консульство."]] } },
+            { "quirk": "*Nöbetçi memur* — дежурный, который принимает людей круглосуточно. Обычно он сидит у входа за стеклом с окошком." }
+          ]
+        },
+        {
+          "time": "20:30 · İfade odası",
+          "title": "Вопросы под протокол",
+          "caption": "Маленькая комната, принтер и вопросы строго по порядку.",
+          "blocks": [
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Olay ne zaman ve nerede meydana geldi?", "ru": "Когда и где произошло событие?" } },
+            { "b": { "who": "Sen", "tr": "Saat yedi buçuk sularında, Sakarya Caddesi'nde.", "ru": "Около половины восьмого, на улице Сакарья." } },
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Şüpheliyi gördünüz mü?", "ru": "Вы видели подозреваемого?" } },
+            { "b": { "who": "Sen", "tr": "Hayır, fark etmedim. Çantamın açıldığını sonradan anladım.", "ru": "Нет, не заметил. Что рюкзак открыли, понял позже." } },
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Şikâyetçi misiniz?", "ru": "Вы подаёте жалобу?" } },
+            { "choice": {
+                "q": "Дежурная спрашивает «Şikâyetçi misiniz?». Что ответить?",
+                "opts": [
+                  { "tr": "Evet, şikâyetçiyim.", "ru": "Да, я подаю жалобу.", "ok": true, "then": "Она печатает: «Müşteki şikâyetçi olduğunu beyan etti». Теперь кражу будут расследовать." },
+                  { "tr": "Hayır, şikâyetim yok, her şey yolunda.", "ru": "Нет, жалоб нет, всё в порядке.", "ok": false, "then": "Она поднимает глаза: «O zaman kimi arayacağız?» *Şikâyetçi misiniz?* — не «на что жалуетесь», а «требуете ли наказать виновного»." }
+                ]
+            } },
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Tamam. İfadeniz tutanağa geçirilecek.", "ru": "Хорошо. Ваши показания внесут в протокол." } },
+            { "note": { "h": "событие «произошло»", "text": "[[meydana gelmek|произойти]] — так пишут в протоколах и новостях вместо простого *olmak*. А [[açıldığını anladım|понял, что его открыли]]: факт через *-dığını* становится объектом глагола «понять».", "ex": [["Olay saat yedide meydana geldi.", "Происшествие случилось в семь."], ["Kapının açık olduğunu sonradan anladım.", "Что дверь открыта, я понял позже."]] } },
+            { "viz": { "type": "anatomy", "word": "çalındığı", "ru": "то, что (его) украли", "parts": [["çal", "воровать", "корень"], ["ın", "«быть украденным»", "пассив"], ["dığ", "то, что", "причастие"], ["ı", "его", "принадлежность"]] } },
+            { "viz": { "type": "pairs", "title": "Видел сам или узнал потом", "a": "-dı · видел сам", "b": "-mış · узнал потом", "items": [["çalındı", "çalınmış", "украли у меня на глазах", "оказалось, украли"], ["açıldı", "açılmış", "открыли", "оказалось, открыли"], ["kayboldu", "kaybolmuş", "пропал", "оказалось, пропал"], ["düştü", "düşmüş", "упал", "оказалось, упал"]] } },
+            { "quirk": "Ответ «evet, şikâyetçiyim» запускает расследование. При краже у неизвестного это формальность, но дежурный обязан спросить, и ответ попадёт в протокол." }
+          ]
+        }
+      ],
+      "end": "Заявление принято, личность подтвердят по фото и через консульство. Осталось заполнить бланк и составить опись — во второй части.",
+      "goals": [
+        ["Çantam çalındı.", "У меня украли рюкзак."],
+        ["Hırsızlık ihbarında bulunmak istiyorum.", "Я хочу заявить о краже."],
+        ["Pasaportum da çantadaydı.", "Паспорт тоже был в рюкзаке."],
+        ["Telefonumda fotoğrafı var, konsolosluk teyit edebilir.", "Фото есть в телефоне, консульство может подтвердить."],
+        ["Saat yedi buçuk sularında meydana geldi.", "Это произошло около половины восьмого."],
+        ["Evet, şikâyetçiyim.", "Да, я подаю жалобу."]
+      ],
+      "words": [
+        ["hırsızlık", "кража"],
+        ["ihbar", "заявление о преступлении"],
+        ["çalınmak", "быть украденным"],
+        ["nöbetçi memur", "дежурный"],
+        ["kimlik tespiti", "установление личности"],
+        ["nüsha", "экземпляр, копия"],
+        ["teyit etmek", "подтвердить"],
+        ["meydana gelmek", "произойти"],
+        ["şüpheli", "подозреваемый"],
+        ["şikâyetçi olmak", "подавать жалобу на виновного"],
+        ["ifade", "показания"],
+        ["tutanak", "протокол"]
+      ],
+      "yasiz": {
+        "tr": "Senin ülkende bir şeyin çalınırsa ilk kimi ararsın?",
+        "ru": "Если у тебя на родине что-то украдут, кому ты позвонишь первым делом?",
+        "model": "Önce polisi ararım, sonra bankayı arayıp kartımı bloke ettiririm."
+      },
+      "grammar": {
+        "title": "Кража без вора: пассив",
+        "viz": [
+          { "type": "steps", "title": "Из рассказа — в протокол", "steps": [
+            { "label": "Рассказ", "tr": "Biri çantamı çaldı.", "hl": "çaldı", "ru": "Кто-то украл мой рюкзак.", "note": "Вор вроде бы есть, но кто он — неизвестно. Слово «biri» ничего не добавляет." },
+            { "label": "Пассив: вещь — подлежащее", "tr": "Çantam çalındı.", "hl": "çalındı", "ru": "Мой рюкзак украли.", "note": "-(I)n- / -(I)l- делает пассив. Вора больше нет, есть только событие." },
+            { "label": "Факт становится существительным", "tr": "çantamın çalındığı", "hl": "çalındığı", "ru": "то, что мой рюкзак украли", "note": "-DIğI превращает событие в «то, что…». У подлежащего появляется родительный падеж -ın." },
+            { "label": "Язык протокола", "tr": "Müştekinin çantasının çalındığı beyan edilmiştir.", "hl": "beyan edilmiştir", "ru": "Заявлено, что рюкзак заявителя украли.", "note": "beyan etmek — «заявлять», в пассиве и с -mIştIr. Так пишет полиция." }
+          ] },
+          { "type": "flow", "title": "Kayıp mı, çalıntı mı?", "start": "q1", "nodes": {
+            "q1": { "q": "Вещь пропала, потому что…", "opts": [{ "label": "Я сам её где-то оставил", "to": "kayip" }, { "label": "Её кто-то взял", "to": "q2" }] },
+            "q2": { "q": "Как это было?", "opts": [{ "label": "Тихо, я не заметил", "to": "yan" }, { "label": "Вырвали из рук", "to": "kap" }, { "label": "Отняли силой или угрозой", "to": "gasp" }] },
+            "kayip": { "tr": "Çantamı kaybettim.", "ru": "Я потерял рюкзак.", "note": "В протоколе будет kayıp — потеря. Страховка её обычно не покрывает." },
+            "yan": { "tr": "Çantam çalındı. Yankesicilik olabilir.", "ru": "У меня украли рюкзак. Возможно, карманники.", "note": "yankesicilik — тихая карманная кража." },
+            "kap": { "tr": "Çantamı kapıp kaçtılar.", "ru": "У меня вырвали рюкзак и убежали.", "note": "kapkaç — рывок и бегство." },
+            "gasp": { "tr": "Çantamı zorla aldılar.", "ru": "У меня силой отняли рюкзак.", "note": "gasp — грабёж с силой или угрозой, это отдельное преступление." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "112 → Polis merkezi", "seconds": 60,
+        "situation": "Ты звонишь в 112 сразу после кражи, а потом подходишь к окну дежурного.",
+        "goal": "Сказать, что это кража, где ты находишься и что паспорта нет.",
+        "steps": ["Скажи оператору 112, что у тебя украли рюкзак с паспортом.", "Назови место: улицу и район.", "У окна дежурного начни официальной формулой.", "Объясни, как подтвердить личность без паспорта."],
+        "model": [
+          ["Sen", "Alo, 112 mi? Çantam çalındı, içinde pasaportum vardı.", "Алло, 112? У меня украли рюкзак, в нём был паспорт."],
+          ["Operatör", "Neredesiniz?", "Где вы находитесь?"],
+          ["Sen", "Kızılay'da, Sakarya Caddesi'ndeyim.", "На Кызылае, на улице Сакарья."],
+          ["Sen", "İyi akşamlar. Hırsızlık ihbarında bulunmak istiyorum.", "Добрый вечер. Я хочу заявить о краже."],
+          ["Nöbetçi Memur", "Kimliğiniz var mı?", "У вас есть удостоверение?"],
+          ["Sen", "Pasaportum çalındı, ama telefonumda fotoğrafı var.", "Паспорт украли, но фото есть в телефоне."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Четыре шага заявления", "items": [["Çantam çalındı.", "назвать кражу кражей"], ["Hırsızlık ihbarında bulunmak istiyorum.", "начать официально"], ["Telefonumda fotoğrafı var.", "подтвердить личность"], ["Evet, şikâyetçiyim.", "ответить на вопросы"]] }
+      ],
+      "practice": [
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини вопрос дежурного и ответ.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "Kimliğinizi alabilir miyim?", "right": "Pasaportum da çantadaydı." },
+              { "left": "Olay ne zaman meydana geldi?", "right": "Saat yedi buçuk sularında." },
+              { "left": "Şüpheliyi gördünüz mü?", "right": "Hayır, fark etmedim." },
+              { "left": "Şikâyetçi misiniz?", "right": "Evet, şikâyetçiyim." }
+            ], "explanation": "Kimliğinizi alabilir miyim? — Pasaportum da çantadaydı.; Olay ne zaman meydana geldi? — Saat yedi buçuk sularında.; Şüpheliyi gördünüz mü? — Hayır, fark etmedim.; Şikâyetçi misiniz? — Evet, şikâyetçiyim." }
+          ]
+        },
+        {
+          "kit": "open", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 2,
+          "instruction": "Ответь на вопросы по сценам одним-двумя предложениями.",
+          "items": [
+            { "id": "1", "task": "Neden tutanakta «kayıp» değil «hırsızlık» yazmalı?", "model": "Çünkü çantamı kaybetmedim, çantam çalındı. Sigorta hırsızlığı karşılıyor.", "answer": "Çünkü çantamı kaybetmedim, çantam çalındı. Sigorta hırsızlığı karşılıyor.", "explanation": "Можно так: Çünkü çantamı kaybetmedim, çantam çalındı. Sigorta hırsızlığı karşılıyor." },
+            { "id": "2", "task": "Pasaport yoksa kimlik nasıl tespit edilir?", "model": "Telefondaki fotoğrafla ve konsolosluğun teyidiyle.", "answer": "Telefondaki fotoğrafla ve konsolosluğun teyidiyle.", "explanation": "Можно так: Telefondaki fotoğrafla ve konsolosluğun teyidiyle." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Бланк из семи граф и опись украденного. Здесь каждая формулировка — деньги страховой.",
+      "can_do": "Я могу заполнить официальную форму, составить опись и проверить протокол перед подписью.",
+      "opener": {
+        "skills": ["Заполнить графы заявления", "Составить опись украденного", "Проверить протокол перед подписью"],
+        "grammar": ["-mIştIr · -mAktAdIr", "-mAm gerekiyor", "1 adet …, tahmini değeri …"],
+        "words": ["бланк и графы", "вещи и документы", "сроки и подпись"]
+      },
+      "prep": { "q": "Что было в рюкзаке? Нажми на вещи, которые узнаёшь.", "chips": ["pasaport", "cüzdan", "bilgisayar", "kulaklık", "banka kartı", "nakit"] },
+      "culture": "Протокол читают до подписи, и это нормально. Фраза [[Okumadan imzalamak istemiyorum|не хочу подписывать не читая]] никого не обижает: дежурный сам даст время.",
+      "chapters": [
+        {
+          "time": "20:50 · Masa başında",
+          "title": "Семь граф",
+          "caption": "Бланк на столе, ручка на цепочке.",
+          "blocks": [
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Formu doldurun lütfen: adınız, uyruğunuz ve olayın oluş şekli.", "ru": "Заполните, пожалуйста, бланк: имя, гражданство и как всё произошло." } },
+            { "b": { "who": "Sen", "tr": "Olayın oluş şekli kısmına ne yazmam gerekiyor?", "ru": "Что мне писать в графе «как всё произошло»?" } },
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Kısaca yazın: saat, yer, ne oldu. Sadece gördüğünüzü yazın.", "ru": "Коротко: время, место, что случилось. Пишите только то, что видели." } },
+            { "note": { "h": "графа, а не вопрос", "text": "[[olayın oluş şekli|как произошло событие]]: *oluş* — «происхождение», от *olmak*. Это стандартная графа: в неё пишут три вещи — время, место и то, что видел сам.", "ex": [["Olay saat 19.30 sularında meydana gelmiştir.", "Событие произошло около 19:30."], ["Çantamın fermuarının açık olduğunu fark ettim.", "Я заметил, что молния рюкзака открыта."]] } }
+          ]
+        },
+        {
+          "time": "21:05 · Eşya listesi",
+          "title": "Чего нет в описи, того не было",
+          "caption": "Страховая платит только по описи.",
+          "blocks": [
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Çalınan eşyaları tek tek yazın. Değerli olanların seri numarası var mı?", "ru": "Перечислите украденные вещи по одной. У ценных есть серийные номера?" } },
+            { "b": { "who": "Sen", "tr": "Bilgisayarın faturası e-postamda, seri numarası orada yazıyor.", "ru": "Чек на ноутбук у меня в почте, серийный номер там." } },
+            { "choice": {
+                "q": "Как записать ноутбук в опись?",
+                "opts": [
+                  { "tr": "1 adet dizüstü bilgisayar, seri numarası faturada, tahmini değeri 30.000 TL.", "ru": "1 ноутбук, серийный номер в чеке, примерная стоимость 30 000 лир.", "ok": true, "then": "Селин кивает: так и пишут — количество, вещь, номер, стоимость. Страховой больше ничего не нужно." },
+                  { "tr": "Galiba bir bilgisayar da vardı.", "ru": "Кажется, был ещё компьютер.", "ok": false, "then": "«Galiba mı?» Протокол не любит «кажется». Вещь без количества, номера и цены страховая не возместит." }
+                ]
+            } },
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Nakit para ne kadardı?", "ru": "Сколько было наличных?" } },
+            { "b": { "who": "Sen", "tr": "Yaklaşık iki bin lira.", "ru": "Около двух тысяч лир." } },
+            { "viz": { "type": "bars", "title": "Опись: примерная стоимость", "unit": "тыс. TL", "hint": "Самое дорогое — ноутбук: его номер обязательно впиши.", "items": [["Ноутбук", 30, "Серийный номер в чеке из почты."], ["Наушники", 4, "Беспроводные, в чехле."], ["Рюкзак и кошелёк", 3, "Сами вещи тоже вносят в опись."], ["Наличные", 2, "Около двух тысяч лир."]] } },
+            { "quirk": "Паспорт и банковскую карту вносят в протокол отдельно, без цены. Номер паспорта понадобится в консульстве, номер карты — в банке, чтобы её заблокировать." }
+          ]
+        },
+        {
+          "time": "21:30 · Tutanak",
+          "title": "Прочитать до подписи",
+          "caption": "Две страницы протокола и строка для подписи.",
+          "blocks": [
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Tutanak düzenlenmiştir. Burayı imzalayın.", "ru": "Протокол составлен. Подпишите здесь." } },
+            { "b": { "who": "Sen", "tr": "Okumadan imzalamak istemiyorum. Bir dakika bakabilir miyim?", "ru": "Я не хочу подписывать не читая. Можно минуту посмотреть?" } },
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "Tabii, buyurun.", "ru": "Конечно, пожалуйста." } },
+            { "choice": {
+                "q": "В протоколе написано «çanta kaybolmuştur». Что сделаешь?",
+                "opts": [
+                  { "tr": "Burada «kaybolmuştur» yazıyor, ama çantam çalındı. Düzeltebilir misiniz?", "ru": "Здесь написано «потерялся», но рюкзак украли. Можете исправить?", "ok": true, "then": "Селин исправляет на «çalınmıştır» и перепечатывает страницу. Одно слово — и страховая заплатит." },
+                  { "tr": "Önemli değil, imzalıyorum.", "ru": "Неважно, подписываю.", "ok": false, "then": "Через неделю страховая ответит: потеря не покрывается. *Kaybolmuştur* — «потерялся», нужно *çalınmıştır* — «украден»." }
+                ]
+            } },
+            { "b": { "who": "Sen", "tr": "Sigorta beş gün içinde istiyor. Bir örneğini bugün alabilir miyim?", "ru": "Страховая требует в течение пяти дней. Можно получить копию сегодня?" } },
+            { "b": { "who": "Memur Selin", "ava": "MS", "tr": "İmzaladıktan sonra bir nüshasını size veriyoruz.", "ru": "После подписи мы выдаём вам один экземпляр." } },
+            { "note": { "h": "окончание документа", "text": "[[-mıştır|окончание документа]]: *düzenlenmiştir*, *çalınmıştır*. Так протокол фиксирует факт как установленный. В разговоре этого окончания почти не слышно, а в документах оно на каждой строке.", "ex": [["Tutanak düzenlenmiştir.", "Протокол составлен."], ["Çanta çalınmıştır.", "Рюкзак украден."]] } },
+            { "viz": { "type": "anatomy", "word": "düzenlenmiştir", "ru": "(был) составлен — официально", "parts": [["düzen", "порядок", "корень"], ["le", "делать", "глагол из слова"], ["n", "«быть сделанным»", "пассив"], ["miş", "уже случилось", "результат"], ["tir", "так установлено", "официальность"]] } },
+            { "quirk": "Подпись под протоколом подтверждает, что написанное верно. Поэтому дежурный не обижается, когда его читают: исправить до подписи проще, чем после." }
+          ]
+        }
+      ],
+      "end": "Протокол исправлен и подписан, копия в руке. Завтра с ней — в консульство за временным документом.",
+      "goals": [
+        ["Olayın oluş şekli kısmına ne yazmam gerekiyor?", "Что мне писать в графе «как всё произошло»?"],
+        ["1 adet dizüstü bilgisayar, tahmini değeri 30.000 TL.", "1 ноутбук, примерная стоимость 30 000 лир."],
+        ["Yaklaşık iki bin lira nakit vardı.", "Наличных было около двух тысяч лир."],
+        ["Okumadan imzalamak istemiyorum.", "Я не хочу подписывать не читая."],
+        ["Burada yanlış yazıyor, düzeltebilir misiniz?", "Здесь написано неправильно, можете исправить?"],
+        ["Bir örneğini bugün alabilir miyim?", "Можно получить копию сегодня?"]
+      ],
+      "words": [
+        ["form", "бланк"],
+        ["doldurmak", "заполнить"],
+        ["uyruk", "гражданство"],
+        ["oluş şekli", "как произошло"],
+        ["adet", "штука (при счёте)"],
+        ["seri numarası", "серийный номер"],
+        ["fatura", "чек, счёт"],
+        ["tahmini değer", "примерная стоимость"],
+        ["nakit", "наличные"],
+        ["imzalamak", "подписать"],
+        ["düzeltmek", "исправить"],
+        ["örnek", "копия (документа)"]
+      ],
+      "yasiz": {
+        "tr": "Sen bir belgeyi okumadan imzalar mısın?",
+        "ru": "Ты подписываешь документы не читая?",
+        "model": "Hayır, önce okurum. Özellikle tarihleri ve rakamları kontrol ederim."
+      },
+      "grammar": {
+        "title": "Язык документа: -mIştIr и -mAktAdIr",
+        "viz": [
+          { "type": "steps", "title": "От разговора к протоколу", "steps": [
+            { "label": "Разговор", "tr": "Tutanağı hazırlıyoruz.", "hl": "hazırlıyoruz", "ru": "Мы готовим протокол.", "note": "Обычное настоящее время: говорит человек." },
+            { "label": "Пассив", "tr": "Tutanak hazırlanıyor.", "hl": "hazırlanıyor", "ru": "Протокол готовится.", "note": "Того, кто готовит, больше нет — остаётся процесс." },
+            { "label": "Официальный процесс", "tr": "Tutanak düzenlenmektedir.", "hl": "düzenlenmektedir", "ru": "Протокол оформляется.", "note": "-mAktAdIr — «идёт процесс» в языке документов и объявлений." },
+            { "label": "Готовый факт", "tr": "Tutanak düzenlenmiştir.", "hl": "düzenlenmiştir", "ru": "Протокол составлен.", "note": "-mIştIr фиксирует факт как установленный. Так заканчивают строки протокола." }
+          ] },
+          { "type": "flow", "title": "Как записать вещь в опись", "start": "q", "nodes": {
+            "q": { "q": "Что это за вещь?", "opts": [{ "label": "Техника", "to": "tech" }, { "label": "Документ", "to": "doc" }, { "label": "Деньги", "to": "cash" }, { "label": "Обычная вещь", "to": "item" }] },
+            "tech": { "tr": "1 adet dizüstü bilgisayar, seri numarası …, tahmini değeri 30.000 TL.", "ru": "1 ноутбук, серийный номер …, примерная стоимость 30 000 лир.", "note": "Количество, вещь, номер, стоимость — в этом порядке." },
+            "doc": { "tr": "Pasaport, numarası …, veren ülke …", "ru": "Паспорт, номер …, страна выдачи …", "note": "Документы пишут без цены, но с номером." },
+            "cash": { "tr": "Yaklaşık 2.000 TL nakit para.", "ru": "Около 2000 лир наличными.", "note": "Точную сумму не знаешь — пиши «yaklaşık»." },
+            "item": { "tr": "1 adet siyah sırt çantası, tahmini değeri 2.500 TL.", "ru": "1 чёрный рюкзак, примерная стоимость 2500 лир.", "note": "Цвет помогает, если вещь найдут." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Polis merkezi, Kızılay", "seconds": 60,
+        "situation": "Протокол готов, но в нём ошибка, а страховой нужна копия в течение пяти дней.",
+        "goal": "Исправить «kaybolmuştur» на «çalınmıştır» и получить копию сегодня.",
+        "steps": ["Попроси минуту, чтобы прочитать протокол.", "Покажи ошибку и попроси исправить.", "Скажи про срок страховой и попроси копию.", "Поблагодари и попрощайся."],
+        "model": [
+          ["Sen", "Okumadan imzalamak istemiyorum. Bir dakika bakabilir miyim?", "Не хочу подписывать не читая. Можно минуту посмотреть?"],
+          ["Memur Selin", "Tabii, buyurun.", "Конечно, пожалуйста."],
+          ["Sen", "Burada «kaybolmuştur» yazıyor, ama çantam çalındı. Düzeltebilir misiniz?", "Здесь написано «потерялся», но рюкзак украли. Можете исправить?"],
+          ["Memur Selin", "Haklısınız, hemen düzeltiyorum.", "Вы правы, сейчас исправлю."],
+          ["Sen", "Sigorta beş gün içinde istiyor. Bir örneğini bugün alabilir miyim?", "Страховая требует в течение пяти дней. Можно копию сегодня?"],
+          ["Memur Selin", "İmzadan sonra veriyoruz. Geçmiş olsun.", "Выдадим после подписи. Сочувствуем."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Бланк, опись, протокол", "items": [["Olayın oluş şekli kısmına ne yazmam gerekiyor?", "спросить про графу"], ["1 adet dizüstü bilgisayar, tahmini değeri 30.000 TL.", "записать вещь в опись"], ["Okumadan imzalamak istemiyorum.", "попросить время прочитать"], ["Burada yanlış yazıyor, düzeltebilir misiniz?", "исправить ошибку"], ["Bir örneğini bugün alabilir miyim?", "получить копию"]] }
+      ],
+      "practice": [
+        {
+          "kit": "bank", "rubric": "Uygun kelimeleri yerleştirelim.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь слово из банка.",
+          "items": [
+            { "id": "1", "text": "Formu ___ lütfen.", "answers": [["doldurun"]], "options": [["doldurun", "imzalayın", "düzeltin", "okuyun"]], "explanation": "Formu doldurun lütfen." },
+            { "id": "2", "text": "Bilgisayarın ___ e-postamda.", "answers": [["faturası"]], "options": [["nüshası", "faturası", "adedi", "formu"]], "explanation": "Bilgisayarın faturası e-postamda." },
+            { "id": "3", "text": "Okumadan ___ istemiyorum.", "answers": [["imzalamak"]], "options": [["doldurmak", "düzeltmek", "imzalamak", "yazmak"]], "explanation": "Okumadan imzalamak istemiyorum." },
+            { "id": "4", "text": "Burada yanlış yazıyor, ___ misiniz?", "answers": [["düzeltebilir"]], "options": [["imzalayabilir", "doldurabilir", "okuyabilir", "düzeltebilir"]], "explanation": "Burada yanlış yazıyor, düzeltebilir misiniz?" }
+          ]
+        },
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Заполни пропуски языком протокола.",
+          "items": [
+            { "id": "1", "text": "Tutanak ___.", "answers": [["düzenlenmiştir"]], "explanation": "Tutanak düzenlenmiştir." },
+            { "id": "2", "text": "Çanta kaybolmadı, ___.", "answers": [["çalındı", "çalınmıştır"]], "explanation": "Çanta kaybolmadı, çalındı." },
+            { "id": "3", "text": "1 ___ dizüstü bilgisayar.", "answers": [["adet"]], "explanation": "1 adet dizüstü bilgisayar." },
+            { "id": "4", "text": "Bir ___ bugün alabilir miyim?", "answers": [["örneğini", "nüshasını"]], "explanation": "Bir örneğini bugün alabilir miyim?" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -290,7 +290,7 @@ ${nextOf(k)}
       <p class="lx-tag">${CITY.level} · ${CITY.ru} · день ${D.day}</p>
       <h1>${esc(D.title_ru)}</h1>
       <p class="lx-hero__tr" lang="tr">${esc(D.title_tr)}</p>
-      <p class="lx-hero__meta"><span class="lx-hero__pin">${IC.pin}</span><span>${esc(D.place_ru)}</span>${many ? ` · часть ${L.n} из ${D.lessons.length}` : ''}</p>
+      <p class="lx-hero__meta"><span class="lx-hero__pin">${IC.pin}</span><span>${esc(D.place_ru)}</span>${many ? `<span class="vz-part">часть ${L.n} из ${D.lessons.length}</span>` : ''}</p>
       <p class="lx-hero__intro">${rich(L.hook)}</p>
       <ul class="lx-stats" data-ui>
         <li><b>${L.minutes}</b><span>${plural(L.minutes, ['минута', 'минуты', 'минут'])}</span></li><li><b>${L.chapters.length}</b><span>${plural(L.chapters.length, ['сцена', 'сцены', 'сцен'])}</span></li><li><b>${vizCount}</b><span>${plural(vizCount, ['схема', 'схемы', 'схем'])}</span></li><li><b>${TABS.length}</b><span>разделов</span></li>
@@ -436,6 +436,7 @@ function buildDay(id) {
 
   let n = 0;
   const all = [];
+  D.lessons.forEach((L, i) => { L.n = i + 1; });
   D.lessons.forEach((L, i) => {
     L.n = i + 1;
     const list = L.practice.map((p) => ({
