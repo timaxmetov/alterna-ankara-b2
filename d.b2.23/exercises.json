@@ -1,0 +1,733 @@
+{
+  "topic": "d.b2.23",
+  "exercises": [
+    {
+      "id": "d.b2.23.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Впиши пропущенное слово.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Tezini yönetecek hocaya ___ denir.",
+          "answers": [
+            [
+              "danışman"
+            ]
+          ],
+          "explanation": "danışman — научный руководитель."
+        },
+        {
+          "id": "2",
+          "text": "Makale iki hakem ___ değerlendirildi.",
+          "answers": [
+            [
+              "tarafından"
+            ]
+          ],
+          "explanation": "tarafından — исполнитель."
+        },
+        {
+          "id": "3",
+          "text": "Hakemlerin ___ değişiklikler uzun sürdü.",
+          "answers": [
+            [
+              "istediği"
+            ]
+          ],
+          "explanation": "-DIğI причастие: istediği."
+        },
+        {
+          "id": "4",
+          "text": "Akademide sabır, ___ yarısıdır.",
+          "answers": [
+            [
+              "araştırmacılığın"
+            ]
+          ],
+          "explanation": "araştırmacı + lık + ın."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.23.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини слово с переводом.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "hakemli dergi",
+              "right": "рецензируемый журнал"
+            },
+            {
+              "left": "büyük revizyon",
+              "right": "серьёзная переработка"
+            },
+            {
+              "left": "araştırma görevlisi",
+              "right": "ассистент-исследователь"
+            },
+            {
+              "left": "vakıf üniversitesi",
+              "right": "фондовый университет"
+            },
+            {
+              "left": "eğitim dili",
+              "right": "язык обучения"
+            }
+          ],
+          "explanation": "Академическая лексика дня."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.23.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Benim için önemli olan: hocalar ve eğitim dili.",
+          "options": [
+            "статья",
+            "Для меня важно: преподаватели и язык обучения.",
+            "рецензируемый журнал",
+            "Статью оценили два рецензента."
+          ],
+          "answer": 1,
+          "explanation": "Benim için önemli olan: hocalar ve eğitim dili. — Для меня важно: преподаватели и язык обучения."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "yayımlanmak",
+          "options": [
+            "публиковаться",
+            "В науке терпение — половина исследовательской работы.",
+            "стипендия",
+            "кафедра, отделение"
+          ],
+          "answer": 0,
+          "explanation": "yayımlanmak — публиковаться"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "eğitim dili",
+          "options": [
+            "язык обучения",
+            "правки, которые просят рецензенты",
+            "докторантура",
+            "Для меня важно: преподаватели и язык обучения."
+          ],
+          "answer": 0,
+          "explanation": "eğitim dili — язык обучения"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Gönderilmesinden yayımlanmasına kadar on dört ay.",
+          "options": [
+            "докторантура",
+            "рецензент",
+            "Статью оценили два рецензента.",
+            "От отправки до публикации — четырнадцать месяцев."
+          ],
+          "answer": 3,
+          "explanation": "Gönderilmesinden yayımlanmasına kadar on dört ay. — От отправки до публикации — четырнадцать месяцев."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "revizyon",
+          "options": [
+            "Есть ли возможность работать под вашим руководством?",
+            "переработка",
+            "кафедра, отделение",
+            "диссертация"
+          ],
+          "answer": 1,
+          "explanation": "revizyon — переработка"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.23.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Ankara üniversiteleri",
+      "description": "Кампусы ODTÜ, Билькента и Хаджеттепе",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Önce bir danışman bulman lazım: tezini yönetecek hoca. Başvurudan önce ona yazmak çok işe yarar.",
+            "ru": "Сначала нужно найти научного руководителя: преподавателя, который будет вести твою диссертацию. Очень помогает написать ему до подачи документов."
+          },
+          "options": [
+            {
+              "tr": "Sayın Hocam, iki dillilik üzerine yüksek lisans yapmayı planlıyorum. Çalışmalarınızı okudum; danışmanlığınızda çalışma olanağı olup olmadığını öğrenmek isterim.",
+              "ru": "Уважаемый профессор, я планирую магистратуру по двуязычию. Я прочитал ваши работы; хотел бы узнать, есть ли возможность работать под вашим руководством."
+            },
+            {
+              "tr": "Merhaba, danışmanım olur musunuz?",
+              "ru": "Привет, будете моим руководителем?",
+              "hint": "Слишком коротко и фамильярно для первого письма. Назови тему, покажи, что знаешь его работы: çalışmalarınızı okudum; danışmanlığınızda…."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sayın Hocam, iki dillilik üzerine yüksek lisans yapmayı planlıyorum. Çalışmalarınızı okudum; danışmanlığınızda çalışma olanağı olup olmadığını öğrenmek isterim. — Уважаемый профессор, я планирую магистратуру по двуязычию. Я прочитал ваши работы; хотел бы узнать, есть ли возможность работать под вашим руководством."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Gönderilmesinden yayımlanmasına kadar on dört ay. Akademide sabır, araştırmacılığın yarısıdır.",
+            "ru": "От отправки до публикации — четырнадцать месяцев. В науке терпение — половина исследовательской работы."
+          },
+          "options": [
+            {
+              "tr": "On dört ay mı? Hakemlerin istediği değişiklikler bu kadar uzun mu sürüyor?",
+              "ru": "Четырнадцать месяцев? Правки, которые просят рецензенты, правда занимают столько времени?"
+            },
+            {
+              "tr": "Bu çok saçma bir sistem.",
+              "ru": "Это очень дурацкая система.",
+              "hint": "Элиф в этой системе работает — оценка звучит как упрёк ей. Лучше уточни: hakemlerin istediği değişiklikler mi uzun sürüyor?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: On dört ay mı? Hakemlerin istediği değişiklikler bu kadar uzun mu sürüyor? — Четырнадцать месяцев? Правки, которые просят рецензенты, правда занимают столько времени?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Seçmeden önce neyin senin için önemli olduğunu yaz. Yoksa her kampüs güzel görünür.",
+            "ru": "Прежде чем выбирать, запиши, что для тебя важно. Иначе любой кампус покажется красивым."
+          },
+          "options": [
+            {
+              "tr": "Benim için önemli olan: alandaki hocalar, eğitim dili, burs olanakları, kampüs ve ulaşım. Önem sırası da bu.",
+              "ru": "Для меня важно: преподаватели по теме, язык обучения, возможности стипендии, кампус и транспорт. И именно в таком порядке."
+            },
+            {
+              "tr": "En iyisi hangisiyse oraya giderim.",
+              "ru": "Пойду туда, где лучше всего.",
+              "hint": "Лучше — для кого? Назови свои критерии и их порядок: benim için önemli olan: …; önem sırası da bu."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Benim için önemli olan: alandaki hocalar, eğitim dili, burs olanakları, kampüs ve ulaşım. Önem sırası da bu. — Для меня важно: преподаватели по теме, язык обучения, возможности стипендии, кампус и транспорт. И именно в таком порядке."
+        }
+      ],
+      "final": {
+        "tr": "Seçmeden önce neyin senin için önemli olduğunu yaz. Yoksa her kampüs güzel görünür.",
+        "ru": "Прежде чем выбирать, запиши, что для тебя важно. Иначе любой кампус покажется красивым."
+      },
+      "character": {
+        "name": "ODTÜ, Bilkent, Hacettepe",
+        "role": "Кампусы ODTÜ, Билькента и Хаджеттепе"
+      }
+    },
+    {
+      "id": "d.b2.23.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«tez» — это…",
+          "options": [
+            "диссертация",
+            "докторантура",
+            "правки, которые просят рецензенты",
+            "язык обучения"
+          ],
+          "answer": 0,
+          "explanation": "tez — диссертация"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Gönderilmesinden yayımlanmasına kadar on dört ay.» — это…",
+          "options": [
+            "магистратура",
+            "публиковаться",
+            "правки, которые просят рецензенты",
+            "От отправки до публикации — четырнадцать месяцев."
+          ],
+          "answer": 3,
+          "explanation": "Gönderilmesinden yayımlanmasına kadar on dört ay. — От отправки до публикации — четырнадцать месяцев."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Benim için önemli olan: hocalar ve eğitim dili.» — это…",
+          "options": [
+            "От отправки до публикации — четырнадцать месяцев.",
+            "фондовый университет",
+            "магистратура",
+            "Для меня важно: преподаватели и язык обучения."
+          ],
+          "answer": 3,
+          "explanation": "Benim için önemli olan: hocalar ve eğitim dili. — Для меня важно: преподаватели и язык обучения."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «статья»?",
+          "options": [
+            "vakıf üniversitesi",
+            "hakem",
+            "makale",
+            "doktora"
+          ],
+          "answer": 2,
+          "explanation": "makale — статья"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«eğitim dili» — это…",
+          "options": [
+            "В науке терпение — половина исследовательской работы.",
+            "язык обучения",
+            "Для меня важно: преподаватели и язык обучения.",
+            "научный руководитель"
+          ],
+          "answer": 1,
+          "explanation": "eğitim dili — язык обучения"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.23.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Дополни предложение подходящей формой.",
+      "description": "Cümleyi tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Türkiye'nin ilk vakıf üniversitesi ___ bilinen Bilkent 1984'te kuruldu.",
+          "answers": [
+            [
+              "olduğu"
+            ]
+          ],
+          "options": [
+            [
+              "olduğu",
+              "olan",
+              "olarak"
+            ]
+          ],
+          "explanation": "olduğu bilinen — известный как."
+        },
+        {
+          "id": "2",
+          "text": "Burs olanakları ___ Bilkent daha avantajlı.",
+          "answers": [
+            [
+              "açısından"
+            ]
+          ],
+          "options": [
+            [
+              "açısından",
+              "yüzünden",
+              "tarafından"
+            ]
+          ],
+          "explanation": "açısından — с точки зрения."
+        },
+        {
+          "id": "3",
+          "text": "Kampüs eve yakın ___ için ulaşım kolay.",
+          "answers": [
+            [
+              "olduğu"
+            ]
+          ],
+          "options": [
+            [
+              "olduğu",
+              "olması",
+              "olan"
+            ]
+          ],
+          "explanation": "-DIğI için — потому что."
+        },
+        {
+          "id": "4",
+          "text": "Çalışmalarını ___ hoca ODTÜ'de.",
+          "answers": [
+            [
+              "okuduğum"
+            ]
+          ],
+          "options": [
+            [
+              "okuduğum",
+              "okuyan",
+              "okumam"
+            ]
+          ],
+          "explanation": "okuduğum — которые я читал."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.23.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь слова из банка: öne çıkıyor, yedek plan, kuruldu, ağırlık.",
+      "description": "Kelime bankası.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Bilkent 1984'te ___.",
+          "answers": [
+            [
+              "kuruldu"
+            ]
+          ],
+          "options": [
+            [
+              "kuruldu",
+              "öne çıkıyor",
+              "yedek plan",
+              "ağırlık"
+            ]
+          ],
+          "explanation": "kurulmak — быть основанным."
+        },
+        {
+          "id": "2",
+          "text": "Hocalar açısından ODTÜ ___.",
+          "answers": [
+            [
+              "öne çıkıyor"
+            ]
+          ],
+          "options": [
+            [
+              "öne çıkıyor",
+              "kuruldu",
+              "ağırlık",
+              "yedek plan"
+            ]
+          ],
+          "explanation": "öne çıkmak — выделяться."
+        },
+        {
+          "id": "3",
+          "text": "Her kritere bir ___ verdim.",
+          "answers": [
+            [
+              "ağırlık"
+            ]
+          ],
+          "options": [
+            [
+              "ağırlık",
+              "yedek plan",
+              "kuruldu",
+              "öne çıkıyor"
+            ]
+          ],
+          "explanation": "ağırlık — вес."
+        },
+        {
+          "id": "4",
+          "text": "Bilkent benim ___ım.",
+          "answers": [
+            [
+              "yedek plan"
+            ]
+          ],
+          "options": [
+            [
+              "yedek plan",
+              "ağırlık",
+              "öne çıkıyor",
+              "kuruldu"
+            ]
+          ],
+          "explanation": "yedek plan — запасной план."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.23.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "başvurmak",
+          "options": [
+            "Билькент, известный как первый фондовый университет Турции",
+            "положительный ответ",
+            "подавать документы",
+            "выделяться"
+          ],
+          "answer": 2,
+          "explanation": "başvurmak — подавать документы"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Hocalar açısından ODTÜ öne çıkıyor.",
+          "options": [
+            "с точки зрения",
+            "По преподавателям выделяется ODTÜ.",
+            "университет, где обучение на английском",
+            "сравнивать"
+          ],
+          "answer": 1,
+          "explanation": "Hocalar açısından ODTÜ öne çıkıyor. — По преподавателям выделяется ODTÜ."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Kampüs eve yakın olduğu için ulaşım kolay.",
+          "options": [
+            "Если ответ отрицательный, подам в Билькент.",
+            "медицина",
+            "вес",
+            "Раз кампус близко к дому, добираться легко."
+          ],
+          "answer": 3,
+          "explanation": "Kampüs eve yakın olduğu için ulaşım kolay. — Раз кампус близко к дому, добираться легко."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "öne çıkmak",
+          "options": [
+            "положительный ответ",
+            "запасной план",
+            "университет, где обучение на английском",
+            "выделяться"
+          ],
+          "answer": 3,
+          "explanation": "öne çıkmak — выделяться"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "tıp",
+          "options": [
+            "медицина",
+            "Билькент, известный как первый фондовый университет Турции",
+            "выгодный",
+            "сажать (деревья)"
+          ],
+          "answer": 0,
+          "explanation": "tıp — медицина"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.23.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Ankara üniversiteleri",
+      "description": "Кампусы ODTÜ, Билькента и Хаджеттепе",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Birinci soru: Türkiye'nin ilk vakıf üniversitesi olduğu bilinen, 1984'te kurulan üniversite hangisi?",
+            "ru": "Первый вопрос: какой университет, основанный в 1984 году, известен как первый фондовый университет Турции?"
+          },
+          "options": [
+            {
+              "tr": "Bilkent. Eğitim dilinin İngilizce olduğu bir vakıf üniversitesi.",
+              "ru": "Билькент. Фондовый университет, где обучение на английском."
+            },
+            {
+              "tr": "Hacettepe.",
+              "ru": "Хаджеттепе.",
+              "hint": "Хаджеттепе — государственный. Первый фондовый — Билькент: Türkiye'nin ilk vakıf üniversitesi olduğu bilinen."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bilkent. Eğitim dilinin İngilizce olduğu bir vakıf üniversitesi. — Билькент. Фондовый университет, где обучение на английском."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Puanları ağırlıklarla çarp, sonra topla. Duygularını en son ekle.",
+            "ru": "Умножь баллы на веса, потом сложи. Эмоции добавь в самом конце."
+          },
+          "options": [
+            {
+              "tr": "Hocalar ve eğitim dili açısından ODTÜ öne çıkıyor; burs olanakları açısından Bilkent daha avantajlı; Hacettepe ise geniş kampüsü ve kütüphanesi olduğu için kampüs puanında önde.",
+              "ru": "По преподавателям и языку обучения выделяется ODTÜ; по стипендиям Билькент выгоднее; а Хаджеттепе впереди по кампусу, потому что у него большой кампус и библиотека."
+            },
+            {
+              "tr": "ODTÜ en iyisi, diğerleri kötü.",
+              "ru": "ODTÜ лучший, остальные плохие.",
+              "hint": "Твои же баллы так не говорят: у каждого вуза свой сильный критерий. Сравни через … açısından … öne çıkıyor."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Hocalar ve eğitim dili açısından ODTÜ öne çıkıyor; burs olanakları açısından Bilkent daha avantajlı; Hacettepe ise geniş kampüsü ve kütüphanesi olduğu için kampüs puanında önde. — По преподавателям и языку обучения выделяется ODTÜ; по стипендиям Билькент выгоднее; а Хаджеттепе впереди по кампусу, потому что у него большой кампус и библиотека."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Tabloya göre ODTÜ. Ama sen ne hissediyorsun?",
+            "ru": "По таблице — ODTÜ. А что ты чувствуешь?"
+          },
+          "options": [
+            {
+              "tr": "Tabloyla aynı fikirdeyim: ODTÜ. Çalışmalarını okuduğum hocanın orada olduğu için ilk ona yazacağım; olumlu cevap gelmezse Bilkent'e başvururum.",
+              "ru": "Я согласен с таблицей: ODTÜ. Поскольку там преподаватель, чьи работы я читал, напишу ему первым; если ответ будет отрицательным, подам в Билькент."
+            },
+            {
+              "tr": "Bilmiyorum, hepsi güzel.",
+              "ru": "Не знаю, все хорошие.",
+              "hint": "Таблица уже ответила — осталось сказать вслух. Назови выбор, причину и запасной вариант: … olduğu için …; olmazsa …."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Tabloyla aynı fikirdeyim: ODTÜ. Çalışmalarını okuduğum hocanın orada olduğu için ilk ona yazacağım; olumlu cevap gelmezse Bilkent'e başvururum. — Я согласен с таблицей: ODTÜ. Поскольку там преподаватель, чьи работы я читал, напишу ему первым; если ответ будет отрицательным, подам в Билькент."
+        }
+      ],
+      "final": {
+        "tr": "Tabloya göre ODTÜ. Ama sen ne hissediyorsun?",
+        "ru": "По таблице — ODTÜ. А что ты чувствуешь?"
+      },
+      "character": {
+        "name": "ODTÜ, Bilkent, Hacettepe",
+        "role": "Кампусы ODTÜ, Билькента и Хаджеттепе"
+      }
+    },
+    {
+      "id": "d.b2.23.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«tıp» — это…",
+          "options": [
+            "медицина",
+            "с точки зрения",
+            "университет, где обучение на английском",
+            "Билькент, известный как первый фондовый университет Турции"
+          ],
+          "answer": 0,
+          "explanation": "tıp — медицина"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Kampüs eve yakın olduğu için ulaşım kolay.» — это…",
+          "options": [
+            "Раз кампус близко к дому, добираться легко.",
+            "сравнивать",
+            "Если ответ отрицательный, подам в Билькент.",
+            "балл"
+          ],
+          "answer": 0,
+          "explanation": "Kampüs eve yakın olduğu için ulaşım kolay. — Раз кампус близко к дому, добираться легко."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«açısından» — это…",
+          "options": [
+            "с точки зрения",
+            "медицина",
+            "балл",
+            "выгодный"
+          ],
+          "answer": 0,
+          "explanation": "açısından — с точки зрения"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «быть основанным»?",
+          "options": [
+            "kurulmak",
+            "başvurmak",
+            "öne çıkmak",
+            "ağırlık"
+          ],
+          "answer": 0,
+          "explanation": "kurulmak — быть основанным"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Olumlu cevap gelmezse Bilkent'e başvururum.» — это…",
+          "options": [
+            "выделяться",
+            "Если ответ отрицательный, подам в Билькент.",
+            "По стипендиям Билькент выгоднее.",
+            "выгодный"
+          ],
+          "answer": 1,
+          "explanation": "Olumlu cevap gelmezse Bilkent'e başvururum. — Если ответ отрицательный, подам в Билькент."
+        }
+      ]
+    }
+  ]
+}

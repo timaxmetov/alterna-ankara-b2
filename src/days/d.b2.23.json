@@ -1,0 +1,358 @@
+{
+  "id": "d.b2.23",
+  "day": 23,
+  "title_ru": "Университетская Анкара",
+  "title_tr": "Ankara üniversiteleri",
+  "place_ru": "Кампусы ODTÜ, Билькента и Хаджеттепе",
+  "place_tr": "ODTÜ, Bilkent, Hacettepe",
+  "can_do": "Я могу обсуждать академическую среду и научную карьеру.",
+  "design": { "name": "b2-uni", "accent": "#6a3d7a" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Ты всерьёз думаешь о магистратуре в Анкаре: психология, двуязычие — тема, которую ты проживаешь каждый день. Подруга Дениз Элиф работает ассистентом-исследователем на факультете психологии ODTÜ. Встреча в кафе у Кызылая, полчаса, блокнот на столе.",
+      "can_do": "Я могу расспросить о поступлении в магистратуру и понять академическую лексику.",
+      "opener": {
+        "skills": ["Расспросить о поступлении", "Понять слова академической жизни", "Сформулировать свои критерии"],
+        "grammar": ["-lIk: danışmanlık, hakemlik", "olduğu: eğitim dilinin İngilizce olduğu", "başvurusu: действие как имя"],
+        "words": ["кафедра и научный руководитель", "публикация и рецензия", "стипендия и экзамен"]
+      },
+      "prep": { "q": "Что нужно для магистратуры? Нажми на знакомые слова.", "chips": ["başvuru", "tez", "danışman", "burs", "sınav", "makale"] },
+      "culture": "Для магистратуры в турецком государственном вузе обычно нужен экзамен [[ALES|экзамен для поступления в магистратуру]] и подтверждённый уровень языка. Иностранцы часто поступают по отдельной квоте со своими правилами. В академической речи говорят *hocam* — так обращаются к любому преподавателю.",
+      "chapters": [
+        {
+          "time": "Perşembe 17:30 · Kızılay'da kafe",
+          "title": "Где учиться",
+          "caption": "Элиф рисует карту на салфетке.",
+          "blocks": [
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Psikoloji için üç güçlü seçenek var: ODTÜ, Bilkent ve Hacettepe. Üçü de birbirinden çok farklı.", "ru": "Для психологии три сильных варианта: ODTÜ, Билькент и Хаджеттепе. И все три очень разные." } },
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Önce bir danışman bulman lazım: tezini yönetecek hoca. Başvurudan önce ona yazmak çok işe yarar.", "ru": "Сначала нужно найти научного руководителя: преподавателя, который будет вести твою диссертацию. Очень помогает написать ему до подачи документов." } },
+            { "choice": {
+                "q": "Как написать будущему руководителю?",
+                "opts": [
+                  { "tr": "Sayın Hocam, iki dillilik üzerine yüksek lisans yapmayı planlıyorum. Çalışmalarınızı okudum; danışmanlığınızda çalışma olanağı olup olmadığını öğrenmek isterim.", "ru": "Уважаемый профессор, я планирую магистратуру по двуязычию. Я прочитал ваши работы; хотел бы узнать, есть ли возможность работать под вашим руководством.", "ok": true, "then": "Элиф: «Mükemmel. Kısa, saygılı ve çalışmalarını okuduğunu gösteriyor.» Тема, интерес к его работам и вопрос — всё, что нужно." },
+                  { "tr": "Merhaba, danışmanım olur musunuz?", "ru": "Привет, будете моим руководителем?", "ok": false, "then": "Слишком коротко и фамильярно для первого письма. Назови тему, покажи, что знаешь его работы: *çalışmalarınızı okudum; danışmanlığınızda…*." }
+                ]
+            } },
+            { "viz": {
+                "type": "map", "title": "Университеты на схеме Анкары", "hint": "нажми на точку, чтобы услышать название",
+                "points": [
+                  { "id": "tandogan", "tr": "Ankara Üniversitesi", "ru": "Анкарский университет", "x": 300, "y": 70, "note": "Первый университет Республики, основан в 1946 году." },
+                  { "id": "sihhiye", "tr": "Hacettepe · Sıhhiye", "ru": "Хаджеттепе, кампус Сыхийе", "x": 450, "y": 150, "note": "Медицинский кампус в центре." },
+                  { "id": "kizilay", "tr": "Kızılay", "ru": "Кызылай", "x": 540, "y": 250, "note": "Центр, отсюда ты едешь на встречи." },
+                  { "id": "odtu", "tr": "ODTÜ", "ru": "Ближневосточный технический университет", "x": 330, "y": 300, "note": "Большой кампус с лесом." },
+                  { "id": "bilkent", "tr": "Bilkent", "ru": "Билькент", "x": 170, "y": 230, "note": "Первый фондовый (частный) университет Турции." },
+                  { "id": "beytepe", "tr": "Hacettepe · Beytepe", "ru": "Хаджеттепе, кампус Бейтепе", "x": 70, "y": 330, "note": "Основной кампус, здесь психология." }
+                ],
+                "route": ["kizilay", "odtu", "bilkent", "beytepe"],
+                "legs": ["", "", ""],
+                "streets": ["M540 250 L330 300 L170 230 L70 330", "M300 70 L450 150 L540 250"],
+                "areas": [{ "x": 230, "y": 362, "rx": 130, "ry": 16, "label": "Eskişehir yolu" }]
+            } },
+            { "quirk": "*Hocam* — «мой учитель». Так обращаются и к профессору, и к ассистенту, и даже к опытному коллеге." }
+          ]
+        },
+        {
+          "time": "17:50 · Akademik hayat",
+          "title": "Как устроена наука",
+          "caption": "Элиф рассказывает о своей первой статье.",
+          "blocks": [
+            { "b": { "who": "Elif", "ava": "EL", "tr": "İlk makalemi hakemli bir dergiye gönderdim. İki hakem tarafından değerlendirildi: biri küçük düzeltme istedi, öteki büyük revizyon.", "ru": "Свою первую статью я отправила в рецензируемый журнал. Её оценили два рецензента: один попросил небольших правок, другой — серьёзной переработки." } },
+            { "b": { "who": "Sen", "tr": "Peki bu süreç ne kadar sürdü?", "ru": "И сколько длился этот процесс?" } },
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Gönderilmesinden yayımlanmasına kadar on dört ay. Akademide sabır, araştırmacılığın yarısıdır.", "ru": "От отправки до публикации — четырнадцать месяцев. В науке терпение — половина исследовательской работы." } },
+            { "choice": {
+                "q": "Как отреагировать?",
+                "opts": [
+                  { "tr": "On dört ay mı? Hakemlerin istediği değişiklikler bu kadar uzun mu sürüyor?", "ru": "Четырнадцать месяцев? Правки, которые просят рецензенты, правда занимают столько времени?", "ok": true, "then": "«Değişiklikler değil, bekleme süreleri», — улыбается Элиф. Уточняющий вопрос с *istediği* показал, что ты понял процесс." },
+                  { "tr": "Bu çok saçma bir sistem.", "ru": "Это очень дурацкая система.", "ok": false, "then": "Элиф в этой системе работает — оценка звучит как упрёк ей. Лучше уточни: *hakemlerin istediği değişiklikler mi uzun sürüyor?*" }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Ответ рецензента", "left": "отказ", "right": "принято",
+                "items": [
+                  { "tr": "ret", "ru": "отклонить", "pos": 6, "note": "Статью не берут." },
+                  { "tr": "büyük revizyon", "ru": "серьёзная переработка", "pos": 36, "note": "Новый раунд рецензий." },
+                  { "tr": "küçük düzeltme", "ru": "небольшие правки", "pos": 68, "note": "Почти готово." },
+                  { "tr": "kabul", "ru": "принять", "pos": 96, "note": "Редко с первого раза." }
+                ]
+            } },
+            { "note": { "h": "-lIk: занятие и роль", "text": "[[araştırmacılık|исследовательская работа]] — *-lIk* превращает человека в занятие: *danışman → danışmanlık*, *hakem → hakemlik*, *öğrenci → öğrencilik*.", "ex": [["Danışmanlık yapmayı kabul etti.", "Он согласился стать научным руководителем."], ["Öğrencilik yıllarım Ankara'da geçti.", "Мои студенческие годы прошли в Анкаре."]] } },
+            { "quirk": "*Hakemli dergi* — рецензируемый журнал. *Hakem* — ещё и футбольный судья: тот, кто решает, засчитать ли." }
+          ]
+        },
+        {
+          "time": "18:15 · Kriterler",
+          "title": "Пять критериев",
+          "caption": "Ты пишешь список в блокнот.",
+          "blocks": [
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Seçmeden önce neyin senin için önemli olduğunu yaz. Yoksa her kampüs güzel görünür.", "ru": "Прежде чем выбирать, запиши, что для тебя важно. Иначе любой кампус покажется красивым." } },
+            { "choice": {
+                "q": "Как сформулировать критерии?",
+                "opts": [
+                  { "tr": "Benim için önemli olan: alandaki hocalar, eğitim dili, burs olanakları, kampüs ve ulaşım. Önem sırası da bu.", "ru": "Для меня важно: преподаватели по теме, язык обучения, возможности стипендии, кампус и транспорт. И именно в таком порядке.", "ok": true, "then": "Пять критериев и порядок важности — Элиф ставит рядом с каждым вес. Теперь сравнение будет честным." },
+                  { "tr": "En iyisi hangisiyse oraya giderim.", "ru": "Пойду туда, где лучше всего.", "ok": false, "then": "«Лучше» — для кого? Назови свои критерии и их порядок: *benim için önemli olan: …; önem sırası da bu*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Вес критериев", "unit": "%", "hint": "Преподаватели и язык вместе — больше половины решения.", "items": [["Преподаватели по теме", 30, "Кто будет руководить."], ["Язык обучения", 25, "Английский или турецкий."], ["Стипендия и оплата", 20, "Государственный или фондовый вуз."], ["Кампус", 15, "Библиотека, лаборатории."], ["Транспорт", 10, "Дорога от дома."]] } },
+            { "viz": { "type": "anatomy", "word": "danışmanlığınızda", "ru": "под вашим руководством", "parts": [["danış", "советоваться", "корень"], ["man", "тот, кто", "профессия"], ["lığ", "роль", "-lIk"], ["ınız", "ваш", "принадлежность"], ["da", "в", "местный падеж"]] } },
+            { "quirk": "*Vakıf üniversitesi* — фондовый университет: частный, некоммерческий, с платным обучением и стипендиями. *Devlet üniversitesi* — государственный." }
+          ]
+        }
+      ],
+      "end": "Ты понял, как поступают в магистратуру (руководитель, экзамен, язык), как живёт наука (рецензии, четырнадцать месяцев до статьи) и записал пять своих критериев с весами. Во второй части — викторина Элиф и сравнение трёх университетов.",
+      "goals": [
+        ["Danışmanlığınızda çalışma olanağı var mı?", "Есть ли возможность работать под вашим руководством?"],
+        ["Makale iki hakem tarafından değerlendirildi.", "Статью оценили два рецензента."],
+        ["Gönderilmesinden yayımlanmasına kadar on dört ay.", "От отправки до публикации — четырнадцать месяцев."],
+        ["Hakemlerin istediği değişiklikler", "правки, которые просят рецензенты"],
+        ["Benim için önemli olan: hocalar ve eğitim dili.", "Для меня важно: преподаватели и язык обучения."],
+        ["Akademide sabır, araştırmacılığın yarısıdır.", "В науке терпение — половина исследовательской работы."]
+      ],
+      "words": [
+        ["yüksek lisans", "магистратура"],
+        ["doktora", "докторантура"],
+        ["danışman", "научный руководитель"],
+        ["tez", "диссертация"],
+        ["bölüm", "кафедра, отделение"],
+        ["araştırma görevlisi", "ассистент-исследователь"],
+        ["makale", "статья"],
+        ["hakemli dergi", "рецензируемый журнал"],
+        ["hakem", "рецензент"],
+        ["revizyon", "переработка"],
+        ["yayımlanmak", "публиковаться"],
+        ["burs", "стипендия"],
+        ["vakıf üniversitesi", "фондовый университет"],
+        ["eğitim dili", "язык обучения"]
+      ],
+      "yasiz": {
+        "tr": "Bir okul ya da kurs seçerken senin için en önemli kriter ne?",
+        "ru": "Что для тебя главный критерий при выборе учёбы или курса?",
+        "model": "Benim için en önemli olan öğretmenler. Binanın güzel olduğu bir okulda değil, iyi hocaların olduğu bir okulda okumayı tercih ederim."
+      },
+      "grammar": {
+        "title": "Слова академической жизни",
+        "viz": [
+          { "type": "steps", "title": "Путь статьи", "steps": [
+            { "label": "Отправка", "tr": "Makalenin gönderilmesi", "hl": "gönderilmesi", "ru": "отправка статьи", "note": "-(I)lmA: действие как имя." },
+            { "label": "Рецензия", "tr": "Hakemler tarafından değerlendirilmesi", "hl": "tarafından", "ru": "оценка рецензентами", "note": "tarafından + имя действия." },
+            { "label": "Правки", "tr": "Hakemlerin istediği düzeltmeler", "hl": "istediği", "ru": "правки, которые просят рецензенты", "note": "-DIğI причастие." },
+            { "label": "Публикация", "tr": "Makalenin yayımlanması on dört ay sürdü.", "hl": "yayımlanması", "ru": "Публикация заняла четырнадцать месяцев.", "note": "Имя действия как подлежащее." }
+          ] },
+          { "type": "flow", "title": "-lIk: что получится?", "start": "q", "nodes": {
+            "q": { "q": "От какого слова?", "opts": [{ "label": "Человек", "to": "kisi" }, { "label": "Признак", "to": "sifat" }, { "label": "Время", "to": "zaman" }, { "label": "Предмет-назначение", "to": "esya" }] },
+            "kisi": { "tr": "danışman → danışmanlık", "ru": "руководитель → руководство", "note": "Роль, занятие." },
+            "sifat": { "tr": "zor → zorluk", "ru": "трудный → трудность", "note": "Абстрактное имя." },
+            "zaman": { "tr": "yıl → yıllık izin", "ru": "год → годовой отпуск", "note": "На такой срок." },
+            "esya": { "tr": "kitap → kitaplık", "ru": "книга → книжный шкаф", "note": "Место или вещь для." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Kızılay'da kafe", "seconds": 60,
+        "situation": "Элиф спрашивает, что тебе важно в магистратуре.",
+        "goal": "Назвать тему, критерии и их порядок.",
+        "steps": ["Назови программу и тему.", "Спроси про научного руководителя.", "Назови свои критерии.", "Поблагодари и договорись о следующем шаге."],
+        "model": [
+          ["Elif", "Ne üzerine çalışmak istiyorsun?", "Чем ты хочешь заниматься?"],
+          ["Sen", "İki dillilik üzerine yüksek lisans yapmak istiyorum.", "Я хочу в магистратуру по двуязычию."],
+          ["Sen", "Bu konuda danışmanlık yapabilecek hocalar kimler?", "Какие преподаватели могли бы руководить такой работой?"],
+          ["Elif", "Üç üniversitede de var. Önce kriterlerini yaz.", "Есть во всех трёх университетах. Сначала запиши свои критерии."],
+          ["Sen", "Benim için önemli olan: hocalar, eğitim dili, burs, kampüs ve ulaşım.", "Для меня важно: преподаватели, язык обучения, стипендия, кампус и транспорт."],
+          ["Sen", "Hocalara yazmadan önce sana taslağı gösterebilir miyim?", "Можно показать тебе черновик, прежде чем писать преподавателям?"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Академическая Анкара", "items": [["Danışmanlığınızda…", "письмо руководителю"], ["… hakemler tarafından değerlendirildi.", "рецензия"], ["hakemlik, araştırmacılık", "-lIk"], ["Benim için önemli olan…", "критерии"]] }
+      ],
+      "practice": [
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Впиши пропущенное слово.",
+          "items": [
+            { "id": "1", "text": "Tezini yönetecek hocaya ___ denir.", "answers": [["danışman"]], "explanation": "danışman — научный руководитель." },
+            { "id": "2", "text": "Makale iki hakem ___ değerlendirildi.", "answers": [["tarafından"]], "explanation": "tarafından — исполнитель." },
+            { "id": "3", "text": "Hakemlerin ___ değişiklikler uzun sürdü.", "answers": [["istediği"]], "explanation": "-DIğI причастие: istediği." },
+            { "id": "4", "text": "Akademide sabır, ___ yarısıdır.", "answers": [["araştırmacılığın"]], "explanation": "araştırmacı + lık + ın." }
+          ]
+        },
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини слово с переводом.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "hakemli dergi", "right": "рецензируемый журнал" },
+              { "left": "büyük revizyon", "right": "серьёзная переработка" },
+              { "left": "araştırma görevlisi", "right": "ассистент-исследователь" },
+              { "left": "vakıf üniversitesi", "right": "фондовый университет" },
+              { "left": "eğitim dili", "right": "язык обучения" }
+            ], "explanation": "Академическая лексика дня." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Элиф устраивает викторину «угадай университет», а потом ты сравниваешь три вуза по своим пяти критериям. В конце — разговор с Дениз: какой выбрать и почему.",
+      "can_do": "Я могу сравнить три университета по пяти критериям и обосновать выбор.",
+      "opener": {
+        "skills": ["Узнать университет по описанию", "Сравнить по критериям", "Обосновать выбор"],
+        "grammar": ["olduğu bilinen: известный как", "-DIğI için: потому что", "daha … -dAn"],
+        "words": ["государственный и фондовый", "кампус и лес", "квота и стипендия"]
+      },
+      "prep": { "q": "Что ты знаешь об университетах Анкары? Нажми на знакомые слова.", "chips": ["ODTÜ", "Bilkent", "Hacettepe", "orman", "tıp", "burs"] },
+      "culture": "Кампус ODTÜ знаменит своим лесом: его десятилетиями высаживали студенты и сотрудники. Билькент, основанный в 1984 году, стал первым фондовым университетом в Турции. Хаджеттепе известен медициной: его исторический кампус в Сыхийе — в самом центре города.",
+      "chapters": [
+        {
+          "time": "18:30 · Oyun: Hangi üniversite?",
+          "title": "Угадай университет",
+          "caption": "Элиф читает описание, ты угадываешь.",
+          "blocks": [
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Birinci soru: Türkiye'nin ilk vakıf üniversitesi olduğu bilinen, 1984'te kurulan üniversite hangisi?", "ru": "Первый вопрос: какой университет, основанный в 1984 году, известен как первый фондовый университет Турции?" } },
+            { "choice": {
+                "q": "Твой ответ?",
+                "opts": [
+                  { "tr": "Bilkent. Eğitim dilinin İngilizce olduğu bir vakıf üniversitesi.", "ru": "Билькент. Фондовый университет, где обучение на английском.", "ok": true, "then": "«Doğru!» Ты не только назвал университет, но и добавил признак через *olduğu*. Элиф ставит тебе очко." },
+                  { "tr": "Hacettepe.", "ru": "Хаджеттепе.", "ok": false, "then": "Хаджеттепе — государственный. Первый фондовый — Билькент: *Türkiye'nin ilk vakıf üniversitesi olduğu bilinen*." }
+                ]
+            } },
+            { "b": { "who": "Elif", "ava": "EL", "tr": "İkinci soru: kampüsündeki ormanın öğrenciler ve çalışanlar tarafından dikildiği üniversite?", "ru": "Второй вопрос: университет, лес на кампусе которого посадили студенты и сотрудники?" } },
+            { "b": { "who": "Sen", "tr": "ODTÜ! Orası benim kampüs listemde birinci.", "ru": "ODTÜ! Он первый в моём списке кампусов." } },
+            { "viz": {
+                "type": "scale", "title": "Когда основаны", "left": "старше", "right": "моложе",
+                "items": [
+                  { "tr": "Ankara Üniversitesi · 1946", "ru": "Анкарский университет", "pos": 6, "note": "Первый университет Республики." },
+                  { "tr": "ODTÜ · 1956", "ru": "Ближневосточный технический", "pos": 36, "note": "Государственный, обучение на английском." },
+                  { "tr": "Hacettepe · 1967", "ru": "Хаджеттепе", "pos": 64, "note": "Государственный, сильная медицина." },
+                  { "tr": "Bilkent · 1984", "ru": "Билькент", "pos": 96, "note": "Первый фондовый." }
+                ]
+            } },
+            { "note": { "h": "известный как: olduğu bilinen", "text": "[[ilk vakıf üniversitesi olduğu bilinen|известный как первый фондовый университет]] — причастие *olduğu* + страдательное *bilinen*. Это способ дать характеристику прямо в названии.", "ex": [["Tıpta güçlü olduğu bilinen Hacettepe", "Хаджеттепе, известный сильной медициной"], ["Ormanıyla tanınan ODTÜ", "ODTÜ, известный своим лесом"]] } },
+            { "quirk": "*ODTÜ* — Orta Doğu Teknik Üniversitesi. По-английски его называют METU, а студенты — просто «ODTÜ»." }
+          ]
+        },
+        {
+          "time": "18:45 · Karşılaştırma",
+          "title": "Три вуза, пять критериев",
+          "caption": "Ты ставишь баллы от 1 до 5 по каждому критерию с учётом веса.",
+          "blocks": [
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Puanları ağırlıklarla çarp, sonra topla. Duygularını en son ekle.", "ru": "Умножь баллы на веса, потом сложи. Эмоции добавь в самом конце." } },
+            { "choice": {
+                "q": "Как описать результат сравнения?",
+                "opts": [
+                  { "tr": "Hocalar ve eğitim dili açısından ODTÜ öne çıkıyor; burs olanakları açısından Bilkent daha avantajlı; Hacettepe ise geniş kampüsü ve kütüphanesi olduğu için kampüs puanında önde.", "ru": "По преподавателям и языку обучения выделяется ODTÜ; по стипендиям Билькент выгоднее; а Хаджеттепе впереди по кампусу, потому что у него большой кампус и библиотека.", "ok": true, "then": "Каждый вуз — со своим сильным критерием. Сравнение через *açısından* звучит как вывод исследователя, а не как вкус." },
+                  { "tr": "ODTÜ en iyisi, diğerleri kötü.", "ru": "ODTÜ лучший, остальные плохие.", "ok": false, "then": "Твои же баллы так не говорят: у каждого вуза свой сильный критерий. Сравни через *… açısından … öne çıkıyor*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Итог с весами", "unit": "б.", "total": false, "hint": "Разрыв между первым и вторым местом небольшой: решат преподаватели.", "items": [["ODTÜ", 84, "Сильнее по преподавателям и языку."], ["Bilkent", 78, "Сильнее по стипендиям."], ["Hacettepe", 74, "Сильнее по кампусу."]] } },
+            { "note": { "h": "потому что: -DIğI için", "text": "[[yakın olduğu için|потому что близко]] — причина-факт через причастие. Ближе к разговорной речи, чем *-DIğIndAn dolayı*.", "ex": [["Kampüs eve yakın olduğu için ulaşım kolay.", "Раз кампус близко к дому, добираться легко."], ["Eğitim dili İngilizce olduğu için başvurum daha kolay.", "Поскольку обучение на английском, поступать мне проще."]] } },
+            { "quirk": "*Açısından* — «с точки зрения, по части». *Burs açısından* — «в смысле стипендии»." }
+          ]
+        },
+        {
+          "time": "Akşam · Deniz'le",
+          "title": "Какой выбрать",
+          "caption": "Дома Дениз смотрит на таблицу.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Tabloya göre ODTÜ. Ama sen ne hissediyorsun?", "ru": "По таблице — ODTÜ. А что ты чувствуешь?" } },
+            { "choice": {
+                "q": "Как обосновать решение?",
+                "opts": [
+                  { "tr": "Tabloyla aynı fikirdeyim: ODTÜ. Çalışmalarını okuduğum hocanın orada olduğu için ilk ona yazacağım; olumlu cevap gelmezse Bilkent'e başvururum.", "ru": "Я согласен с таблицей: ODTÜ. Поскольку там преподаватель, чьи работы я читал, напишу ему первым; если ответ будет отрицательным, подам в Билькент.", "ok": true, "then": "Решение, причина и запасной план. Дениз: «İşte akademisyen gibi konuştun.»" },
+                  { "tr": "Bilmiyorum, hepsi güzel.", "ru": "Не знаю, все хорошие.", "ok": false, "then": "Таблица уже ответила — осталось сказать вслух. Назови выбор, причину и запасной вариант: *… olduğu için …; olmazsa …*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "okuduğum", "ru": "который я читал", "parts": [["oku", "читать", "корень"], ["duğ", "который", "причастие -DIk"], ["um", "мой", "принадлежность"]] } },
+            { "quirk": "*Yedek plan* — запасной план. *B planı* — тоже говорят, как и по-русски." }
+          ]
+        }
+      ],
+      "end": "Три университета — пять критериев — один выбор с запасным планом. Ты узнал вузы по описанию через *olduğu bilinen*, сравнивал через *açısından* и обосновал решение через *olduğu için*.",
+      "goals": [
+        ["Türkiye'nin ilk vakıf üniversitesi olduğu bilinen Bilkent", "Билькент, известный как первый фондовый университет Турции"],
+        ["Eğitim dilinin İngilizce olduğu bir üniversite", "университет, где обучение на английском"],
+        ["Hocalar açısından ODTÜ öne çıkıyor.", "По преподавателям выделяется ODTÜ."],
+        ["Burs olanakları açısından Bilkent daha avantajlı.", "По стипендиям Билькент выгоднее."],
+        ["Kampüs eve yakın olduğu için ulaşım kolay.", "Раз кампус близко к дому, добираться легко."],
+        ["Olumlu cevap gelmezse Bilkent'e başvururum.", "Если ответ отрицательный, подам в Билькент."]
+      ],
+      "words": [
+        ["kurulmak", "быть основанным"],
+        ["devlet üniversitesi", "государственный университет"],
+        ["kampüs", "кампус"],
+        ["dikmek", "сажать (деревья)"],
+        ["tıp", "медицина"],
+        ["öne çıkmak", "выделяться"],
+        ["açısından", "с точки зрения"],
+        ["avantajlı", "выгодный"],
+        ["puan", "балл"],
+        ["ağırlık", "вес"],
+        ["karşılaştırmak", "сравнивать"],
+        ["olumlu cevap", "положительный ответ"],
+        ["yedek plan", "запасной план"],
+        ["başvurmak", "подавать документы"]
+      ],
+      "yasiz": {
+        "tr": "Önemli bir kararı tabloyla mı verirsin, sezgiyle mi?",
+        "ru": "Важные решения ты принимаешь по таблице или по интуиции?",
+        "model": "Önce tablo yaparım, sonra sezgime bakarım. İkisinin aynı şeyi söylediği kararlar genelde doğru çıkıyor."
+      },
+      "grammar": {
+        "title": "Сравнить и обосновать",
+        "viz": [
+          { "type": "steps", "title": "Сравнение в четыре фразы", "steps": [
+            { "label": "Критерий", "tr": "Hocalar açısından", "hl": "açısından", "ru": "С точки зрения преподавателей", "note": "Сначала — по чему сравниваем." },
+            { "label": "Лидер", "tr": "ODTÜ öne çıkıyor.", "hl": "öne çıkıyor", "ru": "выделяется ODTÜ.", "note": "Кто впереди." },
+            { "label": "Сравнение", "tr": "Bilkent burs açısından daha avantajlı.", "hl": "daha avantajlı", "ru": "Билькент выгоднее по стипендиям.", "note": "daha + прилагательное." },
+            { "label": "Причина", "tr": "Hacettepe'nin kütüphanesi büyük olduğu için kampüs puanı yüksek.", "hl": "olduğu için", "ru": "У Хаджеттепе высокий балл за кампус, потому что большая библиотека.", "note": "-DIğI için." }
+          ] },
+          { "type": "flow", "title": "Как назвать причину?", "start": "q", "nodes": {
+            "q": { "q": "Какой стиль?", "opts": [{ "label": "Разговорный", "to": "icin" }, { "label": "Нейтральный письменный", "to": "dolayi" }, { "label": "Официальный", "to": "nedeniyle" }, { "label": "Отдельным предложением", "to": "cunku" }] },
+            "icin": { "tr": "Yakın olduğu için oraya gidiyorum.", "ru": "Иду туда, потому что близко.", "note": "-DIğI için." },
+            "dolayi": { "tr": "Yakın olduğundan dolayı tercih ettim.", "ru": "Выбрал из-за того, что близко.", "note": "-DIğIndAn dolayı." },
+            "nedeniyle": { "tr": "Ulaşım kolaylığı nedeniyle tercih edilmiştir.", "ru": "Выбран из-за удобства транспорта.", "note": "nedeniyle." },
+            "cunku": { "tr": "Oraya gidiyorum, çünkü yakın.", "ru": "Иду туда, потому что близко.", "note": "çünkü." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Ev · Deniz'le", "seconds": 60,
+        "situation": "Дениз спрашивает, какой университет ты выбрал.",
+        "goal": "Сравнить три вуза и обосновать выбор с запасным планом.",
+        "steps": ["Назови лидера по главному критерию.", "Сравни два других.", "Назови выбор и причину.", "Назови запасной план."],
+        "model": [
+          ["Deniz", "Hangisini seçtin?", "Какой ты выбрал?"],
+          ["Sen", "Hocalar ve eğitim dili açısından ODTÜ öne çıkıyor.", "По преподавателям и языку выделяется ODTÜ."],
+          ["Sen", "Bilkent burs açısından daha avantajlı, Hacettepe ise kampüs açısından önde.", "Билькент выгоднее по стипендиям, а Хаджеттепе впереди по кампусу."],
+          ["Sen", "Çalışmalarını okuduğum hoca orada olduğu için ODTÜ'yü seçiyorum.", "Выбираю ODTÜ, потому что там преподаватель, чьи работы я читал."],
+          ["Deniz", "Ya cevap olumsuz olursa?", "А если ответ будет отрицательным?"],
+          ["Sen", "O zaman Bilkent'e başvururum: yedek planım hazır.", "Тогда подам в Билькент: запасной план готов."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Выбор университета", "items": [["… olduğu bilinen …", "характеристика"], ["… açısından öne çıkıyor.", "сравнение"], ["… olduğu için seçiyorum.", "причина"], ["Olmazsa … başvururum.", "запасной план"]] }
+      ],
+      "practice": [
+        {
+          "kit": "complete", "rubric": "Cümleyi tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Дополни предложение подходящей формой.",
+          "items": [
+            { "id": "1", "text": "Türkiye'nin ilk vakıf üniversitesi ___ bilinen Bilkent 1984'te kuruldu.", "answers": [["olduğu"]], "options": [["olduğu", "olan", "olarak"]], "explanation": "olduğu bilinen — известный как." },
+            { "id": "2", "text": "Burs olanakları ___ Bilkent daha avantajlı.", "answers": [["açısından"]], "options": [["açısından", "yüzünden", "tarafından"]], "explanation": "açısından — с точки зрения." },
+            { "id": "3", "text": "Kampüs eve yakın ___ için ulaşım kolay.", "answers": [["olduğu"]], "options": [["olduğu", "olması", "olan"]], "explanation": "-DIğI için — потому что." },
+            { "id": "4", "text": "Çalışmalarını ___ hoca ODTÜ'de.", "answers": [["okuduğum"]], "options": [["okuduğum", "okuyan", "okumam"]], "explanation": "okuduğum — которые я читал." }
+          ]
+        },
+        {
+          "kit": "bank", "rubric": "Kelime bankası.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь слова из банка: öne çıkıyor, yedek plan, kuruldu, ağırlık.",
+          "items": [
+            { "id": "1", "text": "Bilkent 1984'te ___.", "answers": [["kuruldu"]], "options": [["kuruldu", "öne çıkıyor", "yedek plan", "ağırlık"]], "explanation": "kurulmak — быть основанным." },
+            { "id": "2", "text": "Hocalar açısından ODTÜ ___.", "answers": [["öne çıkıyor"]], "options": [["öne çıkıyor", "kuruldu", "ağırlık", "yedek plan"]], "explanation": "öne çıkmak — выделяться." },
+            { "id": "3", "text": "Her kritere bir ___ verdim.", "answers": [["ağırlık"]], "options": [["ağırlık", "yedek plan", "kuruldu", "öne çıkıyor"]], "explanation": "ağırlık — вес." },
+            { "id": "4", "text": "Bilkent benim ___ım.", "answers": [["yedek plan"]], "options": [["yedek plan", "ağırlık", "öne çıkıyor", "kuruldu"]], "explanation": "yedek plan — запасной план." }
+          ]
+        }
+      ]
+    }
+  ]
+}
