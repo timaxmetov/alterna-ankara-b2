@@ -1,0 +1,1385 @@
+{
+  "id": "d.b2.21",
+  "day": 21,
+  "title_ru": "Музей анатолийских цивилизаций",
+  "title_tr": "Anadolu Medeniyetleri Müzesi",
+  "place_ru": "Улус, у стен крепости",
+  "place_tr": "Ulus, Ankara Kalesi yanı",
+  "can_do": "Я могу читать академические описания и пересказывать их своими словами.",
+  "design": {
+    "name": "b2-muze",
+    "accent": "#8a4b2a"
+  },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Воскресенье. Дениз привела в музей племянника Арду, ему двенадцать. В понедельник он рассказывает в классе о пяти экспонатах, но подписи в музее написаны как статьи из энциклопедии. Арда тянет тебя за рукав: «Bu ne demek?»",
+      "can_do": "Я могу прочитать музейную подпись и пересказать её просто, без потери смысла.",
+      "opener": {
+        "skills": [
+          "Прочитать академическую подпись",
+          "Пересказать для ребёнка",
+          "Найти главное в абзаце"
+        ],
+        "grammar": [
+          "tarihlenen: страдательное причастие",
+          "olduğu düşünülen: как считается",
+          "bulunması: действие как имя"
+        ],
+        "words": [
+          "эпохи и находки",
+          "глина и клинопись",
+          "академические глаголы"
+        ]
+      },
+      "prep": {
+        "q": "Какие древние народы жили в Анатолии? Нажми на знакомые слова.",
+        "chips": [
+          "Hititler",
+          "Frigler",
+          "Çatalhöyük",
+          "tablet",
+          "heykel",
+          "kazı"
+        ]
+      },
+      "culture": "Музей стоит в двух османских зданиях: крытом рынке [[bedesten|крытый рынок]] XV века и караван-сарае. В 1997 году он получил звание «Европейский музей года». Экспозиция идёт по времени: от каменного века до фригийцев.",
+      "chapters": [
+        {
+          "time": "Pazar 10:00 · Giriş",
+          "title": "Десять тысяч лет по кругу",
+          "caption": "Арда читает первую табличку и сдаётся на второй строке.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Levha",
+                "ava": "LV",
+                "tr": "Müze, 15. yüzyılda inşa edilen Mahmut Paşa Bedesteni ve Kurşunlu Han'da yer almakta olup eserler kronolojik sırayla sergilenmektedir.",
+                "ru": "Музей размещается в построенных в XV веке крытом рынке Махмуд-паши и караван-сарае Куршунлу; экспонаты выставлены в хронологическом порядке."
+              }
+            },
+            {
+              "b": {
+                "who": "Arda",
+                "ava": "AR",
+                "tr": "\"Yer almakta olup\" ne demek?",
+                "ru": "Слушай, а что значит «yer almakta olup»?"
+              }
+            },
+            {
+              "choice": {
+                "q": "Как объяснить Арде?",
+                "opts": [
+                  {
+                    "tr": "Müze eski bir çarşıda ve bir handa. Eserler en eskiden en yeniye doğru dizilmiş.",
+                    "ru": "Музей — в старом рынке и караван-сарае. Экспонаты стоят от самых древних к самым новым.",
+                    "ok": true,
+                    "then": "Две короткие фразы вместо одной длинной: *-mAktA olup* распалось на «находится» и «и». Арда кивает: «Ha, sırayla gidiyoruz yani.»"
+                  },
+                  {
+                    "tr": "Bu akademik bir dil, boş ver.",
+                    "ru": "Это академический язык, забей.",
+                    "ok": false,
+                    "then": "Арда остаётся без ответа, а в понедельник ему рассказывать. Разбей фразу: *müze eski bir çarşıda; eserler sırayla dizilmiş*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "map",
+                "title": "Маршрут по эпохам",
+                "hint": "нажми на точку, чтобы услышать название",
+                "points": [
+                  {
+                    "id": "paleo",
+                    "tr": "Paleolitik",
+                    "ru": "Палеолит",
+                    "x": 70,
+                    "y": 300,
+                    "note": "Каменные орудия охотников."
+                  },
+                  {
+                    "id": "catal",
+                    "tr": "Çatalhöyük",
+                    "ru": "Чатал-Хююк",
+                    "x": 170,
+                    "y": 140,
+                    "note": "Неолит: одно из первых поселений земледельцев."
+                  },
+                  {
+                    "id": "alaca",
+                    "tr": "Alacahöyük",
+                    "ru": "Аладжа-Хююк",
+                    "x": 280,
+                    "y": 290,
+                    "note": "Бронзовый век: солнечные диски."
+                  },
+                  {
+                    "id": "kultepe",
+                    "tr": "Kültepe",
+                    "ru": "Кюльтепе",
+                    "x": 390,
+                    "y": 130,
+                    "note": "Ассирийские купцы и первые письменные документы Анатолии."
+                  },
+                  {
+                    "id": "hitit",
+                    "tr": "Hititler",
+                    "ru": "Хетты",
+                    "x": 490,
+                    "y": 290,
+                    "note": "Столица — Хаттуша."
+                  },
+                  {
+                    "id": "frig",
+                    "tr": "Frigler",
+                    "ru": "Фригийцы",
+                    "x": 580,
+                    "y": 140,
+                    "note": "Гордион и деревянная мебель из кургана."
+                  }
+                ],
+                "route": [
+                  "paleo",
+                  "catal",
+                  "alaca",
+                  "kultepe",
+                  "hitit",
+                  "frig"
+                ],
+                "legs": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                "streets": [
+                  "M70 300 L170 140 L280 290 L390 130 L490 290 L580 140"
+                ],
+                "areas": [
+                  {
+                    "x": 330,
+                    "y": 360,
+                    "rx": 130,
+                    "ry": 16,
+                    "label": "Ulus"
+                  }
+                ]
+              }
+            },
+            {
+              "quirk": "*-mAktA olup* — книжная связка «находится и…». В речи её заменяют двумя предложениями или *-yor ve*."
+            }
+          ]
+        },
+        {
+          "time": "10:30 · Neolitik salon",
+          "title": "Сидящая женщина",
+          "caption": "Небольшая глиняная фигурка между двумя кошачьими.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Levha",
+                "ava": "LV",
+                "tr": "Çatalhöyük'te bulunan ve MÖ 6000'lere tarihlenen bu pişmiş toprak heykelcik, iki kedigil hayvanın arasında oturan bir kadını tasvir etmektedir. Bereketin simgesi olduğu düşünülmektedir.",
+                "ru": "Эта фигурка из обожжённой глины, найденная в Чатал-Хююке и датируемая примерно 6000 годом до н. э., изображает женщину, сидящую между двумя животными из семейства кошачьих. Считается, что она символ плодородия."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как пересказать Арде?",
+                "opts": [
+                  {
+                    "tr": "Bu küçük heykel yaklaşık sekiz bin yıl önce yapılmış. İki büyük kedinin arasında oturan bir kadın. Bilim insanları onun bereketi simgelediğini düşünüyor.",
+                    "ru": "Эту маленькую статуэтку сделали примерно восемь тысяч лет назад. Женщина сидит между двумя большими кошками. Учёные думают, что она символизирует плодородие.",
+                    "ok": true,
+                    "then": "Ты пересчитал «MÖ 6000» в «восемь тысяч лет назад», разбил абзац на три фразы и сохранил осторожность: *düşünüyor*. Арда записывает дословно."
+                  },
+                  {
+                    "tr": "Bu bir tanrıça heykeli, kesin.",
+                    "ru": "Это статуя богини, точно.",
+                    "ok": false,
+                    "then": "Подпись говорит осторожно: *olduğu düşünülmektedir* — «как считается». Не добавляй уверенности, которой нет: *bilim insanları … düşünüyor*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Одна подпись — четыре регистра",
+                "left": "академично",
+                "right": "для ребёнка",
+                "items": [
+                  {
+                    "tr": "MÖ 6000'lere tarihlenen",
+                    "ru": "датируемый ок. 6000 г. до н. э.",
+                    "pos": 6,
+                    "note": "Как на табличке."
+                  },
+                  {
+                    "tr": "MÖ 6000 civarında yapılan",
+                    "ru": "сделанный около 6000 г. до н. э.",
+                    "pos": 36,
+                    "note": "Проще глагол."
+                  },
+                  {
+                    "tr": "sekiz bin yıl önce yapılmış",
+                    "ru": "сделан восемь тысяч лет назад",
+                    "pos": 68,
+                    "note": "Дата пересчитана."
+                  },
+                  {
+                    "tr": "çok çok eski",
+                    "ru": "очень-очень древний",
+                    "pos": 96,
+                    "note": "Слишком просто: дата пропала."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "как считается: olduğu düşünülmektedir",
+                "text": "[[simgesi olduğu düşünülmektedir|считается, что это символ]] — причастие от *olmak* + страдательное *düşünülmek*. Так наука говорит осторожно.",
+                "ex": [
+                  [
+                    "Tapınak olduğu sanılıyor.",
+                    "Предполагается, что это храм."
+                  ],
+                  [
+                    "Kraliyet mezarı olduğu kabul edilmektedir.",
+                    "Принято считать, что это царская гробница."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*MÖ* — *milattan önce*, до нашей эры. *MS* — *milattan sonra*."
+            }
+          ]
+        },
+        {
+          "time": "11:00 · Asur Ticaret Kolonileri",
+          "title": "Письма купцов",
+          "caption": "Витрина с глиняными табличками размером с ладонь.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Levha",
+                "ava": "LV",
+                "tr": "Kültepe'de Asurlu tüccarlar tarafından çivi yazısıyla kil tabletlere yazılan bu belgeler, Anadolu'nun yazılı tarihinin başlangıcı kabul edilmektedir.",
+                "ru": "Эти документы, написанные ассирийскими купцами клинописью на глиняных табличках в Кюльтепе, считаются началом письменной истории Анатолии."
+              }
+            },
+            {
+              "b": {
+                "who": "Arda",
+                "ava": "AR",
+                "tr": "Peki ne yazıyorlar? Masal mı?",
+                "ru": "А что там написано? Сказки?"
+              }
+            },
+            {
+              "choice": {
+                "q": "Как ответить?",
+                "opts": [
+                  {
+                    "tr": "Çoğu ticari mektup: kimin kime ne kadar borcu olduğu, hangi malın geldiği. Yani dört bin yıl önceki faturalar gibi.",
+                    "ru": "В основном торговые письма: кто кому сколько должен, какой товар пришёл. То есть как счета четыре тысячи лет назад.",
+                    "ok": true,
+                    "then": "Арда смеётся: «Fatura mı? Bizim sigorta gibi!» Сравнение с понятным сделало древность близкой — это и есть хороший пересказ."
+                  },
+                  {
+                    "tr": "Bilmiyorum, okunamıyor.",
+                    "ru": "Не знаю, их нельзя прочитать.",
+                    "ok": false,
+                    "then": "Их как раз прочитали — поэтому они и «начало письменной истории». Скажи, что в них: *ticari mektuplar, borçlar, mallar*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "tarihlenen",
+                "ru": "датируемый",
+                "parts": [
+                  [
+                    "tarih",
+                    "дата",
+                    "корень"
+                  ],
+                  [
+                    "le",
+                    "делать",
+                    "глагол из имени"
+                  ],
+                  [
+                    "n",
+                    "быть",
+                    "страдательный"
+                  ],
+                  [
+                    "en",
+                    "который",
+                    "причастие"
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "причастие от olmak",
+                "text": "[[borcu olduğu|то, что у него есть долг]] — *olduğu* превращает «есть, является» в часть фразы: *kimin borcu olduğu*, *nerede olduğu*, *kral olduğu*.",
+                "ex": [
+                  [
+                    "Kimin kime borcu olduğu yazıyor.",
+                    "Написано, кто кому должен."
+                  ],
+                  [
+                    "Hititlerin başkenti olduğu bilinen Hattuşa",
+                    "Хаттуша, которая, как известно, была столицей хеттов"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Çivi yazısı* — клинопись, буквально «гвоздевое письмо»: знаки похожи на отпечатки гвоздей."
+            }
+          ]
+        }
+      ],
+      "end": "Три подписи — три пересказа: здание, фигурка из Чатал-Хююка, таблички из Кюльтепе. Ты разбивал длинные фразы, пересчитывал даты и не добавлял уверенности, которой нет в тексте. Во второй части — хетты, фригийцы и план выступления Арды.",
+      "goals": [
+        [
+          "Eserler kronolojik sırayla sergilenmektedir.",
+          "Экспонаты выставлены в хронологическом порядке."
+        ],
+        [
+          "MÖ 6000'lere tarihlenen heykelcik",
+          "фигурка, датируемая ок. 6000 г. до н. э."
+        ],
+        [
+          "Bereketin simgesi olduğu düşünülmektedir.",
+          "Считается символом плодородия."
+        ],
+        [
+          "Bilim insanları bereketi simgelediğini düşünüyor.",
+          "Учёные думают, что она символизирует плодородие."
+        ],
+        [
+          "Asurlu tüccarlar tarafından yazılan belgeler",
+          "документы, написанные ассирийскими купцами"
+        ],
+        [
+          "Kimin kime borcu olduğu yazıyor.",
+          "Написано, кто кому должен."
+        ]
+      ],
+      "words": [
+        [
+          "eser",
+          "экспонат, произведение"
+        ],
+        [
+          "sergilemek",
+          "выставлять"
+        ],
+        [
+          "kronolojik",
+          "хронологический"
+        ],
+        [
+          "tarihlenmek",
+          "датироваться"
+        ],
+        [
+          "pişmiş toprak",
+          "терракота"
+        ],
+        [
+          "heykelcik",
+          "статуэтка"
+        ],
+        [
+          "tasvir etmek",
+          "изображать"
+        ],
+        [
+          "bereket",
+          "плодородие, изобилие"
+        ],
+        [
+          "kedigil",
+          "кошачьи"
+        ],
+        [
+          "tüccar",
+          "купец"
+        ],
+        [
+          "çivi yazısı",
+          "клинопись"
+        ],
+        [
+          "kil tablet",
+          "глиняная табличка"
+        ],
+        [
+          "kabul edilmek",
+          "считаться"
+        ],
+        [
+          "MÖ / MS",
+          "до н. э. / н. э."
+        ]
+      ],
+      "yasiz": {
+        "tr": "Bir müzede seni en çok ne etkiler: eski eşyalar mı, onların hikâyesi mi?",
+        "ru": "Что тебя больше всего впечатляет в музее: древние вещи или их истории?",
+        "model": "Hikâyeleri. Dört bin yıl önce yazılan bir faturanın bugün okunabilmesi bana çok ilginç geliyor."
+      },
+      "grammar": {
+        "title": "Как устроена подпись",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Пересказ подписи за четыре шага",
+            "steps": [
+              {
+                "label": "Найди главное",
+                "tr": "Bu heykelcik bir kadını tasvir ediyor.",
+                "hl": "tasvir ediyor",
+                "ru": "Статуэтка изображает женщину.",
+                "note": "Подлежащее и сказуемое."
+              },
+              {
+                "label": "Разбей причастия",
+                "tr": "Çatalhöyük'te bulunmuş. MÖ 6000'lere ait.",
+                "hl": "bulunmuş",
+                "ru": "Найдена в Чатал-Хююке. Около 6000 г. до н. э.",
+                "note": "bulunan → bulunmuş."
+              },
+              {
+                "label": "Пересчитай",
+                "tr": "Yaklaşık sekiz bin yıl önce yapılmış.",
+                "hl": "sekiz bin yıl önce",
+                "ru": "Сделана примерно восемь тысяч лет назад.",
+                "note": "MÖ 6000 + 2000 лет."
+              },
+              {
+                "label": "Сохрани осторожность",
+                "tr": "Bereketi simgelediği düşünülüyor.",
+                "hl": "düşünülüyor",
+                "ru": "Считается, что символизирует плодородие.",
+                "note": "Не «точно», а «считается»."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Как наука говорит о неточном?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Насколько уверены учёные?",
+                "opts": [
+                  {
+                    "label": "Точно знают",
+                    "to": "bilinen"
+                  },
+                  {
+                    "label": "Принято считать",
+                    "to": "kabul"
+                  },
+                  {
+                    "label": "Думают",
+                    "to": "dusun"
+                  },
+                  {
+                    "label": "Предполагают",
+                    "to": "san"
+                  }
+                ]
+              },
+              "bilinen": {
+                "tr": "Başkent olduğu bilinen Hattuşa",
+                "ru": "Хаттуша, известная как столица",
+                "note": "olduğu bilinen."
+              },
+              "kabul": {
+                "tr": "Yazılı tarihin başlangıcı kabul edilmektedir.",
+                "ru": "Считается началом письменной истории.",
+                "note": "kabul edilmektedir."
+              },
+              "dusun": {
+                "tr": "Bereketin simgesi olduğu düşünülmektedir.",
+                "ru": "Считается символом плодородия.",
+                "note": "olduğu düşünülmektedir."
+              },
+              "san": {
+                "tr": "Tapınak olduğu sanılıyor.",
+                "ru": "Предполагается, что это храм.",
+                "note": "olduğu sanılıyor — меньше уверенности."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Neolitik salon",
+        "seconds": 60,
+        "situation": "Арда не понимает подпись к фигурке из Чатал-Хююка.",
+        "goal": "Пересказать подпись просто и точно.",
+        "steps": [
+          "Скажи, что это.",
+          "Скажи, где нашли.",
+          "Пересчитай дату.",
+          "Сохрани осторожность учёных."
+        ],
+        "model": [
+          [
+            "Arda",
+            "Bu yazı ne diyor?",
+            "Слушай, что тут написано?"
+          ],
+          [
+            "Sen",
+            "Bu küçük bir kadın heykeli.",
+            "Это маленькая статуэтка женщины."
+          ],
+          [
+            "Sen",
+            "Çatalhöyük'te bulunmuş.",
+            "Её нашли в Чатал-Хююке."
+          ],
+          [
+            "Sen",
+            "Yaklaşık sekiz bin yıl önce yapılmış.",
+            "Сделана примерно восемь тысяч лет назад."
+          ],
+          [
+            "Arda",
+            "Tanrıça mı?",
+            "Это богиня?"
+          ],
+          [
+            "Sen",
+            "Belki. Bilim insanları bereketi simgelediğini düşünüyor.",
+            "Может быть. Учёные думают, что она символизирует плодородие."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Пересказ подписи",
+          "items": [
+            [
+              "Bu heykelcik bir kadını tasvir ediyor.",
+              "главное"
+            ],
+            [
+              "Sekiz bin yıl önce yapılmış.",
+              "дата"
+            ],
+            [
+              "… olduğu düşünülüyor.",
+              "осторожность"
+            ],
+            [
+              "Kimin borcu olduğu yazıyor.",
+              "olduğu"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "complete",
+          "rubric": "Cümleyi tamamlayalım.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Дополни подпись подходящей формой.",
+          "items": [
+            {
+              "id": "1",
+              "text": "MÖ 6000'lere ___ bu heykelcik Çatalhöyük'te bulundu.",
+              "answers": [
+                [
+                  "tarihlenen"
+                ]
+              ],
+              "options": [
+                [
+                  "tarihlenen",
+                  "tarihleyen",
+                  "tarihlendi"
+                ]
+              ],
+              "explanation": "Страдательное причастие: tarihlenen — датируемый."
+            },
+            {
+              "id": "2",
+              "text": "Bereketin simgesi ___ düşünülmektedir.",
+              "answers": [
+                [
+                  "olduğu"
+                ]
+              ],
+              "options": [
+                [
+                  "olduğu",
+                  "olan",
+                  "olarak"
+                ]
+              ],
+              "explanation": "olduğu düşünülmektedir — считается, что является."
+            },
+            {
+              "id": "3",
+              "text": "Tabletler Asurlu tüccarlar ___ yazıldı.",
+              "answers": [
+                [
+                  "tarafından"
+                ]
+              ],
+              "options": [
+                [
+                  "tarafından",
+                  "için",
+                  "ile"
+                ]
+              ],
+              "explanation": "Исполнитель при страдательном залоге."
+            },
+            {
+              "id": "4",
+              "text": "Eserler kronolojik sırayla ___.",
+              "answers": [
+                [
+                  "sergilenmektedir"
+                ]
+              ],
+              "options": [
+                [
+                  "sergilenmektedir",
+                  "sergilemektedir",
+                  "sergilendi mi"
+                ]
+              ],
+              "explanation": "Экспонаты выставлены — страдательный + -mAktAdIr."
+            }
+          ]
+        },
+        {
+          "kit": "bank",
+          "rubric": "Kelime bankası.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Вставь слова из банка: eser, çivi yazısı, bereket, tüccar.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Kültepe tabletleri ___ ile yazılmış.",
+              "answers": [
+                [
+                  "çivi yazısı"
+                ]
+              ],
+              "options": [
+                [
+                  "çivi yazısı",
+                  "eser",
+                  "bereket",
+                  "tüccar"
+                ]
+              ],
+              "explanation": "Клинопись."
+            },
+            {
+              "id": "2",
+              "text": "Heykelciğin ___ simgesi olduğu düşünülüyor.",
+              "answers": [
+                [
+                  "bereketin",
+                  "bereket"
+                ]
+              ],
+              "options": [
+                [
+                  "bereket",
+                  "eser",
+                  "tüccar",
+                  "çivi yazısı"
+                ]
+              ],
+              "explanation": "Плодородие."
+            },
+            {
+              "id": "3",
+              "text": "Belgeleri Asurlu bir ___ yazmış.",
+              "answers": [
+                [
+                  "tüccar"
+                ]
+              ],
+              "options": [
+                [
+                  "tüccar",
+                  "bereket",
+                  "eser",
+                  "çivi yazısı"
+                ]
+              ],
+              "explanation": "Купец."
+            },
+            {
+              "id": "4",
+              "text": "Müzede on bin yıllık ___ sergileniyor.",
+              "answers": [
+                [
+                  "eserler",
+                  "eser"
+                ]
+              ],
+              "options": [
+                [
+                  "eser",
+                  "tüccar",
+                  "bereket",
+                  "çivi yazısı"
+                ]
+              ],
+              "explanation": "Экспонаты."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Хеттский зал, потом фригийцы. Арда устраивает викторину: угадай, кому принадлежит экспонат. А вечером нужно собрать его выступление: пять экспонатов, пять минут, своими словами.",
+      "can_do": "Я могу пересказать пять музейных подписей своими словами и уточнить, где наука не уверена.",
+      "opener": {
+        "skills": [
+          "Исправить ошибку в атрибуции",
+          "Пересказать осторожную гипотезу",
+          "Собрать выступление на 5 минут"
+        ],
+        "grammar": [
+          "ait olduğu bilinen",
+          "-DIğI sanılan",
+          "имя действия в плане"
+        ],
+        "words": [
+          "хетты и хатты",
+          "курган и мебель",
+          "выступление"
+        ]
+      },
+      "prep": {
+        "q": "Что нужно для выступления в классе? Нажми на знакомые слова.",
+        "chips": [
+          "giriş",
+          "örnek",
+          "tarih",
+          "resim",
+          "soru",
+          "sonuç"
+        ]
+      },
+      "culture": "Бронзовый солнечный диск из Аладжа-Хююка часто называют «хеттским солнцем», а его памятник стоит на площади Сыхийе. Но сам диск старше хеттов: его относят к эпохе [[Hatti|хатты]], народа, жившего здесь до них.",
+      "chapters": [
+        {
+          "time": "11:30 · Tunç Çağı · Oyun",
+          "title": "Солнце не хеттское",
+          "caption": "Викторина Арды начинается с ошибки.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Arda",
+                "ava": "AR",
+                "tr": "Bunu biliyorum: Hitit güneşi! Sıhhiye'de heykeli var.",
+                "ru": "Это я знаю: хеттское солнце! В Сыхийе есть памятник."
+              }
+            },
+            {
+              "b": {
+                "who": "Levha",
+                "ava": "LV",
+                "tr": "Alacahöyük kral mezarlarında bulunan bu tunç güneş kursu, Hititlerden önceki Hatti dönemine ait olduğu bilinen törensel bir eserdir.",
+                "ru": "Этот бронзовый солнечный диск, найденный в царских гробницах Аладжа-Хююка, — ритуальный предмет, который, как известно, относится к хаттской эпохе, до хеттов."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как поправить Арду, не обидев?",
+                "opts": [
+                  {
+                    "tr": "Herkes öyle diyor, haklısın. Ama levhaya göre Hititlerden daha eski: Hatti dönemine ait.",
+                    "ru": "Все так говорят, ты прав. Но по табличке он старше хеттов: относится к хаттской эпохе.",
+                    "ok": true,
+                    "then": "Арда удивлён: «Daha da mı eski?» Ты признал, откуда ошибка, и сослался на источник — *levhaya göre*. Так поправляют без спора."
+                  },
+                  {
+                    "tr": "Yanlış! Hitit değil.",
+                    "ru": "Неправильно! Не хеттское.",
+                    "ok": false,
+                    "then": "Факт верный, но Арда обиделся и выключился. Признай, откуда ошибка, и сошлись на табличку: *herkes öyle diyor, ama levhaya göre…*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Сколько веков назад",
+                "unit": "веков",
+                "total": false,
+                "hint": "Между фигуркой из Чатал-Хююка и фригийцами прошло больше пятидесяти веков.",
+                "items": [
+                  [
+                    "Чатал-Хююк: фигурка",
+                    80,
+                    "Около 6000 г. до н. э."
+                  ],
+                  [
+                    "Аладжа-Хююк: солнечный диск",
+                    45,
+                    "Бронзовый век, хатты."
+                  ],
+                  [
+                    "Кюльтепе: таблички",
+                    40,
+                    "Ассирийские купцы."
+                  ],
+                  [
+                    "Гордион: фригийцы",
+                    27,
+                    "Курган с деревянной мебелью."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Kurs* в археологии — диск. *Güneş kursu* — солнечный диск, а не «курс солнца»."
+            }
+          ]
+        },
+        {
+          "time": "12:00 · Frig salonu",
+          "title": "Гробница Мидаса?",
+          "caption": "Деревянный столик возрастом почти три тысячи лет.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Levha",
+                "ava": "LV",
+                "tr": "Gordion'daki büyük tümülüste bulunan ahşap mobilyalar, dünyanın en iyi korunmuş demir çağı ahşap eserleri arasındadır. Tümülüsün Midas'a ait olduğu uzun süre sanılmış; bugün babasına ait olabileceği düşünülmektedir.",
+                "ru": "Деревянная мебель из большого кургана в Гордионе — среди лучше всего сохранившихся деревянных изделий железного века в мире. Долгое время считалось, что курган принадлежал Мидасу; сегодня полагают, что он может принадлежать его отцу."
+              }
+            },
+            {
+              "b": {
+                "who": "Arda",
+                "ava": "AR",
+                "tr": "Dokunduğu her şey altın olan Midas mı?",
+                "ru": "Тот самый Мидас, у которого всё, к чему он прикасался, становилось золотом?"
+              }
+            },
+            {
+              "choice": {
+                "q": "Как пересказать вывод подписи?",
+                "opts": [
+                  {
+                    "tr": "Evet, o efsanedeki kral. Ama bu mezarın onun olduğu artık kesin değil; belki babasına ait.",
+                    "ru": "Да, тот король из легенды. Но то, что это его гробница, теперь не точно; возможно, она принадлежит его отцу.",
+                    "ok": true,
+                    "then": "Ты сохранил главное: раньше думали одно, теперь другое. *Artık kesin değil* — коротко и честно."
+                  },
+                  {
+                    "tr": "Evet, burası Midas'ın mezarı.",
+                    "ru": "Да, это гробница Мидаса.",
+                    "ok": false,
+                    "then": "Подпись как раз говорит, что это не точно: *olduğu sanılmış; babasına ait olabileceği düşünülmektedir*. Скажи: *artık kesin değil*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Насколько наука уверена",
+                "left": "предположение",
+                "right": "факт",
+                "items": [
+                  {
+                    "tr": "Midas'ın babasına ait olabilir.",
+                    "ru": "Может принадлежать отцу Мидаса.",
+                    "pos": 14,
+                    "note": "Гипотеза."
+                  },
+                  {
+                    "tr": "Bereketin simgesi olduğu düşünülüyor.",
+                    "ru": "Считается символом плодородия.",
+                    "pos": 42,
+                    "note": "Общепринятое толкование."
+                  },
+                  {
+                    "tr": "Yazılı tarihin başlangıcı kabul ediliyor.",
+                    "ru": "Считается началом письменной истории.",
+                    "pos": 72,
+                    "note": "Научный консенсус."
+                  },
+                  {
+                    "tr": "Hatti dönemine ait olduğu biliniyor.",
+                    "ru": "Известно, что относится к хаттам.",
+                    "pos": 94,
+                    "note": "Установленный факт."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "как считалось: -DIğI sanılmış",
+                "text": "[[ait olduğu sanılmış|считалось, что принадлежит]] — *-mIş* показывает, что так думали раньше и это пересказ. *Olabileceği düşünülmektedir* — новая, осторожная версия.",
+                "ex": [
+                  [
+                    "Uzun süre saray olduğu sanılmış.",
+                    "Долго считалось, что это дворец."
+                  ],
+                  [
+                    "Bugün tapınak olabileceği düşünülüyor.",
+                    "Сегодня полагают, что это может быть храм."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Tümülüs* — курган. В Гордионе их больше сотни, а самый большой виден издалека."
+            }
+          ]
+        },
+        {
+          "time": "Pazar akşamı · Konuşma planı",
+          "title": "Пять экспонатов, пять минут",
+          "caption": "Арда и ты за кухонным столом Дениз.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Deniz",
+                "ava": "ED",
+                "tr": "Her eser için bir cümle \"ne\", bir cümle \"neden önemli\". Fazlası yok.",
+                "ru": "На каждый экспонат одно предложение «что это» и одно «почему важно». Больше не надо."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как Арде начать выступление?",
+                "opts": [
+                  {
+                    "tr": "Anadolu Medeniyetleri Müzesi'nde on bin yıllık tarih var. Size en ilginç beş eseri anlatacağım.",
+                    "ru": "В Музее анатолийских цивилизаций — десять тысяч лет истории. Я расскажу вам о пяти самых интересных экспонатах.",
+                    "ok": true,
+                    "then": "Тема и план в двух фразах. Арда репетирует вслух и укладывается в двадцать секунд."
+                  },
+                  {
+                    "tr": "Müze 15. yüzyılda inşa edilen Mahmut Paşa Bedesteni'nde yer almakta olup…",
+                    "ru": "Музей размещается в построенном в XV веке крытом рынке Махмуд-паши и…",
+                    "ok": false,
+                    "then": "Это табличка, а не речь двенадцатилетнего. Начни с темы и плана: *on bin yıllık tarih; beş eseri anlatacağım*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Выступление Арды",
+                "unit": "сек",
+                "hint": "Самые долгие минуты — у трёх главных экспонатов; вступление и вывод короткие.",
+                "items": [
+                  [
+                    "Вступление",
+                    20,
+                    "Тема и план."
+                  ],
+                  [
+                    "Здание музея",
+                    40,
+                    "Старый рынок и караван-сарай."
+                  ],
+                  [
+                    "Фигурка из Чатал-Хююка",
+                    60,
+                    "Восемь тысяч лет назад."
+                  ],
+                  [
+                    "Солнечный диск",
+                    60,
+                    "Старше хеттов."
+                  ],
+                  [
+                    "Таблички из Кюльтепе",
+                    60,
+                    "Древние счета."
+                  ],
+                  [
+                    "Мебель из Гордиона",
+                    40,
+                    "Мидас или его отец?"
+                  ],
+                  [
+                    "Вывод",
+                    20,
+                    "Одна финальная фраза."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Sunum* — выступление, презентация. *Sunum yapmak* — выступать с докладом."
+            }
+          ]
+        }
+      ],
+      "end": "Пять подписей — пять пересказов своими словами: здание, фигурка, таблички, солнечный диск, мебель Гордиона. Ты поправлял без спора, пересказывал гипотезы честно и собрал выступление на пять минут.",
+      "goals": [
+        [
+          "Levhaya göre Hititlerden daha eski.",
+          "По табличке он старше хеттов."
+        ],
+        [
+          "Hatti dönemine ait olduğu biliniyor.",
+          "Известно, что относится к хаттам."
+        ],
+        [
+          "Midas'a ait olduğu uzun süre sanılmış.",
+          "Долго считалось, что принадлежит Мидасу."
+        ],
+        [
+          "Bu artık kesin değil.",
+          "Теперь это не точно."
+        ],
+        [
+          "Babasına ait olabileceği düşünülüyor.",
+          "Полагают, что может принадлежать его отцу."
+        ],
+        [
+          "Size en ilginç beş eseri anlatacağım.",
+          "Я расскажу о пяти самых интересных экспонатах."
+        ]
+      ],
+      "words": [
+        [
+          "tunç",
+          "бронза"
+        ],
+        [
+          "güneş kursu",
+          "солнечный диск"
+        ],
+        [
+          "kral mezarı",
+          "царская гробница"
+        ],
+        [
+          "törensel",
+          "ритуальный"
+        ],
+        [
+          "ait olmak",
+          "принадлежать, относиться"
+        ],
+        [
+          "tümülüs",
+          "курган"
+        ],
+        [
+          "ahşap",
+          "деревянный"
+        ],
+        [
+          "korunmuş",
+          "сохранившийся"
+        ],
+        [
+          "demir çağı",
+          "железный век"
+        ],
+        [
+          "efsane",
+          "легенда"
+        ],
+        [
+          "sanılmak",
+          "считаться, предполагаться"
+        ],
+        [
+          "levhaya göre",
+          "по табличке"
+        ],
+        [
+          "sunum",
+          "выступление"
+        ],
+        [
+          "kesin",
+          "точный, определённый"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Okulda en son ne hakkında sunum yaptın?",
+        "ru": "О чём ты последний раз выступал с докладом?",
+        "model": "Üniversitede eski bir kale hakkında sunum yaptım. Kralın sarayı olduğu sanılan yapının aslında bir depo olabileceğini anlattım."
+      },
+      "grammar": {
+        "title": "Было — стало: пересказ гипотез",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Как пересказать смену версии",
+            "steps": [
+              {
+                "label": "Старая версия",
+                "tr": "Midas'ın mezarı olduğu sanılmış.",
+                "hl": "sanılmış",
+                "ru": "Считалось, что это гробница Мидаса.",
+                "note": "-mIş: так думали раньше."
+              },
+              {
+                "label": "Поворот",
+                "tr": "Ancak yeni araştırmalar başka bir şey gösteriyor.",
+                "hl": "Ancak",
+                "ru": "Однако новые исследования показывают другое.",
+                "note": "ancak — книжное «но»."
+              },
+              {
+                "label": "Новая версия",
+                "tr": "Babasına ait olabileceği düşünülüyor.",
+                "hl": "olabileceği",
+                "ru": "Полагают, что может принадлежать его отцу.",
+                "note": "-(y)AbilEcEğI — возможность."
+              },
+              {
+                "label": "Простыми словами",
+                "tr": "Yani bu artık kesin değil.",
+                "hl": "artık kesin değil",
+                "ru": "То есть теперь это не точно.",
+                "note": "Вывод для слушателя."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Какое причастие нужно?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Что ты говоришь о предмете?",
+                "opts": [
+                  {
+                    "label": "Кому принадлежит",
+                    "to": "ait"
+                  },
+                  {
+                    "label": "Что известно",
+                    "to": "bil"
+                  },
+                  {
+                    "label": "Что считалось",
+                    "to": "san"
+                  },
+                  {
+                    "label": "Что возможно",
+                    "to": "olabil"
+                  }
+                ]
+              },
+              "ait": {
+                "tr": "Hatti dönemine ait bir eser",
+                "ru": "предмет хаттской эпохи",
+                "note": "ait + дательный."
+              },
+              "bil": {
+                "tr": "Başkent olduğu bilinen Hattuşa",
+                "ru": "Хаттуша, известная как столица",
+                "note": "olduğu bilinen."
+              },
+              "san": {
+                "tr": "Midas'a ait olduğu sanılan mezar",
+                "ru": "гробница, которую считали гробницей Мидаса",
+                "note": "olduğu sanılan."
+              },
+              "olabil": {
+                "tr": "Babasına ait olabileceği düşünülen mezar",
+                "ru": "гробница, которая может принадлежать его отцу",
+                "note": "olabileceği düşünülen."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Mutfak · Sunum provası",
+        "seconds": 60,
+        "situation": "Арда репетирует выступление, ты помогаешь с одним экспонатом.",
+        "goal": "Пересказать подпись про Гордион своими словами.",
+        "steps": [
+          "Скажи, что это.",
+          "Скажи, почему важно.",
+          "Перескажи старую версию.",
+          "Перескажи новую и сделай вывод."
+        ],
+        "model": [
+          [
+            "Arda",
+            "Gordion'u nasıl anlatayım?",
+            "Как рассказать про Гордион?"
+          ],
+          [
+            "Sen",
+            "Bunlar yaklaşık üç bin yıllık ahşap mobilyalar.",
+            "Это деревянная мебель, ей примерно три тысячи лет."
+          ],
+          [
+            "Sen",
+            "Dünyanın en iyi korunmuş ahşap eserleri arasında.",
+            "Одна из лучше всего сохранившихся деревянных находок в мире."
+          ],
+          [
+            "Sen",
+            "Uzun süre Midas'ın mezarında bulunduğu sanılmış.",
+            "Долго считалось, что её нашли в гробнице Мидаса."
+          ],
+          [
+            "Sen",
+            "Ama bugün mezarın babasına ait olabileceği düşünülüyor.",
+            "Но сегодня полагают, что гробница может принадлежать его отцу."
+          ],
+          [
+            "Arda",
+            "Yani artık kesin değil!",
+            "То есть теперь это не точно!"
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Пять пересказов",
+          "items": [
+            [
+              "Levhaya göre…",
+              "поправить"
+            ],
+            [
+              "… olduğu sanılmış.",
+              "старая версия"
+            ],
+            [
+              "… olabileceği düşünülüyor.",
+              "новая версия"
+            ],
+            [
+              "Beş eseri anlatacağım.",
+              "план"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "gap",
+          "rubric": "Boşlukları dolduralım.",
+          "type": "gap_fill",
+          "difficulty": 3,
+          "instruction": "Впиши пропущенное слово.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Güneş kursu Hatti dönemine ___ olduğu bilinen bir eserdir.",
+              "answers": [
+                [
+                  "ait"
+                ]
+              ],
+              "explanation": "ait olmak — принадлежать, относиться."
+            },
+            {
+              "id": "2",
+              "text": "Tümülüsün Midas'a ait olduğu uzun süre ___.",
+              "answers": [
+                [
+                  "sanılmış",
+                  "sanıldı"
+                ]
+              ],
+              "explanation": "sanılmış — считалось (раньше)."
+            },
+            {
+              "id": "3",
+              "text": "Bugün babasına ait ___ düşünülmektedir.",
+              "answers": [
+                [
+                  "olabileceği"
+                ]
+              ],
+              "explanation": "olabileceği — что может быть."
+            },
+            {
+              "id": "4",
+              "text": "___ göre güneş kursu Hititlerden daha eski.",
+              "answers": [
+                [
+                  "Levhaya"
+                ]
+              ],
+              "explanation": "levhaya göre — по табличке."
+            }
+          ]
+        },
+        {
+          "kit": "match",
+          "rubric": "Eşleştirelim.",
+          "type": "matching",
+          "difficulty": 2,
+          "instruction": "Соедини экспонат с тем, что о нём говорит подпись.",
+          "items": [
+            {
+              "id": "1",
+              "pairs": [
+                {
+                  "left": "Çatalhöyük heykelciği",
+                  "right": "bereketin simgesi olduğu düşünülüyor"
+                },
+                {
+                  "left": "Kültepe tabletleri",
+                  "right": "yazılı tarihin başlangıcı kabul ediliyor"
+                },
+                {
+                  "left": "Alacahöyük güneş kursu",
+                  "right": "Hatti dönemine ait olduğu biliniyor"
+                },
+                {
+                  "left": "Gordion tümülüsü",
+                  "right": "Midas'a ait olduğu sanılmış"
+                },
+                {
+                  "left": "Müze binası",
+                  "right": "15. yüzyılda inşa edilmiş"
+                }
+              ],
+              "explanation": "Обрати внимание на степень уверенности: biliniyor, kabul ediliyor, düşünülüyor, sanılmış."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

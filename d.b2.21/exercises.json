@@ -1,0 +1,736 @@
+{
+  "topic": "d.b2.21",
+  "exercises": [
+    {
+      "id": "d.b2.21.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Дополни подпись подходящей формой.",
+      "description": "Cümleyi tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "MÖ 6000'lere ___ bu heykelcik Çatalhöyük'te bulundu.",
+          "answers": [
+            [
+              "tarihlenen"
+            ]
+          ],
+          "options": [
+            [
+              "tarihlenen",
+              "tarihleyen",
+              "tarihlendi"
+            ]
+          ],
+          "explanation": "Страдательное причастие: tarihlenen — датируемый."
+        },
+        {
+          "id": "2",
+          "text": "Bereketin simgesi ___ düşünülmektedir.",
+          "answers": [
+            [
+              "olduğu"
+            ]
+          ],
+          "options": [
+            [
+              "olduğu",
+              "olan",
+              "olarak"
+            ]
+          ],
+          "explanation": "olduğu düşünülmektedir — считается, что является."
+        },
+        {
+          "id": "3",
+          "text": "Tabletler Asurlu tüccarlar ___ yazıldı.",
+          "answers": [
+            [
+              "tarafından"
+            ]
+          ],
+          "options": [
+            [
+              "tarafından",
+              "için",
+              "ile"
+            ]
+          ],
+          "explanation": "Исполнитель при страдательном залоге."
+        },
+        {
+          "id": "4",
+          "text": "Eserler kronolojik sırayla ___.",
+          "answers": [
+            [
+              "sergilenmektedir"
+            ]
+          ],
+          "options": [
+            [
+              "sergilenmektedir",
+              "sergilemektedir",
+              "sergilendi mi"
+            ]
+          ],
+          "explanation": "Экспонаты выставлены — страдательный + -mAktAdIr."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.21.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь слова из банка: eser, çivi yazısı, bereket, tüccar.",
+      "description": "Kelime bankası.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Kültepe tabletleri ___ ile yazılmış.",
+          "answers": [
+            [
+              "çivi yazısı"
+            ]
+          ],
+          "options": [
+            [
+              "çivi yazısı",
+              "eser",
+              "bereket",
+              "tüccar"
+            ]
+          ],
+          "explanation": "Клинопись."
+        },
+        {
+          "id": "2",
+          "text": "Heykelciğin ___ simgesi olduğu düşünülüyor.",
+          "answers": [
+            [
+              "bereketin",
+              "bereket"
+            ]
+          ],
+          "options": [
+            [
+              "bereket",
+              "eser",
+              "tüccar",
+              "çivi yazısı"
+            ]
+          ],
+          "explanation": "Плодородие."
+        },
+        {
+          "id": "3",
+          "text": "Belgeleri Asurlu bir ___ yazmış.",
+          "answers": [
+            [
+              "tüccar"
+            ]
+          ],
+          "options": [
+            [
+              "tüccar",
+              "bereket",
+              "eser",
+              "çivi yazısı"
+            ]
+          ],
+          "explanation": "Купец."
+        },
+        {
+          "id": "4",
+          "text": "Müzede on bin yıllık ___ sergileniyor.",
+          "answers": [
+            [
+              "eserler",
+              "eser"
+            ]
+          ],
+          "options": [
+            [
+              "eser",
+              "tüccar",
+              "bereket",
+              "çivi yazısı"
+            ]
+          ],
+          "explanation": "Экспонаты."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.21.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "tasvir etmek",
+          "options": [
+            "Учёные думают, что она символизирует плодородие.",
+            "клинопись",
+            "статуэтка",
+            "изображать"
+          ],
+          "answer": 3,
+          "explanation": "tasvir etmek — изображать"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "MÖ 6000'lere tarihlenen heykelcik",
+          "options": [
+            "считаться",
+            "фигурка, датируемая ок. 6000 г. до н. э.",
+            "Экспонаты выставлены в хронологическом порядке.",
+            "хронологический"
+          ],
+          "answer": 1,
+          "explanation": "MÖ 6000'lere tarihlenen heykelcik — фигурка, датируемая ок. 6000 г. до н. э."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "pişmiş toprak",
+          "options": [
+            "считаться",
+            "экспонат, произведение",
+            "документы, написанные ассирийскими купцами",
+            "терракота"
+          ],
+          "answer": 3,
+          "explanation": "pişmiş toprak — терракота"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "çivi yazısı",
+          "options": [
+            "хронологический",
+            "Считается символом плодородия.",
+            "клинопись",
+            "Написано, кто кому должен."
+          ],
+          "answer": 2,
+          "explanation": "çivi yazısı — клинопись"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "sergilemek",
+          "options": [
+            "хронологический",
+            "выставлять",
+            "датироваться",
+            "статуэтка"
+          ],
+          "answer": 1,
+          "explanation": "sergilemek — выставлять"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.21.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Anadolu Medeniyetleri Müzesi",
+      "description": "Улус, у стен крепости",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "\"Yer almakta olup\" ne demek?",
+            "ru": "Слушай, а что значит «yer almakta olup»?"
+          },
+          "options": [
+            {
+              "tr": "Müze eski bir çarşıda ve bir handa. Eserler en eskiden en yeniye doğru dizilmiş.",
+              "ru": "Музей — в старом рынке и караван-сарае. Экспонаты стоят от самых древних к самым новым."
+            },
+            {
+              "tr": "Bu akademik bir dil, boş ver.",
+              "ru": "Это академический язык, забей.",
+              "hint": "Арда остаётся без ответа, а в понедельник ему рассказывать. Разбей фразу: müze eski bir çarşıda; eserler sırayla dizilmiş."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Müze eski bir çarşıda ve bir handa. Eserler en eskiden en yeniye doğru dizilmiş. — Музей — в старом рынке и караван-сарае. Экспонаты стоят от самых древних к самым новым."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Çatalhöyük'te bulunan ve MÖ 6000'lere tarihlenen bu pişmiş toprak heykelcik, iki kedigil hayvanın arasında oturan bir kadını tasvir etmektedir. Bereketin simgesi olduğu düşünülmektedir.",
+            "ru": "Эта фигурка из обожжённой глины, найденная в Чатал-Хююке и датируемая примерно 6000 годом до н. э., изображает женщину, сидящую между двумя животными из семейства кошачьих. Считается, что она символ плодородия."
+          },
+          "options": [
+            {
+              "tr": "Bu küçük heykel yaklaşık sekiz bin yıl önce yapılmış. İki büyük kedinin arasında oturan bir kadın. Bilim insanları onun bereketi simgelediğini düşünüyor.",
+              "ru": "Эту маленькую статуэтку сделали примерно восемь тысяч лет назад. Женщина сидит между двумя большими кошками. Учёные думают, что она символизирует плодородие."
+            },
+            {
+              "tr": "Bu bir tanrıça heykeli, kesin.",
+              "ru": "Это статуя богини, точно.",
+              "hint": "Подпись говорит осторожно: olduğu düşünülmektedir — как считается. Не добавляй уверенности, которой нет: bilim insanları … düşünüyor."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bu küçük heykel yaklaşık sekiz bin yıl önce yapılmış. İki büyük kedinin arasında oturan bir kadın. Bilim insanları onun bereketi simgelediğini düşünüyor. — Эту маленькую статуэтку сделали примерно восемь тысяч лет назад. Женщина сидит между двумя большими кошками. Учёные думают, что она символизирует плодородие."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Peki ne yazıyorlar? Masal mı?",
+            "ru": "А что там написано? Сказки?"
+          },
+          "options": [
+            {
+              "tr": "Çoğu ticari mektup: kimin kime ne kadar borcu olduğu, hangi malın geldiği. Yani dört bin yıl önceki faturalar gibi.",
+              "ru": "В основном торговые письма: кто кому сколько должен, какой товар пришёл. То есть как счета четыре тысячи лет назад."
+            },
+            {
+              "tr": "Bilmiyorum, okunamıyor.",
+              "ru": "Не знаю, их нельзя прочитать.",
+              "hint": "Их как раз прочитали — поэтому они и начало письменной истории. Скажи, что в них: ticari mektuplar, borçlar, mallar."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Çoğu ticari mektup: kimin kime ne kadar borcu olduğu, hangi malın geldiği. Yani dört bin yıl önceki faturalar gibi. — В основном торговые письма: кто кому сколько должен, какой товар пришёл. То есть как счета четыре тысячи лет назад."
+        }
+      ],
+      "final": {
+        "tr": "Peki ne yazıyorlar? Masal mı?",
+        "ru": "А что там написано? Сказки?"
+      },
+      "character": {
+        "name": "Ulus, Ankara Kalesi yanı",
+        "role": "Улус, у стен крепости"
+      }
+    },
+    {
+      "id": "d.b2.21.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Bereketin simgesi olduğu düşünülmektedir.» — это…",
+          "options": [
+            "Считается символом плодородия.",
+            "фигурка, датируемая ок. 6000 г. до н. э.",
+            "датироваться",
+            "Учёные думают, что она символизирует плодородие."
+          ],
+          "answer": 0,
+          "explanation": "Bereketin simgesi olduğu düşünülmektedir. — Считается символом плодородия."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Kimin kime borcu olduğu yazıyor.» — это…",
+          "options": [
+            "Написано, кто кому должен.",
+            "экспонат, произведение",
+            "фигурка, датируемая ок. 6000 г. до н. э.",
+            "Считается символом плодородия."
+          ],
+          "answer": 0,
+          "explanation": "Kimin kime borcu olduğu yazıyor. — Написано, кто кому должен."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«kabul edilmek» — это…",
+          "options": [
+            "кошачьи",
+            "глиняная табличка",
+            "до н. э. / н. э.",
+            "считаться"
+          ],
+          "answer": 3,
+          "explanation": "kabul edilmek — считаться"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «клинопись»?",
+          "options": [
+            "çivi yazısı",
+            "heykelcik",
+            "Bereketin simgesi olduğu düşünülmektedir.",
+            "kil tablet"
+          ],
+          "answer": 0,
+          "explanation": "çivi yazısı — клинопись"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«sergilemek» — это…",
+          "options": [
+            "Считается символом плодородия.",
+            "выставлять",
+            "до н. э. / н. э.",
+            "клинопись"
+          ],
+          "answer": 1,
+          "explanation": "sergilemek — выставлять"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.21.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "gap_fill",
+      "instruction": "Впиши пропущенное слово.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Güneş kursu Hatti dönemine ___ olduğu bilinen bir eserdir.",
+          "answers": [
+            [
+              "ait"
+            ]
+          ],
+          "explanation": "ait olmak — принадлежать, относиться."
+        },
+        {
+          "id": "2",
+          "text": "Tümülüsün Midas'a ait olduğu uzun süre ___.",
+          "answers": [
+            [
+              "sanılmış",
+              "sanıldı"
+            ]
+          ],
+          "explanation": "sanılmış — считалось (раньше)."
+        },
+        {
+          "id": "3",
+          "text": "Bugün babasına ait ___ düşünülmektedir.",
+          "answers": [
+            [
+              "olabileceği"
+            ]
+          ],
+          "explanation": "olabileceği — что может быть."
+        },
+        {
+          "id": "4",
+          "text": "___ göre güneş kursu Hititlerden daha eski.",
+          "answers": [
+            [
+              "Levhaya"
+            ]
+          ],
+          "explanation": "levhaya göre — по табличке."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.21.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини экспонат с тем, что о нём говорит подпись.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Çatalhöyük heykelciği",
+              "right": "bereketin simgesi olduğu düşünülüyor"
+            },
+            {
+              "left": "Kültepe tabletleri",
+              "right": "yazılı tarihin başlangıcı kabul ediliyor"
+            },
+            {
+              "left": "Alacahöyük güneş kursu",
+              "right": "Hatti dönemine ait olduğu biliniyor"
+            },
+            {
+              "left": "Gordion tümülüsü",
+              "right": "Midas'a ait olduğu sanılmış"
+            },
+            {
+              "left": "Müze binası",
+              "right": "15. yüzyılda inşa edilmiş"
+            }
+          ],
+          "explanation": "Обрати внимание на степень уверенности: biliniyor, kabul ediliyor, düşünülüyor, sanılmış."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.21.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "ait olmak",
+          "options": [
+            "считаться, предполагаться",
+            "Известно, что относится к хаттам.",
+            "принадлежать, относиться",
+            "Полагают, что может принадлежать его отцу."
+          ],
+          "answer": 2,
+          "explanation": "ait olmak — принадлежать, относиться"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "demir çağı",
+          "options": [
+            "Полагают, что может принадлежать его отцу.",
+            "выступление",
+            "курган",
+            "железный век"
+          ],
+          "answer": 3,
+          "explanation": "demir çağı — железный век"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Babasına ait olabileceği düşünülüyor.",
+          "options": [
+            "Полагают, что может принадлежать его отцу.",
+            "бронза",
+            "легенда",
+            "Теперь это не точно."
+          ],
+          "answer": 0,
+          "explanation": "Babasına ait olabileceği düşünülüyor. — Полагают, что может принадлежать его отцу."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "güneş kursu",
+          "options": [
+            "солнечный диск",
+            "Я расскажу о пяти самых интересных экспонатах.",
+            "ритуальный",
+            "по табличке"
+          ],
+          "answer": 0,
+          "explanation": "güneş kursu — солнечный диск"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "tunç",
+          "options": [
+            "солнечный диск",
+            "легенда",
+            "царская гробница",
+            "бронза"
+          ],
+          "answer": 3,
+          "explanation": "tunç — бронза"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.21.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Anadolu Medeniyetleri Müzesi",
+      "description": "Улус, у стен крепости",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Alacahöyük kral mezarlarında bulunan bu tunç güneş kursu, Hititlerden önceki Hatti dönemine ait olduğu bilinen törensel bir eserdir.",
+            "ru": "Этот бронзовый солнечный диск, найденный в царских гробницах Аладжа-Хююка, — ритуальный предмет, который, как известно, относится к хаттской эпохе, до хеттов."
+          },
+          "options": [
+            {
+              "tr": "Herkes öyle diyor, haklısın. Ama levhaya göre Hititlerden daha eski: Hatti dönemine ait.",
+              "ru": "Все так говорят, ты прав. Но по табличке он старше хеттов: относится к хаттской эпохе."
+            },
+            {
+              "tr": "Yanlış! Hitit değil.",
+              "ru": "Неправильно! Не хеттское.",
+              "hint": "Факт верный, но Арда обиделся и выключился. Признай, откуда ошибка, и сошлись на табличку: herkes öyle diyor, ama levhaya göre…."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Herkes öyle diyor, haklısın. Ama levhaya göre Hititlerden daha eski: Hatti dönemine ait. — Все так говорят, ты прав. Но по табличке он старше хеттов: относится к хаттской эпохе."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Dokunduğu her şey altın olan Midas mı?",
+            "ru": "Тот самый Мидас, у которого всё, к чему он прикасался, становилось золотом?"
+          },
+          "options": [
+            {
+              "tr": "Evet, o efsanedeki kral. Ama bu mezarın onun olduğu artık kesin değil; belki babasına ait.",
+              "ru": "Да, тот король из легенды. Но то, что это его гробница, теперь не точно; возможно, она принадлежит его отцу."
+            },
+            {
+              "tr": "Evet, burası Midas'ın mezarı.",
+              "ru": "Да, это гробница Мидаса.",
+              "hint": "Подпись как раз говорит, что это не точно: olduğu sanılmış; babasına ait olabileceği düşünülmektedir. Скажи: artık kesin değil."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Evet, o efsanedeki kral. Ama bu mezarın onun olduğu artık kesin değil; belki babasına ait. — Да, тот король из легенды. Но то, что это его гробница, теперь не точно; возможно, она принадлежит его отцу."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Her eser için bir cümle \"ne\", bir cümle \"neden önemli\". Fazlası yok.",
+            "ru": "На каждый экспонат одно предложение «что это» и одно «почему важно». Больше не надо."
+          },
+          "options": [
+            {
+              "tr": "Anadolu Medeniyetleri Müzesi'nde on bin yıllık tarih var. Size en ilginç beş eseri anlatacağım.",
+              "ru": "В Музее анатолийских цивилизаций — десять тысяч лет истории. Я расскажу вам о пяти самых интересных экспонатах."
+            },
+            {
+              "tr": "Müze 15. yüzyılda inşa edilen Mahmut Paşa Bedesteni'nde yer almakta olup…",
+              "ru": "Музей размещается в построенном в XV веке крытом рынке Махмуд-паши и…",
+              "hint": "Это табличка, а не речь двенадцатилетнего. Начни с темы и плана: on bin yıllık tarih; beş eseri anlatacağım."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Anadolu Medeniyetleri Müzesi'nde on bin yıllık tarih var. Size en ilginç beş eseri anlatacağım. — В Музее анатолийских цивилизаций — десять тысяч лет истории. Я расскажу вам о пяти самых интересных экспонатах."
+        }
+      ],
+      "final": {
+        "tr": "Her eser için bir cümle \"ne\", bir cümle \"neden önemli\". Fazlası yok.",
+        "ru": "На каждый экспонат одно предложение «что это» и одно «почему важно». Больше не надо."
+      },
+      "character": {
+        "name": "Ulus, Ankara Kalesi yanı",
+        "role": "Улус, у стен крепости"
+      }
+    },
+    {
+      "id": "d.b2.21.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«sanılmak» — это…",
+          "options": [
+            "курган",
+            "точный, определённый",
+            "Известно, что относится к хаттам.",
+            "считаться, предполагаться"
+          ],
+          "answer": 3,
+          "explanation": "sanılmak — считаться, предполагаться"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «принадлежать, относиться»?",
+          "options": [
+            "ait olmak",
+            "kral mezarı",
+            "güneş kursu",
+            "Levhaya göre Hititlerden daha eski."
+          ],
+          "answer": 0,
+          "explanation": "ait olmak — принадлежать, относиться"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«güneş kursu» — это…",
+          "options": [
+            "солнечный диск",
+            "курган",
+            "считаться, предполагаться",
+            "точный, определённый"
+          ],
+          "answer": 0,
+          "explanation": "güneş kursu — солнечный диск"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «курган»?",
+          "options": [
+            "tümülüs",
+            "güneş kursu",
+            "tunç",
+            "levhaya göre"
+          ],
+          "answer": 0,
+          "explanation": "tümülüs — курган"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«kral mezarı» — это…",
+          "options": [
+            "легенда",
+            "царская гробница",
+            "точный, определённый",
+            "солнечный диск"
+          ],
+          "answer": 1,
+          "explanation": "kral mezarı — царская гробница"
+        }
+      ]
+    }
+  ]
+}
