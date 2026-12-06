@@ -1,0 +1,337 @@
+{
+  "id": "d.b2.30",
+  "day": 30,
+  "title_ru": "Что написано на этикетке",
+  "title_tr": "Etikette ne yazıyor",
+  "place_ru": "Супермаркет на Седьмой улице Бахчелиэвлер",
+  "place_tr": "Bahçelievler 7. Cadde",
+  "can_do": "Я могу читать состав и предупреждения и объяснять риск.",
+  "design": { "name": "b2-etiket", "accent": "#1d6b5f" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Арда, племянник Дениз, остаётся у вас на выходные. Его мама Зейнеп предупредила: у мальчика аллергия на арахис. В супермаркете на Седьмой улице ты берёшь пачку печенья — а там состав в четырнадцать строк мелким шрифтом.",
+      "can_do": "Я могу прочитать состав и предупреждение об аллергенах и понять, что брать нельзя.",
+      "opener": {
+        "skills": ["Прочитать состав", "Понять предупреждение", "Отличить СТТ от ТЕТТ"],
+        "grammar": ["içerir / içerebilir", "-mAktAdIr: официальное «есть»", "-DIğI yazıyor: на этикетке сказано"],
+        "words": ["состав и аллергены", "срок годности", "хранение"]
+      },
+      "prep": { "q": "Что обычно пишут на упаковке? Нажми на знакомые слова.", "chips": ["şeker", "süt", "un", "yağ", "tarih", "gram"] },
+      "culture": "На турецких продуктах два вида дат: [[Son Tüketim Tarihi|последний день употребления]] (STT) — на скоропортящемся, после него есть нельзя, и [[Tavsiye Edilen Tüketim Tarihi|рекомендуемый срок]] (TETT) — до этой даты производитель гарантирует качество.",
+      "chapters": [
+        {
+          "time": "Cumartesi 11:00 · Bisküvi reyonu",
+          "title": "Печенье для Арды",
+          "caption": "Ты переворачиваешь пачку шоколадного печенья.",
+          "blocks": [
+            { "b": { "who": "Etiket", "ava": "ET", "tr": "İçindekiler: buğday unu, şeker, bitkisel yağ (palm), kakao (%8), fındık (%5), peynir altı suyu tozu, tuz, kabartıcı. Alerjen uyarısı: Gluten, fındık ve süt içerir. Eser miktarda yer fıstığı içerebilir.", "ru": "Состав: пшеничная мука, сахар, растительное масло (пальмовое), какао (8%), фундук (5%), сухая молочная сыворотка, соль, разрыхлитель. Аллергены: содержит глютен, фундук и молоко. Может содержать следы арахиса." } },
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Bu olur mu? Yer fıstığı listede yok ki!", "ru": "Это можно? Арахиса же нет в списке!" } },
+            { "choice": {
+                "q": "Что ответить Арде?",
+                "opts": [
+                  { "tr": "Listede yok, ama aşağıda eser miktarda yer fıstığı içerebileceği yazıyor. Riske girmeyelim, başka bir şey bakalım.", "ru": "В списке нет, но ниже написано, что может содержать следы арахиса. Не будем рисковать, поищем другое.", "ok": true, "then": "Арда вздыхает, но кладёт пачку обратно. Ты прочитал не только состав, но и строчку предупреждения — а главное было там." },
+                  { "tr": "Listede yok, o zaman sorun yok.", "ru": "В списке нет, значит, всё нормально.", "ok": false, "then": "Посмотри ниже: *eser miktarda yer fıstığı içerebilir*. «Следы» — это тоже риск при аллергии." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Состав печенья по весу", "unit": "%", "hint": "Состав идёт по убыванию: сахара здесь втрое больше, чем какао.", "items": [["Мука", 38, "Первая строка — самый большой ингредиент."], ["Сахар", 24, "Вторая строка."], ["Растительное масло", 18, "Пальмовое."], ["Какао", 8, "Указано на упаковке."], ["Фундук", 5, "Указано на упаковке."], ["Остальное", 7, "Сыворотка, соль, разрыхлитель."]] } },
+            { "viz": {
+                "type": "scale", "title": "Предупреждение для Арды", "left": "опасно", "right": "безопасно",
+                "items": [
+                  { "tr": "Yer fıstığı içerir.", "ru": "содержит арахис", "pos": 4, "note": "Точно нельзя." },
+                  { "tr": "Eser miktarda yer fıstığı içerebilir.", "ru": "может содержать следы", "pos": 22, "note": "Тоже нельзя при аллергии." },
+                  { "tr": "Yer fıstığı işlenen tesiste üretilmektedir.", "ru": "произведено там, где перерабатывают арахис", "pos": 40, "note": "Риск остаётся." },
+                  { "tr": "Yer fıstığı içermez.", "ru": "не содержит арахиса", "pos": 94, "note": "Можно." }
+                ]
+            } },
+            { "note": { "h": "içerir или içerebilir", "text": "[[içerir|содержит]] — факт. [[içerebilir|может содержать]] — возможность: *-(y)Abil* + широкое время. На этикетке оба — сигнал риска.", "ex": [["Süt içerir.", "Содержит молоко."], ["Eser miktarda susam içerebilir.", "Может содержать следы кунжута."]] } },
+            { "quirk": "*Yer fıstığı* — арахис, дословно «земляная фисташка». Просто *fıstık* часто значит фисташку или арахис — на этикетке смотри полное название." }
+          ]
+        },
+        {
+          "time": "11:15 · Süt ürünleri",
+          "title": "СТТ или ТЕТТ",
+          "caption": "Дениз берёт йогурт и макароны.",
+          "blocks": [
+            { "b": { "who": "Etiket", "ava": "ET", "tr": "Son tüketim tarihi: 11.04.2027. +4 °C'de saklanmalıdır. Açıldıktan sonra üç gün içinde tüketilmelidir.", "ru": "Употребить до: 11.04.2027. Хранить при +4 °C. После вскрытия употребить в течение трёх дней." } },
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Bugün ayın on ikisi, değil mi? Bunun tarihi dün geçmiş.", "ru": "Сегодня двенадцатое, да? У этого срок вышел вчера." } },
+            { "b": { "who": "Etiket", "ava": "ET", "tr": "Tavsiye edilen tüketim tarihi: 03.2028. Serin ve kuru yerde saklayınız. Bu ürün, yumurta işlenen tesislerde üretilmektedir.", "ru": "Рекомендуемый срок: 03.2028. Хранить в прохладном сухом месте. Продукт произведён на предприятии, где перерабатывают яйца." } },
+            { "choice": {
+                "q": "Как объяснить Арде разницу?",
+                "opts": [
+                  { "tr": "Yoğurtta son tüketim tarihi var: geçtiyse yenmez. Makarnada tavsiye edilen tarih var: kaliteyi gösterir ve daha esnektir.", "ru": "На йогурте — последний день употребления: если прошёл, есть нельзя. На макаронах — рекомендуемый срок: он про качество и менее строгий.", "ok": true, "then": "Арда сам ставит йогурт обратно на полку и сообщает продавцу: «Bunun tarihi geçmiş.» Объяснение сработало." },
+                  { "tr": "İkisi de aynı şey.", "ru": "Это одно и то же.", "ok": false, "then": "Не совсем: STT — строгий предел, TETT — гарантия качества. Йогурт с истёкшим STT брать нельзя." }
+                ]
+            } },
+            { "note": { "h": "официальное «есть»: -mAktAdIr", "text": "[[üretilmektedir|производится]] — *-mAktA* + *-DIr*: длительное или общее действие в официальном тексте. В разговоре то же самое: *üretiliyor*.", "ex": [["Ürün Türkiye'de üretilmektedir.", "Продукт произведён в Турции."], ["Koruyucu bulunmamaktadır.", "Консервантов не содержит."]] } },
+            { "quirk": "*Saklayınız* и *saklanmalıdır* — два способа сказать «храните»: прямое обращение и безличное правило." }
+          ]
+        },
+        {
+          "time": "11:30 · İçecekler",
+          "title": "Без сахара?",
+          "caption": "Арда победно показывает пакет сока.",
+          "blocks": [
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Bak, bu şekersiz! Bundan iki tane alalım.", "ru": "Смотри, этот без сахара! Давай возьмём два." } },
+            { "b": { "who": "Etiket", "ava": "ET", "tr": "%100 meyve suyu. Şeker ilave edilmemiştir. Meyvenin doğal şekerini içerir.", "ru": "100% сок. Сахар не добавлен. Содержит естественный сахар фруктов." } },
+            { "choice": {
+                "q": "Как поправить Арду, не испортив ему радость?",
+                "opts": [
+                  { "tr": "Etikette şeker eklenmediği yazıyor, ama meyvenin kendi şekeri var. Bir tane alalım, gerisi su.", "ru": "На этикетке написано, что сахар не добавлен, но у фруктов есть свой сахар. Возьмём один, остальное — вода.", "ok": true, "then": "Арда торгуется: «Bir tane ve bir de ayran?» — «Anlaştık.» Ты точно передал, что сказано на этикетке, и не больше." },
+                  { "tr": "Evet, hiç şeker yok, istediğin kadar iç.", "ru": "Да, сахара нет вообще, пей сколько хочешь.", "ok": false, "then": "Этикетка говорит другое: сахар *не добавлен*, но есть естественный. Передай точно: *şeker eklenmediği yazıyor*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "eklenmediği", "ru": "то, что не был добавлен", "parts": [["ekle", "добавлять", "корень"], ["n", "был", "страдательный"], ["me", "не", "отрицание"], ["diğ", "то, что", "причастие"], ["i", "его", "принадлежность"]] } },
+            { "note": { "h": "на этикетке сказано: -DIğI yazıyor", "text": "[[gluten içermediği yazıyor|написано, что не содержит глютена]] — причастие *-DIk* + принадлежность. Так передают содержание текста, не утверждая от себя.", "ex": [["Ambalajda koruyucu içermediği yazıyor.", "На упаковке написано, что без консервантов."], ["Etikette Türkiye'de üretildiği belirtiliyor.", "На этикетке указано, что сделано в Турции."]] } },
+            { "quirk": "*Ilave edilmemiştir* = *eklenmemiştir*: *ilave* — книжное «добавление», любимое слово упаковок." }
+          ]
+        }
+      ],
+      "end": "Ты нашёл в четырнадцати строках главное — предупреждение про арахис, отличил СТТ от ТЕТТ и точно передал, что написано на соке. Во второй части — инструкция в аптеке и записка для Зейнеп.",
+      "goals": [
+        ["Eser miktarda yer fıstığı içerebilir.", "Может содержать следы арахиса."],
+        ["Riske girmeyelim.", "Не будем рисковать."],
+        ["Son tüketim tarihi geçmiş.", "Последний срок употребления прошёл."],
+        ["+4 °C'de saklanmalıdır.", "Хранить при +4 °C."],
+        ["Yumurta işlenen tesislerde üretilmektedir.", "Произведено там, где перерабатывают яйца."],
+        ["Etikette şeker eklenmediği yazıyor.", "На этикетке написано, что сахар не добавлен."]
+      ],
+      "words": [
+        ["içindekiler", "состав"],
+        ["alerjen", "аллерген"],
+        ["yer fıstığı", "арахис"],
+        ["eser miktarda", "в следовых количествах"],
+        ["içermek", "содержать"],
+        ["son tüketim tarihi", "последний день употребления"],
+        ["tavsiye edilen", "рекомендуемый"],
+        ["saklamak", "хранить"],
+        ["serin ve kuru yer", "прохладное сухое место"],
+        ["tesis", "предприятие"],
+        ["koruyucu", "консервант"],
+        ["ilave etmek", "добавлять"],
+        ["ambalaj", "упаковка"],
+        ["riske girmek", "рисковать"]
+      ],
+      "yasiz": {
+        "tr": "Alışverişte etiketleri okur musun? En çok neye bakarsın?",
+        "ru": "Ты читаешь этикетки в магазине? На что смотришь в первую очередь?",
+        "model": "Eskiden sadece fiyata bakardım. Artık önce son tüketim tarihine, sonra içindekiler listesinde şekerin kaçıncı sırada olduğuna bakıyorum."
+      },
+      "grammar": {
+        "title": "Язык этикетки",
+        "viz": [
+          { "type": "steps", "title": "Этикетка в четыре строки", "steps": [
+            { "label": "Состав", "tr": "Gluten ve süt içerir.", "hl": "içerir", "ru": "Содержит глютен и молоко.", "note": "Факт." },
+            { "label": "Риск", "tr": "Eser miktarda yer fıstığı içerebilir.", "hl": "içerebilir", "ru": "Может содержать следы арахиса.", "note": "Возможность." },
+            { "label": "Хранение", "tr": "Serin yerde saklanmalıdır.", "hl": "saklanmalıdır", "ru": "Хранить в прохладном месте.", "note": "Безличное правило." },
+            { "label": "Производство", "tr": "Türkiye'de üretilmektedir.", "hl": "üretilmektedir", "ru": "Произведено в Турции.", "note": "-mAktAdIr." }
+          ] },
+          { "type": "flow", "title": "Как это сказать вслух?", "start": "q", "nodes": {
+            "q": { "q": "Что ты передаёшь?", "opts": [{ "label": "Что написано", "to": "yaziyor" }, { "label": "Риск", "to": "risk" }, { "label": "Правило", "to": "kural" }, { "label": "Совет", "to": "tavsiye" }] },
+            "yaziyor": { "tr": "Etikette koruyucu içermediği yazıyor.", "ru": "На этикетке написано, что без консервантов.", "note": "-DIğI yazıyor." },
+            "risk": { "tr": "Yer fıstığı içerebilir, almayalım.", "ru": "Может содержать арахис, не берём.", "note": "içerebilir." },
+            "kural": { "tr": "Açtıktan sonra buzdolabında saklaman lazım.", "ru": "После вскрытия надо хранить в холодильнике.", "note": "Разговорный вариант -mAlIdIr." },
+            "tavsiye": { "tr": "Tarihi yakın, bugün yiyelim.", "ru": "Срок близко, съедим сегодня.", "note": "Просто и прямо." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Market, kasa önü", "seconds": 60,
+        "situation": "Дениз спрашивает, почему ты вернул печенье и йогурт.",
+        "goal": "Объяснить риск по этикетке.",
+        "steps": ["Скажи, что написано про арахис.", "Скажи про срок йогурта.", "Скажи, что ты взял вместо.", "Напомни про сок."],
+        "model": [
+          ["Deniz", "Bisküviyi neden bıraktın?", "Почему ты оставил печенье?"],
+          ["Sen", "Etikette eser miktarda yer fıstığı içerebileceği yazıyor.", "На этикетке написано, что может содержать следы арахиса."],
+          ["Sen", "Arda için riske girmek istemedim.", "Не хотел рисковать ради Арды."],
+          ["Deniz", "Yoğurt?", "А йогурт?"],
+          ["Sen", "Son tüketim tarihi dün geçmiş, başkasını aldım.", "Последний срок прошёл вчера, взял другой."],
+          ["Sen", "Bir de meyve suyu: şeker eklenmemiş, ama yine de bir tane yeter.", "И сок: сахар не добавлен, но всё равно одного хватит."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Читаем этикетку", "items": [["… içerir / içerebilir", "аллергены"], ["STT ≠ TETT", "срок"], ["… saklanmalıdır", "хранение"], ["… -DIğI yazıyor", "передать текст"]] }
+      ],
+      "practice": [
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши Зейнеп 3–4 предложения: что было на этикетке печенья и почему ты его не взял.",
+          "items": [
+            { "id": "1", "task": "Zeynep'e bisküvi etiketini anlatan kısa bir mesaj yazın.", "model": "Zeynep, markette bir bisküvi baktık. İçindekiler listesinde yer fıstığı yoktu, ama alerjen uyarısında eser miktarda yer fıstığı içerebileceği yazıyordu. Riske girmek istemedik ve yer fıstığı içermeyen başka bir ürün aldık.", "answer": "Zeynep, markette bir bisküvi baktık. İçindekiler listesinde yer fıstığı yoktu, ama alerjen uyarısında eser miktarda yer fıstığı içerebileceği yazıyordu. Riske girmek istemedik ve yer fıstığı içermeyen başka bir ürün aldık.", "explanation": "Что написано, какой риск, что сделали." }
+          ]
+        },
+        {
+          "kit": "bank", "rubric": "Uygun kelimeleri yerleştirelim.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь слово из банка.",
+          "items": [
+            { "id": "1", "text": "Eser miktarda yer fıstığı ___.", "answers": [["içerebilir"]], "options": [["içerebilir", "saklanmalıdır", "üretilmektedir"]], "explanation": "Возможность: içerebilir." },
+            { "id": "2", "text": "Açıldıktan sonra buzdolabında ___.", "answers": [["saklanmalıdır"]], "options": [["saklanmalıdır", "içerebilir", "ilave edilmemiştir"]], "explanation": "Правило хранения: saklanmalıdır." },
+            { "id": "3", "text": "Bu ürün, yumurta işlenen tesislerde ___.", "answers": [["üretilmektedir"]], "options": [["üretilmektedir", "içerir", "saklayınız"]], "explanation": "Официальное -mAktAdIr." },
+            { "id": "4", "text": "Şeker ___.", "answers": [["ilave edilmemiştir"]], "options": [["ilave edilmemiştir", "içerebilir", "saklanmalıdır"]], "explanation": "Сахар не добавлен." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "У Дениз к вечеру разболелась голова. В аптеке на углу фармацевт Нур-ханым даёт таблетки и быстро перечисляет правила. А потом нужно написать Зейнеп, что вы купили для Арды, а что нет.",
+      "can_do": "Я могу понять инструкцию фармацевта на слух и письменно объяснить, что не стоит брать и почему.",
+      "opener": {
+        "skills": ["Понять фармацевта на слух", "Пересказать правила приёма", "Написать отчёт о покупках"],
+        "grammar": ["alınmamalıdır: нельзя принимать", "-mAsI gerektiğini söyledi", "tavsiye edilmez"],
+        "words": ["аптека и инструкция", "дозировка", "побочный эффект"]
+      },
+      "prep": { "q": "Что ты знаешь об аптеке? Нажми на знакомые слова.", "chips": ["eczane", "ilaç", "tablet", "reçete", "doktor", "ağrı"] },
+      "culture": "В турецкой аптеке — *eczane* — фармацевт часто сам объясняет, как принимать лекарство. В каждой упаковке есть *kullanma talimatı* — инструкция по применению. Ночью работает дежурная аптека — *nöbetçi eczane*: её адрес висит на двери любой закрытой аптеки.",
+      "chapters": [
+        {
+          "time": "Cumartesi 19:00 · Köşedeki eczane",
+          "title": "Правила Нур-ханым",
+          "caption": "Фармацевт говорит быстро — слушай внимательно.",
+          "blocks": [
+            { "b": { "who": "Eczacı Nur Hanım", "ava": "NH", "tr": "Bu ağrı kesici aç karnına alınmamalı, yemekten sonra için. Günde üç tabletten fazla alınması tavsiye edilmez.", "ru": "Это обезболивающее нельзя принимать натощак, пейте после еды. Принимать больше трёх таблеток в день не рекомендуется." } },
+            { "b": { "who": "Eczacı Nur Hanım", "ava": "NH", "tr": "Alkolle birlikte kullanılmamalı. İki günde geçmezse mutlaka doktora görünün. Çocuklar için de kullanmayın, onlara ayrı şurup var.", "ru": "Нельзя сочетать с алкоголем. Если за два дня не пройдёт, обязательно покажитесь врачу. И детям не давайте, для них есть отдельный сироп." } },
+            { "choice": {
+                "q": "Дениз ждала у двери. Как пересказать ей главное?",
+                "opts": [
+                  { "tr": "Eczacı aç karnına alınmaması gerektiğini söyledi: yemekten sonra, günde en fazla üç tane. Alkol yok, iki günde geçmezse doktora.", "ru": "Фармацевт сказала, что натощак принимать нельзя: после еды, максимум три в день. Без алкоголя, а если за два дня не пройдёт — к врачу.", "ok": true, "then": "Дениз повторяет: «Yemekten sonra, en fazla üç.» Ты передал четыре правила, ничего не потеряв." },
+                  { "tr": "İstediğin zaman içebilirsin dedi.", "ru": "Она сказала, что можно пить когда захочешь.", "ok": false, "then": "Нет: натощак нельзя. Передай точно: *aç karnına alınmaması gerektiğini söyledi*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Насколько строго", "left": "можно", "right": "запрещено",
+                "items": [
+                  { "tr": "Yemekten sonra alınabilir.", "ru": "можно принимать после еды", "pos": 6, "note": "Разрешение." },
+                  { "tr": "Bol suyla alınması tavsiye edilir.", "ru": "рекомендуется запивать водой", "pos": 30, "note": "Совет." },
+                  { "tr": "Üç tabletten fazlası tavsiye edilmez.", "ru": "больше трёх не рекомендуется", "pos": 64, "note": "Сильное предупреждение." },
+                  { "tr": "Alkolle kesinlikle kullanılmamalıdır.", "ru": "категорически нельзя с алкоголем", "pos": 96, "note": "Запрет." }
+                ]
+            } },
+            { "note": { "h": "пересказ правила: -mAsI gerektiğini söyledi", "text": "[[alınmaması gerektiğini söyledi|сказала, что нельзя принимать]] — правило *alınmamalı* превращается в косвенную речь: *-mAmAsI gerektiğini*.", "ex": [["Yemekten sonra alınması gerektiğini söyledi.", "Сказала, что нужно принимать после еды."], ["Doktora görünmem gerektiğini söyledi.", "Сказала, что мне нужно показаться врачу."]] } },
+            { "quirk": "*Doktora görünmek* — «показаться врачу», дословно «показаться доктору». Не *doktoru görmek*." }
+          ]
+        },
+        {
+          "time": "20:00 · Mutfak masası",
+          "title": "Четыре этикетки",
+          "caption": "Ты раскладываешь сегодняшние покупки и чеки.",
+          "blocks": [
+            { "viz": { "type": "bars", "title": "Строк мелким шрифтом", "unit": "стр.", "total": false, "hint": "Самый длинный состав — у печенья, и предупреждение про арахис спряталось в последней строке.", "items": [["Печенье", 14, "Вернули на полку."], ["Крекер", 9, "Арахиса нет — взяли."], ["Йогурт", 5, "Срок вышел — заменили."], ["Сок", 4, "Сахар не добавлен — один пакет."]] } },
+            { "b": { "who": "Etiket", "ava": "ET", "tr": "Kraker: İçindekiler: buğday unu, zeytinyağı, tuz, maya, susam. Susam içerir. Yer fıstığı içermez.", "ru": "Крекер. Состав: пшеничная мука, оливковое масло, соль, дрожжи, кунжут. Содержит кунжут. Не содержит арахиса." } },
+            { "choice": {
+                "q": "Можно ли этот крекер Арде?",
+                "opts": [
+                  { "tr": "Evet, yer fıstığı içermediği açıkça yazıyor. Susam var, ama Zeynep Arda'nın sadece yer fıstığına alerjisi olduğunu söylemişti.", "ru": "Да, прямо написано, что не содержит арахиса. Кунжут есть, но Зейнеп говорила, что у Арды аллергия только на арахис.", "ok": true, "then": "Арда уже грызёт крекер. Ты сверил этикетку с тем, что знаешь о конкретном человеке, — это и есть оценка риска." },
+                  { "tr": "Hayır, içinde bir şey var, belli olmaz.", "ru": "Нет, там что-то есть, мало ли.", "ok": false, "then": "Слишком осторожно без причины: на этикетке прямо *yer fıstığı içermez*. Сверь с аллергией Арды — она только на арахис." }
+                ]
+            } },
+            { "quirk": "*Belli olmaz* — «мало ли, кто знает». Удобная фраза, но в оценке риска лучше опираться на текст этикетки." }
+          ]
+        },
+        {
+          "time": "21:00 · Mesaj",
+          "title": "Записка для Зейнеп",
+          "caption": "Зейнеп просила отчитаться, чем вы кормили Арду.",
+          "blocks": [
+            { "b": { "who": "Zeynep", "ava": "ZY", "tr": "Bugün Arda ne yedi? Etiketlere baktınız mı? 🙏", "ru": "Что Арда сегодня ел? Вы смотрели этикетки? 🙏" } },
+            { "choice": {
+                "q": "Какой ответ понятнее?",
+                "opts": [
+                  { "tr": "Merak etme! Dört etiket okuduk. Bisküviyi almadık, çünkü eser miktarda yer fıstığı içerebileceği yazıyordu. Kraker ve meyve suyu tamam. Yoğurdun tarihi geçmişti, yenisini aldık.", "ru": "Не волнуйся! Прочитали четыре этикетки. Печенье не взяли: там было написано, что может содержать следы арахиса. Крекер и сок — нормально. У йогурта вышел срок, взяли новый.", "ok": true, "then": "Зейнеп отвечает сердечком: «Çok teşekkürler, içim rahatladı.» Что взяли, что нет и почему — всё в пяти предложениях." },
+                  { "tr": "Her şey yolunda, merak etme.", "ru": "Всё в порядке, не волнуйся.", "ok": false, "then": "Слишком общо: мама захочет знать детали. Назови, что не взяли и почему: *çikolatayı almadık, çünkü…*" }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "içerebileceği", "ru": "то, что может содержать", "parts": [["içer", "содержать", "корень"], ["ebil", "может", "возможность"], ["eceğ", "будет", "причастие будущего"], ["i", "его", "принадлежность"]] } },
+            { "quirk": "*İçim rahatladı* — «у меня отлегло», дословно «моё нутро успокоилось»." }
+          ]
+        }
+      ],
+      "end": "Ты понял на слух правила фармацевта и пересказал их через *-mAsI gerektiğini söyledi*, разобрал четыре этикетки и написал Зейнеп понятный отчёт: что не взяли и почему.",
+      "goals": [
+        ["Aç karnına alınmamalı.", "Нельзя принимать натощак."],
+        ["Günde üç tabletten fazlası tavsiye edilmez.", "Больше трёх таблеток в день не рекомендуется."],
+        ["Aç karnına alınmaması gerektiğini söyledi.", "Сказала, что натощак нельзя."],
+        ["İki günde geçmezse doktora görünün.", "Если за два дня не пройдёт, покажитесь врачу."],
+        ["Yer fıstığı içermediği açıkça yazıyor.", "Прямо написано, что арахиса нет."],
+        ["Bisküviyi almadık, çünkü …", "Печенье не взяли, потому что…"]
+      ],
+      "words": [
+        ["eczane", "аптека"],
+        ["eczacı", "фармацевт"],
+        ["ağrı kesici", "обезболивающее"],
+        ["aç karnına", "натощак"],
+        ["tok karnına", "после еды"],
+        ["kullanma talimatı", "инструкция по применению"],
+        ["yan etki", "побочный эффект"],
+        ["doz", "доза"],
+        ["şurup", "сироп"],
+        ["reçete", "рецепт"],
+        ["nöbetçi eczane", "дежурная аптека"],
+        ["doktora görünmek", "показаться врачу"],
+        ["susam", "кунжут"],
+        ["içi rahatlamak", "успокоиться"]
+      ],
+      "yasiz": {
+        "tr": "Türkiye'de eczaneden hiç ilaç aldın mı?",
+        "ru": "Ты когда-нибудь покупал лекарство в турецкой аптеке?",
+        "model": "Evet, bir kez boğaz ağrısı için. Eczacı nasıl kullanmam gerektiğini çok güzel anlattı; kullanma talimatını okumama gerek kalmadı."
+      },
+      "grammar": {
+        "title": "Из правила — в пересказ",
+        "viz": [
+          { "type": "steps", "title": "Как правило становится пересказом", "steps": [
+            { "label": "Инструкция", "tr": "Aç karnına alınmamalıdır.", "hl": "alınmamalıdır", "ru": "Нельзя принимать натощак.", "note": "Письменное правило." },
+            { "label": "Фармацевт", "tr": "Aç karnına almayın.", "hl": "almayın", "ru": "Не принимайте натощак.", "note": "Устный совет." },
+            { "label": "Пересказ", "tr": "Aç karnına alınmaması gerektiğini söyledi.", "hl": "alınmaması gerektiğini", "ru": "Сказала, что натощак нельзя.", "note": "-mAmAsI gerektiğini." },
+            { "label": "Совет другу", "tr": "Yemekten sonra iç.", "hl": "Yemekten sonra", "ru": "Выпей после еды.", "note": "Просто." }
+          ] },
+          { "type": "flow", "title": "Что сказал фармацевт?", "start": "q", "nodes": {
+            "q": { "q": "Что передать?", "opts": [{ "label": "Когда", "to": "ne" }, { "label": "Сколько", "to": "kac" }, { "label": "Чего нельзя", "to": "yasak" }, { "label": "Если не помогло", "to": "doktor" }] },
+            "ne": { "tr": "Yemekten sonra alınması gerektiğini söyledi.", "ru": "Сказала, что принимать после еды.", "note": "-mAsI gerektiğini." },
+            "kac": { "tr": "Günde üçten fazlasının tavsiye edilmediğini söyledi.", "ru": "Сказала, что больше трёх в день не рекомендуется.", "note": "-mAdIğInI." },
+            "yasak": { "tr": "Alkolle kullanılmaması gerektiğini söyledi.", "ru": "Сказала, что нельзя с алкоголем.", "note": "Запрет в пересказе." },
+            "doktor": { "tr": "İki günde geçmezse doktora görünmemiz gerektiğini söyledi.", "ru": "Сказала, что если за два дня не пройдёт, нам нужно к врачу.", "note": "Условие + пересказ." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Ev, mutfak", "seconds": 60,
+        "situation": "Дениз хочет выпить таблетку прямо сейчас, ещё до ужина.",
+        "goal": "Передать правила фармацевта.",
+        "steps": ["Останови мягко.", "Перескажи правило про еду.", "Назови лимит.", "Скажи, когда к врачу."],
+        "model": [
+          ["Deniz", "Başım çatlıyor, hemen bir tane içeyim.", "Голова раскалывается, выпью одну сейчас."],
+          ["Sen", "Dur, eczacı aç karnına alınmaması gerektiğini söyledi.", "Подожди, фармацевт сказала, что натощак нельзя."],
+          ["Sen", "Önce bir şey ye, sonra iç.", "Сначала поешь, потом выпей."],
+          ["Deniz", "Kaç tane içebilirim?", "Сколько можно?"],
+          ["Sen", "Günde üçten fazlası tavsiye edilmiyormuş.", "Больше трёх в день, говорят, не рекомендуется."],
+          ["Sen", "İki günde geçmezse doktora görünmen gerekiyor.", "Если за два дня не пройдёт, тебе надо к врачу."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Аптека и отчёт", "items": [["… alınmamalıdır", "правило"], ["… -mAsI gerektiğini söyledi", "пересказ"], ["… tavsiye edilmez", "предупреждение"], ["Almadık, çünkü …", "отчёт"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по словам фармацевта?",
+          "items": [
+            { "id": "1", "statement": "İlaç aç karnına alınabilir.", "answer": false, "explanation": "«…aç karnına alınmamalı, yemekten sonra için.»" },
+            { "id": "2", "statement": "Günde üç tabletten fazlası tavsiye edilmez.", "answer": true, "explanation": "«Günde üç tabletten fazla alınması tavsiye edilmez.»" },
+            { "id": "3", "statement": "İlaç alkolle birlikte kullanılabilir.", "answer": false, "explanation": "«Alkolle birlikte kullanılmamalı.»" },
+            { "id": "4", "statement": "Çocuklar için ayrı bir şurup var.", "answer": true, "explanation": "«…onlara ayrı şurup var.»" }
+          ]
+        },
+        {
+          "kit": "order", "rubric": "Sıraya koyalım.", "type": "build_sentence", "difficulty": 2,
+          "instruction": "Собери предложение из слов.",
+          "items": [
+            { "id": "1", "translation": "Может содержать следы арахиса.", "words": ["Eser", "miktarda", "yer", "fıstığı", "içerebilir."], "distractors": ["içermez."], "explanation": "Eser miktarda yer fıstığı içerebilir." },
+            { "id": "2", "translation": "Фармацевт сказала, что натощак принимать нельзя.", "words": ["Eczacı", "aç", "karnına", "alınmaması", "gerektiğini", "söyledi."], "distractors": ["alınmalı"], "explanation": "Eczacı aç karnına alınmaması gerektiğini söyledi." },
+            { "id": "3", "translation": "На этикетке написано, что сахар не добавлен.", "words": ["Etikette", "şeker", "eklenmediği", "yazıyor."], "distractors": ["eklendi"], "explanation": "Etikette şeker eklenmediği yazıyor." }
+          ]
+        }
+      ]
+    }
+  ]
+}
