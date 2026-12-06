@@ -1,0 +1,700 @@
+{
+  "topic": "d.b2.19",
+  "exercises": [
+    {
+      "id": "d.b2.19.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "custom",
+      "instruction": "Ответь на вопросы по истории полным предложением.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Hangi süre uzatılamaz ve neden?",
+          "model": "İtiraz süresi uzatılamaz, çünkü hak düşürücü bir süre.",
+          "answer": "İtiraz süresi uzatılamaz, çünkü hak düşürücü bir süre.",
+          "explanation": "hak düşürücü süre — пропуск лишает права."
+        },
+        {
+          "id": "2",
+          "task": "Sigorta neden ek süre veriyor?",
+          "model": "Raporu istememe rağmen henüz gelmediği için ek süre veriyor.",
+          "answer": "Raporu istememe rağmen henüz gelmediği için ek süre veriyor.",
+          "explanation": "-mAsInA rağmen + -DIğI için."
+        },
+        {
+          "id": "3",
+          "task": "Ceza neden haksız?",
+          "model": "Aracı teslim ettiğim halde ceza bana geldi; cezanın tarihi teslimden sonra.",
+          "answer": "Aracı teslim ettiğim halde ceza bana geldi; cezanın tarihi teslimden sonra.",
+          "explanation": "-DIğI halde — факт против факта."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.19.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Выбери правильный вариант.",
+      "description": "Doğru seçeneği bulalım.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Raporu ___ henüz gelmedi.",
+          "options": [
+            "istememe rağmen",
+            "istediğim için",
+            "isteyince"
+          ],
+          "answer": 0,
+          "explanation": "Противопоставление: просил, а не пришло → rağmen."
+        },
+        {
+          "id": "2",
+          "prompt": "Aracı teslim ___ ceza bana geldi.",
+          "options": [
+            "ettiğim halde",
+            "etmek için",
+            "edince"
+          ],
+          "answer": 0,
+          "explanation": "-DIğI halde — «хотя»."
+        },
+        {
+          "id": "3",
+          "prompt": "Rapor şirket tarafından ___.",
+          "options": [
+            "hazırlatılıyor",
+            "hazırlıyor",
+            "hazırlanıyorum"
+          ],
+          "answer": 0,
+          "explanation": "hazır-la-t-ıl: компания заказывает, отчёт готовится."
+        },
+        {
+          "id": "4",
+          "prompt": "Kaçırılırsa hak kaybedilen süre:",
+          "options": [
+            "hak düşürücü süre",
+            "ek süre",
+            "iş günü"
+          ],
+          "answer": 0,
+          "explanation": "Пресекательный срок."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.19.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "-dığı halde",
+          "options": [
+            "хотя",
+            "приоритет",
+            "рабочий день",
+            "Срок возражения пресекательный."
+          ],
+          "answer": 0,
+          "explanation": "-dığı halde — хотя"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Rapor şirket tarafından hazırlatılıyor.",
+          "options": [
+            "Отчёт готовят по заказу компании.",
+            "Прошу десять рабочих дней дополнительно.",
+            "срок",
+            "продлить"
+          ],
+          "answer": 0,
+          "explanation": "Rapor şirket tarafından hazırlatılıyor. — Отчёт готовят по заказу компании."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "kesinleşmek",
+          "options": [
+            "вступить в силу",
+            "Прошу десять рабочих дней дополнительно.",
+            "дополнительный срок",
+            "продлить"
+          ],
+          "answer": 0,
+          "explanation": "kesinleşmek — вступить в силу"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "süre",
+          "options": [
+            "продлить",
+            "срок",
+            "Отчёт готовят по заказу компании.",
+            "рабочий день"
+          ],
+          "answer": 1,
+          "explanation": "süre — срок"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "eksik evrak",
+          "options": [
+            "Несмотря на мои запросы, отчёт ещё не пришёл.",
+            "недостающие документы",
+            "срок",
+            "возражать, обжаловать"
+          ],
+          "answer": 1,
+          "explanation": "eksik evrak — недостающие документы"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.19.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Süreler ve öncelikler",
+      "description": "Чанкая: дома, по телефону, в офисе",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Radar cezası. Tarihi, aracı teslim ettiğin günden iki gün sonra.",
+            "ru": "Штраф с камеры. Дата — через два дня после того, как ты вернул машину."
+          },
+          "options": [
+            {
+              "tr": "Önce hangisi uzatılamaz, ona bakalım.",
+              "ru": "Сначала посмотрим, какой срок нельзя продлить."
+            },
+            {
+              "tr": "En kısa süre beş gün, önce sigorta.",
+              "ru": "Самый короткий срок — пять дней, значит сначала страховая.",
+              "hint": "Логично, но не всё: пять дней у страховой можно продлить письмом. Сначала спроси: hangisi uzatılamaz?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Önce hangisi uzatılamaz, ona bakalım. — Сначала посмотрим, какой срок нельзя продлить."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Fatura tamam; eksik olan ekspertiz raporu. Rapor şirket tarafından hazırlatılıyor, ama hâlâ gelmedi.",
+            "ru": "Счёт есть; не хватает экспертного отчёта. Отчёт готовят по заказу компании, но его до сих пор нет."
+          },
+          "options": [
+            {
+              "tr": "Raporu iki kez istememe rağmen henüz elime ulaşmadı. On iş günü ek süre talep edebilir miyim?",
+              "ru": "Несмотря на то что я дважды запросил отчёт, он ещё до меня не дошёл. Могу ли я попросить десять рабочих дней дополнительно?"
+            },
+            {
+              "tr": "Yetiştiremem, kusura bakmayın.",
+              "ru": "Не успею, извините.",
+              "hint": "Это звучит как отказ. Скажи, что уже сделал, и назови новый срок: istememe rağmen…; on iş günü ek süre talep ediyorum."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Raporu iki kez istememe rağmen henüz elime ulaşmadı. On iş günü ek süre talep edebilir miyim? — Несмотря на то что я дважды запросил отчёт, он ещё до меня не дошёл. Могу ли я попросить десять рабочих дней дополнительно?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "İtiraz süresi hak düşürücü: kaçırırsan ceza kesinleşir. İkamet için de süre bitmeden başvurman yeter; randevu sonra olabilir.",
+            "ru": "Срок возражения пресекательный: пропустишь — штраф вступит в силу. А для вида на жительство достаточно подать заявку до окончания срока; приём может быть позже."
+          },
+          "options": [
+            {
+              "tr": "Bu hafta itiraz dilekçesi; sigortaya bugün ek süre talebi; ikamet başvurusu hafta sonu online.",
+              "ru": "На этой неделе — возражение; страховой сегодня — просьба о продлении; заявка на ВНЖ — онлайн на выходных."
+            },
+            {
+              "tr": "İkamet en önemli, diğerleri bekleyebilir.",
+              "ru": "ВНЖ важнее всего, остальное подождёт.",
+              "hint": "ВНЖ важен, но у него больше всего времени. А возражение ждать не будет. Сначала то, что uzatılamaz."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bu hafta itiraz dilekçesi; sigortaya bugün ek süre talebi; ikamet başvurusu hafta sonu online. — На этой неделе — возражение; страховой сегодня — просьба о продлении; заявка на ВНЖ — онлайн на выходных."
+        }
+      ],
+      "final": {
+        "tr": "İtiraz süresi hak düşürücü: kaçırırsan ceza kesinleşir. İkamet için de süre bitmeden başvurman yeter; randevu sonra olabilir.",
+        "ru": "Срок возражения пресекательный: пропустишь — штраф вступит в силу. А для вида на жительство достаточно подать заявку до окончания срока; приём может быть позже."
+      },
+      "character": {
+        "name": "Çankaya",
+        "role": "Чанкая: дома, по телефону, в офисе"
+      }
+    },
+    {
+      "id": "d.b2.19.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«eksik evrak» — это…",
+          "options": [
+            "вид на жительство",
+            "официальное вручение",
+            "недостающие документы",
+            "хотя"
+          ],
+          "answer": 2,
+          "explanation": "eksik evrak — недостающие документы"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «пресекательный срок»?",
+          "options": [
+            "iş günü",
+            "yetiştirmek",
+            "hak düşürücü süre",
+            "Önce hangisi uzatılamaz, ona bakalım."
+          ],
+          "answer": 2,
+          "explanation": "hak düşürücü süre — пресекательный срок"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«İtiraz süresi hak düşürücü.» — это…",
+          "options": [
+            "официальное вручение",
+            "Срок возражения пресекательный.",
+            "приоритет",
+            "рабочий день"
+          ],
+          "answer": 1,
+          "explanation": "İtiraz süresi hak düşürücü. — Срок возражения пресекательный."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «возражать, обжаловать»?",
+          "options": [
+            "itiraz etmek",
+            "uzatmak",
+            "On iş günü ek süre talep ediyorum.",
+            "Raporu istememe rağmen henüz gelmedi."
+          ],
+          "answer": 0,
+          "explanation": "itiraz etmek — возражать, обжаловать"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«uzatmak» — это…",
+          "options": [
+            "вид на жительство",
+            "срок",
+            "несмотря на",
+            "продлить"
+          ],
+          "answer": 3,
+          "explanation": "uzatmak — продлить"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.19.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Дополни предложение подходящей формой.",
+      "description": "Cümleyi tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Aracı teslim ___ halde ceza bana geldi.",
+          "answers": [
+            [
+              "ettiğim"
+            ]
+          ],
+          "options": [
+            [
+              "ettiğim",
+              "etmeme",
+              "edip"
+            ]
+          ],
+          "explanation": "-DIğI halde: ettiğim halde."
+        },
+        {
+          "id": "2",
+          "text": "Raporu iki kez ___ rağmen henüz gelmedi.",
+          "answers": [
+            [
+              "istememe"
+            ]
+          ],
+          "options": [
+            [
+              "istememe",
+              "istediğim",
+              "isteyip"
+            ]
+          ],
+          "explanation": "-mAsInA rağmen: istememe rağmen."
+        },
+        {
+          "id": "3",
+          "text": "Süre kısa. ___ rağmen yetiştiririm.",
+          "answers": [
+            [
+              "Buna"
+            ]
+          ],
+          "options": [
+            [
+              "Buna",
+              "Bunu",
+              "Bundan"
+            ]
+          ],
+          "explanation": "buna rağmen — тем не менее."
+        },
+        {
+          "id": "4",
+          "text": "Ekspertiz raporu şirket tarafından ___.",
+          "answers": [
+            [
+              "hazırlatılıyor"
+            ]
+          ],
+          "options": [
+            [
+              "hazırlatılıyor",
+              "hazırlıyor",
+              "hazırlatıyor"
+            ]
+          ],
+          "explanation": "Понудительный + страдательный: hazırla-t-ıl-ıyor."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.19.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "gap_fill",
+      "instruction": "Впиши пропущенное слово.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "İtiraz süresi hak ___ bir süre; uzatılamaz.",
+          "answers": [
+            [
+              "düşürücü"
+            ]
+          ],
+          "explanation": "hak düşürücü süre — пресекательный срок."
+        },
+        {
+          "id": "2",
+          "text": "Teslim ___ ektedir.",
+          "answers": [
+            [
+              "tutanağı"
+            ]
+          ],
+          "explanation": "teslim tutanağı — акт приёма-передачи."
+        },
+        {
+          "id": "3",
+          "text": "On iş günü ek ___ talep ediyorum.",
+          "answers": [
+            [
+              "süre"
+            ]
+          ],
+          "explanation": "ek süre — дополнительный срок."
+        },
+        {
+          "id": "4",
+          "text": "İlk ___ çarşamba gönderirim; son halini pazartesi.",
+          "answers": [
+            [
+              "taslağı"
+            ]
+          ],
+          "explanation": "taslak → taslağı (винительный)."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.19.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Teslim tutanağı ektedir.",
+          "options": [
+            "Акт возврата прилагается.",
+            "Даже если приём позже, могу ли я законно оставаться?",
+            "Отчёт подготовили по заказу.",
+            "окончательная версия"
+          ],
+          "answer": 0,
+          "explanation": "Teslim tutanağı ektedir. — Акт возврата прилагается."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Rapor hazırlatıldı.",
+          "options": [
+            "тем не менее",
+            "Отчёт подготовили по заказу.",
+            "Окончательную версию могу сдать в понедельник.",
+            "Тем не менее черновик пришлю в среду."
+          ],
+          "answer": 1,
+          "explanation": "Rapor hazırlatıldı. — Отчёт подготовили по заказу."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "teslim tutanağı",
+          "options": [
+            "акт приёма-передачи",
+            "Окончательную версию могу сдать в понедельник.",
+            "Акт возврата прилагается.",
+            "суд"
+          ],
+          "answer": 0,
+          "explanation": "teslim tutanağı — акт приёма-передачи"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Randevu sonra olduğu halde yasal olarak kalabilir miyim?",
+          "options": [
+            "законно",
+            "Хотя я вернул машину, штраф оформили на меня.",
+            "приём, запись",
+            "Даже если приём позже, могу ли я законно оставаться?"
+          ],
+          "answer": 3,
+          "explanation": "Randevu sonra olduğu halde yasal olarak kalabilir miyim? — Даже если приём позже, могу ли я законно оставаться?"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "mahkeme",
+          "options": [
+            "заявление",
+            "перенести",
+            "квитанция о заявке",
+            "суд"
+          ],
+          "answer": 3,
+          "explanation": "mahkeme — суд"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.19.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Süreler ve öncelikler",
+      "description": "Чанкая: дома, по телефону, в офисе",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "İzninizin bitmesine yirmi bir gün var. Online başvuruyu süre bitmeden yaparsanız sorun olmaz.",
+            "ru": "До окончания вашего разрешения двадцать один день. Если подадите онлайн-заявку до окончания срока, проблем не будет."
+          },
+          "options": [
+            {
+              "tr": "Randevu, iznim bittikten sonra olduğu halde Türkiye'de yasal olarak kalabilir miyim?",
+              "ru": "Даже если приём будет после окончания разрешения, могу ли я законно оставаться в Турции?"
+            },
+            {
+              "tr": "Randevuyu öne alın lütfen, acil.",
+              "ru": "Перенесите приём пораньше, пожалуйста, срочно.",
+              "hint": "Оператор не может двигать очередь. Спроси о главном: randevu sonra olduğu halde yasal olarak kalabilir miyim?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Randevu, iznim bittikten sonra olduğu halde Türkiye'de yasal olarak kalabilir miyim? — Даже если приём будет после окончания разрешения, могу ли я законно оставаться в Турции?"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Kısa yaz: tarih, gerçek, belge. Duygu yok.",
+            "ru": "Пиши коротко: дата, факт, документ. Никаких эмоций."
+          },
+          "options": [
+            {
+              "tr": "Aracı kiralama şirketine teslim ettiğim halde, teslimden iki gün sonraki radar cezası adıma düzenlenmiştir. Teslim tutanağı ektedir.",
+              "ru": "Хотя я вернул машину прокатной компании, штраф с камеры за дату через два дня после возврата оформлен на моё имя. Акт возврата прилагается."
+            },
+            {
+              "tr": "Bu ceza çok haksız, ben hiç hızlı araba sürmem!",
+              "ru": "Этот штраф очень несправедлив, я никогда не езжу быстро!",
+              "hint": "Эмоции суд не рассматривает. Нужен факт и документ: teslim ettiğim halde…; teslim tutanağı ektedir."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Aracı kiralama şirketine teslim ettiğim halde, teslimden iki gün sonraki radar cezası adıma düzenlenmiştir. Teslim tutanağı ektedir. — Хотя я вернул машину прокатной компании, штраф с камеры за дату через два дня после возврата оформлен на моё имя. Акт возврата прилагается."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Rapor perşembe hazır, değil mi?",
+            "ru": "Отчёт в четверг будет готов, да?"
+          },
+          "options": [
+            {
+              "tr": "Perşembe sabah mahkemeye dilekçe vermem gerekiyor. Buna rağmen ilk taslağı çarşamba akşamı gönderirim; son halini pazartesi teslim edebilirim.",
+              "ru": "В четверг утром мне нужно подать заявление в суд. Тем не менее первый черновик пришлю в среду вечером, а окончательную версию могу сдать в понедельник."
+            },
+            {
+              "tr": "Yetişmez, çok işim var.",
+              "ru": "Не успею, у меня много дел.",
+              "hint": "Без даты и без шага это звучит как отказ. Предложи промежуточный результат и новую дату: buna rağmen taslağı…; pazartesi teslim edebilirim."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Perşembe sabah mahkemeye dilekçe vermem gerekiyor. Buna rağmen ilk taslağı çarşamba akşamı gönderirim; son halini pazartesi teslim edebilirim. — В четверг утром мне нужно подать заявление в суд. Тем не менее первый черновик пришлю в среду вечером, а окончательную версию могу сдать в понедельник."
+        }
+      ],
+      "final": {
+        "tr": "Rapor perşembe hazır, değil mi?",
+        "ru": "Отчёт в четверг будет готов, да?"
+      },
+      "character": {
+        "name": "Çankaya",
+        "role": "Чанкая: дома, по телефону, в офисе"
+      }
+    },
+    {
+      "id": "d.b2.19.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«dilekçe» — это…",
+          "options": [
+            "оформить на имя",
+            "окончательная версия",
+            "суд",
+            "заявление"
+          ],
+          "answer": 3,
+          "explanation": "dilekçe — заявление"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «квитанция о заявке»?",
+          "options": [
+            "başvuru belgesi",
+            "adına düzenlemek",
+            "başvuru",
+            "Teslim tutanağı ektedir."
+          ],
+          "answer": 0,
+          "explanation": "başvuru belgesi — квитанция о заявке"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«mahkeme» — это…",
+          "options": [
+            "черновик",
+            "суд",
+            "заявление",
+            "квитанция о заявке"
+          ],
+          "answer": 1,
+          "explanation": "mahkeme — суд"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «черновик»?",
+          "options": [
+            "yasal olarak",
+            "taslak",
+            "Teslim tutanağı ektedir.",
+            "Buna rağmen taslağı çarşamba gönderirim."
+          ],
+          "answer": 1,
+          "explanation": "taslak — черновик"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Teslim tutanağı ektedir.» — это…",
+          "options": [
+            "Акт возврата прилагается.",
+            "черновик",
+            "в приложении",
+            "быть сделанным по поручению"
+          ],
+          "answer": 0,
+          "explanation": "Teslim tutanağı ektedir. — Акт возврата прилагается."
+        }
+      ]
+    }
+  ]
+}

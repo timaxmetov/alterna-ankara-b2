@@ -1,0 +1,603 @@
+{
+  "topic": "d.b2.20",
+  "exercises": [
+    {
+      "id": "d.b2.20.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши 3–4 предложения для таблички о Дороге львов: длина, статуи, их смысл, кто спроектировал.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Aslanlı Yol için kısa bir tanıtım levhası yazın.",
+          "model": "Aslanlı Yol, 262 metre uzunluğundadır. Yolun iki yanında yirmi dört aslan heykeli yer alır. Hitit sanatından esinlenen heykeller güç ve barışı simgeler. Anıt, mimarlar Emin Onat ve Orhan Arda tarafından tasarlanmıştır.",
+          "answer": "Aslanlı Yol, 262 metre uzunluğundadır. Yolun iki yanında yirmi dört aslan heykeli yer alır. Hitit sanatından esinlenen heykeller güç ve barışı simgeler. Anıt, mimarlar Emin Onat ve Orhan Arda tarafından tasarlanmıştır.",
+          "explanation": "Табличка: -DIr, tarafından, без «я» и эмоций."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.20.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по тексту?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Aslanlı Yol'da yirmi dört aslan heykeli var.",
+          "answer": true,
+          "explanation": "«…yirmi dört aslan heykeli yer alır.»"
+        },
+        {
+          "id": "2",
+          "statement": "Şeref Holü'ndeki lahit asıl mezardır.",
+          "answer": false,
+          "explanation": "Он символический; настоящая камера — под ним."
+        },
+        {
+          "id": "3",
+          "statement": "İnşaat 1953'te tamamlandı.",
+          "answer": true,
+          "explanation": "«1944'te başlanan inşaat 1953'te tamamlanmıştır.»"
+        },
+        {
+          "id": "4",
+          "statement": "Lahdin yanında poz vererek fotoğraf çekilmek normaldir.",
+          "answer": false,
+          "explanation": "Poz vermek uygun görülmüyor."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.20.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "heykel",
+          "options": [
+            "считаться уместным",
+            "статуя",
+            "гробница",
+            "Это мавзолей Ататюрка."
+          ],
+          "answer": 1,
+          "explanation": "heykel — статуя"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "simgelemek",
+          "options": [
+            "Львы навеяны хеттским искусством.",
+            "символизировать",
+            "Будто время остановилось.",
+            "Памятник спроектирован двумя архитекторами."
+          ],
+          "answer": 1,
+          "explanation": "simgelemek — символизировать"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "anıt mezar",
+          "options": [
+            "переносить (тело, прах)",
+            "проектировать",
+            "мавзолей",
+            "тело усопшего"
+          ],
+          "answer": 2,
+          "explanation": "anıt mezar — мавзолей"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "tören",
+          "options": [
+            "церемония",
+            "символизировать",
+            "переносить (тело, прах)",
+            "гробница"
+          ],
+          "answer": 0,
+          "explanation": "tören — церемония"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "lahit",
+          "options": [
+            "саркофаг",
+            "Строительство заняло девять лет.",
+            "Львы навеяны хеттским искусством.",
+            "вдохновиться"
+          ],
+          "answer": 0,
+          "explanation": "lahit — саркофаг"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.20.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Anıtkabir: bellek ve devlet",
+      "description": "Аныткабир, холм Расаттепе",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Aslanlar Hitit sanatından esinlenmiş; güç ve barışı birlikte simgeliyor.",
+            "ru": "Львы навеяны хеттским искусством; они символизируют одновременно силу и мир."
+          },
+          "options": [
+            {
+              "tr": "Burası Türkiye Cumhuriyeti'nin kurucusu Mustafa Kemal Atatürk'ün anıt mezarıdır.",
+              "ru": "Это мавзолей основателя Турецкой Республики Мустафы Кемаля Ататюрка."
+            },
+            {
+              "tr": "Atatürk'ün mezarı işte, şurada.",
+              "ru": "Могила Ататюрка — вон там.",
+              "hint": "Фактически верно, но звучит как в разговоре о соседе. Здесь нужен торжественный регистр: Türkiye Cumhuriyeti'nin kurucusu… anıt mezarı."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Burası Türkiye Cumhuriyeti'nin kurucusu Mustafa Kemal Atatürk'ün anıt mezarıdır. — Это мавзолей основателя Турецкой Республики Мустафы Кемаля Ататюрка."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Ata'nın naaşı 10 Kasım 1953'te buraya nakledildi.",
+            "ru": "Тело Ататюрка перенесли сюда 10 ноября 1953 года."
+          },
+          "options": [
+            {
+              "tr": "Anıt iki mimar tarafından tasarlandı; yapımı dokuz yıl sürdü.",
+              "ru": "Памятник спроектировали два архитектора; строительство заняло девять лет."
+            },
+            {
+              "tr": "İki adam yapmış, dokuz yıl uğraşmışlar.",
+              "ru": "Два мужика построили, девять лет возились.",
+              "hint": "Adam и uğraşmak здесь звучат пренебрежительно. Возьми форму таблички: iki mimar tarafından tasarlandı."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Anıt iki mimar tarafından tasarlandı; yapımı dokuz yıl sürdü. — Памятник спроектировали два архитектора; строительство заняло девять лет."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "İçerisi o kadar sessiz ki sanki zaman durmuş.",
+            "ru": "Внутри так тихо, будто время остановилось."
+          },
+          "options": [
+            {
+              "tr": "Burada poz vererek fotoğraf çekilmek uygun görülmüyor; isterseniz salonu genel olarak çekebilirsiniz.",
+              "ru": "Позировать для фото здесь не принято; если хотите, можно снять зал в целом."
+            },
+            {
+              "tr": "Yasak! Hemen indirin telefonu!",
+              "ru": "Запрещено! Немедленно опустите телефон!",
+              "hint": "Правило верное, но тон резкий — гость смутится. Скажи безлично и предложи вариант: uygun görülmüyor; isterseniz…."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Burada poz vererek fotoğraf çekilmek uygun görülmüyor; isterseniz salonu genel olarak çekebilirsiniz. — Позировать для фото здесь не принято; если хотите, можно снять зал в целом."
+        }
+      ],
+      "final": {
+        "tr": "İçerisi o kadar sessiz ki sanki zaman durmuş.",
+        "ru": "Внутри так тихо, будто время остановилось."
+      },
+      "character": {
+        "name": "Anıtkabir, Rasattepe",
+        "role": "Аныткабир, холм Расаттепе"
+      }
+    },
+    {
+      "id": "d.b2.20.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Anıt iki mimar tarafından tasarlanmıştır.» — это…",
+          "options": [
+            "Львы навеяны хеттским искусством.",
+            "уважение",
+            "Памятник спроектирован двумя архитекторами.",
+            "мавзолей"
+          ],
+          "answer": 2,
+          "explanation": "Anıt iki mimar tarafından tasarlanmıştır. — Памятник спроектирован двумя архитекторами."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Burada poz vermek uygun görülmüyor.» — это…",
+          "options": [
+            "проектировать",
+            "переносить (тело, прах)",
+            "Позировать здесь не принято.",
+            "позировать"
+          ],
+          "answer": 2,
+          "explanation": "Burada poz vermek uygun görülmüyor. — Позировать здесь не принято."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Burası Atatürk'ün anıt mezarıdır.» — это…",
+          "options": [
+            "Позировать здесь не принято.",
+            "Львы навеяны хеттским искусством.",
+            "считаться уместным",
+            "Это мавзолей Ататюрка."
+          ],
+          "answer": 3,
+          "explanation": "Burası Atatürk'ün anıt mezarıdır. — Это мавзолей Ататюрка."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Sanki zaman durmuş gibi.» — это…",
+          "options": [
+            "Великий вождь",
+            "Позировать здесь не принято.",
+            "Львы навеяны хеттским искусством.",
+            "Будто время остановилось."
+          ],
+          "answer": 3,
+          "explanation": "Sanki zaman durmuş gibi. — Будто время остановилось."
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«lahit» — это…",
+          "options": [
+            "статуя",
+            "Памятник спроектирован двумя архитекторами.",
+            "Львы навеяны хеттским искусством.",
+            "саркофаг"
+          ],
+          "answer": 3,
+          "explanation": "lahit — саркофаг"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.20.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по аудиогиду и разговору?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Müzede Kurtuluş Savaşı'ndan Cumhuriyet'in ilanına kadar olan süreç anlatılıyor.",
+          "answer": true,
+          "explanation": "«…başlamasından Cumhuriyet'in ilanına kadar uzanan süreç anlatılmaktadır.»"
+        },
+        {
+          "id": "2",
+          "statement": "Atatürk 1953'te vefat etti.",
+          "answer": false,
+          "explanation": "В 1938-м; в 1953-м тело перенесли в мавзолей."
+        },
+        {
+          "id": "3",
+          "statement": "10 Kasım'da saat 09.05'te siren çalınır.",
+          "answer": true,
+          "explanation": "По всей стране, каждый год."
+        },
+        {
+          "id": "4",
+          "statement": "Selin Hanım uzun ve duygusal bir yazı istiyor.",
+          "answer": false,
+          "explanation": "«Kısa ve saygılı olsun.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.20.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Ответь на вопросы полным предложением в торжественном регистре.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Anıtkabir kimler tarafından tasarlandı?",
+          "model": "Anıtkabir, mimarlar Emin Onat ve Orhan Arda tarafından tasarlandı.",
+          "answer": "Anıtkabir, mimarlar Emin Onat ve Orhan Arda tarafından tasarlandı.",
+          "explanation": "tarafından + страдательный."
+        },
+        {
+          "id": "2",
+          "task": "10 Kasım'da saat 09.05'te ne olur?",
+          "model": "Tüm ülkede siren çalınır ve saygı duruşunda bulunulur.",
+          "answer": "Tüm ülkede siren çalınır ve saygı duruşunda bulunulur.",
+          "explanation": "Безличный страдательный: çalınır, bulunulur."
+        },
+        {
+          "id": "3",
+          "task": "Bülten yazısı nasıl başlamalı?",
+          "model": "Heyet, Anıtkabir'i ziyaret ederek Ulu Önder'in huzurunda saygı duruşunda bulundu.",
+          "answer": "Heyet, Anıtkabir'i ziyaret ederek Ulu Önder'in huzurunda saygı duruşunda bulundu.",
+          "explanation": "Кто, где, что — в одном предложении."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.20.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "siren çalmak",
+          "options": [
+            "традиция",
+            "выставлять",
+            "звучать (о сирене)",
+            "Проходит минута молчания."
+          ],
+          "answer": 2,
+          "explanation": "siren çalmak — звучать (о сирене)"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Heyet, Ulu Önder'in huzurunda saygı duruşunda bulundu.",
+          "options": [
+            "минута молчания",
+            "Ататюрк скончался 10 ноября 1938 года.",
+            "шевелиться",
+            "Делегация почтила память Великого вождя минутой молчания."
+          ],
+          "answer": 3,
+          "explanation": "Heyet, Ulu Önder'in huzurunda saygı duruşunda bulundu. — Делегация почтила память Великого вождя минутой молчания."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Saygı duruşunda bulunulur.",
+          "options": [
+            "Проходит минута молчания.",
+            "Выставлены книги, которые читал Ататюрк.",
+            "традиция",
+            "делегация"
+          ],
+          "answer": 0,
+          "explanation": "Saygı duruşunda bulunulur. — Проходит минута молчания."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "nöbet değişimi",
+          "options": [
+            "скончаться",
+            "Теперь этот визит станет традицией.",
+            "смена караула",
+            "Проходит минута молчания."
+          ],
+          "answer": 2,
+          "explanation": "nöbet değişimi — смена караула"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Artık bu ziyaret bir gelenek olacak.",
+          "options": [
+            "рассылка, бюллетень",
+            "путь до провозглашения Республики",
+            "Теперь этот визит станет традицией.",
+            "провозглашение"
+          ],
+          "answer": 2,
+          "explanation": "Artık bu ziyaret bir gelenek olacak. — Теперь этот визит станет традицией."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.20.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Anıtkabir: bellek ve devlet",
+      "description": "Аныткабир, холм Расаттепе",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Ata'nın kişisel eşyaları, kendisi tarafından okunan kitaplarla birlikte sergilenmektedir.",
+            "ru": "Личные вещи Ататюрка выставлены вместе с книгами, которые он читал."
+          },
+          "options": [
+            {
+              "tr": "Burada Atatürk'ün kişisel eşyaları ve okuduğu kitaplar sergileniyor.",
+              "ru": "Здесь выставлены личные вещи Ататюрка и книги, которые он читал."
+            },
+            {
+              "tr": "Bakın, adamın eşyaları falan.",
+              "ru": "Смотрите, его вещички всякие.",
+              "hint": "Adam и falan здесь неуместны. Перескажи короче, но в том же регистре: kişisel eşyaları ve okuduğu kitaplar."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Burada Atatürk'ün kişisel eşyaları ve okuduğu kitaplar sergileniyor. — Здесь выставлены личные вещи Ататюрка и книги, которые он читал."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Askerler hiç kıpırdamıyor. Sanki heykel gibiler.",
+            "ru": "Солдаты совсем не двигаются. Будто статуи."
+          },
+          "options": [
+            {
+              "tr": "Atatürk 10 Kasım 1938'de saat 09.05'te vefat etti. Her yıl o saatte tüm ülkede siren çalınır ve saygı duruşunda bulunulur.",
+              "ru": "Ататюрк скончался 10 ноября 1938 года в 09:05. Каждый год в этот час по всей стране звучат сирены и проходит минута молчания."
+            },
+            {
+              "tr": "O saatte öldü, o yüzden saatler durmuş.",
+              "ru": "Он в это время умер, поэтому часы стоят.",
+              "hint": "Öldü здесь звучит слишком буднично. Скажи vefat etti и объясни ритуал: siren çalınır, saygı duruşunda bulunulur."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Atatürk 10 Kasım 1938'de saat 09.05'te vefat etti. Her yıl o saatte tüm ülkede siren çalınır ve saygı duruşunda bulunulur. — Ататюрк скончался 10 ноября 1938 года в 09:05. Каждый год в этот час по всей стране звучат сирены и проходит минута молчания."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Kısa ve saygılı olsun: ne yaptık, ne gördük, ne hissettik.",
+            "ru": "Пусть будет коротко и уважительно: что сделали, что увидели, что почувствовали."
+          },
+          "options": [
+            {
+              "tr": "Şirketimizi ziyaret eden heyet, 20 Mart Cumartesi günü Anıtkabir'i ziyaret ederek Ulu Önder'in huzurunda saygı duruşunda bulundu.",
+              "ru": "Делегация, посетившая нашу компанию, в субботу 20 марта побывала в Аныткабире и почтила память Великого вождя минутой молчания."
+            },
+            {
+              "tr": "Cumartesi misafirlerle Anıtkabir'e gittik, çok güzeldi!",
+              "ru": "В субботу сходили с гостями в Аныткабир, было классно!",
+              "hint": "Для соцсетей — пожалуйста, для рассылки — нет. Начни с фактов и в торжественном тоне: heyet… ziyaret ederek saygı duruşunda bulundu."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Şirketimizi ziyaret eden heyet, 20 Mart Cumartesi günü Anıtkabir'i ziyaret ederek Ulu Önder'in huzurunda saygı duruşunda bulundu. — Делегация, посетившая нашу компанию, в субботу 20 марта побывала в Аныткабире и почтила память Великого вождя минутой молчания."
+        }
+      ],
+      "final": {
+        "tr": "Kısa ve saygılı olsun: ne yaptık, ne gördük, ne hissettik.",
+        "ru": "Пусть будет коротко и уважительно: что сделали, что увидели, что почувствовали."
+      },
+      "character": {
+        "name": "Anıtkabir, Rasattepe",
+        "role": "Аныткабир, холм Расаттепе"
+      }
+    },
+    {
+      "id": "d.b2.20.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«heyet» — это…",
+          "options": [
+            "Делегация почтила память Великого вождя минутой молчания.",
+            "шевелиться",
+            "делегация",
+            "Ататюрк скончался 10 ноября 1938 года."
+          ],
+          "answer": 2,
+          "explanation": "heyet — делегация"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «рассылка, бюллетень»?",
+          "options": [
+            "Atatürk'ün okuduğu kitaplar sergileniyor.",
+            "nöbet değişimi",
+            "bülten",
+            "gelenek"
+          ],
+          "answer": 2,
+          "explanation": "bülten — рассылка, бюллетень"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«saygı duruşu» — это…",
+          "options": [
+            "рассылка, бюллетень",
+            "Война за независимость",
+            "минута молчания",
+            "Проходит минута молчания."
+          ],
+          "answer": 2,
+          "explanation": "saygı duruşu — минута молчания"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «смена караула»?",
+          "options": [
+            "sesli rehber",
+            "çelenk",
+            "nöbet değişimi",
+            "vefat etmek"
+          ],
+          "answer": 2,
+          "explanation": "nöbet değişimi — смена караула"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Heyet, Ulu Önder'in huzurunda saygı duruşunda bulundu.» — это…",
+          "options": [
+            "Делегация почтила память Великого вождя минутой молчания.",
+            "перед лицом",
+            "смена караула",
+            "венок"
+          ],
+          "answer": 0,
+          "explanation": "Heyet, Ulu Önder'in huzurunda saygı duruşunda bulundu. — Делегация почтила память Великого вождя минутой молчания."
+        }
+      ]
+    }
+  ]
+}

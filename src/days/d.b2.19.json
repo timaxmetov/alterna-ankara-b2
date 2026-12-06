@@ -1,0 +1,329 @@
+{
+  "id": "d.b2.19",
+  "day": 19,
+  "title_ru": "Сроки и приоритеты",
+  "title_tr": "Süreler ve öncelikler",
+  "place_ru": "Чанкая: дома, по телефону, в офисе",
+  "place_tr": "Çankaya",
+  "can_do": "Я могу обсуждать сроки, просить о переносе и расставлять приоритеты.",
+  "design": { "name": "b2-sure", "accent": "#0d5c63" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Понедельник, вечер. На кухонном столе три письма: страховая ждёт документы 5 дней, на штраф можно возразить в течение 15, вид на жительство истекает через 23. Все три сразу не успеть. Дениз берёт ручку: «Önce hangisi?»",
+      "can_do": "Я могу разложить сроки по важности и попросить продление так, чтобы это звучало как план.",
+      "opener": {
+        "skills": ["Расставить три срока по приоритету", "Попросить дополнительное время", "Сказать «вопреки» и «хотя»"],
+        "grammar": ["-mAsInA rağmen: несмотря на", "-DIğI halde: хотя", "hazırlatılıyor: делают по заказу"],
+        "words": ["срок и продление", "возражение на штраф", "вид на жительство"]
+      },
+      "prep": { "q": "Какие сроки бывают у иностранца в Турции? Нажми на знакомые слова.", "chips": ["süre", "ikamet", "ceza", "itiraz", "randevu", "evrak"] },
+      "culture": "В турецком праве есть [[hak düşürücü süre|пресекательный срок]]: если пропустил, право потеряно, продлить нельзя. Срок на возражение против штрафа — из таких. А сроки страховых и ведомств часто можно сдвинуть письменной просьбой.",
+      "chapters": [
+        {
+          "time": "Pazartesi 20:00 · Mutfak",
+          "title": "Три письма на столе",
+          "caption": "Дениз раскладывает конверты по порядку.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Bak: sigorta beş iş günü içinde eksik evrak istiyor, trafik cezası on beş gün içinde itiraz edilebilir, ikametin de yirmi üç gün sonra bitiyor.", "ru": "Смотри: страховая за пять рабочих дней хочет недостающие документы, на штраф можно возразить в течение пятнадцати дней, а вид на жительство заканчивается через двадцать три дня." } },
+            { "b": { "who": "Sen", "tr": "Ceza da ne? Aracı Aralık'ta zamanında teslim ettim.", "ru": "А штраф-то откуда? Машину я вернул в декабре вовремя." } },
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Radar cezası. Tarihi, aracı teslim ettiğin günden iki gün sonra.", "ru": "Штраф с камеры. Дата — через два дня после того, как ты вернул машину." } },
+            { "choice": {
+                "q": "С чего начать?",
+                "opts": [
+                  { "tr": "Önce hangisi uzatılamaz, ona bakalım.", "ru": "Сначала посмотрим, какой срок нельзя продлить.", "ok": true, "then": "Дениз кивает: «Doğru soru.» Приоритет решает не цифра дней, а цена пропуска." },
+                  { "tr": "En kısa süre beş gün, önce sigorta.", "ru": "Самый короткий срок — пять дней, значит сначала страховая.", "ok": false, "then": "Логично, но не всё: пять дней у страховой можно продлить письмом. Сначала спроси: *hangisi uzatılamaz?*" }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Сколько дней осталось", "unit": "дн.", "total": false, "hint": "Короткий срок не всегда самый важный: смотри, что из этого можно продлить.", "items": [["Страховая: документы", 5, "Рабочие дни. Продление — по письменной просьбе."], ["Возражение на штраф", 15, "Пресекательный срок: не продлевается."], ["Вид на жительство", 23, "Подать заявку нужно до окончания срока."]] } },
+            { "quirk": "*Tebliğ* — официальное вручение документа. Срок на возражение считают от *tebliğ tarihi*, а не от даты штрафа." }
+          ]
+        },
+        {
+          "time": "Salı 10:00 · Gökhan'la telefon",
+          "title": "Продление у страховой",
+          "caption": "Не хватает отчёта эксперта о протечке.",
+          "blocks": [
+            { "b": { "who": "Acente Gökhan", "ava": "AG", "tr": "Fatura tamam; eksik olan ekspertiz raporu. Rapor şirket tarafından hazırlatılıyor, ama hâlâ gelmedi.", "ru": "Счёт есть; не хватает экспертного отчёта. Отчёт готовят по заказу компании, но его до сих пор нет." } },
+            { "choice": {
+                "q": "Как попросить продление?",
+                "opts": [
+                  { "tr": "Raporu iki kez istememe rağmen henüz elime ulaşmadı. On iş günü ek süre talep edebilir miyim?", "ru": "Несмотря на то что я дважды запросил отчёт, он ещё до меня не дошёл. Могу ли я попросить десять рабочих дней дополнительно?", "ok": true, "then": "Гёкхан: «Yazılı gönderin, onaylatırım.» Ты показал, что действовал, и назвал конкретный срок — продление пишут за минуту." },
+                  { "tr": "Yetiştiremem, kusura bakmayın.", "ru": "Не успею, извините.", "ok": false, "then": "Это звучит как отказ. Скажи, что уже сделал, и назови новый срок: *istememe rağmen…; on iş günü ek süre talep ediyorum*." }
+                ]
+            } },
+            { "b": { "who": "Acente Gökhan", "ava": "AG", "tr": "Tamam. Dilekçeyi bugün gönderirseniz süre uzatılır; dosya kapatılmaz.", "ru": "Хорошо. Если пришлёте заявление сегодня, срок продлят; дело не закроют." } },
+            { "note": { "h": "несмотря на: -mAsInA rağmen", "text": "[[istememe rağmen|несмотря на то что я просил]] — отглагольное имя *-mA* + принадлежность + дательный + *rağmen*. С существительным проще: *yağmura rağmen*.", "ex": [["Aramama rağmen kimse açmadı.", "Хотя я звонил, никто не взял трубку."], ["Gecikmeye rağmen dosya açık.", "Несмотря на задержку, дело открыто."]] } },
+            { "quirk": "*Hazırlatmak* — поручить кому-то подготовить. *Hazırlatılıyor* — «его готовят по заказу»: сам заказчик не пишет, а заказывает." }
+          ]
+        },
+        {
+          "time": "Salı 21:00 · Plan",
+          "title": "Что нельзя продлить",
+          "caption": "Дениз рисует план на обороте конверта.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "İtiraz süresi hak düşürücü: kaçırırsan ceza kesinleşir. İkamet için de süre bitmeden başvurman yeter; randevu sonra olabilir.", "ru": "Срок возражения пресекательный: пропустишь — штраф вступит в силу. А для вида на жительство достаточно подать заявку до окончания срока; приём может быть позже." } },
+            { "choice": {
+                "q": "Какой порядок выбрать?",
+                "opts": [
+                  { "tr": "Bu hafta itiraz dilekçesi; sigortaya bugün ek süre talebi; ikamet başvurusu hafta sonu online.", "ru": "На этой неделе — возражение; страховой сегодня — просьба о продлении; заявка на ВНЖ — онлайн на выходных.", "ok": true, "then": "Три срока, три шага, у каждого день. «İşte plan bu», — Дениз прикрепляет конверт магнитом к холодильнику." },
+                  { "tr": "İkamet en önemli, diğerleri bekleyebilir.", "ru": "ВНЖ важнее всего, остальное подождёт.", "ok": false, "then": "ВНЖ важен, но у него больше всего времени. А возражение ждать не будет. Сначала то, что *uzatılamaz*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Можно ли сдвинуть срок", "left": "легко", "right": "никак",
+                "items": [
+                  { "tr": "Randevu tarihi", "ru": "дата приёма", "pos": 6, "note": "Меняется в системе." },
+                  { "tr": "Sigorta evrakı", "ru": "документы для страховой", "pos": 34, "note": "Продление — по письму." },
+                  { "tr": "İkamet başvurusu", "ru": "заявка на ВНЖ", "pos": 70, "note": "Только до окончания срока." },
+                  { "tr": "Cezaya itiraz", "ru": "возражение на штраф", "pos": 96, "note": "Пресекательный срок." }
+                ]
+            } },
+            { "note": { "h": "хотя: -DIğI halde", "text": "[[teslim ettiğim halde|хотя я сдал]] — причастие *-DIk* + принадлежность + *halde*. Это противоречие фактов: одно случилось, а другое — вопреки ему.", "ex": [["Aracı teslim ettiğim halde ceza bana geldi.", "Хотя я вернул машину, штраф пришёл мне."], ["Süre dolmadığı halde dosya kapatıldı.", "Хотя срок не истёк, дело закрыли."]] } },
+            { "quirk": "*Kesinleşmek* — вступить в силу окончательно. *Ceza kesinleşti* — штраф больше не оспорить." }
+          ]
+        }
+      ],
+      "end": "Три срока разложены не по числу дней, а по цене пропуска: возражение — пресекательное, страховой — продление письмом, ВНЖ — заявка до окончания срока. Во второй части — звонки, возражение и разговор с начальницей.",
+      "goals": [
+        ["Önce hangisi uzatılamaz, ona bakalım.", "Сначала посмотрим, что нельзя продлить."],
+        ["Raporu istememe rağmen henüz gelmedi.", "Несмотря на мои запросы, отчёт ещё не пришёл."],
+        ["On iş günü ek süre talep ediyorum.", "Прошу десять рабочих дней дополнительно."],
+        ["Rapor şirket tarafından hazırlatılıyor.", "Отчёт готовят по заказу компании."],
+        ["İtiraz süresi hak düşürücü.", "Срок возражения пресекательный."],
+        ["Aracı teslim ettiğim halde ceza bana geldi.", "Хотя я вернул машину, штраф пришёл мне."]
+      ],
+      "words": [
+        ["süre", "срок"],
+        ["iş günü", "рабочий день"],
+        ["ek süre", "дополнительный срок"],
+        ["uzatmak", "продлить"],
+        ["öncelik", "приоритет"],
+        ["eksik evrak", "недостающие документы"],
+        ["itiraz etmek", "возражать, обжаловать"],
+        ["hak düşürücü süre", "пресекательный срок"],
+        ["kesinleşmek", "вступить в силу"],
+        ["tebliğ", "официальное вручение"],
+        ["ikamet izni", "вид на жительство"],
+        ["yetiştirmek", "успеть к сроку"],
+        ["-masına rağmen", "несмотря на"],
+        ["-dığı halde", "хотя"]
+      ],
+      "yasiz": {
+        "tr": "Birkaç iş aynı anda gelince neye göre sıralarsın?",
+        "ru": "Когда несколько дел сразу, по какому принципу ты их выстраиваешь?",
+        "model": "Önce kaçırırsam geri dönüşü olmayan işe bakarım. Kısa süreli olmasına rağmen ertelenebilen işi sonra yaparım."
+      },
+      "grammar": {
+        "title": "Вопреки и хотя",
+        "viz": [
+          { "type": "steps", "title": "Как сказать «не успеваю» как план", "steps": [
+            { "label": "Что сделал", "tr": "Raporu iki kez istedim.", "hl": "iki kez", "ru": "Я дважды запросил отчёт.", "note": "Сначала — действие." },
+            { "label": "Вопреки", "tr": "İstememe rağmen gelmedi.", "hl": "rağmen", "ru": "Несмотря на запросы, он не пришёл.", "note": "-mAsInA rağmen." },
+            { "label": "Просьба", "tr": "On iş günü ek süre talep ediyorum.", "hl": "ek süre", "ru": "Прошу десять рабочих дней дополнительно.", "note": "Конкретный срок." },
+            { "label": "Обещание", "tr": "Rapor gelir gelmez gönderirim.", "hl": "gelir gelmez", "ru": "Как только отчёт придёт, сразу пришлю.", "note": "Показывает план." }
+          ] },
+          { "type": "flow", "title": "rağmen или halde?", "start": "q", "nodes": {
+            "q": { "q": "Что перед словом?", "opts": [{ "label": "Существительное", "to": "isim" }, { "label": "Глагол: действие", "to": "masina" }, { "label": "Глагол: факт-противоречие", "to": "halde" }, { "label": "Целое предложение", "to": "ragmen" }] },
+            "isim": { "tr": "Gecikmeye rağmen dosya açık.", "ru": "Несмотря на задержку, дело открыто.", "note": "сущ. + -A rağmen." },
+            "masina": { "tr": "Aramama rağmen açmadılar.", "ru": "Хотя я звонил, не ответили.", "note": "-mAsInA rağmen." },
+            "halde": { "tr": "Teslim ettiğim halde ceza geldi.", "ru": "Хотя я сдал машину, штраф пришёл.", "note": "-DIğI halde." },
+            "ragmen": { "tr": "Süre kısa. Buna rağmen yetiştiririm.", "ru": "Срок короткий. Тем не менее успею.", "note": "buna rağmen — тем не менее." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Telefon · Sigorta acentesi", "seconds": 60,
+        "situation": "Страховая ждёт отчёт эксперта через пять дней, а его ещё нет.",
+        "goal": "Объяснить задержку и попросить конкретное продление.",
+        "steps": ["Скажи, что уже сделал.", "Объясни задержку через rağmen.", "Попроси конкретный срок.", "Пообещай следующий шаг."],
+        "model": [
+          ["Acente Gökhan", "Ekspertiz raporu hâlâ eksik.", "Экспертного отчёта всё ещё нет."],
+          ["Sen", "Raporu iki kez istedim.", "Я дважды его запрашивал."],
+          ["Sen", "İstememe rağmen henüz elime ulaşmadı.", "Несмотря на это, он до меня ещё не дошёл."],
+          ["Sen", "On iş günü ek süre talep edebilir miyim?", "Могу ли я попросить десять рабочих дней дополнительно?"],
+          ["Acente Gökhan", "Yazılı gönderin, onaylatırım.", "Пришлите письменно, я согласую."],
+          ["Sen", "Bugün gönderiyorum; rapor gelir gelmez de iletirim.", "Отправляю сегодня, а отчёт перешлю сразу, как придёт."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Три срока", "items": [["Önce hangisi uzatılamaz?", "приоритет"], ["İstememe rağmen gelmedi.", "задержка"], ["Ek süre talep ediyorum.", "продление"], ["Teslim ettiğim halde…", "противоречие"]] }
+      ],
+      "practice": [
+        {
+          "kit": "answer", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 2,
+          "instruction": "Ответь на вопросы по истории полным предложением.",
+          "items": [
+            { "id": "1", "task": "Hangi süre uzatılamaz ve neden?", "model": "İtiraz süresi uzatılamaz, çünkü hak düşürücü bir süre.", "answer": "İtiraz süresi uzatılamaz, çünkü hak düşürücü bir süre.", "explanation": "hak düşürücü süre — пропуск лишает права." },
+            { "id": "2", "task": "Sigorta neden ek süre veriyor?", "model": "Raporu istememe rağmen henüz gelmediği için ek süre veriyor.", "answer": "Raporu istememe rağmen henüz gelmediği için ek süre veriyor.", "explanation": "-mAsInA rağmen + -DIğI için." },
+            { "id": "3", "task": "Ceza neden haksız?", "model": "Aracı teslim ettiğim halde ceza bana geldi; cezanın tarihi teslimden sonra.", "answer": "Aracı teslim ettiğim halde ceza bana geldi; cezanın tarihi teslimden sonra.", "explanation": "-DIğI halde — факт против факта." }
+          ]
+        },
+        {
+          "kit": "mc", "rubric": "Doğru seçeneği bulalım.", "type": "multiple_choice", "difficulty": 2,
+          "instruction": "Выбери правильный вариант.",
+          "items": [
+            { "id": "1", "prompt": "Raporu ___ henüz gelmedi.", "options": ["istememe rağmen", "istediğim için", "isteyince"], "answer": 0, "explanation": "Противопоставление: просил, а не пришло → rağmen." },
+            { "id": "2", "prompt": "Aracı teslim ___ ceza bana geldi.", "options": ["ettiğim halde", "etmek için", "edince"], "answer": 0, "explanation": "-DIğI halde — «хотя»." },
+            { "id": "3", "prompt": "Rapor şirket tarafından ___.", "options": ["hazırlatılıyor", "hazırlıyor", "hazırlanıyorum"], "answer": 0, "explanation": "hazır-la-t-ıl: компания заказывает, отчёт готовится." },
+            { "id": "4", "prompt": "Kaçırılırsa hak kaybedilen süre:", "options": ["hak düşürücü süre", "ek süre", "iş günü"], "answer": 0, "explanation": "Пресекательный срок." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Среда. Два звонка и один разговор: миграционная служба, текст возражения в суд и начальница, которой нужен отчёт в четверг. Сказать «не успеваю» трижды — и каждый раз так, чтобы это звучало как план.",
+      "can_do": "Я могу договориться о новых сроках по трём обращениям и объяснить, почему.",
+      "opener": {
+        "skills": ["Уточнить сроки по телефону", "Изложить возражение письменно", "Перенести рабочий срок"],
+        "grammar": ["yaptırılmak: двойной залог", "-DIğI halde в письме", "buna rağmen"],
+        "words": ["заявка и приём", "возражение", "перенос срока"]
+      },
+      "prep": { "q": "Что скажешь начальнице, если не успеваешь? Нажми на знакомые слова.", "chips": ["erteleme", "pazartesi", "izin", "rapor", "öncelik", "plan"] },
+      "culture": "Турецкий офис ценит, когда о переносе говорят заранее и с новой датой. «[[Perşembe yerine pazartesi teslim edebilirim|могу сдать в понедельник вместо четверга]]» звучит как план. «Не успею» без даты звучит как проблема.",
+      "chapters": [
+        {
+          "time": "Çarşamba 09:00 · YİMER 157",
+          "title": "Приём через месяц",
+          "caption": "Звонок на горячую линию миграционной службы.",
+          "blocks": [
+            { "b": { "who": "Operatör", "ava": "OP", "tr": "İzninizin bitmesine yirmi bir gün var. Online başvuruyu süre bitmeden yaparsanız sorun olmaz.", "ru": "До окончания вашего разрешения двадцать один день. Если подадите онлайн-заявку до окончания срока, проблем не будет." } },
+            { "b": { "who": "Sen", "tr": "Ama sistemde ilk boş randevu otuz gün sonra.", "ru": "Но в системе первый свободный приём — через тридцать дней." } },
+            { "choice": {
+                "q": "Что уточнить?",
+                "opts": [
+                  { "tr": "Randevu, iznim bittikten sonra olduğu halde Türkiye'de yasal olarak kalabilir miyim?", "ru": "Даже если приём будет после окончания разрешения, могу ли я законно оставаться в Турции?", "ok": true, "then": "«Evet. Başvuru belgeniz geçici olarak geçerlidir.» Один точный вопрос снял главный страх." },
+                  { "tr": "Randevuyu öne alın lütfen, acil.", "ru": "Перенесите приём пораньше, пожалуйста, срочно.", "ok": false, "then": "Оператор не может двигать очередь. Спроси о главном: *randevu sonra olduğu halde yasal olarak kalabilir miyim?*" }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Даты ВНЖ", "unit": "дн.", "total": false, "hint": "Приём позже окончания разрешения — нормально, если заявка подана вовремя.", "items": [["Заявка онлайн", 4, "В субботу — через четыре дня."], ["Конец разрешения", 21, "Заявка должна быть раньше."], ["Приём в миграционной", 30, "Квитанция о заявке действует до этого дня."]] } },
+            { "quirk": "*Başvuru belgesi* — квитанция о поданной заявке. Её держат при себе до приёма." }
+          ]
+        },
+        {
+          "time": "Çarşamba 13:00 · İtiraz dilekçesi",
+          "title": "Возражение в суд",
+          "caption": "Дениз диктует, ты печатаешь.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Kısa yaz: tarih, gerçek, belge. Duygu yok.", "ru": "Пиши коротко: дата, факт, документ. Никаких эмоций." } },
+            { "choice": {
+                "q": "Какая фраза для возражения?",
+                "opts": [
+                  { "tr": "Aracı kiralama şirketine teslim ettiğim halde, teslimden iki gün sonraki radar cezası adıma düzenlenmiştir. Teslim tutanağı ektedir.", "ru": "Хотя я вернул машину прокатной компании, штраф с камеры за дату через два дня после возврата оформлен на моё имя. Акт возврата прилагается.", "ok": true, "then": "Дата, факт, документ — в одном предложении. Дениз: «Hâkim bunu iki dakikada okur.»" },
+                  { "tr": "Bu ceza çok haksız, ben hiç hızlı araba sürmem!", "ru": "Этот штраф очень несправедлив, я никогда не езжу быстро!", "ok": false, "then": "Эмоции суд не рассматривает. Нужен факт и документ: *teslim ettiğim halde…; teslim tutanağı ektedir*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "düzenletildi", "ru": "было оформлено (по поручению)", "parts": [["düzen", "порядок", "корень"], ["le", "делать", "глагол из имени"], ["t", "заставить", "понудительный"], ["il", "быть сделанным", "страдательный"], ["di", "было", "прошедшее"]] } },
+            { "note": { "h": "двойной залог", "text": "[[yaptırıldı|было сделано по чьему-то поручению]] — понудительный *-DIr/-t* + страдательный *-Il*. Кто-то поручил, кто-то сделал, а исполнителя не называют.", "ex": [["Rapor hazırlatıldı.", "Отчёт подготовили по заказу."], ["Araç yıkatıldı.", "Машину отдали помыть."]] } },
+            { "quirk": "*Tutanak* — акт, протокол. *Teslim tutanağı* — акт приёма-передачи: главный документ возражения." }
+          ]
+        },
+        {
+          "time": "Çarşamba 16:00 · Ofis",
+          "title": "Отчёт не в четверг",
+          "caption": "Начальница Селин-ханым ждёт квартальный отчёт.",
+          "blocks": [
+            { "b": { "who": "Selin Hanım", "ava": "SH", "tr": "Rapor perşembe hazır, değil mi?", "ru": "Отчёт в четверг будет готов, да?" } },
+            { "choice": {
+                "q": "Как перенести срок?",
+                "opts": [
+                  { "tr": "Perşembe sabah mahkemeye dilekçe vermem gerekiyor. Buna rağmen ilk taslağı çarşamba akşamı gönderirim; son halini pazartesi teslim edebilirim.", "ru": "В четверг утром мне нужно подать заявление в суд. Тем не менее первый черновик пришлю в среду вечером, а окончательную версию могу сдать в понедельник.", "ok": true, "then": "Селин-ханым: «Taslak yeterli, pazartesi olur.» Причина, промежуточный шаг, новая дата — перенос звучит как план." },
+                  { "tr": "Yetişmez, çok işim var.", "ru": "Не успею, у меня много дел.", "ok": false, "then": "Без даты и без шага это звучит как отказ. Предложи промежуточный результат и новую дату: *buna rağmen taslağı…; pazartesi teslim edebilirim*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Неделя после переговоров", "unit": "ч", "hint": "Три обращения уложились в неделю, и в четверг утром время ушло на суд.", "items": [["Возражение: суд", 3, "Четверг утром."], ["Заявление в страховую", 1, "Вторник, отправлено."], ["Заявка на ВНЖ", 2, "Суббота, онлайн."], ["Черновик отчёта", 4, "Среда вечером."]] } },
+            { "quirk": "*Taslak* — черновик. *Son hal* — окончательная версия. «Taslağı göndereyim» — лучший способ выиграть время." }
+          ]
+        }
+      ],
+      "end": "Три обращения — три новых договорённости: ВНЖ подаётся онлайн, а приём через месяц законен; возражение — дата, факт, документ; отчёт — черновик в среду, финал в понедельник. «Не успеваю» превратилось в план.",
+      "goals": [
+        ["Randevu sonra olduğu halde yasal olarak kalabilir miyim?", "Даже если приём позже, могу ли я законно оставаться?"],
+        ["Aracı teslim ettiğim halde ceza adıma düzenlenmiştir.", "Хотя я вернул машину, штраф оформили на меня."],
+        ["Teslim tutanağı ektedir.", "Акт возврата прилагается."],
+        ["Rapor hazırlatıldı.", "Отчёт подготовили по заказу."],
+        ["Buna rağmen taslağı çarşamba gönderirim.", "Тем не менее черновик пришлю в среду."],
+        ["Son halini pazartesi teslim edebilirim.", "Окончательную версию могу сдать в понедельник."]
+      ],
+      "words": [
+        ["başvuru", "заявка"],
+        ["başvuru belgesi", "квитанция о заявке"],
+        ["randevu", "приём, запись"],
+        ["yasal olarak", "законно"],
+        ["dilekçe", "заявление"],
+        ["teslim tutanağı", "акт приёма-передачи"],
+        ["adına düzenlemek", "оформить на имя"],
+        ["ekte", "в приложении"],
+        ["taslak", "черновик"],
+        ["son hal", "окончательная версия"],
+        ["ertelemek", "перенести"],
+        ["buna rağmen", "тем не менее"],
+        ["mahkeme", "суд"],
+        ["yaptırılmak", "быть сделанным по поручению"]
+      ],
+      "yasiz": {
+        "tr": "Son zamanlarda bir işi ertelemek zorunda kaldın mı? Nasıl söyledin?",
+        "ru": "Тебе недавно приходилось переносить дело? Как ты об этом сказал?",
+        "model": "Evet, geçen hafta bir sunumu erteledim. Hazır olmamasına rağmen ilk taslağı gönderdim ve yeni tarihi kendim önerdim."
+      },
+      "grammar": {
+        "title": "Двойной залог",
+        "viz": [
+          { "type": "steps", "title": "Сделать → сделано по поручению", "steps": [
+            { "label": "Делаю сам", "tr": "Raporu hazırlıyorum.", "hl": "hazırlıyorum", "ru": "Я готовлю отчёт.", "note": "Простой глагол." },
+            { "label": "Поручаю", "tr": "Raporu uzmana hazırlatıyorum.", "hl": "hazırlatıyorum", "ru": "Я поручаю эксперту подготовить отчёт.", "note": "-t / -DIr: понудительный." },
+            { "label": "Готовится", "tr": "Rapor hazırlanıyor.", "hl": "hazırlanıyor", "ru": "Отчёт готовится.", "note": "-n / -Il: страдательный." },
+            { "label": "Готовят по заказу", "tr": "Rapor hazırlatılıyor.", "hl": "hazırlatılıyor", "ru": "Отчёт готовят по заказу.", "note": "-t + -Il: оба залога." }
+          ] },
+          { "type": "flow", "title": "Какой залог нужен?", "start": "q", "nodes": {
+            "q": { "q": "Кто действует?", "opts": [{ "label": "Я сам", "to": "self" }, { "label": "Я поручаю другому", "to": "caus" }, { "label": "Неважно кто", "to": "pass" }, { "label": "Поручили, исполнитель неважен", "to": "both" }] },
+            "self": { "tr": "Dilekçeyi yazdım.", "ru": "Я написал заявление.", "note": "Простой глагол." },
+            "caus": { "tr": "Dilekçeyi avukata yazdırdım.", "ru": "Я поручил юристу написать заявление.", "note": "-DIr: кому — дательный." },
+            "pass": { "tr": "Dilekçe yazıldı.", "ru": "Заявление написано.", "note": "-Il." },
+            "both": { "tr": "Dilekçe yazdırıldı.", "ru": "Заявление написали по поручению.", "note": "-DIr + -Il." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Ofis · Selin Hanım", "seconds": 60,
+        "situation": "Начальница ждёт отчёт в четверг, а у тебя утром суд.",
+        "goal": "Перенести срок так, чтобы это звучало как план.",
+        "steps": ["Назови причину коротко.", "Предложи промежуточный шаг.", "Назови новую дату.", "Подтверди договорённость."],
+        "model": [
+          ["Selin Hanım", "Rapor perşembe hazır, değil mi?", "Отчёт в четверг будет готов, да?"],
+          ["Sen", "Perşembe sabah mahkemeye dilekçe vermem gerekiyor.", "В четверг утром мне нужно подать заявление в суд."],
+          ["Sen", "Buna rağmen ilk taslağı çarşamba akşamı gönderirim.", "Тем не менее первый черновик пришлю в среду вечером."],
+          ["Sen", "Son halini pazartesi teslim edebilirim.", "Окончательную версию могу сдать в понедельник."],
+          ["Selin Hanım", "Taslak yeterli, pazartesi olur.", "Черновика достаточно, понедельник подойдёт."],
+          ["Sen", "Teşekkürler, takvime yazıyorum.", "Спасибо, записываю в календарь."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Три договорённости", "items": [["Randevu sonra olduğu halde…", "ВНЖ"], ["Teslim ettiğim halde…; tutanak ektedir.", "возражение"], ["Buna rağmen taslağı…", "отчёт"], ["Pazartesi teslim edebilirim.", "новая дата"]] }
+      ],
+      "practice": [
+        {
+          "kit": "complete", "rubric": "Cümleyi tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Дополни предложение подходящей формой.",
+          "items": [
+            { "id": "1", "text": "Aracı teslim ___ halde ceza bana geldi.", "answers": [["ettiğim"]], "options": [["ettiğim", "etmeme", "edip"]], "explanation": "-DIğI halde: ettiğim halde." },
+            { "id": "2", "text": "Raporu iki kez ___ rağmen henüz gelmedi.", "answers": [["istememe"]], "options": [["istememe", "istediğim", "isteyip"]], "explanation": "-mAsInA rağmen: istememe rağmen." },
+            { "id": "3", "text": "Süre kısa. ___ rağmen yetiştiririm.", "answers": [["Buna"]], "options": [["Buna", "Bunu", "Bundan"]], "explanation": "buna rağmen — тем не менее." },
+            { "id": "4", "text": "Ekspertiz raporu şirket tarafından ___.", "answers": [["hazırlatılıyor"]], "options": [["hazırlatılıyor", "hazırlıyor", "hazırlatıyor"]], "explanation": "Понудительный + страдательный: hazırla-t-ıl-ıyor." }
+          ]
+        },
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 3,
+          "instruction": "Впиши пропущенное слово.",
+          "items": [
+            { "id": "1", "text": "İtiraz süresi hak ___ bir süre; uzatılamaz.", "answers": [["düşürücü"]], "explanation": "hak düşürücü süre — пресекательный срок." },
+            { "id": "2", "text": "Teslim ___ ektedir.", "answers": [["tutanağı"]], "explanation": "teslim tutanağı — акт приёма-передачи." },
+            { "id": "3", "text": "On iş günü ek ___ talep ediyorum.", "answers": [["süre"]], "explanation": "ek süre — дополнительный срок." },
+            { "id": "4", "text": "İlk ___ çarşamba gönderirim; son halini pazartesi.", "answers": [["taslağı"]], "explanation": "taslak → taslağı (винительный)." }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -35,7 +35,7 @@
 .lx .vz-steps__i { position: relative; display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: start; }
 .lx .vz-steps__n { position: relative; z-index: 1; width: 44px; height: 44px; border-radius: 50%; border: 3px solid var(--lx-line); background: var(--lx-surf); color: var(--lx-muted); font: inherit; font-weight: 800; cursor: pointer; transition: background-color .25s, border-color .25s, color .25s; }
 .lx .vz-steps__b { padding: 10px 14px; border-radius: 12px; background: var(--lx-surf2); transition: background-color .25s, box-shadow .25s, opacity .25s; }
-.lx .vz-steps__k { margin: 0 !important; font-size: .8em; font-weight: 700; color: var(--lx-muted); letter-spacing: .04em; text-transform: uppercase; }
+.lx .vz-steps__k { margin: 0 !important; font-size: .8em; font-weight: 700; color: var(--lx-muted); }
 .lx .vz-steps__tr { margin: 2px 0 0 !important; font-weight: 800; font-size: 1.1em; overflow-wrap: anywhere; }
 .lx .vz-steps__tr mark { padding: 0; border-radius: 3px; box-shadow: 0 2px 0 var(--lx-accent); background: color-mix(in srgb, var(--lx-accent) 22%, transparent); color: inherit; }
 .lx .vz-steps__ru { margin: 2px 0 0 !important; color: var(--lx-muted); }
@@ -64,7 +64,7 @@
 .lx .vz-flow__o:hover { border-color: var(--lx-accent); background: var(--lx-soft); }
 .lx .vz-flow__res { padding: 14px 16px; border-radius: 12px; background: var(--lx-soft); box-shadow: inset 0 0 0 2px var(--lx-accent); }
 .lx .vz-flow__res p { margin: 0 0 6px !important; }
-.lx .vz-flow__k { font-size: .8em; font-weight: 700; color: var(--lx-accent); text-transform: uppercase; letter-spacing: .06em; }
+.lx .vz-flow__k { font-size: .8em; font-weight: 700; color: var(--lx-accent); }
 .lx .vz-flow__tr { display: flex; align-items: center; gap: 10px; font-size: 1.15em; }
 .lx .vz-flow__note { color: var(--lx-muted); font-size: .92em; }
 .lx .vz-flow.is-js .vz-flow__all { display: none; }

@@ -1,0 +1,1216 @@
+{
+  "id": "d.b2.20",
+  "day": 20,
+  "title_ru": "Аныткабир: память и государство",
+  "title_tr": "Anıtkabir: bellek ve devlet",
+  "place_ru": "Аныткабир, холм Расаттепе",
+  "place_tr": "Anıtkabir, Rasattepe",
+  "can_do": "Я могу понимать торжественный регистр и уместно говорить о государственных символах.",
+  "design": {
+    "name": "b2-anit",
+    "accent": "#8b1e2b"
+  },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Суббота, 9 утра. Селин-ханым попросила тебя сопроводить гостей компании в Аныткабир, а потом написать о визите заметку в корпоративную рассылку. Дениз идёт с тобой и предупреждает: «Orada dil değişir.»",
+      "can_do": "Я могу читать таблички Аныткабира и отличать торжественный регистр от бытового.",
+      "opener": {
+        "skills": [
+          "Прочитать табличку о памятнике",
+          "Выбрать уместный регистр",
+          "Описать впечатление сдержанно"
+        ],
+        "grammar": [
+          "tarafından: кем сделано",
+          "artık и sanki",
+          "yapılışı: действие как имя"
+        ],
+        "words": [
+          "мавзолей и площадь",
+          "торжественные слова",
+          "архитектура"
+        ]
+      },
+      "prep": {
+        "q": "Что ты знаешь об Аныткабире? Нажми на знакомые слова.",
+        "chips": [
+          "Atatürk",
+          "anıt",
+          "tören",
+          "asker",
+          "müze",
+          "saygı"
+        ]
+      },
+      "culture": "Аныткабир — не туристическая площадка, а место государственного ритуала. Здесь не позируют для фото и говорят тихо. Об Ататюрке говорят [[Ulu Önder|Великий вождь]] или [[Ata|Ата, «отец»]], а о могиле — *kabir* или *anıt mezar*, а не просто *mezar*.",
+      "chapters": [
+        {
+          "time": "Cumartesi 09:00 · Aslanlı Yol",
+          "title": "Дорога львов",
+          "caption": "Ты читаешь путеводитель вслух для гостей.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Rehber kitap",
+                "ava": "RK",
+                "tr": "Ziyaretçiler Anıtkabir'e 262 metre uzunluğundaki Aslanlı Yol'dan yürüyerek ulaşır. Yolun iki yanında yirmi dört aslan heykeli yer alır.",
+                "ru": "Посетители идут к Аныткабиру пешком по Дороге львов длиной 262 метра. По обе стороны дороги стоят двадцать четыре статуи львов."
+              }
+            },
+            {
+              "b": {
+                "who": "Deniz",
+                "ava": "ED",
+                "tr": "Aslanlar Hitit sanatından esinlenmiş; güç ve barışı birlikte simgeliyor.",
+                "ru": "Львы навеяны хеттским искусством; они символизируют одновременно силу и мир."
+              }
+            },
+            {
+              "choice": {
+                "q": "Гость спрашивает, кто здесь похоронен. Как ответить?",
+                "opts": [
+                  {
+                    "tr": "Burası Türkiye Cumhuriyeti'nin kurucusu Mustafa Kemal Atatürk'ün anıt mezarıdır.",
+                    "ru": "Это мавзолей основателя Турецкой Республики Мустафы Кемаля Ататюрка.",
+                    "ok": true,
+                    "then": "Полное имя, роль и *anıt mezar* — Дениз одобрительно кивает. Здесь лучше сказать длинно и точно, чем коротко и запросто."
+                  },
+                  {
+                    "tr": "Atatürk'ün mezarı işte, şurada.",
+                    "ru": "Могила Ататюрка — вон там.",
+                    "ok": false,
+                    "then": "Фактически верно, но звучит как в разговоре о соседе. Здесь нужен торжественный регистр: *Türkiye Cumhuriyeti'nin kurucusu… anıt mezarı*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "map",
+                "title": "Маршрут по Аныткабиру",
+                "hint": "нажми на точку, чтобы услышать название",
+                "points": [
+                  {
+                    "id": "giris",
+                    "tr": "Giriş",
+                    "ru": "Вход",
+                    "x": 70,
+                    "y": 310,
+                    "note": "Досмотр у входа, дальше пешком."
+                  },
+                  {
+                    "id": "aslan",
+                    "tr": "Aslanlı Yol",
+                    "ru": "Дорога львов",
+                    "x": 210,
+                    "y": 170,
+                    "note": "262 метра и двадцать четыре льва."
+                  },
+                  {
+                    "id": "meydan",
+                    "tr": "Tören Meydanı",
+                    "ru": "Церемониальная площадь",
+                    "x": 350,
+                    "y": 290,
+                    "note": "Здесь проходят государственные церемонии."
+                  },
+                  {
+                    "id": "hol",
+                    "tr": "Şeref Holü",
+                    "ru": "Зал почёта",
+                    "x": 470,
+                    "y": 110,
+                    "note": "Символическое надгробие; настоящее захоронение — этажом ниже."
+                  },
+                  {
+                    "id": "muze",
+                    "tr": "Müze",
+                    "ru": "Музей",
+                    "x": 570,
+                    "y": 270,
+                    "note": "Музей Ататюрка и Войны за независимость в галереях."
+                  }
+                ],
+                "route": [
+                  "giris",
+                  "aslan",
+                  "meydan",
+                  "hol",
+                  "muze"
+                ],
+                "legs": [
+                  "",
+                  "262 m",
+                  "",
+                  ""
+                ],
+                "streets": [
+                  "M70 310 L210 170 L350 290 L470 110 L570 270"
+                ],
+                "areas": [
+                  {
+                    "x": 330,
+                    "y": 360,
+                    "rx": 120,
+                    "ry": 16,
+                    "label": "Rasattepe"
+                  }
+                ]
+              }
+            },
+            {
+              "quirk": "*Esinlenmek* — вдохновиться, быть навеянным. *Hitit sanatından esinlenmiş* — «навеяно хеттским искусством»: так пишут о памятниках."
+            }
+          ]
+        },
+        {
+          "time": "09:30 · Tören Meydanı",
+          "title": "Табличка на площади",
+          "caption": "Гости просят перевести текст на табличке.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Levha",
+                "ava": "LV",
+                "tr": "Anıtkabir, mimarlar Emin Onat ve Orhan Arda tarafından tasarlanmıştır. 1944'te başlanan inşaat 1953'te tamamlanmıştır.",
+                "ru": "Аныткабир спроектирован архитекторами Эмином Онатом и Орханом Арда. Строительство, начатое в 1944 году, было завершено в 1953-м."
+              }
+            },
+            {
+              "b": {
+                "who": "Deniz",
+                "ava": "ED",
+                "tr": "Ata'nın naaşı 10 Kasım 1953'te buraya nakledildi.",
+                "ru": "Тело Ататюрка перенесли сюда 10 ноября 1953 года."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как перевести гостям коротко и точно?",
+                "opts": [
+                  {
+                    "tr": "Anıt iki mimar tarafından tasarlandı; yapımı dokuz yıl sürdü.",
+                    "ru": "Памятник спроектировали два архитектора; строительство заняло девять лет.",
+                    "ok": true,
+                    "then": "*Tarafından* называет авторов, *yapımı* превращает строительство в имя. Коротко, но регистр сохранён."
+                  },
+                  {
+                    "tr": "İki adam yapmış, dokuz yıl uğraşmışlar.",
+                    "ru": "Два мужика построили, девять лет возились.",
+                    "ok": false,
+                    "then": "*Adam* и *uğraşmak* здесь звучат пренебрежительно. Возьми форму таблички: *iki mimar tarafından tasarlandı*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Регистр: одна мысль, четыре стиля",
+                "left": "бытовой",
+                "right": "торжественный",
+                "items": [
+                  {
+                    "tr": "Atatürk'ün mezarı",
+                    "ru": "могила Ататюрка",
+                    "pos": 6,
+                    "note": "Нейтрально, но буднично."
+                  },
+                  {
+                    "tr": "Atatürk'ün kabri",
+                    "ru": "гробница Ататюрка",
+                    "pos": 36,
+                    "note": "Уважительнее: *kabir*."
+                  },
+                  {
+                    "tr": "Ata'nın anıt mezarı",
+                    "ru": "мавзолей Ата",
+                    "pos": 66,
+                    "note": "Уместно на табличке и в речи."
+                  },
+                  {
+                    "tr": "Ulu Önder'in ebedî istirahatgâhı",
+                    "ru": "место вечного покоя Великого вождя",
+                    "pos": 96,
+                    "note": "Речь на церемонии."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "кем: tarafından",
+                "text": "[[mimarlar tarafından|архитекторами]] — в страдательном залоге *tarafından* называет исполнителя. В разговоре его часто опускают, на табличках — почти никогда.",
+                "ex": [
+                  [
+                    "Anıt, iki mimar tarafından tasarlanmıştır.",
+                    "Памятник спроектирован двумя архитекторами."
+                  ],
+                  [
+                    "Çelenk, heyet başkanı tarafından konuldu.",
+                    "Венок возложил глава делегации."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Naaş* — тело усопшего, торжественное слово. Про Ататюрка говорят *Ata'nın naaşı*, а не *cesedi*."
+            }
+          ]
+        },
+        {
+          "time": "10:00 · Şeref Holü",
+          "title": "Тишина в зале",
+          "caption": "Гости замолкают сами.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Deniz",
+                "ava": "ED",
+                "tr": "Bu lahit sembolik; kırk ton ağırlığında, tek parça mermerden. Asıl mezar odası tam altında.",
+                "ru": "Это надгробие символическое: сорок тонн, из цельного куска мрамора. Настоящая погребальная камера — прямо под ним."
+              }
+            },
+            {
+              "b": {
+                "who": "Misafir",
+                "ava": "MS",
+                "tr": "İçerisi o kadar sessiz ki sanki zaman durmuş.",
+                "ru": "Внутри так тихо, будто время остановилось."
+              }
+            },
+            {
+              "choice": {
+                "q": "Гость хочет сфотографироваться у надгробия с поднятым пальцем. Что сказать?",
+                "opts": [
+                  {
+                    "tr": "Burada poz vererek fotoğraf çekilmek uygun görülmüyor; isterseniz salonu genel olarak çekebilirsiniz.",
+                    "ru": "Позировать для фото здесь не принято; если хотите, можно снять зал в целом.",
+                    "ok": true,
+                    "then": "Мягко, безлично (*uygun görülmüyor*) и с альтернативой. Гость опускает руку и снимает зал — никто не обижен."
+                  },
+                  {
+                    "tr": "Yasak! Hemen indirin telefonu!",
+                    "ru": "Запрещено! Немедленно опустите телефон!",
+                    "ok": false,
+                    "then": "Правило верное, но тон резкий — гость смутится. Скажи безлично и предложи вариант: *uygun görülmüyor; isterseniz…*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "yapılışı",
+                "ru": "то, как он был построен",
+                "parts": [
+                  [
+                    "yap",
+                    "делать",
+                    "корень"
+                  ],
+                  [
+                    "ıl",
+                    "быть сделанным",
+                    "страдательный"
+                  ],
+                  [
+                    "ış",
+                    "действие",
+                    "отглагольное имя"
+                  ],
+                  [
+                    "ı",
+                    "его",
+                    "принадлежность"
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "artık и sanki",
+                "text": "[[artık|теперь уже, больше не]] — изменение состояния. [[sanki|будто, как будто]] — сравнение с нереальным; часто с *gibi* в конце.",
+                "ex": [
+                  [
+                    "Artık burası bir buluşma yeri.",
+                    "Теперь это место встречи."
+                  ],
+                  [
+                    "Sanki zaman durmuş gibi.",
+                    "Будто время остановилось."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Lahit* — саркофаг, надгробие. *Sembolik lahit* стоит в зале, *asıl mezar* — в камере под полом."
+            }
+          ]
+        }
+      ],
+      "end": "Ты провёл гостей от Дороги львов до Зала почёта, перевёл табличку через *tarafından* и мягко остановил неуместное фото. Во второй части — аудиогид в музее, смена караула и заметка на 200 слов.",
+      "goals": [
+        [
+          "Burası Atatürk'ün anıt mezarıdır.",
+          "Это мавзолей Ататюрка."
+        ],
+        [
+          "Anıt iki mimar tarafından tasarlanmıştır.",
+          "Памятник спроектирован двумя архитекторами."
+        ],
+        [
+          "Yapımı dokuz yıl sürdü.",
+          "Строительство заняло девять лет."
+        ],
+        [
+          "Aslanlar Hitit sanatından esinlenmiş.",
+          "Львы навеяны хеттским искусством."
+        ],
+        [
+          "Sanki zaman durmuş gibi.",
+          "Будто время остановилось."
+        ],
+        [
+          "Burada poz vermek uygun görülmüyor.",
+          "Позировать здесь не принято."
+        ]
+      ],
+      "words": [
+        [
+          "anıt mezar",
+          "мавзолей"
+        ],
+        [
+          "kabir",
+          "гробница"
+        ],
+        [
+          "naaş",
+          "тело усопшего"
+        ],
+        [
+          "lahit",
+          "саркофаг"
+        ],
+        [
+          "Ulu Önder",
+          "Великий вождь"
+        ],
+        [
+          "tören",
+          "церемония"
+        ],
+        [
+          "heykel",
+          "статуя"
+        ],
+        [
+          "esinlenmek",
+          "вдохновиться"
+        ],
+        [
+          "simgelemek",
+          "символизировать"
+        ],
+        [
+          "tasarlamak",
+          "проектировать"
+        ],
+        [
+          "nakletmek",
+          "переносить (тело, прах)"
+        ],
+        [
+          "saygı",
+          "уважение"
+        ],
+        [
+          "poz vermek",
+          "позировать"
+        ],
+        [
+          "uygun görülmek",
+          "считаться уместным"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Senin ülkende törensel bir dille konuşulan bir yer var mı?",
+        "ru": "Есть ли в твоей стране место, где говорят торжественным языком?",
+        "model": "Evet, başkentimizde bir anıt var. Oraya girince insanlar artık yüksek sesle konuşmuyor; sanki herkes aynı anda susmaya karar vermiş gibi."
+      },
+      "grammar": {
+        "title": "Кем и как: торжественный регистр",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Из разговора — в табличку",
+            "steps": [
+              {
+                "label": "Разговор",
+                "tr": "İki mimar anıtı tasarladı.",
+                "hl": "tasarladı",
+                "ru": "Два архитектора спроектировали памятник.",
+                "note": "Действующее лицо — подлежащее."
+              },
+              {
+                "label": "Страдательный",
+                "tr": "Anıt tasarlandı.",
+                "hl": "tasarlandı",
+                "ru": "Памятник спроектирован.",
+                "note": "Исполнитель скрыт."
+              },
+              {
+                "label": "С исполнителем",
+                "tr": "Anıt iki mimar tarafından tasarlandı.",
+                "hl": "tarafından",
+                "ru": "Памятник спроектирован двумя архитекторами.",
+                "note": "tarafından возвращает автора."
+              },
+              {
+                "label": "Табличка",
+                "tr": "Anıt, iki mimar tarafından tasarlanmıştır.",
+                "hl": "tasarlanmıştır",
+                "ru": "Памятник спроектирован двумя архитекторами.",
+                "note": "-mIştIr — официальный факт."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Как сделать действие именем?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Что нужно?",
+                "opts": [
+                  {
+                    "label": "Само действие",
+                    "to": "ma"
+                  },
+                  {
+                    "label": "Способ, манера",
+                    "to": "is"
+                  },
+                  {
+                    "label": "Факт, что было",
+                    "to": "dik"
+                  },
+                  {
+                    "label": "Результат, процесс",
+                    "to": "im"
+                  }
+                ]
+              },
+              "ma": {
+                "tr": "Burada konuşulmaması rica olunur.",
+                "ru": "Просим здесь не разговаривать.",
+                "note": "-mA: действие."
+              },
+              "is": {
+                "tr": "Anıtın yapılışı dokuz yıl sürdü.",
+                "ru": "Строительство памятника длилось девять лет.",
+                "note": "-(y)Iş: как происходило."
+              },
+              "dik": {
+                "tr": "Naaşın 1953'te nakledildiğini öğrendik.",
+                "ru": "Мы узнали, что тело перенесли в 1953-м.",
+                "note": "-DIk: факт."
+              },
+              "im": {
+                "tr": "Yapımı 1953'te tamamlandı.",
+                "ru": "Строительство завершено в 1953-м.",
+                "note": "-Im: процесс как имя."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Aslanlı Yol",
+        "seconds": 60,
+        "situation": "Гости компании впервые в Аныткабире и задают вопросы.",
+        "goal": "Рассказать о памятнике торжественным регистром.",
+        "steps": [
+          "Назови место полностью.",
+          "Скажи, кем и когда построен.",
+          "Опиши Дорогу львов.",
+          "Объясни правило о фото."
+        ],
+        "model": [
+          [
+            "Misafir",
+            "Burası neresi?",
+            "Что это за место?"
+          ],
+          [
+            "Sen",
+            "Burası Türkiye Cumhuriyeti'nin kurucusu Atatürk'ün anıt mezarıdır.",
+            "Это мавзолей основателя Турецкой Республики Ататюрка."
+          ],
+          [
+            "Sen",
+            "Anıt, iki mimar tarafından tasarlanmış; yapımı 1953'te tamamlanmış.",
+            "Памятник спроектирован двумя архитекторами; строительство завершено в 1953-м."
+          ],
+          [
+            "Sen",
+            "Aslanlar Hitit sanatından esinlenmiş; güç ve barışı simgeliyor.",
+            "Львы навеяны хеттским искусством и символизируют силу и мир."
+          ],
+          [
+            "Misafir",
+            "Fotoğraf çekebilir miyiz?",
+            "Можно фотографировать?"
+          ],
+          [
+            "Sen",
+            "Genel olarak evet, ama poz vermek uygun görülmüyor.",
+            "В целом да, но позировать не принято."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Торжественный регистр",
+          "items": [
+            [
+              "Atatürk'ün anıt mezarı",
+              "название"
+            ],
+            [
+              "… tarafından tasarlanmıştır.",
+              "кем"
+            ],
+            [
+              "Sanki zaman durmuş gibi.",
+              "впечатление"
+            ],
+            [
+              "Poz vermek uygun görülmüyor.",
+              "правило"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "write",
+          "rubric": "Yazalım.",
+          "type": "custom",
+          "difficulty": 3,
+          "instruction": "Напиши 3–4 предложения для таблички о Дороге львов: длина, статуи, их смысл, кто спроектировал.",
+          "items": [
+            {
+              "id": "1",
+              "task": "Aslanlı Yol için kısa bir tanıtım levhası yazın.",
+              "model": "Aslanlı Yol, 262 metre uzunluğundadır. Yolun iki yanında yirmi dört aslan heykeli yer alır. Hitit sanatından esinlenen heykeller güç ve barışı simgeler. Anıt, mimarlar Emin Onat ve Orhan Arda tarafından tasarlanmıştır.",
+              "answer": "Aslanlı Yol, 262 metre uzunluğundadır. Yolun iki yanında yirmi dört aslan heykeli yer alır. Hitit sanatından esinlenen heykeller güç ve barışı simgeler. Anıt, mimarlar Emin Onat ve Orhan Arda tarafından tasarlanmıştır.",
+              "explanation": "Табличка: -DIr, tarafından, без «я» и эмоций."
+            }
+          ]
+        },
+        {
+          "kit": "listen",
+          "rubric": "Dinleyelim ve işaretleyelim.",
+          "type": "true_false",
+          "difficulty": 2,
+          "instruction": "Верно или нет по тексту?",
+          "items": [
+            {
+              "id": "1",
+              "statement": "Aslanlı Yol'da yirmi dört aslan heykeli var.",
+              "answer": true,
+              "explanation": "«…yirmi dört aslan heykeli yer alır.»"
+            },
+            {
+              "id": "2",
+              "statement": "Şeref Holü'ndeki lahit asıl mezardır.",
+              "answer": false,
+              "explanation": "Он символический; настоящая камера — под ним."
+            },
+            {
+              "id": "3",
+              "statement": "İnşaat 1953'te tamamlandı.",
+              "answer": true,
+              "explanation": "«1944'te başlanan inşaat 1953'te tamamlanmıştır.»"
+            },
+            {
+              "id": "4",
+              "statement": "Lahdin yanında poz vererek fotoğraf çekilmek normaldir.",
+              "answer": false,
+              "explanation": "Poz vermek uygun görülmüyor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "После зала — музей с аудиогидом, потом смена караула на площади. Гости спрашивают обо всём, а вечером Селин-ханым ждёт заметку на 200 слов. Слушать, объяснять, писать — всё в одном регистре.",
+      "can_do": "Я могу понять торжественный аудиотекст и написать о визите заметку в уместном регистре.",
+      "opener": {
+        "skills": [
+          "Понять аудиогид",
+          "Объяснить церемонию гостям",
+          "Написать заметку на 200 слов"
+        ],
+        "grammar": [
+          "Cumhuriyet'in ilanı: имя действия",
+          "tarafından в отчёте",
+          "artık в выводе"
+        ],
+        "words": [
+          "караул и церемония",
+          "10 ноября, 09:05",
+          "заметка и рассылка"
+        ]
+      },
+      "prep": {
+        "q": "Что входит в заметку о визите? Нажми на знакомые слова.",
+        "chips": [
+          "tarih",
+          "heyet",
+          "çelenk",
+          "duygu",
+          "teşekkür",
+          "fotoğraf"
+        ]
+      },
+      "culture": "Каждый год 10 ноября в 09:05 — время смерти Ататюрка — по всей стране звучат сирены, и люди останавливаются на минуту молчания. Иностранные делегации в Аныткабире возлагают венок и оставляют запись в [[Anıtkabir Özel Defteri|Особой книге Аныткабира]].",
+      "chapters": [
+        {
+          "time": "10:20 · Müze, sesli rehber",
+          "title": "Аудиогид",
+          "caption": "Ты слушаешь и пересказываешь гостям.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Sesli rehber",
+                "ava": "SR",
+                "tr": "Galerilerde Kurtuluş Savaşı'nın başlamasından Cumhuriyet'in ilanına kadar uzanan süreç anlatılmaktadır.",
+                "ru": "В галереях рассказывается о пути от начала Войны за независимость до провозглашения Республики."
+              }
+            },
+            {
+              "b": {
+                "who": "Sesli rehber",
+                "ava": "SR",
+                "tr": "Ata'nın kişisel eşyaları, kendisi tarafından okunan kitaplarla birlikte sergilenmektedir.",
+                "ru": "Личные вещи Ататюрка выставлены вместе с книгами, которые он читал."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как пересказать гостям вторую фразу?",
+                "opts": [
+                  {
+                    "tr": "Burada Atatürk'ün kişisel eşyaları ve okuduğu kitaplar sergileniyor.",
+                    "ru": "Здесь выставлены личные вещи Ататюрка и книги, которые он читал.",
+                    "ok": true,
+                    "then": "Ты упростил *kendisi tarafından okunan* до *okuduğu*, но регистр не уронил. Хороший пересказ — короче оригинала."
+                  },
+                  {
+                    "tr": "Bakın, adamın eşyaları falan.",
+                    "ru": "Смотрите, его вещички всякие.",
+                    "ok": false,
+                    "then": "*Adam* и *falan* здесь неуместны. Перескажи короче, но в том же регистре: *kişisel eşyaları ve okuduğu kitaplar*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Пересказ: от текста к речи",
+                "left": "дословно",
+                "right": "свободно",
+                "items": [
+                  {
+                    "tr": "kendisi tarafından okunan kitaplar",
+                    "ru": "книги, прочитанные им",
+                    "pos": 6,
+                    "note": "Как в аудиогиде."
+                  },
+                  {
+                    "tr": "okuduğu kitaplar",
+                    "ru": "книги, которые он читал",
+                    "pos": 40,
+                    "note": "Проще, регистр тот же."
+                  },
+                  {
+                    "tr": "okuduğu kitaplardan bazıları",
+                    "ru": "часть книг, которые он читал",
+                    "pos": 70,
+                    "note": "Свободнее, точнее по смыслу."
+                  },
+                  {
+                    "tr": "kitapları",
+                    "ru": "его книги",
+                    "pos": 96,
+                    "note": "Слишком кратко: смысл потерян."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "действие как имя",
+                "text": "[[Cumhuriyet'in ilanı|провозглашение Республики]] — в торжественном тексте события становятся именами: *başlaması*, *ilanı*, *kazanılması*. Так текст звучит как история, а не как рассказ.",
+                "ex": [
+                  [
+                    "Savaşın kazanılmasından sonra…",
+                    "После победы в войне…"
+                  ],
+                  [
+                    "Cumhuriyet'in ilanıyla…",
+                    "С провозглашением Республики…"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*-mAktAdIr* — книжное настоящее время: *anlatılmaktadır*, *sergilenmektedir*. Его слышно в аудиогидах и новостях."
+            }
+          ]
+        },
+        {
+          "time": "11:00 · Nöbet değişimi",
+          "title": "Смена караула",
+          "caption": "Гости смотрят на неподвижных часовых.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Misafir",
+                "ava": "MS",
+                "tr": "Askerler hiç kıpırdamıyor. Sanki heykel gibiler.",
+                "ru": "Солдаты совсем не двигаются. Будто статуи."
+              }
+            },
+            {
+              "choice": {
+                "q": "Гость слышал про 09:05 и спрашивает, что это значит. Как объяснить?",
+                "opts": [
+                  {
+                    "tr": "Atatürk 10 Kasım 1938'de saat 09.05'te vefat etti. Her yıl o saatte tüm ülkede siren çalınır ve saygı duruşunda bulunulur.",
+                    "ru": "Ататюрк скончался 10 ноября 1938 года в 09:05. Каждый год в этот час по всей стране звучат сирены и проходит минута молчания.",
+                    "ok": true,
+                    "then": "*Vefat etmek* вместо *ölmek*, безличное *bulunulur* — тон точный. Гость записывает дату в телефон."
+                  },
+                  {
+                    "tr": "O saatte öldü, o yüzden saatler durmuş.",
+                    "ru": "Он в это время умер, поэтому часы стоят.",
+                    "ok": false,
+                    "then": "*Öldü* здесь звучит слишком буднично. Скажи *vefat etti* и объясни ритуал: *siren çalınır, saygı duruşunda bulunulur*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "От 1938 до 1953",
+                "unit": "лет",
+                "hint": "Между смертью Ататюрка и переносом в мавзолей прошло пятнадцать лет; девять из них шло строительство.",
+                "items": [
+                  [
+                    "1938–1944: конкурс и подготовка",
+                    6,
+                    "Проект выбрали на архитектурном конкурсе."
+                  ],
+                  [
+                    "1944–1953: строительство",
+                    9,
+                    "Перенос — 10 ноября 1953 года."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Saygı duruşu* — минута молчания, буквально «стояние уважения». *Saygı duruşunda bulunmak* — почтить минутой молчания."
+            }
+          ]
+        },
+        {
+          "time": "Cumartesi akşamı · Bülten yazısı",
+          "title": "Заметка на 200 слов",
+          "caption": "Ты пишешь для корпоративной рассылки.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Selin Hanım",
+                "ava": "SH",
+                "tr": "Kısa ve saygılı olsun: ne yaptık, ne gördük, ne hissettik.",
+                "ru": "Пусть будет коротко и уважительно: что сделали, что увидели, что почувствовали."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как начать заметку?",
+                "opts": [
+                  {
+                    "tr": "Şirketimizi ziyaret eden heyet, 20 Mart Cumartesi günü Anıtkabir'i ziyaret ederek Ulu Önder'in huzurunda saygı duruşunda bulundu.",
+                    "ru": "Делегация, посетившая нашу компанию, в субботу 20 марта побывала в Аныткабире и почтила память Великого вождя минутой молчания.",
+                    "ok": true,
+                    "then": "Кто, когда, где и что — в одном предложении, в торжественном регистре. Селин-ханым: «Tam bülten dili.»"
+                  },
+                  {
+                    "tr": "Cumartesi misafirlerle Anıtkabir'e gittik, çok güzeldi!",
+                    "ru": "В субботу сходили с гостями в Аныткабир, было классно!",
+                    "ok": false,
+                    "then": "Для соцсетей — пожалуйста, для рассылки — нет. Начни с фактов и в торжественном тоне: *heyet… ziyaret ederek saygı duruşunda bulundu*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "План заметки",
+                "unit": "сл.",
+                "hint": "Больше всего слов — на место и маршрут, меньше всего — на вступление.",
+                "items": [
+                  [
+                    "Вступление: кто, когда",
+                    30,
+                    "Одно длинное предложение."
+                  ],
+                  [
+                    "Место: маршрут и детали",
+                    80,
+                    "Дорога львов, площадь, зал."
+                  ],
+                  [
+                    "Впечатления",
+                    50,
+                    "Сдержанно: sanki, artık."
+                  ],
+                  [
+                    "Завершение и благодарность",
+                    40,
+                    "Запись в книге, спасибо гидам."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Huzurunda* — «перед лицом, в присутствии». *Ata'nın huzurunda* — устойчивое выражение для Аныткабира."
+            }
+          ]
+        }
+      ],
+      "end": "Ты пересказал аудиогид, не уронив регистра, объяснил гостям 09:05 и минуту молчания и написал заметку на 200 слов в тоне рассылки. Аныткабир открыл новую тему — «В столице».",
+      "goals": [
+        [
+          "Cumhuriyet'in ilanına kadar uzanan süreç",
+          "путь до провозглашения Республики"
+        ],
+        [
+          "Atatürk'ün okuduğu kitaplar sergileniyor.",
+          "Выставлены книги, которые читал Ататюрк."
+        ],
+        [
+          "Atatürk 10 Kasım 1938'de vefat etti.",
+          "Ататюрк скончался 10 ноября 1938 года."
+        ],
+        [
+          "Saygı duruşunda bulunulur.",
+          "Проходит минута молчания."
+        ],
+        [
+          "Heyet, Ulu Önder'in huzurunda saygı duruşunda bulundu.",
+          "Делегация почтила память Великого вождя минутой молчания."
+        ],
+        [
+          "Artık bu ziyaret bir gelenek olacak.",
+          "Теперь этот визит станет традицией."
+        ]
+      ],
+      "words": [
+        [
+          "sesli rehber",
+          "аудиогид"
+        ],
+        [
+          "sergilemek",
+          "выставлять"
+        ],
+        [
+          "ilan",
+          "провозглашение"
+        ],
+        [
+          "Kurtuluş Savaşı",
+          "Война за независимость"
+        ],
+        [
+          "nöbet değişimi",
+          "смена караула"
+        ],
+        [
+          "kıpırdamak",
+          "шевелиться"
+        ],
+        [
+          "vefat etmek",
+          "скончаться"
+        ],
+        [
+          "saygı duruşu",
+          "минута молчания"
+        ],
+        [
+          "siren çalmak",
+          "звучать (о сирене)"
+        ],
+        [
+          "heyet",
+          "делегация"
+        ],
+        [
+          "çelenk",
+          "венок"
+        ],
+        [
+          "huzurunda",
+          "перед лицом"
+        ],
+        [
+          "bülten",
+          "рассылка, бюллетень"
+        ],
+        [
+          "gelenek",
+          "традиция"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Bir anma gününde sen ne yaparsın?",
+        "ru": "Что ты делаешь в день памяти?",
+        "model": "Genellikle o saatte bir dakika dururum. Artık bunu düşünmeden yapıyorum; sanki vücudum saati kendiliğinden hatırlıyor."
+      },
+      "grammar": {
+        "title": "Текст как история",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Заметка в торжественном тоне",
+            "steps": [
+              {
+                "label": "Кто и когда",
+                "tr": "Heyet, 20 Mart'ta Anıtkabir'i ziyaret etti.",
+                "hl": "ziyaret etti",
+                "ru": "Делегация 20 марта посетила Аныткабир.",
+                "note": "Факт без «я»."
+              },
+              {
+                "label": "Действие как имя",
+                "tr": "Ziyaretin ardından çelenk konuldu.",
+                "hl": "Ziyaretin ardından",
+                "ru": "После визита был возложен венок.",
+                "note": "ziyaret → ziyaretin ardından."
+              },
+              {
+                "label": "Кем",
+                "tr": "Özel Defter, heyet başkanı tarafından imzalandı.",
+                "hl": "tarafından",
+                "ru": "Особую книгу подписал глава делегации.",
+                "note": "tarafından — исполнитель."
+              },
+              {
+                "label": "Вывод",
+                "tr": "Artık bu ziyaret bir gelenek olacak.",
+                "hl": "Artık",
+                "ru": "Теперь этот визит станет традицией.",
+                "note": "artık — новое состояние."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Какое слово уместнее?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "О чём речь?",
+                "opts": [
+                  {
+                    "label": "О смерти",
+                    "to": "vefat"
+                  },
+                  {
+                    "label": "О теле",
+                    "to": "naas"
+                  },
+                  {
+                    "label": "О могиле",
+                    "to": "kabir"
+                  },
+                  {
+                    "label": "Об Ататюрке",
+                    "to": "ata"
+                  }
+                ]
+              },
+              "vefat": {
+                "tr": "1938'de vefat etti.",
+                "ru": "Скончался в 1938-м.",
+                "note": "vefat etmek вместо ölmek."
+              },
+              "naas": {
+                "tr": "Naaşı 1953'te nakledildi.",
+                "ru": "Тело перенесли в 1953-м.",
+                "note": "naaş вместо ceset."
+              },
+              "kabir": {
+                "tr": "Anıt mezarı ziyaret ettik.",
+                "ru": "Мы посетили мавзолей.",
+                "note": "anıt mezar, kabir."
+              },
+              "ata": {
+                "tr": "Ulu Önder'in huzurunda…",
+                "ru": "Перед лицом Великого вождя…",
+                "note": "Ata, Ulu Önder."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Tören Meydanı",
+        "seconds": 60,
+        "situation": "Гости смотрят смену караула и спрашивают, почему 09:05 так важно.",
+        "goal": "Объяснить ритуал торжественным регистром.",
+        "steps": [
+          "Назови дату и время.",
+          "Скажи vefat etti.",
+          "Объясни ритуал безлично.",
+          "Завершай выводом с artık."
+        ],
+        "model": [
+          [
+            "Misafir",
+            "09.05 neden bu kadar önemli?",
+            "Почему 09:05 так важно?"
+          ],
+          [
+            "Sen",
+            "Atatürk 10 Kasım 1938'de saat 09.05'te vefat etti.",
+            "Ататюрк скончался 10 ноября 1938 года в 09:05."
+          ],
+          [
+            "Sen",
+            "Her yıl o saatte tüm ülkede siren çalınır.",
+            "Каждый год в этот час по всей стране звучат сирены."
+          ],
+          [
+            "Sen",
+            "İnsanlar durur ve saygı duruşunda bulunur.",
+            "Люди останавливаются и стоят минуту молчания."
+          ],
+          [
+            "Misafir",
+            "Çok etkileyici.",
+            "Очень впечатляет."
+          ],
+          [
+            "Sen",
+            "Artık siz de o anın anlamını biliyorsunuz.",
+            "Теперь и вы знаете смысл этого момента."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Аныткабир",
+          "items": [
+            [
+              "Cumhuriyet'in ilanı",
+              "имя действия"
+            ],
+            [
+              "vefat etti, saygı duruşu",
+              "лексика"
+            ],
+            [
+              "… tarafından imzalandı.",
+              "кем"
+            ],
+            [
+              "Artık… bir gelenek.",
+              "вывод"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "listen",
+          "rubric": "Dinleyelim ve işaretleyelim.",
+          "type": "true_false",
+          "difficulty": 2,
+          "instruction": "Верно или нет по аудиогиду и разговору?",
+          "items": [
+            {
+              "id": "1",
+              "statement": "Müzede Kurtuluş Savaşı'ndan Cumhuriyet'in ilanına kadar olan süreç anlatılıyor.",
+              "answer": true,
+              "explanation": "«…başlamasından Cumhuriyet'in ilanına kadar uzanan süreç anlatılmaktadır.»"
+            },
+            {
+              "id": "2",
+              "statement": "Atatürk 1953'te vefat etti.",
+              "answer": false,
+              "explanation": "В 1938-м; в 1953-м тело перенесли в мавзолей."
+            },
+            {
+              "id": "3",
+              "statement": "10 Kasım'da saat 09.05'te siren çalınır.",
+              "answer": true,
+              "explanation": "По всей стране, каждый год."
+            },
+            {
+              "id": "4",
+              "statement": "Selin Hanım uzun ve duygusal bir yazı istiyor.",
+              "answer": false,
+              "explanation": "«Kısa ve saygılı olsun.»"
+            }
+          ]
+        },
+        {
+          "kit": "answer",
+          "rubric": "Soruları cevaplayalım.",
+          "type": "custom",
+          "difficulty": 3,
+          "instruction": "Ответь на вопросы полным предложением в торжественном регистре.",
+          "items": [
+            {
+              "id": "1",
+              "task": "Anıtkabir kimler tarafından tasarlandı?",
+              "model": "Anıtkabir, mimarlar Emin Onat ve Orhan Arda tarafından tasarlandı.",
+              "answer": "Anıtkabir, mimarlar Emin Onat ve Orhan Arda tarafından tasarlandı.",
+              "explanation": "tarafından + страдательный."
+            },
+            {
+              "id": "2",
+              "task": "10 Kasım'da saat 09.05'te ne olur?",
+              "model": "Tüm ülkede siren çalınır ve saygı duruşunda bulunulur.",
+              "answer": "Tüm ülkede siren çalınır ve saygı duruşunda bulunulur.",
+              "explanation": "Безличный страдательный: çalınır, bulunulur."
+            },
+            {
+              "id": "3",
+              "task": "Bülten yazısı nasıl başlamalı?",
+              "model": "Heyet, Anıtkabir'i ziyaret ederek Ulu Önder'in huzurunda saygı duruşunda bulundu.",
+              "answer": "Heyet, Anıtkabir'i ziyaret ederek Ulu Önder'in huzurunda saygı duruşunda bulundu.",
+              "explanation": "Кто, где, что — в одном предложении."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

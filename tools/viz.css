@@ -26,7 +26,7 @@
 .lx .vz-map__bg { fill: var(--lx-surf2); }
 .lx .vz-map__st { fill: none; stroke: color-mix(in srgb, var(--lx-ink) 12%, transparent); stroke-width: 14; stroke-linecap: round; }
 .lx .vz-map__area ellipse { fill: color-mix(in srgb, var(--lx-ink) 5%, transparent); }
-.lx .vz-map__area text { fill: var(--lx-muted); font-size: 18px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.lx .vz-map__area text { fill: var(--lx-muted); font-size: 18px; font-weight: 600; }
 .lx .vz-map__route { fill: none; stroke: var(--lx-accent); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
 .lx .vz-map.is-in .vz-map__route { stroke-dashoffset: 0; transition: stroke-dashoffset 2s ease-in-out .2s; }
 .lx .vz-map__leg rect { fill: var(--lx-surf); stroke: var(--lx-line); }

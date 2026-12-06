@@ -1,0 +1,30 @@
+<svg viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#e6efef"/>
+  <rect x="0" y="540" width="1280" height="180" fill="#cfdedd"/>
+  <g class="an-pop" font-family="-apple-system, Segoe UI, sans-serif" font-weight="800" text-anchor="middle">
+    <g>
+      <rect x="300" y="200" width="200" height="230" rx="18" fill="#ffffff"/>
+      <rect x="300" y="200" width="200" height="56" rx="18" fill="#b3261e"/><rect x="300" y="230" width="200" height="26" fill="#b3261e"/>
+      <text x="400" y="380" font-size="110" fill="#b3261e">5</text>
+    </g>
+    <g>
+      <rect x="540" y="170" width="200" height="260" rx="18" fill="#ffffff"/>
+      <rect x="540" y="170" width="200" height="56" rx="18" fill="#0d5c63"/><rect x="540" y="200" width="200" height="26" fill="#0d5c63"/>
+      <text x="640" y="370" font-size="110" fill="#0d5c63">15</text>
+    </g>
+    <g>
+      <rect x="780" y="200" width="200" height="230" rx="18" fill="#ffffff"/>
+      <rect x="780" y="200" width="200" height="56" rx="18" fill="#6b8f8f"/><rect x="780" y="230" width="200" height="26" fill="#6b8f8f"/>
+      <text x="880" y="380" font-size="110" fill="#4f6d6d">23</text>
+    </g>
+  </g>
+  <g class="an-bob">
+    <path d="M140 180 h90 M140 340 h90 M150 180 c0 50 70 60 70 80 c0 20 -70 30 -70 80 M220 180 c0 50 -70 60 -70 80 c0 20 70 30 70 80" stroke="#0d5c63" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M165 320 h50 l-25 -30z" fill="#c9a227"/>
+  </g>
+  <g class="an-drift">
+    <rect x="1040" y="230" width="140" height="180" rx="14" fill="#ffffff"/>
+    <rect x="1065" y="265" width="90" height="12" rx="6" fill="#cfdedd"/><rect x="1065" y="295" width="70" height="12" rx="6" fill="#cfdedd"/><rect x="1065" y="325" width="80" height="12" rx="6" fill="#cfdedd"/>
+    <path d="M1075 370 l14 14 28 -30" stroke="#0d5c63" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
