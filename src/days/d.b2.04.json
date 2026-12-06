@@ -1,0 +1,1459 @@
+{
+  "id": "d.b2.04",
+  "day": 4,
+  "title_ru": "Консульство: временный документ",
+  "title_tr": "Konsoloslukta geçici belge",
+  "place_ru": "Консульский отдел посольства, Чанкая",
+  "place_tr": "Büyükelçilik konsolosluk bölümü, Çankaya",
+  "can_do": "Я могу вести разговор в учреждении: уточнить, возразить, добиться результата.",
+  "design": {
+    "name": "b2-konsolosluk",
+    "accent": "#1d6b5c"
+  },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Паспорта нет, протокол из полиции есть. В окне консульства говорят быстро, официально и один раз — нужно переспросить так, чтобы повторили.",
+      "can_do": "Я могу переспросить в окне учреждения, уточнить незнакомое слово и вежливо возразить.",
+      "opener": {
+        "skills": [
+          "Встать в живую очередь",
+          "Переспросить так, чтобы повторили",
+          "Вежливо возразить сотруднику"
+        ],
+        "grammar": [
+          "просьба аористом: eder misiniz?",
+          "tarafından",
+          "-mAsInA rağmen"
+        ],
+        "words": [
+          "очередь и окно",
+          "документы на выезд",
+          "печать и фото"
+        ]
+      },
+      "prep": {
+        "q": "Что понадобится, чтобы получить документ вместо паспорта? Нажми на знакомые слова.",
+        "chips": [
+          "pasaport",
+          "fotoğraf",
+          "form",
+          "imza",
+          "randevu",
+          "sıra"
+        ]
+      },
+      "culture": "Талон не отменяет вопроса [[Kim sonuncu?|кто последний?]]: очередь у окна живёт параллельно системе. Спросить не стыдно — стыдно встать без спроса.",
+      "chapters": [
+        {
+          "time": "09:05 · Giriş",
+          "title": "Талон и «кто последний»",
+          "caption": "Рамка металлоискателя, автомат с талонами и полный зал.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Güvenlik",
+                "ava": "Gv",
+                "tr": "Günaydın. Telefonunuzu ve çantanızı buraya bırakın lütfen.",
+                "ru": "Доброе утро. Оставьте, пожалуйста, телефон и сумку здесь."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Pasaportum çalındı, geçici belge için geldim. Randevum yok.",
+                "ru": "У меня украли паспорт, я пришёл за временным документом. Записи у меня нет."
+              }
+            },
+            {
+              "b": {
+                "who": "Güvenlik",
+                "ava": "Gv",
+                "tr": "Acil işlemler için makineden C bileti alın.",
+                "ru": "Для срочных дел возьмите в автомате талон C."
+              }
+            },
+            {
+              "choice": {
+                "q": "У тебя талон C-17, у окна стоят люди «за кем-то». Что делаешь?",
+                "opts": [
+                  {
+                    "tr": "Pardon, kim sonuncu?",
+                    "ru": "Простите, кто последний?",
+                    "ok": true,
+                    "then": "Пожилая женщина поднимает руку: «Benim, benden sonra siz». Талон талоном, а живую очередь уважают."
+                  },
+                  {
+                    "tr": "Bekler, sessizce tabloya bakarım.",
+                    "ru": "Жду молча и смотрю на табло.",
+                    "ok": false,
+                    "then": "На табло C-17, но к окну уже идёт мужчина «за той женщиной». Талон не отменяет живую очередь: нужно спросить *kim sonuncu?*"
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Teyze",
+                "ava": "T",
+                "tr": "Benim. Benden sonra siz girersiniz, ama numaranız da yansın.",
+                "ru": "Я. После меня проходите вы, но пусть и ваш номер загорится."
+              }
+            },
+            {
+              "viz": {
+                "type": "map",
+                "title": "Путь внутри консульства",
+                "hint": "нажми на точку",
+                "points": [
+                  {
+                    "id": "guvenlik",
+                    "tr": "Güvenlik",
+                    "ru": "Охрана",
+                    "x": 40,
+                    "y": 330,
+                    "note": "Рамка и шкафчики: телефон и сумку оставляют здесь."
+                  },
+                  {
+                    "id": "makine",
+                    "tr": "Bilet makinesi",
+                    "ru": "Автомат с талонами",
+                    "x": 150,
+                    "y": 70,
+                    "note": "Кнопка C — срочные дела, в том числе утерянный паспорт."
+                  },
+                  {
+                    "id": "salon",
+                    "tr": "Bekleme salonu",
+                    "ru": "Зал ожидания",
+                    "x": 300,
+                    "y": 210,
+                    "note": "Табло с номерами и живая очередь «за кем-то»."
+                  },
+                  {
+                    "id": "gise",
+                    "tr": "4 numaralı gişe",
+                    "ru": "Окно № 4",
+                    "x": 600,
+                    "y": 330,
+                    "note": "Окно консульских дел: сюда приходят с протоколом из полиции."
+                  }
+                ],
+                "route": [
+                  "guvenlik",
+                  "makine",
+                  "salon",
+                  "gise"
+                ],
+                "legs": [
+                  "1 dk",
+                  "2 dk",
+                  "25 dk"
+                ],
+                "streets": [
+                  "M20 360 L620 360",
+                  "M230 30 L230 370",
+                  "M100 140 L620 140"
+                ],
+                "areas": []
+              }
+            },
+            {
+              "note": {
+                "h": "живая очередь",
+                "text": "[[Kim sonuncu?|кто последний?]] — так встают в очередь в поликлинике, на почте и даже при талонах. Ответ обычно *benim* (я) или жест рукой. А [[benden sonra|после меня]] — твоё место.",
+                "ex": [
+                  [
+                    "Pardon, kim sonuncu?",
+                    "Простите, кто последний?"
+                  ],
+                  [
+                    "Benden sonra siz girersiniz.",
+                    "После меня проходите вы."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "В Анкаре консульские дела ведёт консульский отдел посольства: в столице работают посольства, а генеральные консульства чаще бывают в Стамбуле."
+            }
+          ]
+        },
+        {
+          "time": "09:40 · 4 numaralı gişe",
+          "title": "Говорят быстро и один раз",
+          "caption": "Стекло, микрофон и стопка анкет.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Tutanak aslı, iki biyometrik fotoğraf, başvuru formu, harç dekontu. Eksik varsa işlem yapılmaz.",
+                "ru": "Оригинал протокола, две биометрические фотографии, анкета, квитанция о пошлине. Если чего-то нет, оформлять не будем."
+              }
+            },
+            {
+              "choice": {
+                "q": "Ты понял половину. Что скажешь?",
+                "opts": [
+                  {
+                    "tr": "Kusura bakmayın, biraz daha yavaş tekrar eder misiniz?",
+                    "ru": "Простите, не могли бы вы повторить чуть медленнее?",
+                    "ok": true,
+                    "then": "Айтен повторяет медленно и загибает пальцы. Аорист в вопросе — самая привычная вежливая просьба у окна."
+                  },
+                  {
+                    "tr": "Tekrar edin!",
+                    "ru": "Повторите!",
+                    "ok": false,
+                    "then": "Айтен поднимает бровь. «Tekrar edin» звучит как распоряжение. У окна просят аористом: *tekrar eder misiniz?*"
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Tabii. Dört şey: tutanak, fotoğraf, form ve dekont.",
+                "ru": "Конечно. Четыре вещи: протокол, фото, анкета и квитанция."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Dekont ne demek? Bir de listeyi yazar mısınız?",
+                "ru": "Что значит «dekont»? И не могли бы вы записать список?"
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Bankadan aldığınız ödeme belgesi. Liste şu kâğıtta yazıyor.",
+                "ru": "Это документ об оплате из банка. Список написан на этом листке."
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Как переспросить в окне",
+                "left": "резко",
+                "right": "очень вежливо",
+                "items": [
+                  {
+                    "tr": "Ne?",
+                    "ru": "Что?",
+                    "pos": 6,
+                    "note": "Так переспрашивают друга. Сотруднику за стеклом — грубо."
+                  },
+                  {
+                    "tr": "Efendim?",
+                    "ru": "Простите?",
+                    "pos": 36,
+                    "note": "Вежливо, но значит «не расслышал». Повторят так же быстро."
+                  },
+                  {
+                    "tr": "Tekrar eder misiniz?",
+                    "ru": "Не могли бы вы повторить?",
+                    "pos": 68,
+                    "note": "Просьба аористом: мягко и понятно, что нужно."
+                  },
+                  {
+                    "tr": "Kusura bakmayın, biraz daha yavaş tekrar eder misiniz?",
+                    "ru": "Простите, не могли бы вы повторить чуть медленнее?",
+                    "pos": 96,
+                    "note": "Извинение, причина и просьба: повторят медленно."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "просьба аористом",
+                "text": "[[eder misiniz?|не могли бы вы…?]] — аорист -Ir в вопросе. Мягче, чем *edin*, и короче, чем *edebilir misiniz?*. У окна это главный способ о чём-то попросить.",
+                "ex": [
+                  [
+                    "Biraz yavaş konuşur musunuz?",
+                    "Не могли бы вы говорить чуть медленнее?"
+                  ],
+                  [
+                    "Bunu yazar mısınız?",
+                    "Не могли бы вы это записать?"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Dekont* — банковская квитанция об оплате. Во многих учреждениях наличные в окне не берут: пошлину вносят в банке и приносят dekont."
+            }
+          ]
+        },
+        {
+          "time": "09:55 · Kontrol",
+          "title": "Фото не подходит",
+          "caption": "Айтен листает документы и откладывает одну фотографию.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Tutanak tamam: polis tarafından onaylanmış, mührü de var.",
+                "ru": "С протоколом всё в порядке: заверен полицией, печать есть."
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Ama fotoğrafınız uygun değil. Arka fon beyaz olmalı.",
+                "ru": "Но ваше фото не подходит. Фон должен быть белым."
+              }
+            },
+            {
+              "choice": {
+                "q": "Фото сделано вчера. Как возразить вежливо?",
+                "opts": [
+                  {
+                    "tr": "Fotoğraf dün çekilmesine rağmen uygun değil mi? Neyin eksik olduğunu söyler misiniz?",
+                    "ru": "Фото сделано вчера, и всё равно не подходит? Не скажете, чего не хватает?",
+                    "ok": true,
+                    "then": "Айтен показывает образец: белый фон, без очков. «Karşıda fotoğrafçı var, yirmi dakikada hazırlar.» Возражение плюс просьба — и вместо отказа у тебя решение."
+                  },
+                  {
+                    "tr": "Tamam, yarın tekrar gelirim.",
+                    "ru": "Хорошо, приду завтра.",
+                    "ok": false,
+                    "then": "Завтра — новый талон и новая очередь. Лучше возразить и уточнить: *dün çekilmesine rağmen…* — и спросить, что именно не так."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Gözlüksüz ve beyaz fonlu olmalı. Karşıdaki fotoğrafçı yirmi dakikada hazırlar.",
+                "ru": "Нужно без очков и на белом фоне. Фотограф напротив сделает за двадцать минут."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Fotoğrafı getirirsem sırayı kaybeder miyim?",
+                "ru": "Если я принесу фото, я потеряю очередь?"
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Hayır, numaranızı saklarım. Doğrudan bana gelirsiniz.",
+                "ru": "Нет, я сохраню ваш номер. Подойдёте сразу ко мне."
+              }
+            },
+            {
+              "note": {
+                "h": "кем сделано: tarafından",
+                "text": "[[polis tarafından|полицией]]: в пассиве того, кто сделал, вводят словом *tarafından* — «со стороны». В документах это нужно постоянно: кем составлен, кем выдан, кем заверен.",
+                "ex": [
+                  [
+                    "Tutanak polis tarafından düzenlendi.",
+                    "Протокол составлен полицией."
+                  ],
+                  [
+                    "Belge büyükelçilik tarafından verilir.",
+                    "Документ выдаёт посольство."
+                  ]
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "çekilmesine rağmen",
+                "ru": "несмотря на то, что (его) сняли",
+                "parts": [
+                  [
+                    "çek",
+                    "снимать",
+                    "корень"
+                  ],
+                  [
+                    "il",
+                    "«быть снятым»",
+                    "пассив"
+                  ],
+                  [
+                    "me",
+                    "то, что",
+                    "имя действия"
+                  ],
+                  [
+                    "si",
+                    "его",
+                    "принадлежность"
+                  ],
+                  [
+                    "ne",
+                    "на",
+                    "дательный"
+                  ],
+                  [
+                    "rağmen",
+                    "несмотря",
+                    "послелог"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "Биометрическое фото в Турции — белый фон, без очков и улыбки, лицо открыто. Фотостудии у посольств и паспортных столов знают требования и делают за 15–20 минут."
+            }
+          ]
+        }
+      ],
+      "end": "Список понятен, протокол принят, номер сохранён. Осталось переснять фото и оплатить пошлину — во второй части.",
+      "goals": [
+        [
+          "Pasaportum çalındı, geçici belge için geldim.",
+          "У меня украли паспорт, я пришёл за временным документом."
+        ],
+        [
+          "Pardon, kim sonuncu?",
+          "Простите, кто последний?"
+        ],
+        [
+          "Biraz daha yavaş tekrar eder misiniz?",
+          "Не могли бы вы повторить чуть медленнее?"
+        ],
+        [
+          "Dekont ne demek? Listeyi yazar mısınız?",
+          "Что значит «dekont»? Не могли бы вы записать список?"
+        ],
+        [
+          "Tutanak polis tarafından onaylanmış.",
+          "Протокол заверен полицией."
+        ],
+        [
+          "Fotoğraf dün çekilmesine rağmen uygun değil mi?",
+          "Фото сделано вчера, и всё равно не подходит?"
+        ]
+      ],
+      "words": [
+        [
+          "geçici belge",
+          "временный документ"
+        ],
+        [
+          "büyükelçilik",
+          "посольство"
+        ],
+        [
+          "randevu",
+          "запись на приём"
+        ],
+        [
+          "sıra",
+          "очередь"
+        ],
+        [
+          "gişe",
+          "окно (в учреждении)"
+        ],
+        [
+          "aslı",
+          "оригинал (документа)"
+        ],
+        [
+          "başvuru formu",
+          "анкета, заявление"
+        ],
+        [
+          "harç",
+          "пошлина"
+        ],
+        [
+          "dekont",
+          "квитанция об оплате"
+        ],
+        [
+          "mühür",
+          "печать"
+        ],
+        [
+          "uygun",
+          "подходящий"
+        ],
+        [
+          "tarafından",
+          "кем, со стороны (в пассиве)"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Senin ülkende resmî bir dairede sıra nasıl işler?",
+        "ru": "Как устроена очередь в учреждении у тебя на родине?",
+        "model": "Bizde de makineden bilet alınır, ama yine de herkes «kim sonuncu?» diye sorar."
+      },
+      "grammar": {
+        "title": "Просьба у окна: аорист",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "От приказа к вежливой просьбе",
+            "steps": [
+              {
+                "label": "Приказ",
+                "tr": "Tekrar et.",
+                "hl": "et",
+                "ru": "Повтори.",
+                "note": "Повелительное на «ты». Так говорят только близким."
+              },
+              {
+                "label": "Вежливое «вы»",
+                "tr": "Tekrar edin.",
+                "hl": "edin",
+                "ru": "Повторите.",
+                "note": "Форма на «вы», но всё ещё распоряжение. Сотруднику звучит резко."
+              },
+              {
+                "label": "Аорист в вопросе",
+                "tr": "Tekrar eder misiniz?",
+                "hl": "eder misiniz",
+                "ru": "Не могли бы вы повторить?",
+                "note": "-Ir + mI + siniz: «повторяете ли вы?» Так по-турецки звучит обычная вежливая просьба."
+              },
+              {
+                "label": "Ещё мягче",
+                "tr": "Kusura bakmayın, tekrar edebilir misiniz?",
+                "hl": "edebilir misiniz",
+                "ru": "Простите, вы можете повторить?",
+                "note": "-(y)Abil- спрашивает о возможности. С извинением — для самых строгих окон."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Не понял в окне — что сказать?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Что именно непонятно?",
+                "opts": [
+                  {
+                    "label": "Говорят слишком быстро",
+                    "to": "fast"
+                  },
+                  {
+                    "label": "Незнакомое слово",
+                    "to": "word"
+                  },
+                  {
+                    "label": "Дата, число или адрес",
+                    "to": "num"
+                  },
+                  {
+                    "label": "Длинный список",
+                    "to": "list"
+                  }
+                ]
+              },
+              "fast": {
+                "tr": "Biraz daha yavaş konuşur musunuz?",
+                "ru": "Не могли бы вы говорить чуть медленнее?",
+                "note": "Повторить попросят и так, а «медленнее» нужно сказать прямо."
+              },
+              "word": {
+                "tr": "«Dekont» ne demek?",
+                "ru": "Что значит «dekont»?",
+                "note": "Повтори само слово: так ясно, что именно непонятно."
+              },
+              "num": {
+                "tr": "Tarihi buraya yazar mısınız?",
+                "ru": "Не могли бы вы записать дату здесь?",
+                "note": "Числа на слух подводят всех. Записанное не перепутаешь."
+              },
+              "list": {
+                "tr": "Listeyi verir misiniz?",
+                "ru": "Не могли бы вы дать список?",
+                "note": "У многих окон есть готовый листок с документами: попроси его."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Konsolosluk · 4 numaralı gişe",
+        "seconds": 60,
+        "situation": "Сотрудница быстро перечислила документы, ты понял половину.",
+        "goal": "Переспросить, уточнить незнакомое слово и попросить список.",
+        "steps": [
+          "Скажи, зачем пришёл: паспорт украли, нужен временный документ.",
+          "Извинись и попроси повторить медленнее.",
+          "Спроси, что значит незнакомое слово.",
+          "Попроси записать список."
+        ],
+        "model": [
+          [
+            "Sen",
+            "Pasaportum çalındı, geçici belge için geldim.",
+            "У меня украли паспорт, я пришёл за временным документом."
+          ],
+          [
+            "Görevli Ayten",
+            "Tutanak aslı, iki biyometrik fotoğraf, form, harç dekontu.",
+            "Оригинал протокола, две биометрические фотографии, анкета, квитанция о пошлине."
+          ],
+          [
+            "Sen",
+            "Kusura bakmayın, biraz daha yavaş tekrar eder misiniz?",
+            "Простите, не могли бы вы повторить чуть медленнее?"
+          ],
+          [
+            "Görevli Ayten",
+            "Tutanak, fotoğraf, form ve dekont.",
+            "Протокол, фото, анкета и квитанция."
+          ],
+          [
+            "Sen",
+            "Dekont ne demek? Listeyi yazar mısınız?",
+            "Что значит «dekont»? Не могли бы вы записать список?"
+          ],
+          [
+            "Görevli Ayten",
+            "Ödeme belgesi. Liste şu kâğıtta.",
+            "Документ об оплате. Список на этом листке."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Четыре шага у окна",
+          "items": [
+            [
+              "Pardon, kim sonuncu?",
+              "встать в очередь"
+            ],
+            [
+              "Biraz daha yavaş tekrar eder misiniz?",
+              "переспросить"
+            ],
+            [
+              "Dekont ne demek?",
+              "уточнить слово"
+            ],
+            [
+              "Fotoğraf dün çekilmesine rağmen uygun değil mi?",
+              "вежливо возразить"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "match",
+          "rubric": "Eşleştirelim.",
+          "type": "matching",
+          "difficulty": 2,
+          "instruction": "Соедини ситуацию у окна и нужную просьбу.",
+          "items": [
+            {
+              "id": "1",
+              "pairs": [
+                {
+                  "left": "Görevli çok hızlı konuşuyor.",
+                  "right": "Biraz yavaş konuşur musunuz?"
+                },
+                {
+                  "left": "Bir kelimeyi anlamadın.",
+                  "right": "Dekont ne demek?"
+                },
+                {
+                  "left": "Bir tarih söyledi.",
+                  "right": "Tarihi yazar mısınız?"
+                },
+                {
+                  "left": "Belgelerin listesi uzun.",
+                  "right": "Listeyi verir misiniz?"
+                }
+              ],
+              "explanation": "Görevli çok hızlı konuşuyor. — Biraz yavaş konuşur musunuz?; Bir kelimeyi anlamadın. — Dekont ne demek?; Bir tarih söyledi. — Tarihi yazar mısınız?; Belgelerin listesi uzun. — Listeyi verir misiniz?"
+            }
+          ]
+        },
+        {
+          "kit": "complete",
+          "rubric": "Cümleleri tamamlayalım.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Закончи предложение: выбери нужную форму.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Biraz yavaş ___ musunuz?",
+              "answers": [
+                [
+                  "konuşur"
+                ]
+              ],
+              "options": [
+                [
+                  "konuşun",
+                  "konuşur",
+                  "konuştu",
+                  "konuşacak"
+                ]
+              ],
+              "explanation": "Biraz yavaş konuşur musunuz?"
+            },
+            {
+              "id": "2",
+              "text": "Tutanak polis ___ onaylanmış.",
+              "answers": [
+                [
+                  "tarafından"
+                ]
+              ],
+              "options": [
+                [
+                  "için",
+                  "ile",
+                  "tarafından",
+                  "kadar"
+                ]
+              ],
+              "explanation": "Tutanak polis tarafından onaylanmış."
+            },
+            {
+              "id": "3",
+              "text": "Fotoğraf dün çekilmesine ___ uygun değil mi?",
+              "answers": [
+                [
+                  "rağmen"
+                ]
+              ],
+              "options": [
+                [
+                  "göre",
+                  "rağmen",
+                  "kadar",
+                  "karşı"
+                ]
+              ],
+              "explanation": "Fotoğraf dün çekilmesine rağmen uygun değil mi?"
+            },
+            {
+              "id": "4",
+              "text": "Listeyi ___ mısınız?",
+              "answers": [
+                [
+                  "yazar"
+                ]
+              ],
+              "options": [
+                [
+                  "yaz",
+                  "yazın",
+                  "yazdı",
+                  "yazar"
+                ]
+              ],
+              "explanation": "Listeyi yazar mısınız?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Фото переснять, пошлину оплатить в банке, а рейс в пятницу. Три осложнения — и одно окно, которое не любит эмоций.",
+      "can_do": "Я могу добиться срочного решения в учреждении: объяснить причину, возразить и уточнить условия документа.",
+      "opener": {
+        "skills": [
+          "Оплатить пошлину и принести квитанцию",
+          "Добиться срочного оформления",
+          "Уточнить, где и сколько действует документ"
+        ],
+        "grammar": [
+          "-mAsInA rağmen",
+          "-Ir mIsInIz?",
+          "tarafından verilmiştir"
+        ],
+        "words": [
+          "банк и пошлина",
+          "сроки и срочность",
+          "условия документа"
+        ]
+      },
+      "prep": {
+        "q": "Что нужно, чтобы улететь домой без паспорта? Нажми на знакомые слова.",
+        "chips": [
+          "bilet",
+          "uçuş",
+          "banka",
+          "ödeme",
+          "acil",
+          "tarih"
+        ]
+      },
+      "culture": "Срочность в турецком учреждении объясняют фактом, а не эмоцией. [[Uçuşum cuma sabahı, bileti gösterebilirim|рейс в пятницу утром, могу показать билет]] сдвигает сроки лучше любых жалоб.",
+      "chapters": [
+        {
+          "time": "10:15 · Banka şubesi",
+          "title": "Пошлина — только через банк",
+          "caption": "Банк через дорогу, фото уже в конверте.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Veznedar",
+                "ava": "V",
+                "tr": "Harç ödemesi mi? Kimlik numaranız lazım.",
+                "ru": "Оплата пошлины? Нужен номер вашего документа."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Pasaportum çalındı, ama numarası tutanakta yazıyor.",
+                "ru": "Паспорт украли, но его номер написан в протоколе."
+              }
+            },
+            {
+              "b": {
+                "who": "Veznedar",
+                "ava": "V",
+                "tr": "Olur. Ödeme büyükelçiliğin hesabına yapıldı, dekontunuz bu.",
+                "ru": "Хорошо. Оплата зачислена на счёт посольства, вот ваша квитанция."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Dekontu iki nüsha verir misiniz?",
+                "ru": "Не могли бы вы дать квитанцию в двух экземплярах?"
+              }
+            },
+            {
+              "b": {
+                "who": "Veznedar",
+                "ava": "V",
+                "tr": "Tabii, buyurun. Biri sizde kalsın.",
+                "ru": "Конечно, пожалуйста. Один пусть останется у вас."
+              }
+            },
+            {
+              "viz": {
+                "type": "map",
+                "title": "Три окна за одно утро",
+                "hint": "нажми на точку",
+                "points": [
+                  {
+                    "id": "elci",
+                    "tr": "Büyükelçilik",
+                    "ru": "Посольство",
+                    "x": 70,
+                    "y": 300,
+                    "note": "Окно № 4: номер сохранён, возвращаться сразу к Айтен."
+                  },
+                  {
+                    "id": "foto",
+                    "tr": "Fotoğrafçı",
+                    "ru": "Фотостудия",
+                    "x": 200,
+                    "y": 80,
+                    "note": "Белый фон, без очков, двадцать минут."
+                  },
+                  {
+                    "id": "banka",
+                    "tr": "Banka şubesi",
+                    "ru": "Отделение банка",
+                    "x": 580,
+                    "y": 200,
+                    "note": "Пошлину вносят на счёт посольства. Обратно — восемь минут пешком."
+                  },
+                  {
+                    "id": "park",
+                    "tr": "Kuğulu Park",
+                    "ru": "Парк Кугулу",
+                    "x": 330,
+                    "y": 330,
+                    "note": "Парк с лебедями: подождать, пока готовят документ."
+                  }
+                ],
+                "route": [
+                  "elci",
+                  "foto",
+                  "banka"
+                ],
+                "legs": [
+                  "3 dk",
+                  "7 dk"
+                ],
+                "streets": [
+                  "M30 250 L620 250",
+                  "M140 40 L140 360",
+                  "M60 360 L600 60"
+                ],
+                "areas": []
+              }
+            },
+            {
+              "note": {
+                "h": "оплата «произведена»",
+                "text": "[[ödeme yapıldı|оплата произведена]]: в банке и в учреждениях о деньгах говорят пассивом. Кто платил, не важно — важен факт: *harç yatırıldı*, *ödeme alındı*.",
+                "ex": [
+                  [
+                    "Ödeme hesaba yapıldı.",
+                    "Оплата зачислена на счёт."
+                  ],
+                  [
+                    "Harç bankaya yatırılır.",
+                    "Пошлину вносят в банк."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "Номер паспорта из протокола — ключ ко всем окнам этой недели: банку, посольству и авиакомпании. Сфотографируй протокол на телефон."
+            }
+          ]
+        },
+        {
+          "time": "11:20 · 4 numaralı gişe",
+          "title": "Рейс в пятницу",
+          "caption": "Все четыре документа на стойке. Сегодня вторник.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Her şey tamam. Belgeniz üç iş günü içinde hazırlanır.",
+                "ru": "Всё в порядке. Ваш документ подготовят в течение трёх рабочих дней."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Üç iş günü mü? Uçuşum cuma sabahı.",
+                "ru": "Три рабочих дня? Мой рейс в пятницу утром."
+              }
+            },
+            {
+              "choice": {
+                "q": "Сегодня вторник, рейс в пятницу утром. Как добиться срочности?",
+                "opts": [
+                  {
+                    "tr": "Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor. Acil olarak değerlendirebilir misiniz? Bileti gösterebilirim.",
+                    "ru": "Хотя документы полные, к пятнице документ не успевает. Можете рассмотреть это как срочное? Могу показать билет.",
+                    "ok": true,
+                    "then": "Айтен смотрит билет и звонит консулу. «Perşembe öğleden sonra hazır olur.» Факт, возражение и вежливая просьба — и срок сдвинулся."
+                  },
+                  {
+                    "tr": "Bu çok saçma, ben cuma uçuyorum!",
+                    "ru": "Это абсурд, я в пятницу улетаю!",
+                    "ok": false,
+                    "then": "«Kuralı ben koymadım.» Эмоция у окна ничего не сдвигает. Нужно так: факт (рейс в пятницу) + *-masına rağmen* + вежливая просьба."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Konsolosla görüşeyim. Perşembe öğleden sonra hazır olur.",
+                "ru": "Поговорю с консулом. Будет готов в четверг после обеда."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Çok teşekkür ederim. Perşembe saat kaçta gelebilirim?",
+                "ru": "Большое спасибо. Во сколько в четверг можно прийти?"
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Üçten sonra. Bu kez bilet almanıza gerek yok.",
+                "ru": "После трёх. На этот раз талон брать не нужно."
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Как возразить в окне",
+                "left": "грубо",
+                "right": "дипломатично",
+                "items": [
+                  {
+                    "tr": "Bu çok saçma!",
+                    "ru": "Это абсурд!",
+                    "pos": 5,
+                    "note": "Эмоция без факта. Разговор заканчивается."
+                  },
+                  {
+                    "tr": "Ama ben cuma uçuyorum.",
+                    "ru": "Но я в пятницу улетаю.",
+                    "pos": 32,
+                    "note": "Факт есть, а просьбы нет: непонятно, чего ты хочешь."
+                  },
+                  {
+                    "tr": "Uçuşum cuma, acil yapabilir misiniz?",
+                    "ru": "Рейс в пятницу, можете сделать срочно?",
+                    "pos": 66,
+                    "note": "Факт и просьба. Уже работает."
+                  },
+                  {
+                    "tr": "Başvurum eksiksiz olmasına rağmen cumaya yetişmiyor. Acil olarak değerlendirebilir misiniz?",
+                    "ru": "Хотя документы полные, к пятнице не успевает. Можете рассмотреть как срочное?",
+                    "pos": 96,
+                    "note": "Факт, возражение и официальная просьба. Так говорят в учреждениях."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Сколько ждать документ",
+                "unit": "раб. дня",
+                "hint": "Полный пакет документов экономит больше времени, чем любые просьбы.",
+                "items": [
+                  [
+                    "Обычный срок",
+                    3,
+                    "Три рабочих дня — стандарт для временного документа."
+                  ],
+                  [
+                    "Срочно, с билетом",
+                    2,
+                    "Четверг вместо пятницы: консул согласился по билету."
+                  ],
+                  [
+                    "Если чего-то не хватает",
+                    5,
+                    "День на фото, день на банк — и снова очередь."
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "несмотря на то, что",
+                "text": "[[olmasına rağmen|несмотря на то, что…]] — возражение одной фразой: факт превращается в «то, что…» через *-mA*, получает дательный и слово *rağmen*.",
+                "ex": [
+                  [
+                    "Randevum olmamasına rağmen beni kabul ettiler.",
+                    "Хотя записи у меня не было, меня приняли."
+                  ],
+                  [
+                    "Geç kalmasına rağmen uçağa yetişti.",
+                    "Несмотря на опоздание, он успел на самолёт."
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "time": "Perşembe 15:10 · Teslim",
+          "title": "Документ в один конец",
+          "caption": "Зелёная книжечка на стойке и подпись в журнале.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Buyurun, geçici seyahat belgeniz. Büyükelçilik tarafından verilmiştir.",
+                "ru": "Пожалуйста, ваш временный проездной документ. Выдан посольством."
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "Dikkat edin: sadece ülkenize dönüş için geçerli.",
+                "ru": "Обратите внимание: он действует только для возвращения на родину."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Aktarmalı uçuşum var. İstanbul'da aktarma yaparsam sorun olur mu?",
+                "ru": "У меня рейс с пересадкой. Если пересяду в Стамбуле, будет проблема?"
+              }
+            },
+            {
+              "choice": {
+                "q": "Документ действует только для дороги домой. Что ещё важно уточнить?",
+                "opts": [
+                  {
+                    "tr": "Geçerlilik süresi ne kadar? Tarihi buraya yazar mısınız?",
+                    "ru": "Какой срок действия? Не могли бы вы записать дату здесь?",
+                    "ok": true,
+                    "then": "«On gün geçerli» — и Айтен подчёркивает дату. Срок и маршрут проверяют в аэропорту первыми."
+                  },
+                  {
+                    "tr": "Bu belgeyle tatile de gidebilirim, değil mi?",
+                    "ru": "С этим документом можно и в отпуск съездить, да?",
+                    "ok": false,
+                    "then": "«Hayır, sadece dönüş için.» Временный документ — не паспорт: только домой и только в срок."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Görevli Ayten",
+                "ava": "GA",
+                "tr": "On gün geçerli. İç hat aktarması sorun değil, ama üçüncü bir ülkeye giremezsiniz.",
+                "ru": "Действует десять дней. Пересадка внутри Турции — не проблема, но въехать в третью страну нельзя."
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "verilmiştir",
+                "ru": "выдан — официально",
+                "parts": [
+                  [
+                    "ver",
+                    "давать",
+                    "корень"
+                  ],
+                  [
+                    "il",
+                    "«быть выданным»",
+                    "пассив"
+                  ],
+                  [
+                    "miş",
+                    "уже сделано",
+                    "результат"
+                  ],
+                  [
+                    "tir",
+                    "так установлено",
+                    "официальность"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "Дома временный документ сдают и оформляют новый паспорт. Турецкий протокол из полиции пригодится и там — сохрани оригинал."
+            }
+          ]
+        }
+      ],
+      "end": "Документ в руке, срок и маршрут понятны. Фото, пошлина и срок — три осложнения решены за два визита.",
+      "goals": [
+        [
+          "Dekontu iki nüsha verir misiniz?",
+          "Не могли бы вы дать квитанцию в двух экземплярах?"
+        ],
+        [
+          "Uçuşum cuma sabahı, bileti gösterebilirim.",
+          "Мой рейс в пятницу утром, могу показать билет."
+        ],
+        [
+          "Başvurum eksiksiz olmasına rağmen cumaya yetişmiyor.",
+          "Хотя документы полные, к пятнице не успевает."
+        ],
+        [
+          "Acil olarak değerlendirebilir misiniz?",
+          "Можете рассмотреть это как срочное?"
+        ],
+        [
+          "Belge büyükelçilik tarafından verilmiştir.",
+          "Документ выдан посольством."
+        ],
+        [
+          "Geçerlilik süresi ne kadar?",
+          "Какой срок действия?"
+        ]
+      ],
+      "words": [
+        [
+          "veznedar",
+          "кассир (в банке)"
+        ],
+        [
+          "hesap",
+          "счёт"
+        ],
+        [
+          "ödeme",
+          "оплата"
+        ],
+        [
+          "iş günü",
+          "рабочий день"
+        ],
+        [
+          "uçuş",
+          "рейс"
+        ],
+        [
+          "acil",
+          "срочный"
+        ],
+        [
+          "değerlendirmek",
+          "рассмотреть"
+        ],
+        [
+          "eksiksiz",
+          "полный, без пропусков"
+        ],
+        [
+          "yetişmek",
+          "успеть"
+        ],
+        [
+          "geçerli",
+          "действительный"
+        ],
+        [
+          "geçerlilik süresi",
+          "срок действия"
+        ],
+        [
+          "aktarma",
+          "пересадка"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Bir resmî dairede hiç itiraz ettin mi? Sonuç ne oldu?",
+        "ru": "Ты когда-нибудь возражал в учреждении? Чем всё закончилось?",
+        "model": "Evet, belgelerim eksiksiz olmasına rağmen beni geri gönderdiler. Sakin bir şekilde itiraz ettim ve sonunda işlemimi yaptılar."
+      },
+      "grammar": {
+        "title": "Возразить одной фразой: -mAsInA rağmen",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Из двух фраз — одно возражение",
+            "steps": [
+              {
+                "label": "Два факта",
+                "tr": "Başvurum eksiksiz. Ama belge cumaya yetişmiyor.",
+                "hl": "Ama",
+                "ru": "Документы полные. Но к пятнице документ не успевает.",
+                "note": "Два предложения и «но»: понятно, но звучит просто."
+              },
+              {
+                "label": "Факт становится существительным",
+                "tr": "başvurumun eksiksiz olması",
+                "hl": "olması",
+                "ru": "то, что мои документы полные",
+                "note": "-mA превращает действие в «то, что…». После прилагательного нужна связка: *eksiksiz olması*."
+              },
+              {
+                "label": "Дательный и rağmen",
+                "tr": "başvurumun eksiksiz olmasına rağmen",
+                "hl": "olmasına rağmen",
+                "ru": "несмотря на то, что документы полные",
+                "note": "rağmen требует дательного падежа: -(n)A."
+              },
+              {
+                "label": "Возражение целиком",
+                "tr": "Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor.",
+                "hl": "rağmen",
+                "ru": "Хотя документы полные, к пятнице документ не успевает.",
+                "note": "Факт, «несмотря на» и проблема. Дальше — просьба: *acil olarak değerlendirebilir misiniz?*"
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Кем сделано? tarafından",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "О каком документе речь?",
+                "opts": [
+                  {
+                    "label": "Протокол",
+                    "to": "tut"
+                  },
+                  {
+                    "label": "Временный документ",
+                    "to": "bel"
+                  },
+                  {
+                    "label": "Квитанция",
+                    "to": "dek"
+                  },
+                  {
+                    "label": "Фото",
+                    "to": "foto"
+                  }
+                ]
+              },
+              "tut": {
+                "tr": "Tutanak polis tarafından düzenlendi.",
+                "ru": "Протокол составлен полицией.",
+                "note": "Кто составил — полиция: имя + tarafından, глагол в пассиве."
+              },
+              "bel": {
+                "tr": "Belge büyükelçilik tarafından verilmiştir.",
+                "ru": "Документ выдан посольством.",
+                "note": "-mIştIr — окончание документа, как в протоколе вчера."
+              },
+              "dek": {
+                "tr": "Ödeme banka tarafından onaylandı.",
+                "ru": "Оплата подтверждена банком.",
+                "note": "onaylamak — подтверждать, onaylanmak — быть подтверждённым."
+              },
+              "foto": {
+                "tr": "Fotoğraflar fotoğrafçı tarafından çekildi.",
+                "ru": "Фото сделал фотограф.",
+                "note": "По-русски проще сказать активом, а в турецком документе — пассив и tarafından."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Konsolosluk · 4 numaralı gişe",
+        "seconds": 60,
+        "situation": "Документ обещают через три рабочих дня, а твой рейс в пятницу утром.",
+        "goal": "Объяснить срочность фактом, возразить через -masına rağmen и уточнить срок действия.",
+        "steps": [
+          "Скажи, когда твой рейс, и предложи показать билет.",
+          "Возрази: документы полные, а срок не подходит.",
+          "Попроси рассмотреть заявление как срочное.",
+          "Уточни, во сколько прийти и сколько действует документ."
+        ],
+        "model": [
+          [
+            "Görevli Ayten",
+            "Belgeniz üç iş günü içinde hazırlanır.",
+            "Ваш документ подготовят в течение трёх рабочих дней."
+          ],
+          [
+            "Sen",
+            "Uçuşum cuma sabahı, bileti gösterebilirim.",
+            "Мой рейс в пятницу утром, могу показать билет."
+          ],
+          [
+            "Sen",
+            "Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor. Acil olarak değerlendirebilir misiniz?",
+            "Хотя документы полные, к пятнице документ не успевает. Можете рассмотреть это как срочное?"
+          ],
+          [
+            "Görevli Ayten",
+            "Perşembe öğleden sonra hazır olur.",
+            "Будет готов в четверг после обеда."
+          ],
+          [
+            "Sen",
+            "Teşekkürler. Saat kaçta gelebilirim? Geçerlilik süresi ne kadar?",
+            "Спасибо. Во сколько можно прийти? Какой срок действия?"
+          ],
+          [
+            "Görevli Ayten",
+            "Üçten sonra. Belge on gün geçerli.",
+            "После трёх. Документ действует десять дней."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Три осложнения",
+          "items": [
+            [
+              "Fotoğraf dün çekilmesine rağmen uygun değil mi?",
+              "фото"
+            ],
+            [
+              "Dekontu iki nüsha verir misiniz?",
+              "пошлина"
+            ],
+            [
+              "Acil olarak değerlendirebilir misiniz?",
+              "срок"
+            ],
+            [
+              "Geçerlilik süresi ne kadar?",
+              "условия документа"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "gap",
+          "rubric": "Boşlukları dolduralım.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Заполни пропуски.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Randevum ___ rağmen beni kabul ettiler.",
+              "answers": [
+                [
+                  "olmamasına"
+                ]
+              ],
+              "explanation": "Randevum olmamasına rağmen beni kabul ettiler."
+            },
+            {
+              "id": "2",
+              "text": "Belge büyükelçilik ___ verilmiştir.",
+              "answers": [
+                [
+                  "tarafından"
+                ]
+              ],
+              "explanation": "Belge büyükelçilik tarafından verilmiştir."
+            },
+            {
+              "id": "3",
+              "text": "Dekontu iki nüsha ___ misiniz?",
+              "answers": [
+                [
+                  "verir",
+                  "verebilir"
+                ]
+              ],
+              "explanation": "Dekontu iki nüsha verir misiniz?"
+            },
+            {
+              "id": "4",
+              "text": "Belge on gün ___.",
+              "answers": [
+                [
+                  "geçerli",
+                  "geçerlidir"
+                ]
+              ],
+              "explanation": "Belge on gün geçerli."
+            }
+          ]
+        },
+        {
+          "kit": "write",
+          "rubric": "Yazalım.",
+          "type": "custom",
+          "difficulty": 3,
+          "instruction": "Напиши короткое письмо в консульство (3–5 предложений): паспорт украли, документы поданы полностью, рейс в пятницу. Попроси оформить срочно.",
+          "items": [
+            {
+              "id": "1",
+              "task": "Konsolosluğa kısa bir e-posta yazın: pasaportunuz çalındı, başvurunuz eksiksiz, uçuşunuz cuma. Acil işlem rica edin.",
+              "model": "Sayın yetkili, pasaportum geçen pazartesi Kızılay'da çalındı. Bugün başvurumu yaptım; tutanak, fotoğraf ve dekont eksiksiz. Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor, çünkü uçuşum cuma sabahı. Başvurumu acil olarak değerlendirebilir misiniz? Saygılarımla.",
+              "answer": "Sayın yetkili, pasaportum geçen pazartesi Kızılay'da çalındı. Bugün başvurumu yaptım; tutanak, fotoğraf ve dekont eksiksiz. Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor, çünkü uçuşum cuma sabahı. Başvurumu acil olarak değerlendirebilir misiniz? Saygılarımla.",
+              "explanation": "Можно так: Sayın yetkili, pasaportum geçen pazartesi Kızılay'da çalındı. Bugün başvurumu yaptım; tutanak, fotoğraf ve dekont eksiksiz. Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor, çünkü uçuşum cuma sabahı. Başvurumu acil olarak değerlendirebilir misiniz? Saygılarımla."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

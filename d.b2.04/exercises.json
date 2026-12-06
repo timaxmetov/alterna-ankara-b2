@@ -1,0 +1,784 @@
+{
+  "topic": "d.b2.04",
+  "exercises": [
+    {
+      "id": "d.b2.04.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини ситуацию у окна и нужную просьбу.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Görevli çok hızlı konuşuyor.",
+              "right": "Biraz yavaş konuşur musunuz?"
+            },
+            {
+              "left": "Bir kelimeyi anlamadın.",
+              "right": "Dekont ne demek?"
+            },
+            {
+              "left": "Bir tarih söyledi.",
+              "right": "Tarihi yazar mısınız?"
+            },
+            {
+              "left": "Belgelerin listesi uzun.",
+              "right": "Listeyi verir misiniz?"
+            }
+          ],
+          "explanation": "Görevli çok hızlı konuşuyor. — Biraz yavaş konuşur musunuz?; Bir kelimeyi anlamadın. — Dekont ne demek?; Bir tarih söyledi. — Tarihi yazar mısınız?; Belgelerin listesi uzun. — Listeyi verir misiniz?"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.04.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Закончи предложение: выбери нужную форму.",
+      "description": "Cümleleri tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Biraz yavaş ___ musunuz?",
+          "answers": [
+            [
+              "konuşur"
+            ]
+          ],
+          "options": [
+            [
+              "konuşun",
+              "konuşur",
+              "konuştu",
+              "konuşacak"
+            ]
+          ],
+          "explanation": "Biraz yavaş konuşur musunuz?"
+        },
+        {
+          "id": "2",
+          "text": "Tutanak polis ___ onaylanmış.",
+          "answers": [
+            [
+              "tarafından"
+            ]
+          ],
+          "options": [
+            [
+              "için",
+              "ile",
+              "tarafından",
+              "kadar"
+            ]
+          ],
+          "explanation": "Tutanak polis tarafından onaylanmış."
+        },
+        {
+          "id": "3",
+          "text": "Fotoğraf dün çekilmesine ___ uygun değil mi?",
+          "answers": [
+            [
+              "rağmen"
+            ]
+          ],
+          "options": [
+            [
+              "göre",
+              "rağmen",
+              "kadar",
+              "karşı"
+            ]
+          ],
+          "explanation": "Fotoğraf dün çekilmesine rağmen uygun değil mi?"
+        },
+        {
+          "id": "4",
+          "text": "Listeyi ___ mısınız?",
+          "answers": [
+            [
+              "yazar"
+            ]
+          ],
+          "options": [
+            [
+              "yaz",
+              "yazın",
+              "yazdı",
+              "yazar"
+            ]
+          ],
+          "explanation": "Listeyi yazar mısınız?"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.04.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Pardon, kim sonuncu?",
+          "options": [
+            "анкета, заявление",
+            "квитанция об оплате",
+            "Простите, кто последний?",
+            "Фото сделано вчера, и всё равно не подходит?"
+          ],
+          "answer": 2,
+          "explanation": "Pardon, kim sonuncu? — Простите, кто последний?"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Fotoğraf dün çekilmesine rağmen uygun değil mi?",
+          "options": [
+            "оригинал (документа)",
+            "кем, со стороны (в пассиве)",
+            "печать",
+            "Фото сделано вчера, и всё равно не подходит?"
+          ],
+          "answer": 3,
+          "explanation": "Fotoğraf dün çekilmesine rağmen uygun değil mi? — Фото сделано вчера, и всё равно не подходит?"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "gişe",
+          "options": [
+            "запись на приём",
+            "пошлина",
+            "Протокол заверен полицией.",
+            "окно (в учреждении)"
+          ],
+          "answer": 3,
+          "explanation": "gişe — окно (в учреждении)"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "başvuru formu",
+          "options": [
+            "Что значит «dekont»? Не могли бы вы записать список?",
+            "очередь",
+            "Не могли бы вы повторить чуть медленнее?",
+            "анкета, заявление"
+          ],
+          "answer": 3,
+          "explanation": "başvuru formu — анкета, заявление"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "geçici belge",
+          "options": [
+            "Фото сделано вчера, и всё равно не подходит?",
+            "временный документ",
+            "Не могли бы вы повторить чуть медленнее?",
+            "анкета, заявление"
+          ],
+          "answer": 1,
+          "explanation": "geçici belge — временный документ"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.04.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Konsoloslukta geçici belge",
+      "description": "Консульский отдел посольства, Чанкая",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Günaydın. Telefonunuzu ve çantanızı buraya bırakın lütfen.",
+            "ru": "Доброе утро. Оставьте, пожалуйста, телефон и сумку здесь."
+          },
+          "options": [
+            {
+              "tr": "Pasaportum çalındı, geçici belge için geldim. Randevum yok.",
+              "ru": "У меня украли паспорт, я пришёл за временным документом. Записи у меня нет."
+            },
+            {
+              "tr": "Dekont ne demek? Bir de listeyi yazar mısınız?",
+              "ru": "Что значит «dekont»? И не могли бы вы записать список?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Fotoğrafı getirirsem sırayı kaybeder miyim?",
+              "ru": "Если я принесу фото, я потеряю очередь?",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Pasaportum çalındı, geçici belge için geldim. Randevum yok. — У меня украли паспорт, я пришёл за временным документом. Записи у меня нет."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Acil işlemler için makineden C bileti alın.",
+            "ru": "Для срочных дел возьмите в автомате талон C."
+          },
+          "options": [
+            {
+              "tr": "Pardon, kim sonuncu?",
+              "ru": "Простите, кто последний?"
+            },
+            {
+              "tr": "Bekler, sessizce tabloya bakarım.",
+              "ru": "Жду молча и смотрю на табло.",
+              "hint": "На табло C-17, но к окну уже идёт мужчина за той женщиной. Талон не отменяет живую очередь: нужно спросить kim sonuncu?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Pardon, kim sonuncu? — Простите, кто последний?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Tutanak aslı, iki biyometrik fotoğraf, başvuru formu, harç dekontu. Eksik varsa işlem yapılmaz.",
+            "ru": "Оригинал протокола, две биометрические фотографии, анкета, квитанция о пошлине. Если чего-то нет, оформлять не будем."
+          },
+          "options": [
+            {
+              "tr": "Kusura bakmayın, biraz daha yavaş tekrar eder misiniz?",
+              "ru": "Простите, не могли бы вы повторить чуть медленнее?"
+            },
+            {
+              "tr": "Tekrar edin!",
+              "ru": "Повторите!",
+              "hint": "Айтен поднимает бровь. Tekrar edin звучит как распоряжение. У окна просят аористом: tekrar eder misiniz?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kusura bakmayın, biraz daha yavaş tekrar eder misiniz? — Простите, не могли бы вы повторить чуть медленнее?"
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Tabii. Dört şey: tutanak, fotoğraf, form ve dekont.",
+            "ru": "Конечно. Четыре вещи: протокол, фото, анкета и квитанция."
+          },
+          "options": [
+            {
+              "tr": "Dekont ne demek? Bir de listeyi yazar mısınız?",
+              "ru": "Что значит «dekont»? И не могли бы вы записать список?"
+            },
+            {
+              "tr": "Pasaportum çalındı, geçici belge için geldim. Randevum yok.",
+              "ru": "У меня украли паспорт, я пришёл за временным документом. Записи у меня нет.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Fotoğrafı getirirsem sırayı kaybeder miyim?",
+              "ru": "Если я принесу фото, я потеряю очередь?",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Dekont ne demek? Bir de listeyi yazar mısınız? — Что значит «dekont»? И не могли бы вы записать список?"
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Ama fotoğrafınız uygun değil. Arka fon beyaz olmalı.",
+            "ru": "Но ваше фото не подходит. Фон должен быть белым."
+          },
+          "options": [
+            {
+              "tr": "Fotoğraf dün çekilmesine rağmen uygun değil mi? Neyin eksik olduğunu söyler misiniz?",
+              "ru": "Фото сделано вчера, и всё равно не подходит? Не скажете, чего не хватает?"
+            },
+            {
+              "tr": "Tamam, yarın tekrar gelirim.",
+              "ru": "Хорошо, приду завтра.",
+              "hint": "Завтра — новый талон и новая очередь. Лучше возразить и уточнить: dün çekilmesine rağmen… — и спросить, что именно не так."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Fotoğraf dün çekilmesine rağmen uygun değil mi? Neyin eksik olduğunu söyler misiniz? — Фото сделано вчера, и всё равно не подходит? Не скажете, чего не хватает?"
+        }
+      ],
+      "final": {
+        "tr": "Hayır, numaranızı saklarım. Doğrudan bana gelirsiniz.",
+        "ru": "Нет, я сохраню ваш номер. Подойдёте сразу ко мне."
+      },
+      "character": {
+        "name": "Büyükelçilik konsolosluk bölümü, Çankaya",
+        "role": "Консульский отдел посольства, Чанкая"
+      }
+    },
+    {
+      "id": "d.b2.04.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«sıra» — это…",
+          "options": [
+            "посольство",
+            "анкета, заявление",
+            "очередь",
+            "Что значит «dekont»? Не могли бы вы записать список?"
+          ],
+          "answer": 2,
+          "explanation": "sıra — очередь"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «пошлина»?",
+          "options": [
+            "harç",
+            "Pasaportum çalındı, geçici belge için geldim.",
+            "Dekont ne demek? Listeyi yazar mısınız?",
+            "Fotoğraf dün çekilmesine rağmen uygun değil mi?"
+          ],
+          "answer": 0,
+          "explanation": "harç — пошлина"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«randevu» — это…",
+          "options": [
+            "Что значит «dekont»? Не могли бы вы записать список?",
+            "кем, со стороны (в пассиве)",
+            "окно (в учреждении)",
+            "запись на приём"
+          ],
+          "answer": 3,
+          "explanation": "randevu — запись на приём"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «кем, со стороны (в пассиве)»?",
+          "options": [
+            "harç",
+            "tarafından",
+            "Dekont ne demek? Listeyi yazar mısınız?",
+            "Tutanak polis tarafından onaylanmış."
+          ],
+          "answer": 1,
+          "explanation": "tarafından — кем, со стороны (в пассиве)"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«başvuru formu» — это…",
+          "options": [
+            "печать",
+            "временный документ",
+            "квитанция об оплате",
+            "анкета, заявление"
+          ],
+          "answer": 3,
+          "explanation": "başvuru formu — анкета, заявление"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.04.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Заполни пропуски.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Randevum ___ rağmen beni kabul ettiler.",
+          "answers": [
+            [
+              "olmamasına"
+            ]
+          ],
+          "explanation": "Randevum olmamasına rağmen beni kabul ettiler."
+        },
+        {
+          "id": "2",
+          "text": "Belge büyükelçilik ___ verilmiştir.",
+          "answers": [
+            [
+              "tarafından"
+            ]
+          ],
+          "explanation": "Belge büyükelçilik tarafından verilmiştir."
+        },
+        {
+          "id": "3",
+          "text": "Dekontu iki nüsha ___ misiniz?",
+          "answers": [
+            [
+              "verir",
+              "verebilir"
+            ]
+          ],
+          "explanation": "Dekontu iki nüsha verir misiniz?"
+        },
+        {
+          "id": "4",
+          "text": "Belge on gün ___.",
+          "answers": [
+            [
+              "geçerli",
+              "geçerlidir"
+            ]
+          ],
+          "explanation": "Belge on gün geçerli."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.04.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши короткое письмо в консульство (3–5 предложений): паспорт украли, документы поданы полностью, рейс в пятницу. Попроси оформить срочно.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Konsolosluğa kısa bir e-posta yazın: pasaportunuz çalındı, başvurunuz eksiksiz, uçuşunuz cuma. Acil işlem rica edin.",
+          "model": "Sayın yetkili, pasaportum geçen pazartesi Kızılay'da çalındı. Bugün başvurumu yaptım; tutanak, fotoğraf ve dekont eksiksiz. Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor, çünkü uçuşum cuma sabahı. Başvurumu acil olarak değerlendirebilir misiniz? Saygılarımla.",
+          "answer": "Sayın yetkili, pasaportum geçen pazartesi Kızılay'da çalındı. Bugün başvurumu yaptım; tutanak, fotoğraf ve dekont eksiksiz. Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor, çünkü uçuşum cuma sabahı. Başvurumu acil olarak değerlendirebilir misiniz? Saygılarımla.",
+          "explanation": "Можно так: Sayın yetkili, pasaportum geçen pazartesi Kızılay'da çalındı. Bugün başvurumu yaptım; tutanak, fotoğraf ve dekont eksiksiz. Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor, çünkü uçuşum cuma sabahı. Başvurumu acil olarak değerlendirebilir misiniz? Saygılarımla."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.04.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "uçuş",
+          "options": [
+            "успеть",
+            "Какой срок действия?",
+            "рейс",
+            "счёт"
+          ],
+          "answer": 2,
+          "explanation": "uçuş — рейс"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "veznedar",
+          "options": [
+            "Документ выдан посольством.",
+            "срочный",
+            "успеть",
+            "кассир (в банке)"
+          ],
+          "answer": 3,
+          "explanation": "veznedar — кассир (в банке)"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "değerlendirmek",
+          "options": [
+            "рассмотреть",
+            "пересадка",
+            "Мой рейс в пятницу утром, могу показать билет.",
+            "рейс"
+          ],
+          "answer": 0,
+          "explanation": "değerlendirmek — рассмотреть"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Başvurum eksiksiz olmasına rağmen cumaya yetişmiyor.",
+          "options": [
+            "успеть",
+            "Хотя документы полные, к пятнице не успевает.",
+            "срок действия",
+            "Документ выдан посольством."
+          ],
+          "answer": 1,
+          "explanation": "Başvurum eksiksiz olmasına rağmen cumaya yetişmiyor. — Хотя документы полные, к пятнице не успевает."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "geçerlilik süresi",
+          "options": [
+            "Не могли бы вы дать квитанцию в двух экземплярах?",
+            "счёт",
+            "срок действия",
+            "срочный"
+          ],
+          "answer": 2,
+          "explanation": "geçerlilik süresi — срок действия"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.04.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Konsoloslukta geçici belge",
+      "description": "Консульский отдел посольства, Чанкая",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Harç ödemesi mi? Kimlik numaranız lazım.",
+            "ru": "Оплата пошлины? Нужен номер вашего документа."
+          },
+          "options": [
+            {
+              "tr": "Pasaportum çalındı, ama numarası tutanakta yazıyor.",
+              "ru": "Паспорт украли, но его номер написан в протоколе."
+            },
+            {
+              "tr": "Dekontu iki nüsha verir misiniz?",
+              "ru": "Не могли бы вы дать квитанцию в двух экземплярах?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Üç iş günü mü? Uçuşum cuma sabahı.",
+              "ru": "Три рабочих дня? Мой рейс в пятницу утром.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Pasaportum çalındı, ama numarası tutanakta yazıyor. — Паспорт украли, но его номер написан в протоколе."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Olur. Ödeme büyükelçiliğin hesabına yapıldı, dekontunuz bu.",
+            "ru": "Хорошо. Оплата зачислена на счёт посольства, вот ваша квитанция."
+          },
+          "options": [
+            {
+              "tr": "Pasaportum çalındı, ama numarası tutanakta yazıyor.",
+              "ru": "Паспорт украли, но его номер написан в протоколе.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Üç iş günü mü? Uçuşum cuma sabahı.",
+              "ru": "Три рабочих дня? Мой рейс в пятницу утром.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Dekontu iki nüsha verir misiniz?",
+              "ru": "Не могли бы вы дать квитанцию в двух экземплярах?"
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Dekontu iki nüsha verir misiniz? — Не могли бы вы дать квитанцию в двух экземплярах?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Her şey tamam. Belgeniz üç iş günü içinde hazırlanır.",
+            "ru": "Всё в порядке. Ваш документ подготовят в течение трёх рабочих дней."
+          },
+          "options": [
+            {
+              "tr": "Dekontu iki nüsha verir misiniz?",
+              "ru": "Не могли бы вы дать квитанцию в двух экземплярах?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Üç iş günü mü? Uçuşum cuma sabahı.",
+              "ru": "Три рабочих дня? Мой рейс в пятницу утром."
+            },
+            {
+              "tr": "Pasaportum çalındı, ama numarası tutanakta yazıyor.",
+              "ru": "Паспорт украли, но его номер написан в протоколе.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Üç iş günü mü? Uçuşum cuma sabahı. — Три рабочих дня? Мой рейс в пятницу утром."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Her şey tamam. Belgeniz üç iş günü içinde hazırlanır.",
+            "ru": "Всё в порядке. Ваш документ подготовят в течение трёх рабочих дней."
+          },
+          "options": [
+            {
+              "tr": "Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor. Acil olarak değerlendirebilir misiniz? Bileti gösterebilirim.",
+              "ru": "Хотя документы полные, к пятнице документ не успевает. Можете рассмотреть это как срочное? Могу показать билет."
+            },
+            {
+              "tr": "Bu çok saçma, ben cuma uçuyorum!",
+              "ru": "Это абсурд, я в пятницу улетаю!",
+              "hint": "Kuralı ben koymadım. Эмоция у окна ничего не сдвигает. Нужно так: факт (рейс в пятницу) + -masına rağmen + вежливая просьба."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Başvurum eksiksiz olmasına rağmen belge cumaya yetişmiyor. Acil olarak değerlendirebilir misiniz? Bileti gösterebilirim. — Хотя документы полные, к пятнице документ не успевает. Можете рассмотреть это как срочное? Могу показать билет."
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Konsolosla görüşeyim. Perşembe öğleden sonra hazır olur.",
+            "ru": "Поговорю с консулом. Будет готов в четверг после обеда."
+          },
+          "options": [
+            {
+              "tr": "Pasaportum çalındı, ama numarası tutanakta yazıyor.",
+              "ru": "Паспорт украли, но его номер написан в протоколе.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Dekontu iki nüsha verir misiniz?",
+              "ru": "Не могли бы вы дать квитанцию в двух экземплярах?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Çok teşekkür ederim. Perşembe saat kaçta gelebilirim?",
+              "ru": "Большое спасибо. Во сколько в четверг можно прийти?"
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Çok teşekkür ederim. Perşembe saat kaçta gelebilirim? — Большое спасибо. Во сколько в четверг можно прийти?"
+        }
+      ],
+      "final": {
+        "tr": "On gün geçerli. İç hat aktarması sorun değil, ama üçüncü bir ülkeye giremezsiniz.",
+        "ru": "Действует десять дней. Пересадка внутри Турции — не проблема, но въехать в третью страну нельзя."
+      },
+      "character": {
+        "name": "Büyükelçilik konsolosluk bölümü, Çankaya",
+        "role": "Консульский отдел посольства, Чанкая"
+      }
+    },
+    {
+      "id": "d.b2.04.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Geçerlilik süresi ne kadar?» — это…",
+          "options": [
+            "Какой срок действия?",
+            "Не могли бы вы дать квитанцию в двух экземплярах?",
+            "Хотя документы полные, к пятнице не успевает.",
+            "срочный"
+          ],
+          "answer": 0,
+          "explanation": "Geçerlilik süresi ne kadar? — Какой срок действия?"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «успеть»?",
+          "options": [
+            "Geçerlilik süresi ne kadar?",
+            "Acil olarak değerlendirebilir misiniz?",
+            "yetişmek",
+            "Uçuşum cuma sabahı, bileti gösterebilirim."
+          ],
+          "answer": 2,
+          "explanation": "yetişmek — успеть"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«veznedar» — это…",
+          "options": [
+            "кассир (в банке)",
+            "Документ выдан посольством.",
+            "Можете рассмотреть это как срочное?",
+            "Какой срок действия?"
+          ],
+          "answer": 0,
+          "explanation": "veznedar — кассир (в банке)"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Başvurum eksiksiz olmasına rağmen cumaya yetişmiyor.» — это…",
+          "options": [
+            "Хотя документы полные, к пятнице не успевает.",
+            "успеть",
+            "Не могли бы вы дать квитанцию в двух экземплярах?",
+            "кассир (в банке)"
+          ],
+          "answer": 0,
+          "explanation": "Başvurum eksiksiz olmasına rağmen cumaya yetişmiyor. — Хотя документы полные, к пятнице не успевает."
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«hesap» — это…",
+          "options": [
+            "рабочий день",
+            "Мой рейс в пятницу утром, могу показать билет.",
+            "счёт",
+            "оплата"
+          ],
+          "answer": 2,
+          "explanation": "hesap — счёт"
+        }
+      ]
+    }
+  ]
+}
