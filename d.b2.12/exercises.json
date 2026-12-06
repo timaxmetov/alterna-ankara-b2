@@ -1,0 +1,677 @@
+{
+  "topic": "d.b2.12",
+  "exercises": [
+    {
+      "id": "d.b2.12.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Закончи фразу.",
+      "description": "Cümleleri tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "___ yazılı sözleşme yoktu.",
+          "answers": [
+            [
+              "Açıkçası"
+            ]
+          ],
+          "options": [
+            [
+              "Açıkçası",
+              "Oysa",
+              "Üstelik",
+              "Sanki"
+            ]
+          ],
+          "explanation": "Açıkçası — честно говоря: смягчённое признание."
+        },
+        {
+          "id": "2",
+          "text": "Mağaza üç gün dedi; ___ cihaz 37 gün sonra döndü.",
+          "answers": [
+            [
+              "oysa"
+            ]
+          ],
+          "options": [
+            [
+              "oysa",
+              "çünkü",
+              "sanki",
+              "artık"
+            ]
+          ],
+          "explanation": "oysa — а на деле: ожидание против реальности."
+        },
+        {
+          "id": "3",
+          "text": "Haklı olabilirsiniz, daha ucuzunu ___.",
+          "answers": [
+            [
+              "bulabilirdim"
+            ]
+          ],
+          "options": [
+            [
+              "buldum",
+              "bulabilirdim",
+              "bulacağım",
+              "bulmuşum"
+            ]
+          ],
+          "explanation": "bulabilirdim — мог бы найти."
+        },
+        {
+          "id": "4",
+          "text": "Talep ettiğiniz meblağın hesabını ___ mısınız?",
+          "answers": [
+            [
+              "açıklar"
+            ]
+          ],
+          "options": [
+            [
+              "açıklar",
+              "açıkladı",
+              "açıklamak",
+              "açıklayan"
+            ]
+          ],
+          "explanation": "Açıklar mısınız? — вежливая просьба аористом."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.12.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "build_sentence",
+      "instruction": "Собери предложение из слов.",
+      "description": "Cümle kuralım.",
+      "items": [
+        {
+          "id": "1",
+          "translation": "Но у меня есть письмо заказчика об отмене.",
+          "words": [
+            "Ancak",
+            "müşterinin",
+            "iptal",
+            "e-postası",
+            "elimde."
+          ],
+          "distractors": [
+            "sanki"
+          ],
+          "explanation": "Ancak müşterinin iptal e-postası elimde."
+        },
+        {
+          "id": "2",
+          "translation": "Чеки на первые две статьи приложены.",
+          "words": [
+            "İlk",
+            "iki",
+            "kalemin",
+            "faturası",
+            "ektedir."
+          ],
+          "distractors": [
+            "kalem"
+          ],
+          "explanation": "İlk iki kalemin faturası ektedir."
+        },
+        {
+          "id": "3",
+          "translation": "А программе нужно минимум 16 ГБ памяти.",
+          "words": [
+            "Oysa",
+            "program",
+            "en",
+            "az",
+            "16 GB",
+            "bellek",
+            "istiyor."
+          ],
+          "distractors": [
+            "üstelik"
+          ],
+          "explanation": "Oysa program en az 16 GB bellek istiyor."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.12.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "iptal etmek",
+          "options": [
+            "возможно, вы правы",
+            "Три статьи: аренда, дорога и отменённый заказ.",
+            "банковская квитанция",
+            "отменить"
+          ],
+          "answer": 3,
+          "explanation": "iptal etmek — отменить"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Haklı olabilirsiniz, daha ucuzunu bulabilirdim.",
+          "options": [
+            "Чеки на первые две статьи приложены.",
+            "отменить",
+            "Возможно, вы правы, я мог найти дешевле.",
+            "итого"
+          ],
+          "answer": 2,
+          "explanation": "Haklı olabilirsiniz, daha ucuzunu bulabilirdim. — Возможно, вы правы, я мог найти дешевле."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "dekont",
+          "options": [
+            "банковская квитанция",
+            "честно говоря",
+            "Но у меня есть письмо заказчика об отмене.",
+            "расходы на дорогу"
+          ],
+          "answer": 0,
+          "explanation": "dekont — банковская квитанция"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "hesap",
+          "options": [
+            "сумма",
+            "дополнительное требование",
+            "статья (расходов)",
+            "расчёт"
+          ],
+          "answer": 3,
+          "explanation": "hesap — расчёт"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "ek talep",
+          "options": [
+            "Три статьи: аренда, дорога и отменённый заказ.",
+            "дополнительное требование",
+            "отменить",
+            "расходы на дорогу"
+          ],
+          "answer": 1,
+          "explanation": "ek talep — дополнительное требование"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.12.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Zor sorular ve meblağ",
+      "description": "Арбитражная комиссия по делам потребителей",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Kiraladığınız cihazın faturası var mı? Kaybettiğiniz iş belgelenebilir mi?",
+            "ru": "Есть ли чек на арендованный ноутбук? Можно ли документально подтвердить потерянный заказ?"
+          },
+          "options": [
+            {
+              "tr": "Her kalem için belgeyi yanına yazayım: fatura, dekont, e-posta.",
+              "ru": "Напишу рядом с каждой статьёй документ: чек, банковская выписка, письмо."
+            },
+            {
+              "tr": "Ezberleyeyim, belgelere gerek yok.",
+              "ru": "Выучу наизусть, документы не нужны.",
+              "hint": "Комиссия считает только то, что подтверждено. К каждой статье — документ: fatura, dekont, e-posta."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Her kalem için belgeyi yanına yazayım: fatura, dekont, e-posta. — Напишу рядом с каждой статьёй документ: чек, банковская выписка, письмо."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Neden daha ucuz bir cihaz kiralamadınız?",
+            "ru": "Почему вы не арендовали ноутбук подешевле?"
+          },
+          "options": [
+            {
+              "tr": "Haklı olabilirsiniz, daha ucuzunu bulabilirdim. Oysa çeviri programı en az 16 GB bellek istiyor.",
+              "ru": "Возможно, вы правы, я мог найти дешевле. Но программе для перевода нужно минимум 16 ГБ памяти."
+            },
+            {
+              "tr": "Ucuz cihazlar kötü, herkes bilir.",
+              "ru": "Дешёвые ноутбуки плохие, все знают.",
+              "hint": "Все знают — не довод. Смягчи и дай факт: haklı olabilirsiniz; oysa program 16 GB bellek istiyor."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Haklı olabilirsiniz, daha ucuzunu bulabilirdim. Oysa çeviri programı en az 16 GB bellek istiyor. — Возможно, вы правы, я мог найти дешевле. Но программе для перевода нужно минимум 16 ГБ памяти."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Talep ettiğiniz 6.000 TL'nin hesabını açıklar mısınız?",
+            "ru": "Объясните, пожалуйста, как вы рассчитали 6000 лир."
+          },
+          "options": [
+            {
+              "tr": "Üç kalem var: dört haftalık kiralama 3.600, yol masrafı 400, iptal edilen iş 2.000 TL. İlk ikisinin faturası ektedir.",
+              "ru": "Три статьи: аренда на четыре недели — 3600, дорога — 400, отменённый заказ — 2000. Чеки на первые две приложены."
+            },
+            {
+              "tr": "Yaklaşık 6.000, tam hatırlamıyorum.",
+              "ru": "Около 6000, точно не помню.",
+              "hint": "Около в требовании — повод снизить сумму. Разложи по статьям: üç kalem var: …"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Üç kalem var: dört haftalık kiralama 3.600, yol masrafı 400, iptal edilen iş 2.000 TL. İlk ikisinin faturası ektedir. — Три статьи: аренда на четыре недели — 3600, дорога — 400, отменённый заказ — 2000. Чеки на первые две приложены."
+        }
+      ],
+      "final": {
+        "tr": "Kiralama faturasını tekrar gösterir misiniz?",
+        "ru": "Покажете ещё раз чек за аренду?"
+      },
+      "character": {
+        "name": "Tüketici Hakem Heyeti, Çankaya",
+        "role": "Арбитражная комиссия по делам потребителей"
+      }
+    },
+    {
+      "id": "d.b2.12.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«oysa» — это…",
+          "options": [
+            "тогда как, а между тем",
+            "отменить",
+            "итого",
+            "Но у меня есть письмо заказчика об отмене."
+          ],
+          "answer": 0,
+          "explanation": "oysa — тогда как, а между тем"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Açıkçası yazılı sözleşme yoktu.» — это…",
+          "options": [
+            "Честно говоря, письменного договора не было.",
+            "Чеки на первые две статьи приложены.",
+            "тогда как, а между тем",
+            "возможно, вы правы"
+          ],
+          "answer": 0,
+          "explanation": "Açıkçası yazılı sözleşme yoktu. — Честно говоря, письменного договора не было."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«haklı olabilirsiniz» — это…",
+          "options": [
+            "итого",
+            "Три статьи: аренда, дорога и отменённый заказ.",
+            "возможно, вы правы",
+            "Возможно, вы правы, я мог найти дешевле."
+          ],
+          "answer": 2,
+          "explanation": "haklı olabilirsiniz — возможно, вы правы"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «итого»?",
+          "options": [
+            "oysa",
+            "belgelemek",
+            "toplam",
+            "haklı olabilirsiniz"
+          ],
+          "answer": 2,
+          "explanation": "toplam — итого"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«ek talep» — это…",
+          "options": [
+            "расчёт",
+            "Возможно, вы правы, я мог найти дешевле.",
+            "дополнительное требование",
+            "подтвердить документально"
+          ],
+          "answer": 2,
+          "explanation": "ek talep — дополнительное требование"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.12.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по истории?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Kahraman mağaza temsilcisine sert cevap veriyor.",
+          "answer": false,
+          "explanation": "Он спокойно говорит: «Bu olay bu dosyayla ilgili değil.»"
+        },
+        {
+          "id": "2",
+          "statement": "Kiralama 9 Ocak'ta başladı.",
+          "answer": true,
+          "explanation": "Kiralama 9 Ocak'ta başladı; cihaz 6 Şubat'ta döndü."
+        },
+        {
+          "id": "3",
+          "statement": "Heyet 6.000 TL'nin tamamını kabul etti.",
+          "answer": false,
+          "explanation": "Kabul edilen 4.000 TL; 2.000 TL reddedildi."
+        },
+        {
+          "id": "4",
+          "statement": "Reddedilen kısım belgelenemeyen iş kaybı.",
+          "answer": true,
+          "explanation": "Sözleşmesi olmayan iptal edilen iş: 2.000 TL."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.12.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши письменное пояснение к сумме (5–6 предложений): три статьи, документы, честно о слабом месте.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Heyete 6.000 TL'lik ek talebinizin yazılı açıklamasını yazın.",
+          "model": "Ek talebim üç kalemden oluşmaktadır. Cihaz serviste olduğu için 9 Ocak–6 Şubat tarihleri arasında haftalık 900 TL'ye bilgisayar kiraladım; toplam 3.600 TL'nin faturası Ek 3'tedir. Servise gidiş-dönüş yol masrafım 400 TL olup taksi fişleri ektedir. Son olarak, yazılı sözleşme bulunmamasına rağmen müşterinin iptal e-postası, 2.000 TL'lik çeviri işinin cihaz arızası nedeniyle kaybedildiğini göstermektedir. Toplam 6.000 TL'nin tarafıma ödenmesini saygılarımla arz ederim.",
+          "answer": "Ek talebim üç kalemden oluşmaktadır. Cihaz serviste olduğu için 9 Ocak–6 Şubat tarihleri arasında haftalık 900 TL'ye bilgisayar kiraladım; toplam 3.600 TL'nin faturası Ek 3'tedir. Servise gidiş-dönüş yol masrafım 400 TL olup taksi fişleri ektedir. Son olarak, yazılı sözleşme bulunmamasına rağmen müşterinin iptal e-postası, 2.000 TL'lik çeviri işinin cihaz arızası nedeniyle kaybedildiğini göstermektedir. Toplam 6.000 TL'nin tarafıma ödenmesini saygılarımla arz ederim.",
+          "explanation": "Три статьи → документ к каждой → слабое место через rağmen → итог и просьба."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.12.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Yine de belirteyim: …",
+          "options": [
+            "И всё же отмечу: …",
+            "Аренда началась 9 января, а ноутбук вернулся 6 февраля.",
+            "отказ",
+            "обжаловать, возразить"
+          ],
+          "answer": 0,
+          "explanation": "Yine de belirteyim: … — И всё же отмечу: …"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "itiraz etmek",
+          "options": [
+            "Аренда началась 9 января, а ноутбук вернулся 6 февраля.",
+            "обжаловать, возразить",
+            "отметить, указать",
+            "без присмотра"
+          ],
+          "answer": 1,
+          "explanation": "itiraz etmek — обжаловать, возразить"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Yazılı sözleşme bulunmamasına rağmen e-posta bunu göstermektedir.",
+          "options": [
+            "относиться к делу",
+            "Повторите, пожалуйста, вопрос.",
+            "Несмотря на отсутствие договора, письмо это показывает.",
+            "Этот случай к делу не относится."
+          ],
+          "answer": 2,
+          "explanation": "Yazılı sözleşme bulunmamasına rağmen e-posta bunu göstermektedir. — Несмотря на отсутствие договора, письмо это показывает."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Bu olay bu dosyayla ilgili değil.",
+          "options": [
+            "отметить, указать",
+            "Этот случай к делу не относится.",
+            "частично",
+            "относиться к делу"
+          ],
+          "answer": 1,
+          "explanation": "Bu olay bu dosyayla ilgili değil. — Этот случай к делу не относится."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "tekrar etmek",
+          "options": [
+            "И всё же отмечу: …",
+            "решить отказать",
+            "повторить",
+            "Повторите, пожалуйста, вопрос."
+          ],
+          "answer": 2,
+          "explanation": "tekrar etmek — повторить"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.12.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Zor sorular ve meblağ",
+      "description": "Арбитражная комиссия по делам потребителей",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Aralık'ta da bilgisayarınız çalınmış. Çantanızı neden gözetimsiz bıraktınız?",
+            "ru": "В декабре у вас уже украли ноутбук. Почему вы оставили рюкзак без присмотра?"
+          },
+          "options": [
+            {
+              "tr": "Bu olay bu dosyayla ilgili değil. Yine de belirteyim: çanta sürekli sırtımdaydı ve sigorta da bunu kabul etti.",
+              "ru": "Тот случай к этому делу не относится. И всё же скажу: рюкзак всё время был у меня на спине, и страховая это признала."
+            },
+            {
+              "tr": "Bu sizi ilgilendirmez!",
+              "ru": "Это вас не касается!",
+              "hint": "Резкость сыграет против тебя. Спокойно: bu olay bu dosyayla ilgili değil — и одна фраза факта."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bu olay bu dosyayla ilgili değil. Yine de belirteyim: çanta sürekli sırtımdaydı ve sigorta da bunu kabul etti. — Тот случай к этому делу не относится. И всё же скажу: рюкзак всё время был у меня на спине, и страховая это признала."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Her kalem bir paragraf olsun. Belgesi olmayanı saklama, açıkça yaz.",
+            "ru": "Каждая статья — отдельный абзац. То, на что нет документа, не прячь, напиши прямо."
+          },
+          "options": [
+            {
+              "tr": "Yazılı sözleşme bulunmamasına rağmen müşterinin iptal e-postası, işin cihaz arızası nedeniyle kaybedildiğini göstermektedir.",
+              "ru": "Несмотря на отсутствие письменного договора, письмо заказчика показывает, что заказ потерян из-за неисправности ноутбука."
+            },
+            {
+              "tr": "2.000 TL'lik iş kaybettim, kesin.",
+              "ru": "Я потерял заказ на 2000 лир, точно.",
+              "hint": "Точно без документа ничего не стоит. Назови слабое место и довод: sözleşme bulunmamasına rağmen e-posta … göstermektedir."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Yazılı sözleşme bulunmamasına rağmen müşterinin iptal e-postası, işin cihaz arızası nedeniyle kaybedildiğini göstermektedir. — Несмотря на отсутствие письменного договора, письмо заказчика показывает, что заказ потерян из-за неисправности ноутбука."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Belgelenen 4.000 TL'nin ödenmesine; belgelenemeyen 2.000 TL'lik talebin reddine karar verilmiştir.",
+            "ru": "Решено выплатить подтверждённые 4000 лир; в требовании на 2000 лир, не подтверждённом документами, отказать."
+          },
+          "options": [
+            {
+              "tr": "4.000 TL'yi kabul ediyorum. 2.000 TL için gerekçeli kararı okuyup itiraz edip etmeyeceğime karar vereceğim.",
+              "ru": "Принимаю 4000 лир. По 2000 прочитаю обоснование и решу, обжаловать ли."
+            },
+            {
+              "tr": "Hepsi ya da hiç!",
+              "ru": "Всё или ничего!",
+              "hint": "4000 уже твои. По 2000 можно подумать об обжаловании, но сначала прочитай обоснование решения."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: 4.000 TL'yi kabul ediyorum. 2.000 TL için gerekçeli kararı okuyup itiraz edip etmeyeceğime karar vereceğim. — Принимаю 4000 лир. По 2000 прочитаю обоснование и решу, обжаловать ли."
+        }
+      ],
+      "final": {
+        "tr": "Belgelenen 4.000 TL'nin ödenmesine; belgelenemeyen 2.000 TL'lik talebin reddine karar verilmiştir.",
+        "ru": "Решено выплатить подтверждённые 4000 лир; в требовании на 2000 лир, не подтверждённом документами, отказать."
+      },
+      "character": {
+        "name": "Tüketici Hakem Heyeti, Çankaya",
+        "role": "Арбитражная комиссия по делам потребителей"
+      }
+    },
+    {
+      "id": "d.b2.12.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«reddine karar vermek» — это…",
+          "options": [
+            "неподтверждённый документами",
+            "вернуться к теме",
+            "отметить, указать",
+            "решить отказать"
+          ],
+          "answer": 3,
+          "explanation": "reddine karar vermek — решить отказать"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «без присмотра»?",
+          "options": [
+            "reddine karar vermek",
+            "belirtmek",
+            "gözetimsiz",
+            "konuya dönmek"
+          ],
+          "answer": 2,
+          "explanation": "gözetimsiz — без присмотра"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Yine de belirteyim: …» — это…",
+          "options": [
+            "обжаловать, возразить",
+            "И всё же отмечу: …",
+            "относиться к делу",
+            "решить отказать"
+          ],
+          "answer": 1,
+          "explanation": "Yine de belirteyim: … — И всё же отмечу: …"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Soruyu tekrar eder misiniz?» — это…",
+          "options": [
+            "Повторите, пожалуйста, вопрос.",
+            "без присмотра",
+            "отказ",
+            "неподтверждённый документами"
+          ],
+          "answer": 0,
+          "explanation": "Soruyu tekrar eder misiniz? — Повторите, пожалуйста, вопрос."
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Yazılı sözleşme bulunmamasına rağmen e-posta bunu göstermektedir.» — это…",
+          "options": [
+            "Этот случай к делу не относится.",
+            "частично",
+            "повторить",
+            "Несмотря на отсутствие договора, письмо это показывает."
+          ],
+          "answer": 3,
+          "explanation": "Yazılı sözleşme bulunmamasına rağmen e-posta bunu göstermektedir. — Несмотря на отсутствие договора, письмо это показывает."
+        }
+      ]
+    }
+  ]
+}

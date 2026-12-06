@@ -1,0 +1,334 @@
+{
+  "id": "d.b2.12",
+  "day": 12,
+  "title_ru": "Неудобные вопросы и сумма",
+  "title_tr": "Zor sorular ve meblağ",
+  "place_ru": "Арбитражная комиссия по делам потребителей",
+  "place_tr": "Tüketici Hakem Heyeti, Çankaya",
+  "can_do": "Я могу отвечать на неудобные вопросы, смягчая формулировки и не теряя позиции.",
+  "design": { "name": "b2-meblag", "accent": "#6b4a00" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Пока ноутбук был в сервисе, ты арендовал другой и потерял заказ на перевод. Ты подал дополнительное требование на 6000 лир, и комиссия прислала вопросы. Некоторые из них неудобные.",
+      "can_do": "Я могу обосновать сумму и мягко ответить на неудобный вопрос.",
+      "opener": {
+        "skills": ["Разложить сумму требования", "Признать слабое место мягко", "Противопоставить: oysa"],
+        "grammar": ["смягчение: açıkçası, belki", "oysa: тогда как", "-mAsInA rağmen"],
+        "words": ["сумма и расходы", "доводы и уступки", "вопросы комиссии"]
+      },
+      "prep": { "q": "Что нужно, чтобы доказать расходы? Нажми на знакомые слова.", "chips": ["fatura", "dekont", "e-posta", "hafta", "ücret", "toplam"] },
+      "culture": "В Турции на неудобный вопрос не отвечают «нет» в лоб. Сначала смягчение — [[açıkçası|честно говоря]], [[haklı olabilirsiniz|возможно, вы правы]], — потом твой довод. Прямота звучит грубо, оправдания — слабо.",
+      "chapters": [
+        {
+          "time": "Pazartesi · E-posta",
+          "title": "Восемь вопросов",
+          "caption": "Письмо комиссии: вопросы к дополнительному требованию.",
+          "blocks": [
+            { "b": { "who": "Heyet", "ava": "HB", "tr": "Ek talebiniz incelenmektedir. Oturumda aşağıdaki sorulara cevap vermeniz beklenmektedir.", "ru": "Ваше дополнительное требование рассматривается. На заседании от вас ждут ответов на следующие вопросы." } },
+            { "b": { "who": "Heyet", "ava": "HB", "tr": "Kiraladığınız cihazın faturası var mı? Kaybettiğiniz iş belgelenebilir mi?", "ru": "Есть ли чек на арендованный ноутбук? Можно ли документально подтвердить потерянный заказ?" } },
+            { "choice": {
+                "q": "Как подготовиться?",
+                "opts": [
+                  { "tr": "Her kalem için belgeyi yanına yazayım: fatura, dekont, e-posta.", "ru": "Напишу рядом с каждой статьёй документ: чек, банковская выписка, письмо.", "ok": true, "then": "Получилась таблица: три статьи, у каждой — документ. Там, где документа нет, нужно смягчение." },
+                  { "tr": "Ezberleyeyim, belgelere gerek yok.", "ru": "Выучу наизусть, документы не нужны.", "ok": false, "then": "Комиссия считает только то, что подтверждено. К каждой статье — документ: *fatura, dekont, e-posta*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Из чего 6000 лир", "unit": "TL", "hint": "Аренда и дорога подтверждены чеками. Потерянный заказ — только письмом заказчика.", "items": [["Аренда ноутбука: 4 недели", 3600, "900 лир в неделю, чек есть."], ["Дорога в сервис", 400, "Такси в Остим и обратно, чеки есть."], ["Потерянный заказ", 2000, "Перевод, который заказчик отменил."]] } },
+            { "note": { "h": "смягчение: açıkçası", "text": "[[açıkçası|честно говоря]] открывает признание: ты сам называешь слабое место, и оно звучит не как оправдание, а как честность.", "ex": [["Açıkçası bu iş için sözleşmem yoktu.", "Честно говоря, договора на этот заказ у меня не было."], ["Açıkçası daha erken başvurabilirdim.", "Честно говоря, я мог обратиться раньше."]] } },
+            { "quirk": "*Dekont* — банковская квитанция о платеже. Если чек потерян, выписка из банка часто его заменяет." }
+          ]
+        },
+        {
+          "time": "10:15 · Oturum",
+          "title": "Неудобные вопросы",
+          "caption": "Та же комиссия, пятнадцатая минута.",
+          "blocks": [
+            { "b": { "who": "Üye Aylin", "ava": "ÜA", "tr": "Neden daha ucuz bir cihaz kiralamadınız?", "ru": "Почему вы не арендовали ноутбук подешевле?" } },
+            { "choice": {
+                "q": "Как ответить, не оправдываясь?",
+                "opts": [
+                  { "tr": "Haklı olabilirsiniz, daha ucuzunu bulabilirdim. Oysa çeviri programı en az 16 GB bellek istiyor.", "ru": "Возможно, вы правы, я мог найти дешевле. Но программе для перевода нужно минимум 16 ГБ памяти.", "ok": true, "then": "Аылин-ханым кивает. Ты признал возможность, а *oysa* противопоставил ей факт. Не оправдание, а довод." },
+                  { "tr": "Ucuz cihazlar kötü, herkes bilir.", "ru": "Дешёвые ноутбуки плохие, все знают.", "ok": false, "then": "«Все знают» — не довод. Смягчи и дай факт: *haklı olabilirsiniz; oysa program 16 GB bellek istiyor*." }
+                ]
+            } },
+            { "b": { "who": "Üye Aylin", "ava": "ÜA", "tr": "Kaybettiğiniz iş için sözleşmeniz var mı?", "ru": "На потерянный заказ у вас есть договор?" } },
+            { "b": { "who": "Sen", "tr": "Açıkçası yazılı sözleşme yoktu. Ancak müşterinin iptal e-postası elimde.", "ru": "Честно говоря, письменного договора не было. Но у меня есть письмо заказчика об отмене." } },
+            { "viz": {
+                "type": "scale", "title": "Ответ на неудобный вопрос", "left": "резко", "right": "мягко и твёрдо",
+                "items": [
+                  { "tr": "Sözleşme yok, ne olmuş?", "ru": "Договора нет, и что?", "pos": 4, "note": "Вызов: комиссия запомнит тон." },
+                  { "tr": "Sözleşme yok.", "ru": "Договора нет.", "pos": 30, "note": "Правда, но обрывает разговор." },
+                  { "tr": "Maalesef sözleşme yok, ama e-posta var.", "ru": "К сожалению, договора нет, но есть письмо.", "pos": 64, "note": "Смягчение и замена." },
+                  { "tr": "Açıkçası yazılı sözleşme yoktu; ancak müşterinin iptal e-postası elimde.", "ru": "Честно говоря, договора не было; но письмо заказчика об отмене у меня есть.", "pos": 96, "note": "Признание, «однако», доказательство." }
+                ]
+            } },
+            { "note": { "h": "тогда как: oysa", "text": "[[oysa|тогда как, а между тем]] противопоставляет ожидание и реальность. В споре это сильнее, чем *ama*: «вы думаете так, а на деле — вот так».", "ex": [["Mağaza üç gün dedi; oysa cihaz 37 gün sonra döndü.", "Магазин говорил: три дня, а ноутбук вернулся через 37."], ["Ucuz cihaz yeterli sanılabilir; oysa program 16 GB istiyor.", "Можно подумать, что хватит дешёвого; а программе нужно 16 ГБ."]] } },
+            { "viz": { "type": "anatomy", "word": "bulabilirdim", "ru": "я мог бы найти", "parts": [["bul", "найти", "корень"], ["abil", "мочь", "возможность"], ["ir", "вообще", "аорист"], ["di", "было", "прошедшее"], ["m", "я", "лицо"]] } }
+          ]
+        },
+        {
+          "time": "10:25 · Meblağ",
+          "title": "Обосновать сумму",
+          "caption": "Председатель просит разложить сумму.",
+          "blocks": [
+            { "b": { "who": "Heyet Başkanı", "ava": "HB", "tr": "Talep ettiğiniz 6.000 TL'nin hesabını açıklar mısınız?", "ru": "Объясните, пожалуйста, как вы рассчитали 6000 лир." } },
+            { "choice": {
+                "q": "Как разложить сумму?",
+                "opts": [
+                  { "tr": "Üç kalem var: dört haftalık kiralama 3.600, yol masrafı 400, iptal edilen iş 2.000 TL. İlk ikisinin faturası ektedir.", "ru": "Три статьи: аренда на четыре недели — 3600, дорога — 400, отменённый заказ — 2000. Чеки на первые две приложены.", "ok": true, "then": "Председатель складывает: 3600 + 400 + 2000 = 6000. Сам назвал, где чеки есть, а где нет, — и это добавило доверия." },
+                  { "tr": "Yaklaşık 6.000, tam hatırlamıyorum.", "ru": "Около 6000, точно не помню.", "ok": false, "then": "«Около» в требовании — повод снизить сумму. Разложи по статьям: *üç kalem var: …*" }
+                ]
+            } },
+            { "b": { "who": "Heyet Başkanı", "ava": "HB", "tr": "Kiralama faturasını tekrar gösterir misiniz?", "ru": "Покажете ещё раз чек за аренду?" } },
+            { "b": { "who": "Sen", "tr": "Tabii, Ek 3. Faturada haftalık 900 TL yazıyor.", "ru": "Конечно, приложение 3. В чеке указано 900 лир в неделю." } },
+            { "viz": { "type": "bars", "title": "Что подтверждено", "unit": "TL", "hint": "4000 из 6000 подтверждены чеками; 2000 держатся только на письме.", "items": [["С чеками", 4000, "Аренда и дорога."], ["Только письмо", 2000, "Отменённый заказ."]] } },
+            { "quirk": "*Kalem* — не только «ручка», но и «статья расходов». *Üç kalem var* — «три статьи»." }
+          ]
+        }
+      ],
+      "end": "Сумма разложена по статьям, у каждой — документ или честное «açıkçası». Во второй части — вопросы магазина и письменное пояснение.",
+      "goals": [
+        ["Üç kalem var: kiralama, yol masrafı ve iptal edilen iş.", "Три статьи: аренда, дорога и отменённый заказ."],
+        ["Açıkçası yazılı sözleşme yoktu.", "Честно говоря, письменного договора не было."],
+        ["Ancak müşterinin iptal e-postası elimde.", "Но у меня есть письмо заказчика об отмене."],
+        ["Haklı olabilirsiniz, daha ucuzunu bulabilirdim.", "Возможно, вы правы, я мог найти дешевле."],
+        ["Oysa program en az 16 GB bellek istiyor.", "А программе нужно минимум 16 ГБ памяти."],
+        ["İlk iki kalemin faturası ektedir.", "Чеки на первые две статьи приложены."]
+      ],
+      "words": [
+        ["meblağ", "сумма"],
+        ["ek talep", "дополнительное требование"],
+        ["kalem", "статья (расходов)"],
+        ["yol masrafı", "расходы на дорогу"],
+        ["dekont", "банковская квитанция"],
+        ["belgelemek", "подтвердить документально"],
+        ["iptal etmek", "отменить"],
+        ["açıkçası", "честно говоря"],
+        ["haklı olabilirsiniz", "возможно, вы правы"],
+        ["oysa", "тогда как, а между тем"],
+        ["hesap", "расчёт"],
+        ["toplam", "итого"]
+      ],
+      "yasiz": {
+        "tr": "Sana zor bir soru sorulduğunda ilk ne yaparsın?",
+        "ru": "Что ты делаешь первым делом, когда тебе задают неудобный вопрос?",
+        "model": "Önce bir saniye düşünürüm. Açıkçası hemen cevap vermek isterim; oysa kısa bir duraklama cevabı daha güçlü yapıyor."
+      },
+      "grammar": {
+        "title": "Смягчить и противопоставить",
+        "viz": [
+          { "type": "steps", "title": "Как смягчить «нет»", "steps": [
+            { "label": "В лоб", "tr": "Sözleşme yok.", "hl": "yok", "ru": "Договора нет.", "note": "Правда, но обрывает разговор." },
+            { "label": "+ смягчение", "tr": "Açıkçası sözleşme yoktu.", "hl": "Açıkçası", "ru": "Честно говоря, договора не было.", "note": "Признание звучит как честность." },
+            { "label": "+ замена", "tr": "Açıkçası sözleşme yoktu; ancak iptal e-postası elimde.", "hl": "ancak", "ru": "Честно говоря, договора не было; но письмо об отмене есть.", "note": "Сразу предлагаем, что есть." },
+            { "label": "+ oysa", "tr": "Sözleşme olmamasına rağmen iş kesindi; oysa müşteri cihaz yüzünden iptal etti.", "hl": "oysa", "ru": "Хотя договора не было, заказ был твёрдым; а заказчик отменил его из-за ноутбука.", "note": "Уступка и противопоставление в одной фразе." }
+          ] },
+          { "type": "flow", "title": "ama, ancak, oysa или rağmen?", "start": "q", "nodes": {
+            "q": { "q": "Что нужно?", "opts": [{ "label": "Простое «но»", "to": "ama" }, { "label": "«Однако» в официальной речи", "to": "ancak" }, { "label": "Ожидание против реальности", "to": "oysa" }, { "label": "«Несмотря на»", "to": "ragmen" }] },
+            "ama": { "tr": "Fatura yok ama dekont var.", "ru": "Чека нет, но есть квитанция.", "note": "ama — разговорное «но»." },
+            "ancak": { "tr": "Sözleşme yoktu; ancak e-posta var.", "ru": "Договора не было; однако есть письмо.", "note": "ancak — официальное «однако»." },
+            "oysa": { "tr": "Üç gün denmişti; oysa 37 gün sürdü.", "ru": "Говорили: три дня, а заняло 37.", "note": "oysa — «а на деле»." },
+            "ragmen": { "tr": "Sözleşme olmamasına rağmen iş kesindi.", "ru": "Несмотря на отсутствие договора, заказ был твёрдым.", "note": "-mAsInA rağmen — уступка." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Tüketici Hakem Heyeti", "seconds": 90,
+        "situation": "Комиссия спрашивает про дешёвый ноутбук и договор на заказ.",
+        "goal": "Смягчить ответ, противопоставить факт и разложить сумму.",
+        "steps": ["Смягчи ответ про дешёвый ноутбук.", "Противопоставь факт через oysa.", "Честно признай, что договора не было, и предложи письмо.", "Разложи 6000 по трём статьям."],
+        "model": [
+          ["Üye Aylin", "Neden daha ucuz bir cihaz kiralamadınız?", "Почему не арендовали подешевле?"],
+          ["Sen", "Haklı olabilirsiniz; oysa program en az 16 GB bellek istiyor.", "Возможно, вы правы; но программе нужно минимум 16 ГБ."],
+          ["Üye Aylin", "Kaybettiğiniz iş için sözleşme var mı?", "Договор на потерянный заказ есть?"],
+          ["Sen", "Açıkçası yoktu; ancak müşterinin iptal e-postası elimde.", "Честно говоря, нет; но у меня письмо заказчика об отмене."],
+          ["Heyet Başkanı", "Hesabı açıklar mısınız?", "Объясните расчёт."],
+          ["Sen", "Üç kalem var: kiralama 3.600, yol 400 ve iptal edilen iş 2.000 TL.", "Три статьи: аренда 3600, дорога 400 и отменённый заказ 2000."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Неудобные вопросы", "items": [["Açıkçası…", "признать мягко"], ["Haklı olabilirsiniz; oysa…", "противопоставить факт"], ["Üç kalem var: …", "разложить сумму"], ["… faturası ektedir.", "сослаться на документ"]] }
+      ],
+      "practice": [
+        {
+          "kit": "complete", "rubric": "Cümleleri tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Закончи фразу.",
+          "items": [
+            { "id": "1", "text": "___ yazılı sözleşme yoktu.", "answers": [["Açıkçası"]], "options": [["Açıkçası", "Oysa", "Üstelik", "Sanki"]], "explanation": "Açıkçası — честно говоря: смягчённое признание." },
+            { "id": "2", "text": "Mağaza üç gün dedi; ___ cihaz 37 gün sonra döndü.", "answers": [["oysa"]], "options": [["oysa", "çünkü", "sanki", "artık"]], "explanation": "oysa — а на деле: ожидание против реальности." },
+            { "id": "3", "text": "Haklı olabilirsiniz, daha ucuzunu ___.", "answers": [["bulabilirdim"]], "options": [["buldum", "bulabilirdim", "bulacağım", "bulmuşum"]], "explanation": "bulabilirdim — мог бы найти." },
+            { "id": "4", "text": "Talep ettiğiniz meblağın hesabını ___ mısınız?", "answers": [["açıklar"]], "options": [["açıklar", "açıkladı", "açıklamak", "açıklayan"]], "explanation": "Açıklar mısınız? — вежливая просьба аористом." }
+          ]
+        },
+        {
+          "kit": "build", "rubric": "Cümle kuralım.", "type": "build_sentence", "difficulty": 3,
+          "instruction": "Собери предложение из слов.",
+          "items": [
+            { "id": "1", "translation": "Но у меня есть письмо заказчика об отмене.", "words": ["Ancak", "müşterinin", "iptal", "e-postası", "elimde."], "distractors": ["sanki"], "explanation": "Ancak müşterinin iptal e-postası elimde." },
+            { "id": "2", "translation": "Чеки на первые две статьи приложены.", "words": ["İlk", "iki", "kalemin", "faturası", "ektedir."], "distractors": ["kalem"], "explanation": "İlk iki kalemin faturası ektedir." },
+            { "id": "3", "translation": "А программе нужно минимум 16 ГБ памяти.", "words": ["Oysa", "program", "en", "az", "16 GB", "bellek", "istiyor."], "distractors": ["üstelik"], "explanation": "Oysa program en az 16 GB bellek istiyor." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Теперь вопросы задаёт магазин, и один бьёт ниже пояса: «У вас ведь уже украли ноутбук — может, вы просто небрежны?» Ответь, не обидевшись, а потом изложи расчёт письменно.",
+      "can_do": "Я могу отвести личный выпад, вернуть разговор к делу и письменно обосновать сумму.",
+      "opener": {
+        "skills": ["Отвести личный выпад", "Вежливо попросить повторить", "Письменно обосновать сумму"],
+        "grammar": ["просьба аористом: açıklar mısınız", "oysa в споре", "-mAsInA rağmen"],
+        "words": ["выпад и ответ", "письменное пояснение", "частичное решение"]
+      },
+      "prep": { "q": "Как вернуть разговор к делу? Нажми на знакомые слова.", "chips": ["konu", "dosya", "ilgili", "soru", "tekrar", "lütfen"] },
+      "culture": "Личный выпад на заседании — проверка нервов. Лучший ответ — спокойно вернуть разговор к делу: [[Bu, dosyayla ilgili değil|это к делу не относится]]. Повышать голос — значит проиграть.",
+      "chapters": [
+        {
+          "time": "10:35 · Mağazanın soruları",
+          "title": "Выпад",
+          "caption": "Бурак поворачивается к тебе.",
+          "blocks": [
+            { "b": { "who": "Mağaza temsilcisi Burak", "ava": "MB", "tr": "Aralık'ta da bilgisayarınız çalınmış. Çantanızı neden gözetimsiz bıraktınız?", "ru": "В декабре у вас уже украли ноутбук. Почему вы оставили рюкзак без присмотра?" } },
+            { "choice": {
+                "q": "Как ответить?",
+                "opts": [
+                  { "tr": "Bu olay bu dosyayla ilgili değil. Yine de belirteyim: çanta sürekli sırtımdaydı ve sigorta da bunu kabul etti.", "ru": "Тот случай к этому делу не относится. И всё же скажу: рюкзак всё время был у меня на спине, и страховая это признала.", "ok": true, "then": "Председатель: «Lütfen konuya dönelim.» Ты не обиделся, вернул разговор к делу и мимоходом закрыл вопрос." },
+                  { "tr": "Bu sizi ilgilendirmez!", "ru": "Это вас не касается!", "ok": false, "then": "Резкость сыграет против тебя. Спокойно: *bu olay bu dosyayla ilgili değil* — и одна фраза факта." }
+                ]
+            } },
+            { "b": { "who": "Mağaza temsilcisi Burak", "ava": "MB", "tr": "Kiralama dört hafta değil, üç hafta yeterli olurdu.", "ru": "Аренды на три недели хватило бы, а не на четыре." } },
+            { "b": { "who": "Sen", "tr": "Soruyu tekrar eder misiniz? Cihaz servisten 6 Şubat'ta döndü; oysa kiralama 9 Ocak'ta başladı. Bu dört hafta eder.", "ru": "Повторите, пожалуйста, вопрос. Ноутбук вернулся из сервиса 6 февраля, а аренда началась 9 января. Это четыре недели." } },
+            { "viz": {
+                "type": "scale", "title": "Как ответить на выпад", "left": "проиграть", "right": "выиграть",
+                "items": [
+                  { "tr": "Siz kimsiniz de bana soruyorsunuz?", "ru": "А вы кто такой, чтобы меня спрашивать?", "pos": 4, "note": "Скандал вместо довода." },
+                  { "tr": "Bu sizi ilgilendirmez.", "ru": "Это вас не касается.", "pos": 28, "note": "Резко: комиссия запомнит." },
+                  { "tr": "Bu dosyayla ilgili değil.", "ru": "Это к делу не относится.", "pos": 64, "note": "Спокойно и по сути." },
+                  { "tr": "Bu dosyayla ilgili değil; yine de belirteyim: …", "ru": "Это к делу не относится; и всё же скажу: …", "pos": 96, "note": "Спокойно, и вопрос закрыт фактом." }
+                ]
+            } },
+            { "quirk": "*Yine de belirteyim* — «и всё же отмечу». Удобно, чтобы ответить на вопрос, который ты сам назвал неуместным." }
+          ]
+        },
+        {
+          "time": "Akşam · Yazma",
+          "title": "Письменное пояснение",
+          "caption": "Комиссия просит прислать расчёт письменно до пятницы.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Her kalem bir paragraf olsun. Belgesi olmayanı saklama, açıkça yaz.", "ru": "Каждая статья — отдельный абзац. То, на что нет документа, не прячь, напиши прямо." } },
+            { "choice": {
+                "q": "Как написать про потерянный заказ?",
+                "opts": [
+                  { "tr": "Yazılı sözleşme bulunmamasına rağmen müşterinin iptal e-postası, işin cihaz arızası nedeniyle kaybedildiğini göstermektedir.", "ru": "Несмотря на отсутствие письменного договора, письмо заказчика показывает, что заказ потерян из-за неисправности ноутбука.", "ok": true, "then": "Слабое место названо первым, довод — вторым. Комиссия видит, что ты ничего не прячешь." },
+                  { "tr": "2.000 TL'lik iş kaybettim, kesin.", "ru": "Я потерял заказ на 2000 лир, точно.", "ok": false, "then": "«Точно» без документа ничего не стоит. Назови слабое место и довод: *sözleşme bulunmamasına rağmen e-posta … göstermektedir*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Пояснение: слова на каждую часть", "unit": "слов", "hint": "Около 200 слов: по абзацу на статью, плюс вступление и итог.", "items": [["Вступление", 30, "Номер дела и сумма."], ["Аренда", 50, "Даты, 900 лир в неделю, Ek 3."], ["Дорога", 30, "Две поездки, чеки."], ["Потерянный заказ", 60, "Договора нет, но есть письмо."], ["Итог", 30, "Toplam 6.000 TL, просьба."]] } },
+            { "note": { "h": "просьба аористом", "text": "[[açıklar mısınız|не объясните ли]] — аорист + *mı* + лицо: самая обычная вежливая просьба. Ещё вежливее: *açıklayabilir misiniz*.", "ex": [["Soruyu tekrar eder misiniz?", "Повторите, пожалуйста, вопрос."], ["Kararın gerekçesini yazılı olarak iletir misiniz?", "Пришлите, пожалуйста, обоснование решения письменно."]] } }
+          ]
+        },
+        {
+          "time": "İki hafta sonra · Karar",
+          "title": "Частичное решение",
+          "caption": "Решение по дополнительному требованию.",
+          "blocks": [
+            { "b": { "who": "Heyet", "ava": "HB", "tr": "Belgelenen 4.000 TL'nin ödenmesine; belgelenemeyen 2.000 TL'lik talebin reddine karar verilmiştir.", "ru": "Решено выплатить подтверждённые 4000 лир; в требовании на 2000 лир, не подтверждённом документами, отказать." } },
+            { "choice": {
+                "q": "Как отнестись к решению?",
+                "opts": [
+                  { "tr": "4.000 TL'yi kabul ediyorum. 2.000 TL için gerekçeli kararı okuyup itiraz edip etmeyeceğime karar vereceğim.", "ru": "Принимаю 4000 лир. По 2000 прочитаю обоснование и решу, обжаловать ли.", "ok": true, "then": "Взвешенно: принял выигранное, а по спорной части сначала читаешь обоснование. Срок обжалования — 15 дней." },
+                  { "tr": "Hepsi ya da hiç!", "ru": "Всё или ничего!", "ok": false, "then": "4000 уже твои. По 2000 можно подумать об обжаловании, но сначала прочитай обоснование решения." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Итог по 6000", "unit": "TL", "hint": "Подтверждённое выиграно, неподтверждённое — нет.", "items": [["Присуждено", 4000, "Аренда и дорога."], ["Отказано", 2000, "Потерянный заказ без договора."]] } },
+            { "viz": { "type": "anatomy", "word": "belgelenemeyen", "ru": "который не удалось подтвердить", "parts": [["belge", "документ", "корень"], ["le", "делать", "глагол"], ["n", "кем-то", "пассив"], ["e", "смочь", "возможность"], ["me", "не", "отрицание"], ["yen", "который", "причастие"]] } },
+            { "quirk": "*Gerekçeli karar* — решение с обоснованием. Обжаловать стоит, только когда прочитал, почему отказали." }
+          ]
+        }
+      ],
+      "end": "Выпад отведён одной спокойной фразой, расчёт отправлен письменно. Подтверждённые 4000 лир присуждены, по 2000 — время подумать.",
+      "goals": [
+        ["Bu olay bu dosyayla ilgili değil.", "Этот случай к делу не относится."],
+        ["Yine de belirteyim: …", "И всё же отмечу: …"],
+        ["Soruyu tekrar eder misiniz?", "Повторите, пожалуйста, вопрос."],
+        ["Kiralama 9 Ocak'ta başladı; oysa cihaz 6 Şubat'ta döndü.", "Аренда началась 9 января, а ноутбук вернулся 6 февраля."],
+        ["Yazılı sözleşme bulunmamasına rağmen e-posta bunu göstermektedir.", "Несмотря на отсутствие договора, письмо это показывает."],
+        ["Gerekçeli kararı okuyup karar vereceğim.", "Прочитаю обоснование и решу."]
+      ],
+      "words": [
+        ["gözetimsiz", "без присмотра"],
+        ["ilgili olmak", "относиться к делу"],
+        ["konuya dönmek", "вернуться к теме"],
+        ["belirtmek", "отметить, указать"],
+        ["tekrar etmek", "повторить"],
+        ["eder", "составляет (о сумме, сроке)"],
+        ["gerekçe", "обоснование"],
+        ["red", "отказ"],
+        ["reddine karar vermek", "решить отказать"],
+        ["kısmen", "частично"],
+        ["itiraz etmek", "обжаловать, возразить"],
+        ["belgelenemeyen", "неподтверждённый документами"]
+      ],
+      "yasiz": {
+        "tr": "Biri sana kişisel bir şey söylediğinde nasıl cevap verirsin?",
+        "ru": "Как ты отвечаешь, когда тебе говорят что-то личное?",
+        "model": "Önce sakin kalmaya çalışırım. Konuyla ilgili değilse bunu söylerim; oysa eskiden hemen sinirlenirdim."
+      },
+      "grammar": {
+        "title": "Вежливые просьбы и oysa",
+        "viz": [
+          { "type": "steps", "title": "Просьба: от приказа к вежливости", "steps": [
+            { "label": "Приказ", "tr": "Tekrar edin.", "hl": "edin", "ru": "Повторите.", "note": "Повелительное наклонение: резко." },
+            { "label": "Аорист + mı", "tr": "Tekrar eder misiniz?", "hl": "eder misiniz", "ru": "Повторите, пожалуйста?", "note": "Обычная вежливая просьба." },
+            { "label": "-(y)Abilir misiniz", "tr": "Tekrar edebilir misiniz?", "hl": "edebilir misiniz", "ru": "Не могли бы вы повторить?", "note": "Ещё вежливее: спрашиваем о возможности." },
+            { "label": "-mAnIzI rica ederim", "tr": "Soruyu tekrar etmenizi rica ederim.", "hl": "etmenizi rica ederim", "ru": "Прошу вас повторить вопрос.", "note": "Официально: для письма и заседания." }
+          ] },
+          { "type": "flow", "title": "Как ответить на выпад?", "start": "q", "nodes": {
+            "q": { "q": "Что сказал собеседник?", "opts": [{ "label": "Личное, не по делу", "to": "konu" }, { "label": "Неверная цифра", "to": "oysa" }, { "label": "Не расслышал", "to": "tekrar" }, { "label": "Справедливое замечание", "to": "hakli" }] },
+            "konu": { "tr": "Bu dosyayla ilgili değil.", "ru": "Это к делу не относится.", "note": "Вернуть к теме." },
+            "oysa": { "tr": "Üç hafta dediniz; oysa tarihler dört hafta gösteriyor.", "ru": "Вы сказали: три недели; а даты показывают четыре.", "note": "oysa + факт." },
+            "tekrar": { "tr": "Soruyu tekrar eder misiniz?", "ru": "Повторите, пожалуйста, вопрос.", "note": "Ещё и время подумать." },
+            "hakli": { "tr": "Haklı olabilirsiniz; ancak…", "ru": "Возможно, вы правы; однако…", "note": "Признать и добавить довод." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Tüketici Hakem Heyeti", "seconds": 90,
+        "situation": "Представитель магазина делает личный выпад и спорит о сроке аренды.",
+        "goal": "Спокойно вернуть разговор к делу и опровергнуть цифру датами.",
+        "steps": ["Скажи, что тот случай к делу не относится.", "Одной фразой закрой вопрос про рюкзак.", "Попроси повторить вопрос про срок аренды.", "Опровергни цифру датами через oysa."],
+        "model": [
+          ["Mağaza temsilcisi Burak", "Aralık'ta da bilgisayarınız çalınmış.", "В декабре у вас уже украли ноутбук."],
+          ["Sen", "Bu olay bu dosyayla ilgili değil.", "Тот случай к этому делу не относится."],
+          ["Sen", "Yine de belirteyim: çanta sürekli sırtımdaydı.", "И всё же отмечу: рюкзак всё время был на спине."],
+          ["Mağaza temsilcisi Burak", "Üç hafta kiralama yeterdi.", "Хватило бы трёх недель аренды."],
+          ["Sen", "Soruyu tekrar eder misiniz?", "Повторите, пожалуйста, вопрос."],
+          ["Sen", "Kiralama 9 Ocak'ta başladı; oysa cihaz 6 Şubat'ta döndü. Bu dört hafta eder.", "Аренда началась 9 января, а ноутбук вернулся 6 февраля. Это четыре недели."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Выпад и расчёт", "items": [["Bu dosyayla ilgili değil.", "вернуть к делу"], ["Soruyu tekrar eder misiniz?", "попросить повторить"], ["…; oysa tarihler…", "опровергнуть цифру"], ["… bulunmamasına rağmen…", "письменно признать слабое место"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по истории?",
+          "items": [
+            { "id": "1", "statement": "Kahraman mağaza temsilcisine sert cevap veriyor.", "answer": false, "explanation": "Он спокойно говорит: «Bu olay bu dosyayla ilgili değil.»" },
+            { "id": "2", "statement": "Kiralama 9 Ocak'ta başladı.", "answer": true, "explanation": "Kiralama 9 Ocak'ta başladı; cihaz 6 Şubat'ta döndü." },
+            { "id": "3", "statement": "Heyet 6.000 TL'nin tamamını kabul etti.", "answer": false, "explanation": "Kabul edilen 4.000 TL; 2.000 TL reddedildi." },
+            { "id": "4", "statement": "Reddedilen kısım belgelenemeyen iş kaybı.", "answer": true, "explanation": "Sözleşmesi olmayan iptal edilen iş: 2.000 TL." }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши письменное пояснение к сумме (5–6 предложений): три статьи, документы, честно о слабом месте.",
+          "items": [
+            { "id": "1", "task": "Heyete 6.000 TL'lik ek talebinizin yazılı açıklamasını yazın.", "model": "Ek talebim üç kalemden oluşmaktadır. Cihaz serviste olduğu için 9 Ocak–6 Şubat tarihleri arasında haftalık 900 TL'ye bilgisayar kiraladım; toplam 3.600 TL'nin faturası Ek 3'tedir. Servise gidiş-dönüş yol masrafım 400 TL olup taksi fişleri ektedir. Son olarak, yazılı sözleşme bulunmamasına rağmen müşterinin iptal e-postası, 2.000 TL'lik çeviri işinin cihaz arızası nedeniyle kaybedildiğini göstermektedir. Toplam 6.000 TL'nin tarafıma ödenmesini saygılarımla arz ederim.", "answer": "Ek talebim üç kalemden oluşmaktadır. Cihaz serviste olduğu için 9 Ocak–6 Şubat tarihleri arasında haftalık 900 TL'ye bilgisayar kiraladım; toplam 3.600 TL'nin faturası Ek 3'tedir. Servise gidiş-dönüş yol masrafım 400 TL olup taksi fişleri ektedir. Son olarak, yazılı sözleşme bulunmamasına rağmen müşterinin iptal e-postası, 2.000 TL'lik çeviri işinin cihaz arızası nedeniyle kaybedildiğini göstermektedir. Toplam 6.000 TL'nin tarafıma ödenmesini saygılarımla arz ederim.", "explanation": "Три статьи → документ к каждой → слабое место через rağmen → итог и просьба." }
+          ]
+        }
+      ]
+    }
+  ]
+}
