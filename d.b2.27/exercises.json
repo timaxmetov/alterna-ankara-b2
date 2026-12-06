@@ -1,0 +1,663 @@
+{
+  "topic": "d.b2.27",
+  "exercises": [
+    {
+      "id": "d.b2.27.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "build_sentence",
+      "instruction": "Расставь слова в правильном порядке.",
+      "description": "Sıraya koyalım.",
+      "items": [
+        {
+          "id": "1",
+          "translation": "Чем сильнее загрязняется озеро, тем меньше становится птиц.",
+          "words": [
+            "Göl",
+            "kirlendikçe",
+            "kuşların",
+            "sayısı",
+            "azalıyor."
+          ],
+          "distractors": [
+            "kirlendi",
+            "artıyor."
+          ],
+          "explanation": "-DIkçA в первой части, следствие — во второй."
+        },
+        {
+          "id": "2",
+          "translation": "Кангал — пастушья собака, охраняющая стада.",
+          "words": [
+            "Kangal,",
+            "sürüleri",
+            "koruyan",
+            "bir",
+            "çoban",
+            "köpeği."
+          ],
+          "distractors": [
+            "korunan",
+            "koruyor"
+          ],
+          "explanation": "Причастие koruyan перед существительным."
+        },
+        {
+          "id": "3",
+          "translation": "Их мало, к тому же они охотятся ночью.",
+          "words": [
+            "Sayıları",
+            "az,",
+            "üstelik",
+            "geceleri",
+            "avlanıyorlar."
+          ],
+          "distractors": [
+            "ama",
+            "gündüz"
+          ],
+          "explanation": "üstelik добавляет довод."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.27.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Впиши пропущенное слово.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Dikkuyruk, nesli ___ olan bir tür.",
+          "answers": [
+            [
+              "tükenmekte"
+            ]
+          ],
+          "explanation": "nesli tükenmekte olan — исчезающий."
+        },
+        {
+          "id": "2",
+          "text": "Şehir ___ göl küçülüyor.",
+          "answers": [
+            [
+              "büyüdükçe"
+            ]
+          ],
+          "explanation": "-DIkçA: büyüdükçe."
+        },
+        {
+          "id": "3",
+          "text": "Karakal kulaklarındaki püsküllerle ___.",
+          "answers": [
+            [
+              "tanınır"
+            ]
+          ],
+          "explanation": "tanınmak — узнаваться."
+        },
+        {
+          "id": "4",
+          "text": "Sayısı az, ___ geceleri avlanıyor.",
+          "answers": [
+            [
+              "üstelik"
+            ]
+          ],
+          "explanation": "üstelik — к тому же."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.27.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Sayısı az, üstelik geceleri avlanıyor.",
+          "options": [
+            "Чем сильнее загрязняется озеро, тем их меньше.",
+            "вид",
+            "Их мало, к тому же он охотится ночью.",
+            "охотиться"
+          ],
+          "answer": 2,
+          "explanation": "Sayısı az, üstelik geceleri avlanıyor. — Их мало, к тому же он охотится ночью."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "yaban kedisi",
+          "options": [
+            "порода",
+            "камыши",
+            "место гнездования",
+            "дикая кошка"
+          ],
+          "answer": 3,
+          "explanation": "yaban kedisi — дикая кошка"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "çoban köpeği",
+          "options": [
+            "среда обитания",
+            "волк",
+            "пастушья собака",
+            "Чем сильнее загрязняется озеро, тем их меньше."
+          ],
+          "answer": 2,
+          "explanation": "çoban köpeği — пастушья собака"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Dikkuyruk, nesli tükenmekte olan bir tür.",
+          "options": [
+            "дикая кошка, которую узнают по кисточкам на ушах",
+            "волк",
+            "Савка — вид под угрозой исчезновения.",
+            "дикая кошка"
+          ],
+          "answer": 2,
+          "explanation": "Dikkuyruk, nesli tükenmekte olan bir tür. — Савка — вид под угрозой исчезновения."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "kirlenmek",
+          "options": [
+            "загрязняться",
+            "место гнездования",
+            "вид",
+            "волк"
+          ],
+          "answer": 0,
+          "explanation": "kirlenmek — загрязняться"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.27.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Anadolu'nun canlıları",
+      "description": "Озеро Эймир, Гёльбашы",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Göl kirlendikçe ve kıyıya bina yapıldıkça sayıları azalıyor.",
+            "ru": "Чем сильнее загрязняется озеро и чем больше строят на берегу, тем меньше их становится."
+          },
+          "options": [
+            {
+              "tr": "Yani sorun sadece avlanma değil; yaşam alanının bozulması da etkili, öyle mi?",
+              "ru": "То есть проблема не только в охоте; среда обитания разрушается — это тоже влияет, так?"
+            },
+            {
+              "tr": "Ördekler zaten her yerde var.",
+              "ru": "Утки же и так везде есть.",
+              "hint": "Обычные утки — да, а савка редкая. Уточни, что ты понял: sorun sadece avlanma değil; yaşam alanının bozulması da…."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Yani sorun sadece avlanma değil; yaşam alanının bozulması da etkili, öyle mi? — То есть проблема не только в охоте; среда обитания разрушается — это тоже влияет, так?"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Bu ırkın korunması için Atatürk Orman Çiftliği'nde bir üretim merkezi var. Kangal da öyle: sürüleri kurttan koruyan bir çoban köpeği.",
+            "ru": "Для сохранения этой породы на Ферме Ататюрка есть центр разведения. С кангалом то же самое: это пастушья собака, которая охраняет стада от волков."
+          },
+          "options": [
+            {
+              "tr": "Kangal, Sivas kökenli, sürüleri kurtlara karşı koruyan güçlü bir çoban köpeği.",
+              "ru": "Кангал — сильная пастушья собака родом из Сиваса, охраняющая стада от волков."
+            },
+            {
+              "tr": "Kangal büyük bir köpek.",
+              "ru": "Кангал — большая собака.",
+              "hint": "Верно, но этого мало. Добавь причастие-описание: sürüleri kurtlara karşı koruyan bir çoban köpeği."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kangal, Sivas kökenli, sürüleri kurtlara karşı koruyan güçlü bir çoban köpeği. — Кангал — сильная пастушья собака родом из Сиваса, охраняющая стада от волков."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Görmek çok zor: sayısı az, üstelik geceleri avlanıyor.",
+            "ru": "Увидеть его очень трудно: их мало, к тому же он охотится ночью."
+          },
+          "options": [
+            {
+              "tr": "Karakal, kulaklarındaki siyah püsküllerle tanınan, geceleri avlanan nadir bir yaban kedisi. Üstelik sayısı giderek azalıyor.",
+              "ru": "Каракал — редкая дикая кошка, которую узнают по чёрным кисточкам на ушах и которая охотится ночью. К тому же их становится всё меньше."
+            },
+            {
+              "tr": "Karakal güzel bir kedi.",
+              "ru": "Каракал — красивая кошка.",
+              "hint": "Оценка вместо описания. Назови признак, поведение и состояние: püsküllerle tanınan, geceleri avlanan…; üstelik…."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Karakal, kulaklarındaki siyah püsküllerle tanınan, geceleri avlanan nadir bir yaban kedisi. Üstelik sayısı giderek azalıyor. — Каракал — редкая дикая кошка, которую узнают по чёрным кисточкам на ушах и которая охотится ночью. К тому же их становится всё меньше."
+        }
+      ],
+      "final": {
+        "tr": "Görmek çok zor: sayısı az, üstelik geceleri avlanıyor.",
+        "ru": "Увидеть его очень трудно: их мало, к тому же он охотится ночью."
+      },
+      "character": {
+        "name": "Eymir Gölü, Gölbaşı",
+        "role": "Озеро Эймир, Гёльбашы"
+      }
+    },
+    {
+      "id": "d.b2.27.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«fotokapan» — это…",
+          "options": [
+            "среда обитания",
+            "Их мало, к тому же он охотится ночью.",
+            "фотоловушка",
+            "к тому же"
+          ],
+          "answer": 2,
+          "explanation": "fotokapan — фотоловушка"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «к тому же»?",
+          "options": [
+            "Sürüleri kurtlara karşı koruyan bir çoban köpeği",
+            "üstelik",
+            "yaşam alanı",
+            "kirlenmek"
+          ],
+          "answer": 1,
+          "explanation": "üstelik — к тому же"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«sürü» — это…",
+          "options": [
+            "стадо",
+            "Их мало, к тому же он охотится ночью.",
+            "порода",
+            "вымирать"
+          ],
+          "answer": 0,
+          "explanation": "sürü — стадо"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Sürüleri kurtlara karşı koruyan bir çoban köpeği» — это…",
+          "options": [
+            "пастушья собака, охраняющая стада от волков",
+            "дикая кошка",
+            "вид",
+            "камыши"
+          ],
+          "answer": 0,
+          "explanation": "Sürüleri kurtlara karşı koruyan bir çoban köpeği — пастушья собака, охраняющая стада от волков"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«yaban kedisi» — это…",
+          "options": [
+            "вид",
+            "порода",
+            "волк",
+            "дикая кошка"
+          ],
+          "answer": 3,
+          "explanation": "yaban kedisi — дикая кошка"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.27.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "custom",
+      "instruction": "Ответь на вопросы полным предложением.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Ankara keçisi neyle ünlü?",
+          "model": "Ankara keçisi tiftiğiyle ünlü.",
+          "answer": "Ankara keçisi tiftiğiyle ünlü.",
+          "explanation": "… ile ünlü."
+        },
+        {
+          "id": "2",
+          "task": "Gönüllüler göl için neler yapıyor?",
+          "model": "Sayım yapıyorlar, kıyıyı temizliyorlar ve okullara gidiyorlar.",
+          "answer": "Sayım yapıyorlar, kıyıyı temizliyorlar ve okullara gidiyorlar.",
+          "explanation": "Три действия волонтёров."
+        },
+        {
+          "id": "3",
+          "task": "Üç türü ortak olarak ne tehdit ediyor?",
+          "model": "İnsan yaşam alanlarına yaklaştıkça onların alanı daralıyor.",
+          "answer": "İnsan yaşam alanlarına yaklaştıkça onların alanı daralıyor.",
+          "explanation": "-DIkçA — общий вывод."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.27.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини вид с его описанием.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "dikkuyruk",
+              "right": "kuyruğunu dik tutan, nesli tükenmekte olan ördek"
+            },
+            {
+              "left": "karakal",
+              "right": "kulaklarında siyah püskülleri olan yaban kedisi"
+            },
+            {
+              "left": "Ankara keçisi",
+              "right": "tiftiğiyle ünlü keçi"
+            },
+            {
+              "left": "kangal",
+              "right": "sürüleri kurtlara karşı koruyan köpek"
+            },
+            {
+              "left": "Ankara kedisi",
+              "right": "çoğu zaman bembeyaz, gözleri farklı renkte olabilen kedi"
+            }
+          ],
+          "explanation": "Каждое описание построено на причастии или ile ünlü."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.27.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Son yüzyılda sayısı büyük ölçüde azaldı.",
+          "options": [
+            "осознанность",
+            "За последнее столетие её численность сильно сократилась.",
+            "в значительной мере",
+            "период размножения"
+          ],
+          "answer": 1,
+          "explanation": "Son yüzyılda sayısı büyük ölçüde azaldı. — За последнее столетие её численность сильно сократилась."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Üstelik bu ek maliyet gerektirmez.",
+          "options": [
+            "в значительной мере",
+            "Чем ближе человек, тем меньше их пространство.",
+            "сужаться",
+            "К тому же это не требует дополнительных затрат."
+          ],
+          "answer": 3,
+          "explanation": "Üstelik bu ek maliyet gerektirmez. — К тому же это не требует дополнительных затрат."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "tiftik",
+          "options": [
+            "берег",
+            "Чем ближе человек, тем меньше их пространство.",
+            "мохер",
+            "общество, ассоциация"
+          ],
+          "answer": 2,
+          "explanation": "tiftik — мохер"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "daralmak",
+          "options": [
+            "в значительной мере",
+            "сужаться",
+            "шелковистый",
+            "Чем ближе человек, тем меньше их пространство."
+          ],
+          "answer": 1,
+          "explanation": "daralmak — сужаться"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "üreme dönemi",
+          "options": [
+            "берег",
+            "шелковистый",
+            "период размножения",
+            "За последнее столетие её численность сильно сократилась."
+          ],
+          "answer": 2,
+          "explanation": "üreme dönemi — период размножения"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.27.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Anadolu'nun canlıları",
+      "description": "Озеро Эймир, Гёльбашы",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Tiftiğiyle ünlü, adını şehrimizden alan, son yüzyılda sayısı büyük ölçüde azalan hayvan hangisi?",
+            "ru": "Какое животное знаменито мохером, носит имя нашего города и за последнее столетие сильно сократилось в численности?"
+          },
+          "options": [
+            {
+              "tr": "Ankara keçisi! Uzun, ipeksi tüyleri olan bir keçi.",
+              "ru": "Ангорская коза! Коза с длинной шелковистой шерстью."
+            },
+            {
+              "tr": "Ankara kedisi.",
+              "ru": "Ангорская кошка.",
+              "hint": "Почти: имя то же, но мохер — у козы. Tiftiğiyle ünlü — это Ankara keçisi."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ankara keçisi! Uzun, ipeksi tüyleri olan bir keçi. — Ангорская коза! Коза с длинной шелковистой шерстью."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Sayım yapıyoruz, kıyıyı temizliyoruz, okullara gidiyoruz. Çocuklar öğrendikçe aileler de dikkat etmeye başlıyor.",
+            "ru": "Мы считаем птиц, чистим берег, ходим в школы. Чем больше узнают дети, тем внимательнее становятся их семьи."
+          },
+          "options": [
+            {
+              "tr": "Üreme döneminde kıyının bir bölümü ziyarete kapatılabilir. Üstelik bu, ek bir maliyet de gerektirmez.",
+              "ru": "В период гнездования часть берега можно закрыть для посещения. К тому же это не требует дополнительных затрат."
+            },
+            {
+              "tr": "Herkes doğayı sevmeli.",
+              "ru": "Все должны любить природу.",
+              "hint": "Это пожелание, а не мера. Предложи конкретное действие и довод: … kapatılabilir; üstelik … gerektirmez."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Üreme döneminde kıyının bir bölümü ziyarete kapatılabilir. Üstelik bu, ek bir maliyet de gerektirmez. — В период гнездования часть берега можно закрыть для посещения. К тому же это не требует дополнительных затрат."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Her tür için üç şey: nerede yaşıyor, onu ne tehdit ediyor, ne yapılabilir.",
+            "ru": "Для каждого вида три вещи: где живёт, что ему угрожает, что можно сделать."
+          },
+          "options": [
+            {
+              "tr": "Üç tür de farklı ortamlarda yaşıyor; ancak hepsini aynı şey tehdit ediyor: insan yaşam alanlarına yaklaştıkça onların alanı daralıyor.",
+              "ru": "Все три вида живут в разных условиях; но им угрожает одно и то же: чем ближе человек подходит к их среде, тем меньше места остаётся им."
+            },
+            {
+              "tr": "Hayvanları korumalıyız.",
+              "ru": "Мы должны защищать животных.",
+              "hint": "Это лозунг. Свяжи три вида общей угрозой: insan … yaklaştıkça onların alanı daralıyor."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Üç tür de farklı ortamlarda yaşıyor; ancak hepsini aynı şey tehdit ediyor: insan yaşam alanlarına yaklaştıkça onların alanı daralıyor. — Все три вида живут в разных условиях; но им угрожает одно и то же: чем ближе человек подходит к их среде, тем меньше места остаётся им."
+        }
+      ],
+      "final": {
+        "tr": "Her tür için üç şey: nerede yaşıyor, onu ne tehdit ediyor, ne yapılabilir.",
+        "ru": "Для каждого вида три вещи: где живёт, что ему угрожает, что можно сделать."
+      },
+      "character": {
+        "name": "Eymir Gölü, Gölbaşı",
+        "role": "Озеро Эймир, Гёльбашы"
+      }
+    },
+    {
+      "id": "d.b2.27.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«üreme dönemi» — это…",
+          "options": [
+            "период размножения",
+            "мохер",
+            "осознанность",
+            "в значительной мере"
+          ],
+          "answer": 0,
+          "explanation": "üreme dönemi — период размножения"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Çocuklar öğrendikçe aileler de dikkat ediyor.» — это…",
+          "options": [
+            "в значительной мере",
+            "Чем больше узнают дети, тем внимательнее семьи.",
+            "мохер",
+            "берег"
+          ],
+          "answer": 1,
+          "explanation": "Çocuklar öğrendikçe aileler de dikkat ediyor. — Чем больше узнают дети, тем внимательнее семьи."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«dernek» — это…",
+          "options": [
+            "общество, ассоциация",
+            "шелковистый",
+            "осознанность",
+            "затраты"
+          ],
+          "answer": 0,
+          "explanation": "dernek — общество, ассоциация"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «берег»?",
+          "options": [
+            "kıyı",
+            "farkındalık",
+            "sayım",
+            "ünlü"
+          ],
+          "answer": 0,
+          "explanation": "kıyı — берег"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«büyük ölçüde» — это…",
+          "options": [
+            "в значительной мере",
+            "Чем больше узнают дети, тем внимательнее семьи.",
+            "общество, ассоциация",
+            "период размножения"
+          ],
+          "answer": 0,
+          "explanation": "büyük ölçüde — в значительной мере"
+        }
+      ]
+    }
+  ]
+}

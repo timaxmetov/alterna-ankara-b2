@@ -1,0 +1,342 @@
+{
+  "id": "d.b2.27",
+  "day": 27,
+  "title_ru": "Животные Анатолии",
+  "title_tr": "Anadolu'nun canlıları",
+  "place_ru": "Озеро Эймир, Гёльбашы",
+  "place_tr": "Eymir Gölü, Gölbaşı",
+  "can_do": "Я могу описывать вид и его состояние специальной лексикой.",
+  "design": { "name": "b2-eymir", "accent": "#2e6b4f" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Суббота, велосипеды, озеро Эймир за городом. Элиф знакомит вас с другом-биологом Барышем: он волонтёр и с утра считает птиц у камышей. «Bugün şanslıysanız dikkuyruk göreceksiniz», — говорит он и протягивает бинокль.",
+      "can_do": "Я могу понять рассказ биолога о виде и описать его состояние.",
+      "opener": {
+        "skills": ["Описать вид причастиями", "Сказать «чем больше…, тем…»", "Добавить довод через üstelik"],
+        "grammar": ["nesli tükenmekte olan: причастия-прилагательные", "-DIkçA: чем больше, тем", "üstelik: к тому же"],
+        "words": ["виды и угрозы", "среда обитания", "охрана природы"]
+      },
+      "prep": { "q": "Каких животных Анатолии ты знаешь? Нажми на знакомые слова.", "chips": ["Ankara kedisi", "kangal", "karakal", "ördek", "keçi", "kurt"] },
+      "culture": "Анкара дала имена сразу трём знаменитым животным: ангорской кошке, ангорской козе и ангорскому кролику. А озеро Эймир принадлежит университету ODTÜ: здесь гуляют, катаются и наблюдают птиц. Про редкие виды говорят [[nesli tükenmekte olan|находящийся под угрозой исчезновения]].",
+      "chapters": [
+        {
+          "time": "Cumartesi 09:00 · Sazlık",
+          "title": "Утка с торчащим хвостом",
+          "caption": "Барыш показывает в бинокль маленькую утку с голубым клювом.",
+          "blocks": [
+            { "b": { "who": "Barış", "ava": "BR", "tr": "İşte dikkuyruk! Dünyada nesli tükenmekte olan bir tür. Mogan ve Eymir, onun için önemli üreme alanlarından.", "ru": "Вот она, савка! Вид, который находится под угрозой исчезновения во всём мире. Моган и Эймир — важные места, где она гнездится." } },
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Göl kirlendikçe ve kıyıya bina yapıldıkça sayıları azalıyor.", "ru": "Чем сильнее загрязняется озеро и чем больше строят на берегу, тем меньше их становится." } },
+            { "choice": {
+                "q": "Как уточнить у Барыша?",
+                "opts": [
+                  { "tr": "Yani sorun sadece avlanma değil; yaşam alanının bozulması da etkili, öyle mi?", "ru": "То есть проблема не только в охоте; среда обитания разрушается — это тоже влияет, так?", "ok": true, "then": "«Kesinlikle. Hatta en büyük tehdit bu.» Ты переформулировал его мысль и проверил, правильно ли понял — так говорят с экспертом." },
+                  { "tr": "Ördekler zaten her yerde var.", "ru": "Утки же и так везде есть.", "ok": false, "then": "Обычные утки — да, а савка редкая. Уточни, что ты понял: *sorun sadece avlanma değil; yaşam alanının bozulması da…*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Утренний подсчёт Барыша", "unit": "птиц", "hint": "Савок меньше всего — каждая пара на счету.", "items": [["Лысуха", 140, "Самая многочисленная."], ["Кряква", 65, "Обычная утка."], ["Баклан", 38, "Ныряет за рыбой."], ["Савка", 12, "Под угрозой исчезновения."]] } },
+            { "note": { "h": "чем больше, тем: -DIkçA", "text": "[[kirlendikçe|чем сильнее загрязняется]] — *-DIkçA* связывает два процесса: один растёт — другой меняется.", "ex": [["Şehir büyüdükçe göl küçülüyor.", "Чем больше растёт город, тем меньше становится озеро."], ["Okudukça daha çok merak ediyorum.", "Чем больше читаю, тем интереснее."]] } },
+            { "quirk": "*Nesil* — поколение, род. *Nesli tükenmek* — «род иссякает»: так говорят о вымирании." }
+          ]
+        },
+        {
+          "time": "10:00 · Göl kenarında mola",
+          "title": "Кошка и пёс",
+          "caption": "На привале Дениз показывает фото своей белой кошки.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Benim kedim Ankara kedisi: bembeyaz, bir gözü mavi, bir gözü yeşil.", "ru": "Моя кошка — ангорская: белоснежная, один глаз голубой, другой зелёный." } },
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Bu ırkın korunması için Atatürk Orman Çiftliği'nde bir üretim merkezi var. Kangal da öyle: sürüleri kurttan koruyan bir çoban köpeği.", "ru": "Для сохранения этой породы на Ферме Ататюрка есть центр разведения. С кангалом то же самое: это пастушья собака, которая охраняет стада от волков." } },
+            { "choice": {
+                "q": "Как описать кангала одной фразой?",
+                "opts": [
+                  { "tr": "Kangal, Sivas kökenli, sürüleri kurtlara karşı koruyan güçlü bir çoban köpeği.", "ru": "Кангал — сильная пастушья собака родом из Сиваса, охраняющая стада от волков.", "ok": true, "then": "Происхождение, функция и признак — через причастие *koruyan*. Барыш: «Ansiklopedi gibi konuştun.»" },
+                  { "tr": "Kangal büyük bir köpek.", "ru": "Кангал — большая собака.", "ok": false, "then": "Верно, но этого мало. Добавь причастие-описание: *sürüleri kurtlara karşı koruyan bir çoban köpeği*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Состояние вида", "left": "вне опасности", "right": "на грани",
+                "items": [
+                  { "tr": "yaygın", "ru": "широко распространён", "pos": 6, "note": "Кряква." },
+                  { "tr": "azalan", "ru": "сокращающийся", "pos": 36, "note": "Численность падает." },
+                  { "tr": "tehlike altında", "ru": "под угрозой", "pos": 66, "note": "Нужна охрана." },
+                  { "tr": "nesli tükenmek üzere", "ru": "на грани исчезновения", "pos": 96, "note": "Счёт на единицы." }
+                ]
+            } },
+            { "note": { "h": "причастия-описания", "text": "[[sürüleri koruyan|охраняющий стада]], [[göç eden|перелётный]], [[nesli tükenmekte olan|исчезающий]] — причастие перед существительным работает как прилагательное и сразу описывает вид.", "ex": [["Kışın göç eden kuşlar", "птицы, улетающие зимой"], ["Geceleri avlanan bir kedi", "кошка, которая охотится ночью"]] } },
+            { "quirk": "*Bembeyaz* — белоснежный. Усиление через удвоение слога: *kapkara*, *masmavi*, *yemyeşil*." }
+          ]
+        },
+        {
+          "time": "11:00 · Fotokapan",
+          "title": "Кошка с кисточками",
+          "caption": "Барыш показывает в телефоне ночной снимок с фотоловушки.",
+          "blocks": [
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Bu bir karakal. Güney Anadolu'da fotokapanla çektik. Kulaklarındaki siyah püsküllerden tanınır.", "ru": "Это каракал. Мы сняли его фотоловушкой в Южной Анатолии. Его узнают по чёрным кисточкам на ушах." } },
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Görmek çok zor: sayısı az, üstelik geceleri avlanıyor.", "ru": "Увидеть его очень трудно: их мало, к тому же он охотится ночью." } },
+            { "choice": {
+                "q": "Как описать каракала для текста?",
+                "opts": [
+                  { "tr": "Karakal, kulaklarındaki siyah püsküllerle tanınan, geceleri avlanan nadir bir yaban kedisi. Üstelik sayısı giderek azalıyor.", "ru": "Каракал — редкая дикая кошка, которую узнают по чёрным кисточкам на ушах и которая охотится ночью. К тому же их становится всё меньше.", "ok": true, "then": "Два причастия-описания и довод через *üstelik* — готовый абзац для твоего текста о трёх видах." },
+                  { "tr": "Karakal güzel bir kedi.", "ru": "Каракал — красивая кошка.", "ok": false, "then": "Оценка вместо описания. Назови признак, поведение и состояние: *püsküllerle tanınan, geceleri avlanan…; üstelik…*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "tükenmekte", "ru": "иссякая, в процессе исчезновения", "parts": [["tüken", "иссякать", "корень"], ["mek", "действие", "инфинитив"], ["te", "в процессе", "местный падеж"]] } },
+            { "quirk": "*Fotokapan* — фотоловушка, буквально «фото-капкан». Главный инструмент тех, кто изучает ночных хищников." }
+          ]
+        }
+      ],
+      "end": "Три встречи у озера: савка (исчезающий вид, которому вредит застройка берегов), ангорская кошка и кангал (породы, которые сохраняют специально) и каракал (редкий ночной охотник). Во второй части — викторина Барыша, меры охраны и текст о трёх видах.",
+      "goals": [
+        ["Dikkuyruk, nesli tükenmekte olan bir tür.", "Савка — вид под угрозой исчезновения."],
+        ["Göl kirlendikçe sayıları azalıyor.", "Чем сильнее загрязняется озеро, тем их меньше."],
+        ["Yaşam alanının bozulması da etkili.", "Разрушение среды обитания тоже влияет."],
+        ["Sürüleri kurtlara karşı koruyan bir çoban köpeği", "пастушья собака, охраняющая стада от волков"],
+        ["Kulaklarındaki püsküllerle tanınan bir yaban kedisi", "дикая кошка, которую узнают по кисточкам на ушах"],
+        ["Sayısı az, üstelik geceleri avlanıyor.", "Их мало, к тому же он охотится ночью."]
+      ],
+      "words": [
+        ["tür", "вид"],
+        ["nesli tükenmek", "вымирать"],
+        ["yaşam alanı", "среда обитания"],
+        ["üreme alanı", "место гнездования"],
+        ["sazlık", "камыши"],
+        ["kirlenmek", "загрязняться"],
+        ["ırk", "порода"],
+        ["çoban köpeği", "пастушья собака"],
+        ["sürü", "стадо"],
+        ["kurt", "волк"],
+        ["yaban kedisi", "дикая кошка"],
+        ["avlanmak", "охотиться"],
+        ["fotokapan", "фотоловушка"],
+        ["üstelik", "к тому же"]
+      ],
+      "yasiz": {
+        "tr": "Senin ülkende nesli tükenmekte olan bir hayvan var mı?",
+        "ru": "Есть ли в твоей стране животное под угрозой исчезновения?",
+        "model": "Evet, dağlarda yaşayan bir kar leoparı var. Avlanma azaldıkça sayısı biraz arttı; üstelik artık fotokapanlarla izleniyor."
+      },
+      "grammar": {
+        "title": "Как описать вид",
+        "viz": [
+          { "type": "steps", "title": "Описание вида в одной фразе", "steps": [
+            { "label": "Признак", "tr": "Kulaklarındaki püsküllerle tanınan", "hl": "tanınan", "ru": "которого узнают по кисточкам на ушах", "note": "Причастие-описание." },
+            { "label": "Поведение", "tr": "geceleri avlanan", "hl": "avlanan", "ru": "охотящийся ночью", "note": "Ещё одно причастие." },
+            { "label": "Кто это", "tr": "nadir bir yaban kedisi.", "hl": "yaban kedisi", "ru": "редкая дикая кошка.", "note": "Ядро фразы — в конце." },
+            { "label": "Довод", "tr": "Üstelik sayısı giderek azalıyor.", "hl": "Üstelik", "ru": "К тому же их всё меньше.", "note": "üstelik — усиление." }
+          ] },
+          { "type": "flow", "title": "Какая связка нужна?", "start": "q", "nodes": {
+            "q": { "q": "Что ты хочешь сказать?", "opts": [{ "label": "Два процесса связаны", "to": "dikca" }, { "label": "Добавить довод", "to": "ustelik" }, { "label": "Описать признак", "to": "sifat" }, { "label": "Состояние вида", "to": "durum" }] },
+            "dikca": { "tr": "Kıyıya bina yapıldıkça kuşlar azalıyor.", "ru": "Чем больше строят на берегу, тем меньше птиц.", "note": "-DIkçA." },
+            "ustelik": { "tr": "Az sayıda, üstelik çok çekingen.", "ru": "Их мало, к тому же они очень пугливы.", "note": "üstelik." },
+            "sifat": { "tr": "Kışın göç eden kuşlar", "ru": "птицы, улетающие зимой", "note": "Причастие + сущ." },
+            "durum": { "tr": "Nesli tükenmekte olan bir tür", "ru": "вид под угрозой исчезновения", "note": "Устойчивое выражение." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Eymir Gölü", "seconds": 60,
+        "situation": "Барыш спрашивает, что ты запомнил о савке.",
+        "goal": "Описать вид: признак, состояние, угроза.",
+        "steps": ["Назови вид и его состояние.", "Опиши признак причастием.", "Назови угрозу через -DIkçA.", "Добавь довод через üstelik."],
+        "model": [
+          ["Barış", "Dikkuyruk hakkında ne öğrendin?", "Что ты узнал о савке?"],
+          ["Sen", "Nesli tükenmekte olan bir ördek türü.", "Это вид уток под угрозой исчезновения."],
+          ["Sen", "Mavi gagalı, kuyruğunu dik tutan küçük bir ördek.", "Маленькая утка с голубым клювом, держащая хвост торчком."],
+          ["Sen", "Göl kirlendikçe ve kıyıya bina yapıldıkça sayısı azalıyor.", "Чем сильнее загрязняется озеро и чем больше застройка, тем их меньше."],
+          ["Barış", "Başka?", "Что ещё?"],
+          ["Sen", "Üstelik Mogan ve Eymir onun için önemli üreme alanları.", "К тому же Моган и Эймир — важные для неё места гнездования."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Описание вида", "items": [["nesli tükenmekte olan", "состояние"], ["… koruyan, … avlanan", "причастия"], ["… kirlendikçe …", "-DIkçA"], ["Üstelik …", "довод"]] }
+      ],
+      "practice": [
+        {
+          "kit": "order", "rubric": "Sıraya koyalım.", "type": "build_sentence", "difficulty": 2,
+          "instruction": "Расставь слова в правильном порядке.",
+          "items": [
+            { "id": "1", "translation": "Чем сильнее загрязняется озеро, тем меньше становится птиц.", "words": ["Göl", "kirlendikçe", "kuşların", "sayısı", "azalıyor."], "distractors": ["kirlendi", "artıyor."], "explanation": "-DIkçA в первой части, следствие — во второй." },
+            { "id": "2", "translation": "Кангал — пастушья собака, охраняющая стада.", "words": ["Kangal,", "sürüleri", "koruyan", "bir", "çoban", "köpeği."], "distractors": ["korunan", "koruyor"], "explanation": "Причастие koruyan перед существительным." },
+            { "id": "3", "translation": "Их мало, к тому же они охотятся ночью.", "words": ["Sayıları", "az,", "üstelik", "geceleri", "avlanıyorlar."], "distractors": ["ama", "gündüz"], "explanation": "üstelik добавляет довод." }
+          ]
+        },
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Впиши пропущенное слово.",
+          "items": [
+            { "id": "1", "text": "Dikkuyruk, nesli ___ olan bir tür.", "answers": [["tükenmekte"]], "explanation": "nesli tükenmekte olan — исчезающий." },
+            { "id": "2", "text": "Şehir ___ göl küçülüyor.", "answers": [["büyüdükçe"]], "explanation": "-DIkçA: büyüdükçe." },
+            { "id": "3", "text": "Karakal kulaklarındaki püsküllerle ___.", "answers": [["tanınır"]], "explanation": "tanınmak — узнаваться." },
+            { "id": "4", "text": "Sayısı az, ___ geceleri avlanıyor.", "answers": [["üstelik"]], "explanation": "üstelik — к тому же." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Барыш устраивает викторину «Что за вид?» на скамейке у воды, а потом рассказывает, что волонтёры делают для озера. Вечером тебе писать текст о трёх видах: среда, угроза, меры — 250 слов.",
+      "can_do": "Я могу описать три вида на 250 слов: среда, угроза, меры охраны.",
+      "opener": {
+        "skills": ["Узнать вид по описанию", "Предложить меры охраны", "Собрать текст о трёх видах"],
+        "grammar": ["… ile ünlü: известный чем", "-DIkçA в выводах", "üstelik в аргументе"],
+        "words": ["меры охраны", "волонтёрство", "структура текста"]
+      },
+      "prep": { "q": "Какие меры помогают редким видам? Нажми на знакомые слова.", "chips": ["koruma alanı", "avlanma yasağı", "temizlik", "sayım", "eğitim", "gönüllü"] },
+      "culture": "Ангорская коза дала миру мохер — по-турецки *tiftik*. За последнее столетие её стало намного меньше, и в Анкаре её сохраняют как символ города. Говоря о мерах охраны, турецкие экологи любят слово [[farkındalık|осознанность, информированность]]: без неё не работает ни один запрет.",
+      "chapters": [
+        {
+          "time": "12:00 · Oyun: Hangi tür?",
+          "title": "Что за вид?",
+          "caption": "Барыш загадывает, вы угадываете.",
+          "blocks": [
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Tiftiğiyle ünlü, adını şehrimizden alan, son yüzyılda sayısı büyük ölçüde azalan hayvan hangisi?", "ru": "Какое животное знаменито мохером, носит имя нашего города и за последнее столетие сильно сократилось в численности?" } },
+            { "choice": {
+                "q": "Твой ответ?",
+                "opts": [
+                  { "tr": "Ankara keçisi! Uzun, ipeksi tüyleri olan bir keçi.", "ru": "Ангорская коза! Коза с длинной шелковистой шерстью.", "ok": true, "then": "«Bravo!» Ты не только угадал, но и добавил описание причастием *tüyleri olan*. Очко твоё." },
+                  { "tr": "Ankara kedisi.", "ru": "Ангорская кошка.", "ok": false, "then": "Почти: имя то же, но мохер — у козы. *Tiftiğiyle ünlü* — это Ankara keçisi." }
+                ]
+            } },
+            { "b": { "who": "Barış", "ava": "BR", "tr": "İkinci soru: kuyruğunu dik tutan, mavi gagalı, Mogan'da üreyen küçük ördek?", "ru": "Второй вопрос: маленькая утка, которая держит хвост торчком, с голубым клювом, гнездится на Могане?" } },
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Bu kolay: dikkuyruk!", "ru": "Это легко: савка!" } },
+            { "viz": {
+                "type": "scale", "title": "Насколько близко к человеку", "left": "домашний", "right": "дикий",
+                "items": [
+                  { "tr": "Ankara kedisi", "ru": "ангорская кошка", "pos": 6, "note": "Живёт в домах." },
+                  { "tr": "Ankara keçisi", "ru": "ангорская коза", "pos": 30, "note": "Пасётся в стадах." },
+                  { "tr": "dikkuyruk", "ru": "савка", "pos": 72, "note": "Дикая, но у города." },
+                  { "tr": "karakal", "ru": "каракал", "pos": 96, "note": "Избегает людей." }
+                ]
+            } },
+            { "note": { "h": "известный чем: … ile ünlü", "text": "[[tiftiğiyle ünlü|знаменитый мохером]] — *ile ünlü / ile tanınan*: чем вид известен. Удобное начало описания.", "ex": [["Beyaz tüyüyle ünlü bir kedi", "кошка, знаменитая белой шерстью"], ["Gücüyle tanınan bir köpek", "собака, известная своей силой"]] } },
+            { "quirk": "*Tiftik* — мохер, шерсть ангорской козы. *Tiftik keçisi* — второе название ангорской козы." }
+          ]
+        },
+        {
+          "time": "12:30 · Gönüllüler",
+          "title": "Что делают волонтёры",
+          "caption": "Барыш показывает план работы на месяц.",
+          "blocks": [
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Sayım yapıyoruz, kıyıyı temizliyoruz, okullara gidiyoruz. Çocuklar öğrendikçe aileler de dikkat etmeye başlıyor.", "ru": "Мы считаем птиц, чистим берег, ходим в школы. Чем больше узнают дети, тем внимательнее становятся их семьи." } },
+            { "choice": {
+                "q": "Какую меру предложить, чтобы звучало убедительно?",
+                "opts": [
+                  { "tr": "Üreme döneminde kıyının bir bölümü ziyarete kapatılabilir. Üstelik bu, ek bir maliyet de gerektirmez.", "ru": "В период гнездования часть берега можно закрыть для посещения. К тому же это не требует дополнительных затрат.", "ok": true, "then": "Барыш записывает: «Bunu derneğe önereceğim.» Конкретная мера + довод через *üstelik* — так и убеждают." },
+                  { "tr": "Herkes doğayı sevmeli.", "ru": "Все должны любить природу.", "ok": false, "then": "Это пожелание, а не мера. Предложи конкретное действие и довод: *… kapatılabilir; üstelik … gerektirmez*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Месяц волонтёра", "unit": "ч", "hint": "Больше всего времени — на подсчёт: без данных нет и мер.", "items": [["Подсчёт птиц", 8, "Два утра в месяц."], ["Уборка берега", 6, "Одна суббота."], ["Уроки в школах", 4, "Два урока по два часа."]] } },
+            { "viz": { "type": "anatomy", "word": "öğrendikçe", "ru": "чем больше узнают", "parts": [["öğren", "узнавать", "корень"], ["dik", "то, что", "причастие -DIk"], ["çe", "по мере", "-CA"]] } },
+            { "quirk": "*Dernek* — общество, ассоциация. *Doğa derneği* — природоохранное общество." }
+          ]
+        },
+        {
+          "time": "Akşam · Yazma",
+          "title": "Три вида, 250 слов",
+          "caption": "Дома ты открываешь фото с озера и пишешь.",
+          "blocks": [
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Her tür için üç şey: nerede yaşıyor, onu ne tehdit ediyor, ne yapılabilir.", "ru": "Для каждого вида три вещи: где живёт, что ему угрожает, что можно сделать." } },
+            { "choice": {
+                "q": "Какой вывод сильнее?",
+                "opts": [
+                  { "tr": "Üç tür de farklı ortamlarda yaşıyor; ancak hepsini aynı şey tehdit ediyor: insan yaşam alanlarına yaklaştıkça onların alanı daralıyor.", "ru": "Все три вида живут в разных условиях; но им угрожает одно и то же: чем ближе человек подходит к их среде, тем меньше места остаётся им.", "ok": true, "then": "Вывод объединяет три вида одной мыслью через *-DIkçA*. Элиф: «Bu son cümle her şeyi bağlıyor.»" },
+                  { "tr": "Hayvanları korumalıyız.", "ru": "Мы должны защищать животных.", "ok": false, "then": "Это лозунг. Свяжи три вида общей угрозой: *insan … yaklaştıkça onların alanı daralıyor*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "План текста", "unit": "сл.", "hint": "Каждому виду — около 70 слов: среда, угроза, меры.", "items": [["Вступление", 30, "Анкара и её животные."], ["Савка", 70, "Озёра, застройка, закрытый берег."], ["Каракал", 70, "Юг Анатолии, охота, фотоловушки."], ["Ангорская коза", 60, "Стада, сокращение, разведение."], ["Вывод", 20, "Одна общая угроза."]] } },
+            { "quirk": "*Daralmak* — сужаться. *Alanı daralıyor* — «пространство сужается»: частая формула в экологических текстах." }
+          ]
+        }
+      ],
+      "end": "Ты узнавал виды по описаниям, предложил конкретную меру с доводом через *üstelik* и собрал текст о трёх видах. Общий вывод — через *-DIkçA*: чем ближе человек, тем меньше места диким животным.",
+      "goals": [
+        ["Tiftiğiyle ünlü Ankara keçisi", "ангорская коза, знаменитая мохером"],
+        ["Son yüzyılda sayısı büyük ölçüde azaldı.", "За последнее столетие её численность сильно сократилась."],
+        ["Çocuklar öğrendikçe aileler de dikkat ediyor.", "Чем больше узнают дети, тем внимательнее семьи."],
+        ["Üreme döneminde kıyı ziyarete kapatılabilir.", "В период гнездования берег можно закрыть для посещений."],
+        ["Üstelik bu ek maliyet gerektirmez.", "К тому же это не требует дополнительных затрат."],
+        ["İnsan yaklaştıkça onların alanı daralıyor.", "Чем ближе человек, тем меньше их пространство."]
+      ],
+      "words": [
+        ["tiftik", "мохер"],
+        ["ipeksi", "шелковистый"],
+        ["ünlü", "знаменитый"],
+        ["büyük ölçüde", "в значительной мере"],
+        ["gönüllü", "волонтёр"],
+        ["sayım", "подсчёт"],
+        ["kıyı", "берег"],
+        ["üreme dönemi", "период размножения"],
+        ["maliyet", "затраты"],
+        ["dernek", "общество, ассоциация"],
+        ["farkındalık", "осознанность"],
+        ["tehdit", "угроза"],
+        ["önlem", "мера"],
+        ["daralmak", "сужаться"]
+      ],
+      "yasiz": {
+        "tr": "Hiç gönüllü olarak bir şey yaptın mı?",
+        "ru": "Ты когда-нибудь был волонтёром?",
+        "model": "Evet, bir parkta temizlik yaptım. Yaptıkça daha çok insan katıldı; üstelik ertesi hafta belediye çöp kutusu koydu."
+      },
+      "grammar": {
+        "title": "Текст о виде",
+        "viz": [
+          { "type": "steps", "title": "Абзац: вид, среда, угроза, мера", "steps": [
+            { "label": "Вид", "tr": "Tiftiğiyle ünlü Ankara keçisi", "hl": "ile ünlü", "ru": "Ангорская коза, знаменитая мохером,", "note": "Чем известен." },
+            { "label": "Среда", "tr": "İç Anadolu'nun bozkırlarında yaşar.", "hl": "yaşar", "ru": "живёт в степях Центральной Анатолии.", "note": "Широкое время — для фактов." },
+            { "label": "Угроза", "tr": "Tiftiğe talep azaldıkça sürüler küçülüyor.", "hl": "azaldıkça", "ru": "Чем меньше спрос на мохер, тем меньше стада.", "note": "-DIkçA." },
+            { "label": "Мера", "tr": "Üreticiler desteklenebilir; üstelik bu kırsalı da canlandırır.", "hl": "üstelik", "ru": "Можно поддержать производителей; к тому же это оживит село.", "note": "Мера + довод." }
+          ] },
+          { "type": "flow", "title": "Как описать вид?", "start": "q", "nodes": {
+            "q": { "q": "Что ты описываешь?", "opts": [{ "label": "Чем знаменит", "to": "unlu" }, { "label": "Внешность", "to": "dis" }, { "label": "Поведение", "to": "davranis" }, { "label": "Состояние", "to": "durum" }] },
+            "unlu": { "tr": "Tiftiğiyle ünlü", "ru": "знаменитая мохером", "note": "… ile ünlü." },
+            "dis": { "tr": "Uzun tüyleri olan", "ru": "с длинной шерстью", "note": "… olan." },
+            "davranis": { "tr": "Geceleri avlanan", "ru": "охотящийся ночью", "note": "Причастие -An." },
+            "durum": { "tr": "Sayısı giderek azalan", "ru": "всё более редкий", "note": "giderek azalan." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Eymir Gölü", "seconds": 60,
+        "situation": "Барыш просит предложить одну меру для озера.",
+        "goal": "Назвать угрозу, предложить меру и подкрепить её доводом.",
+        "steps": ["Назови угрозу через -DIkçA.", "Предложи конкретную меру.", "Добавь довод через üstelik.", "Предложи свою помощь."],
+        "model": [
+          ["Barış", "Sence göl için ne yapılabilir?", "Как думаешь, что можно сделать для озера?"],
+          ["Sen", "Kıyıya insan geldikçe kuşlar rahatsız oluyor.", "Чем больше людей на берегу, тем больше беспокойства птицам."],
+          ["Sen", "Üreme döneminde kıyının bir bölümü kapatılabilir.", "В период гнездования часть берега можно закрыть."],
+          ["Sen", "Üstelik bu ek bir maliyet gerektirmez.", "К тому же это не требует дополнительных затрат."],
+          ["Barış", "Güzel fikir.", "Хорошая идея."],
+          ["Sen", "Bir sonraki sayıma ben de gelebilir miyim?", "Можно мне тоже прийти на следующий подсчёт?"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Три вида", "items": [["… ile ünlü", "описание"], ["… -DIkçA …", "угроза"], ["… kapatılabilir.", "мера"], ["Üstelik …", "довод"]] }
+      ],
+      "practice": [
+        {
+          "kit": "answer", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 2,
+          "instruction": "Ответь на вопросы полным предложением.",
+          "items": [
+            { "id": "1", "task": "Ankara keçisi neyle ünlü?", "model": "Ankara keçisi tiftiğiyle ünlü.", "answer": "Ankara keçisi tiftiğiyle ünlü.", "explanation": "… ile ünlü." },
+            { "id": "2", "task": "Gönüllüler göl için neler yapıyor?", "model": "Sayım yapıyorlar, kıyıyı temizliyorlar ve okullara gidiyorlar.", "answer": "Sayım yapıyorlar, kıyıyı temizliyorlar ve okullara gidiyorlar.", "explanation": "Три действия волонтёров." },
+            { "id": "3", "task": "Üç türü ortak olarak ne tehdit ediyor?", "model": "İnsan yaşam alanlarına yaklaştıkça onların alanı daralıyor.", "answer": "İnsan yaşam alanlarına yaklaştıkça onların alanı daralıyor.", "explanation": "-DIkçA — общий вывод." }
+          ]
+        },
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини вид с его описанием.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "dikkuyruk", "right": "kuyruğunu dik tutan, nesli tükenmekte olan ördek" },
+              { "left": "karakal", "right": "kulaklarında siyah püskülleri olan yaban kedisi" },
+              { "left": "Ankara keçisi", "right": "tiftiğiyle ünlü keçi" },
+              { "left": "kangal", "right": "sürüleri kurtlara karşı koruyan köpek" },
+              { "left": "Ankara kedisi", "right": "çoğu zaman bembeyaz, gözleri farklı renkte olabilen kedi" }
+            ], "explanation": "Каждое описание построено на причастии или ile ünlü." }
+          ]
+        }
+      ]
+    }
+  ]
+}
