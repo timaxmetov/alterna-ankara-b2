@@ -1,0 +1,352 @@
+{
+  "id": "d.b2.25",
+  "day": 25,
+  "title_ru": "Изобретения, которые изменили быт",
+  "title_tr": "Hayatı değiştiren icatlar",
+  "place_ru": "Музей Ченгельхан, Улус",
+  "place_tr": "Çengelhan Rahmi M. Koç Müzesi, Ulus",
+  "can_do": "Я могу описать изобретение и его последствия в безличной форме.",
+  "design": { "name": "b2-icat", "accent": "#5a4636" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Выступление Арды прошло на ура, и теперь учитель дал ему новое задание: стенд «Изобретения, которые изменили быт». Три изобретения: кто, когда, что изменилось. Суббота, музей Ченгельхан у подножия крепости. Арда уже стоит у паровой машины.",
+      "can_do": "Я могу рассказать об изобретении безлично: кем сделано, когда и что изменило.",
+      "opener": {
+        "skills": ["Описать изобретение безлично", "Отличить «изобрёл» от «усовершенствовал»", "Назвать последствие через dolayı"],
+        "grammar": ["icat edildi: страдательный залог", "tarafından: кем", "-DAn dolayı: из-за"],
+        "words": ["изобретение и патент", "машины и связь", "последствия"]
+      },
+      "prep": { "q": "Какие изобретения изменили жизнь дома? Нажми на знакомые слова.", "chips": ["telefon", "telgraf", "ampul", "dikiş makinesi", "buhar", "radyo"] },
+      "culture": "Музей Ченгельхан находится в караван-сарае XVI века: когда-то здесь останавливались торговые караваны, а теперь стоят машины и станки. В турецком об изобретениях пишут безлично: [[icat edildi|было изобретено]], *geliştirildi*, *yaygınlaştı*. Изобретатель — в *tarafından*.",
+      "chapters": [
+        {
+          "time": "Cumartesi 10:00 · Avlu",
+          "title": "Караван-сарай машин",
+          "caption": "Гид Селим-бей встречает вас во дворе.",
+          "blocks": [
+            { "b": { "who": "Rehber Selim Bey", "ava": "SB", "tr": "16. yüzyılda kervansaray olarak inşa edilen bu bina, bugün bir sanayi müzesi olarak kullanılmaktadır.", "ru": "Это здание, построенное в XVI веке как караван-сарай, сегодня используется как промышленный музей." } },
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Buhar makinesini kim icat etti? James Watt, değil mi?", "ru": "А кто изобрёл паровую машину? Джеймс Уатт, да?" } },
+            { "b": { "who": "Rehber Selim Bey", "ava": "SB", "tr": "Watt icat etmedi; daha önce yapılmış makineleri çok daha verimli hale getirdi. Bu yüzden \"Watt tarafından geliştirildi\" demek daha doğru.", "ru": "Уатт её не изобрёл; он сделал гораздо более эффективными машины, созданные до него. Поэтому правильнее говорить «усовершенствована Уаттом»." } },
+            { "choice": {
+                "q": "Как Арде записать это для стенда?",
+                "opts": [
+                  { "tr": "Buhar makinesi James Watt tarafından icat edilmedi, geliştirildi.", "ru": "Паровая машина не изобретена Джеймсом Уаттом, а усовершенствована им.", "ok": true, "then": "Селим-бей одобрительно поднимает бровь: «Çoğu yetişkin bu farkı bilmez.» Различие *icat / geliştirme* — главное слово дня." },
+                  { "tr": "James Watt buhar makinesini buldu.", "ru": "Джеймс Уатт нашёл паровую машину.", "ok": false, "then": "*Bulmak* для изобретений звучит по-детски, а *icat* здесь и вовсе неверно. Напиши точно: *Watt tarafından geliştirildi*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Что сделал человек", "left": "первым придумал", "right": "распространил",
+                "items": [
+                  { "tr": "icat etti", "ru": "изобрёл", "pos": 6, "note": "Первым создал." },
+                  { "tr": "patentini aldı", "ru": "запатентовал", "pos": 34, "note": "Закрепил права." },
+                  { "tr": "geliştirdi", "ru": "усовершенствовал", "pos": 64, "note": "Сделал лучше чужое." },
+                  { "tr": "yaygınlaştırdı", "ru": "распространил", "pos": 94, "note": "Сделал массовым." }
+                ]
+            } },
+            { "quirk": "*Verimli* — эффективный, производительный. *Verimli hale getirmek* — сделать эффективнее." }
+          ]
+        },
+        {
+          "time": "10:40 · İletişim salonu",
+          "title": "Телеграф",
+          "caption": "Медный ключ Морзе под стеклом.",
+          "blocks": [
+            { "b": { "who": "Levha", "ava": "LV", "tr": "Elektrikli telgraf, Samuel Morse ve ekibi tarafından geliştirildi; ilk resmî mesaj 1844'te gönderildi. Osmanlı topraklarında ilk telgraf hattı 1855'te, Kırım Savaşı sırasında kuruldu.", "ru": "Электрический телеграф разработали Сэмюэл Морзе и его команда; первое официальное сообщение отправлено в 1844 году. Первая телеграфная линия в Османской империи проложена в 1855 году, во время Крымской войны." } },
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Peki ne değişti?", "ru": "И что изменилось?" } },
+            { "choice": {
+                "q": "Как сформулировать последствие?",
+                "opts": [
+                  { "tr": "Haberlerin günler yerine dakikalar içinde ulaşmasından dolayı devlet de ticaret de hızlandı.", "ru": "Из-за того что новости стали доходить за минуты, а не за дни, ускорились и государство, и торговля.", "ok": true, "then": "Причина через *-mAsIndAn dolayı* и следствие — в одной фразе. Арда записывает и рисует стрелку «günler → dakikalar»." },
+                  { "tr": "Telgraf çok iyiydi.", "ru": "Телеграф был очень хорошим.", "ok": false, "then": "Это оценка, а не последствие. Скажи, что изменилось и почему: *haberlerin dakikalar içinde ulaşmasından dolayı…*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Как быстро шла новость", "left": "дни", "right": "мгновенно",
+                "items": [
+                  { "tr": "atlı ulak", "ru": "конный гонец", "pos": 6, "note": "Дни и недели." },
+                  { "tr": "posta arabası", "ru": "почтовая карета", "pos": 30, "note": "Быстрее, но тоже дни." },
+                  { "tr": "telgraf", "ru": "телеграф", "pos": 76, "note": "Минуты." },
+                  { "tr": "telefon", "ru": "телефон", "pos": 96, "note": "Голос в реальном времени." }
+                ]
+            } },
+            { "note": { "h": "кем: tarafından", "text": "[[Morse ve ekibi tarafından geliştirildi|разработан Морзе и его командой]] — в безличном тексте автор уходит в *tarafından*, а в центре — само изобретение.", "ex": [["Telefon 1876'da Bell tarafından patentlendi.", "Телефон запатентован Беллом в 1876 году."], ["İlk hat 1855'te kuruldu.", "Первая линия проложена в 1855 году."]] } },
+            { "quirk": "*Mors alfabesi* — азбука Морзе. Точки и тире по-турецки: *nokta* и *çizgi*." }
+          ]
+        },
+        {
+          "time": "11:20 · Ev hayatı salonu",
+          "title": "Швейная машинка бабушки",
+          "caption": "Чёрная машинка с золотыми буквами — у бабушки Арды была такая же.",
+          "blocks": [
+            { "b": { "who": "Rehber Selim Bey", "ava": "SB", "tr": "Dikiş makinesi 1850'lerde yaygınlaşmaya başladı. Elle saatler süren bir gömlek, makineyle çok daha kısa sürede dikilebiliyordu.", "ru": "Швейная машинка начала распространяться в 1850-е годы. Рубашку, которую вручную шили часами, на машинке можно было сшить гораздо быстрее." } },
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Babaannemin dikiş makinesi hâlâ çalışıyor!", "ru": "Бабушкина швейная машинка до сих пор работает!" } },
+            { "choice": {
+                "q": "Как связать это с последствием?",
+                "opts": [
+                  { "tr": "Giysiler evde ve hızlı dikilebildiği için hem para hem zaman kazanıldı; birçok kadın evden gelir elde etmeye başladı.", "ru": "Поскольку одежду можно было быстро шить дома, экономились и деньги, и время; многие женщины начали зарабатывать, не выходя из дома.", "ok": true, "then": "Ты назвал социальное последствие, а не только техническое. Арда: «Babaannem de öyle yapmış!» — история стенда стала личной." },
+                  { "tr": "Dikiş makinesi dikiş diker.", "ru": "Швейная машинка шьёт.", "ok": false, "then": "Это функция, а не последствие. Скажи, что изменилось в жизни: *zaman kazanıldı; kadınlar evden gelir elde etti*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Одна мужская рубашка в 1860-е", "unit": "ч", "total": false, "hint": "Машинка сократила работу примерно в десять раз.", "items": [["Вручную", 14, "Около четырнадцати часов."], ["На машинке", 1, "Чуть больше часа."]] } },
+            { "viz": { "type": "anatomy", "word": "dikilebiliyordu", "ru": "можно было сшить", "parts": [["dik", "шить", "корень"], ["il", "быть", "страдательный"], ["ebil", "мочь", "возможность"], ["iyor", "процесс", "настоящее"], ["du", "было", "прошедшее"]] } },
+            { "quirk": "*Babaanne* — бабушка по отцу, *anneanne* — по матери. В турецком их не путают." }
+          ]
+        }
+      ],
+      "end": "Три зала — три изобретения: паровая машина (усовершенствована, а не изобретена Уаттом), телеграф (новости за минуты), швейная машинка (время, деньги и заработок дома). Ты говорил безлично и называл последствия. Во второй части — викторина «кто изобрёл» и стенд на 250 слов.",
+      "goals": [
+        ["Bina bugün müze olarak kullanılmaktadır.", "Здание сегодня используется как музей."],
+        ["Buhar makinesi Watt tarafından geliştirildi.", "Паровая машина усовершенствована Уаттом."],
+        ["İlk resmî mesaj 1844'te gönderildi.", "Первое официальное сообщение отправлено в 1844 году."],
+        ["Haberlerin dakikalar içinde ulaşmasından dolayı ticaret hızlandı.", "Из-за того что новости доходили за минуты, ускорилась торговля."],
+        ["Gömlek makineyle çok daha kısa sürede dikilebiliyordu.", "Рубашку на машинке можно было сшить гораздо быстрее."],
+        ["Birçok kadın evden gelir elde etmeye başladı.", "Многие женщины начали зарабатывать дома."]
+      ],
+      "words": [
+        ["icat", "изобретение"],
+        ["icat etmek", "изобретать"],
+        ["geliştirmek", "совершенствовать, разрабатывать"],
+        ["patent", "патент"],
+        ["yaygınlaşmak", "распространяться"],
+        ["buhar makinesi", "паровая машина"],
+        ["verimli", "эффективный"],
+        ["telgraf", "телеграф"],
+        ["hat", "линия"],
+        ["ulaşmak", "доходить"],
+        ["dikiş makinesi", "швейная машинка"],
+        ["gelir elde etmek", "получать доход"],
+        ["kervansaray", "караван-сарай"],
+        ["sanayi", "промышленность"]
+      ],
+      "yasiz": {
+        "tr": "Senin hayatını en çok değiştiren icat hangisi?",
+        "ru": "Какое изобретение больше всего изменило твою жизнь?",
+        "model": "Akıllı telefon. Haritaların cebimizde olmasından dolayı artık kaybolmuyorum; ama sokak adlarını da öğrenmiyorum."
+      },
+      "grammar": {
+        "title": "Безличный рассказ об изобретении",
+        "viz": [
+          { "type": "steps", "title": "Изобретение в четыре фразы", "steps": [
+            { "label": "Что и кем", "tr": "Telgraf Morse tarafından geliştirildi.", "hl": "tarafından geliştirildi", "ru": "Телеграф разработан Морзе.", "note": "Страдательный + tarafından." },
+            { "label": "Когда", "tr": "İlk mesaj 1844'te gönderildi.", "hl": "gönderildi", "ru": "Первое сообщение отправлено в 1844 году.", "note": "Автор не нужен." },
+            { "label": "Где у нас", "tr": "Osmanlı'da ilk hat 1855'te kuruldu.", "hl": "kuruldu", "ru": "В Османской империи первая линия проложена в 1855 году.", "note": "Связь с местом." },
+            { "label": "Последствие", "tr": "Hızlı haberleşmeden dolayı ticaret hızlandı.", "hl": "dolayı", "ru": "Из-за быстрой связи ускорилась торговля.", "note": "-DAn dolayı." }
+          ] },
+          { "type": "flow", "title": "Какой залог?", "start": "q", "nodes": {
+            "q": { "q": "Что в центре фразы?", "opts": [{ "label": "Человек", "to": "aktif" }, { "label": "Изобретение", "to": "pasif" }, { "label": "Изобретение и автор", "to": "taraf" }, { "label": "Последствие", "to": "sonuc" }] },
+            "aktif": { "tr": "Bell telefonun patentini aldı.", "ru": "Белл получил патент на телефон.", "note": "Действительный залог." },
+            "pasif": { "tr": "Telefon 1876'da patentlendi.", "ru": "Телефон запатентован в 1876 году.", "note": "Страдательный." },
+            "taraf": { "tr": "Telefon Bell tarafından patentlendi.", "ru": "Телефон запатентован Беллом.", "note": "+ tarafından." },
+            "sonuc": { "tr": "Telefondan dolayı mektuplar azaldı.", "ru": "Из-за телефона писем стало меньше.", "note": "-DAn dolayı." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "İletişim salonu", "seconds": 60,
+        "situation": "Арда просит рассказать о телеграфе для его стенда.",
+        "goal": "Описать изобретение безлично: кем, когда, что изменило.",
+        "steps": ["Назови изобретение и автора через tarafından.", "Назови год.", "Свяжи с Османской империей.", "Назови последствие через dolayı."],
+        "model": [
+          ["Arda", "Telgrafı nasıl anlatayım?", "Как рассказать о телеграфе?"],
+          ["Sen", "Telgraf, Samuel Morse ve ekibi tarafından geliştirildi.", "Телеграф разработан Сэмюэлом Морзе и его командой."],
+          ["Sen", "İlk resmî mesaj 1844'te gönderildi.", "Первое официальное сообщение отправлено в 1844 году."],
+          ["Sen", "Osmanlı'da ilk hat 1855'te kuruldu.", "В Османской империи первая линия проложена в 1855 году."],
+          ["Arda", "Ne değişti?", "Что изменилось?"],
+          ["Sen", "Haberlerin dakikalar içinde ulaşmasından dolayı ticaret hızlandı.", "Из-за того что новости доходили за минуты, ускорилась торговля."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Изобретение безлично", "items": [["… tarafından geliştirildi.", "кем"], ["… 1844'te gönderildi.", "когда"], ["icat ≠ geliştirme", "точность"], ["… -mAsIndAn dolayı …", "последствие"]] }
+      ],
+      "practice": [
+        {
+          "kit": "answer", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 2,
+          "instruction": "Ответь на вопросы безличной фразой.",
+          "items": [
+            { "id": "1", "task": "Buhar makinesini James Watt mı icat etti?", "model": "Hayır, buhar makinesi Watt tarafından icat edilmedi, geliştirildi.", "answer": "Hayır, buhar makinesi Watt tarafından icat edilmedi, geliştirildi.", "explanation": "icat ≠ geliştirme." },
+            { "id": "2", "task": "Osmanlı'da ilk telgraf hattı ne zaman kuruldu?", "model": "Osmanlı'da ilk telgraf hattı 1855'te, Kırım Savaşı sırasında kuruldu.", "answer": "Osmanlı'da ilk telgraf hattı 1855'te, Kırım Savaşı sırasında kuruldu.", "explanation": "Страдательный: kuruldu." },
+            { "id": "3", "task": "Dikiş makinesi ev hayatını nasıl değiştirdi?", "model": "Giysiler evde hızlı dikilebildiği için zaman ve para kazanıldı.", "answer": "Giysiler evde hızlı dikilebildiği için zaman ve para kazanıldı.", "explanation": "Последствие через -DIğI için." }
+          ]
+        },
+        {
+          "kit": "complete", "rubric": "Cümleyi tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Дополни предложение подходящей формой.",
+          "items": [
+            { "id": "1", "text": "Telgraf Samuel Morse ___ geliştirildi.", "answers": [["tarafından"]], "options": [["tarafından", "için", "ile"]], "explanation": "tarafından — исполнитель." },
+            { "id": "2", "text": "İlk resmî mesaj 1844'te ___.", "answers": [["gönderildi"]], "options": [["gönderildi", "gönderdi", "gönderiyordu"]], "explanation": "Страдательный залог." },
+            { "id": "3", "text": "Haberlerin hızlı ulaşmasından ___ ticaret hızlandı.", "answers": [["dolayı"]], "options": [["dolayı", "rağmen", "beri"]], "explanation": "-DAn dolayı — причина." },
+            { "id": "4", "text": "Bina bugün müze olarak ___.", "answers": [["kullanılmaktadır"]], "options": [["kullanılmaktadır", "kullanmaktadır", "kullanıldı mı"]], "explanation": "Страдательный + -mAktAdIr." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Селим-бей устраивает для Арды викторину «Кто изобрёл?» — с подвохами. А потом за столиком в кафе музея вы собираете стенд: три изобретения, 250 слов, каждое — автор, год, последствие.",
+      "can_do": "Я могу описать три изобретения на 250 слов: автор, год, последствие.",
+      "opener": {
+        "skills": ["Различать «изобрёл» и «улучшил»", "Описать последствие с причиной", "Собрать текст стенда"],
+        "grammar": ["patentlendi, yaygınlaştı", "-mAsIndAn dolayı", "tarafından в подписи"],
+        "words": ["лампочка и телефон", "массовое производство", "стенд"]
+      },
+      "prep": { "q": "Что выберешь для стенда? Нажми на знакомые слова.", "chips": ["ampul", "telefon", "buzdolabı", "çamaşır makinesi", "radyo", "internet"] },
+      "culture": "Многие «изобретатели» из школьных учебников на деле были теми, кто сделал изобретение удобным и массовым. Эдисон не создал первую лампу накаливания, но его версия стала практичной для домов. В турецком для этого есть точный глагол — [[kullanışlı hale getirmek|сделать практичным]].",
+      "chapters": [
+        {
+          "time": "12:00 · Oyun: Kim icat etti?",
+          "title": "Викторина с подвохом",
+          "caption": "Селим-бей задаёт вопросы, Арда отвечает, ты проверяешь.",
+          "blocks": [
+            { "b": { "who": "Rehber Selim Bey", "ava": "SB", "tr": "Ampulü kim icat etti?", "ru": "Кто изобрёл лампочку?" } },
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Edison! Herkes bilir.", "ru": "Эдисон! Все знают." } },
+            { "choice": {
+                "q": "Как точнее?",
+                "opts": [
+                  { "tr": "Edison'dan önce de ampuller yapılmıştı. Edison'un katkısı, ampulü uzun süre yanan ve evlerde kullanışlı bir hale getirmesiydi; bu 1879'da gerçekleşti.", "ru": "Лампочки делали и до Эдисона. Его вклад в том, что он сделал лампу долгогорящей и практичной для домов; это произошло в 1879 году.", "ok": true, "then": "Селим-бей хлопает: «İşte doğru cevap!» Арда разочарован, но записывает: на стенде будет «подвох», и это лучший пункт." },
+                  { "tr": "Evet, Edison icat etti.", "ru": "Да, изобрёл Эдисон.", "ok": false, "then": "Это популярный миф. Точнее: *Edison'dan önce de ampuller yapılmıştı; Edison onu kullanışlı hale getirdi*." }
+                ]
+            } },
+            { "b": { "who": "Rehber Selim Bey", "ava": "SB", "tr": "Peki telefon?", "ru": "А телефон?" } },
+            { "b": { "who": "Sen", "tr": "Telefonun patenti 1876'da Alexander Graham Bell tarafından alındı. Ama aynı dönemde başka mucitler de benzer cihazlar üzerinde çalışıyordu.", "ru": "Патент на телефон получил Александр Грейам Белл в 1876 году. Но в то же время над похожими устройствами работали и другие изобретатели." } },
+            { "viz": {
+                "type": "scale", "title": "Кто что сделал", "left": "изобрёл первым", "right": "сделал массовым",
+                "items": [
+                  { "tr": "Bell · telefon patenti", "ru": "Белл: патент на телефон", "pos": 30, "note": "Были и соперники." },
+                  { "tr": "Morse · telgraf", "ru": "Морзе: телеграф", "pos": 44, "note": "Вместе с командой." },
+                  { "tr": "Watt · buhar makinesi", "ru": "Уатт: паровая машина", "pos": 68, "note": "Усовершенствовал." },
+                  { "tr": "Edison · ampul", "ru": "Эдисон: лампочка", "pos": 84, "note": "Сделал практичной." }
+                ]
+            } },
+            { "quirk": "*Mucit* — изобретатель. *Mucize* — чудо: похожи по звучанию, но не родственны." }
+          ]
+        },
+        {
+          "time": "12:30 · Telefon köşesi",
+          "title": "Что изменил телефон",
+          "caption": "Старый дисковый аппарат: Арда пробует набрать номер.",
+          "blocks": [
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Bu çok yavaş! Her numara için diski çevirmek gerekiyor.", "ru": "Это же очень медленно! Для каждой цифры надо крутить диск." } },
+            { "b": { "who": "Rehber Selim Bey", "ava": "SB", "tr": "Yine de mektupla karşılaştırınca mucize gibiydi. Telefonun yaygınlaşmasından dolayı insanlar birbirine yazmak yerine konuşmaya başladı.", "ru": "И всё же по сравнению с письмом это было как чудо. Из-за распространения телефона люди стали не писать друг другу, а разговаривать." } },
+            { "choice": {
+                "q": "Как сформулировать последствие для стенда?",
+                "opts": [
+                  { "tr": "Telefonun yaygınlaşmasından dolayı uzaktaki biriyle anında konuşmak mümkün oldu; mektuplaşma ise giderek azaldı.", "ru": "Из-за распространения телефона стало возможно мгновенно говорить с кем-то далеко; а переписка постепенно сократилась.", "ok": true, "then": "Плюс и минус в одной фразе — *ise* показывает обратную сторону. Это уровень хорошего стенда." },
+                  { "tr": "Telefon ile konuşuluyor.", "ru": "По телефону разговаривают.", "ok": false, "then": "Это функция, а не последствие. Скажи, что изменилось: *-mAsIndAn dolayı … mümkün oldu; … ise azaldı*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "yaygınlaşmasından", "ru": "из-за его распространения", "parts": [["yaygın", "распространённый", "корень"], ["laş", "становиться", "глагол из имени"], ["ma", "действие", "отглагольное имя"], ["sı", "его", "принадлежность"], ["ndan", "из-за", "исходный падеж"]] } },
+            { "note": { "h": "из-за: -mAsIndAn dolayı", "text": "[[yaygınlaşmasından dolayı|из-за того что распространился]] — имя действия + исходный падеж + *dolayı*. Так называют процесс как причину.", "ex": [["Elektriğin eve gelmesinden dolayı geceler uzadı.", "Из-за прихода электричества в дома вечера стали длиннее."], ["Fiyatların düşmesinden dolayı herkes alabildi.", "Из-за снижения цен купить смогли все."]] } },
+            { "quirk": "*Çevirmek* — крутить, а ещё «переводить» и «набирать номер»: *numarayı çevir* — набери номер." }
+          ]
+        },
+        {
+          "time": "13:00 · Müze kafesi · Pano",
+          "title": "Стенд на 250 слов",
+          "caption": "Ватман на столе, Арда держит маркер.",
+          "blocks": [
+            { "b": { "who": "Arda", "ava": "AR", "tr": "Hangi üçünü seçelim?", "ru": "Какие три выберем?" } },
+            { "choice": {
+                "q": "Какой выбор лучше для стенда «быт»?",
+                "opts": [
+                  { "tr": "Telgraf, ampul ve dikiş makinesi: biri iletişimi, biri geceleri, biri ev işini değiştirdi.", "ru": "Телеграф, лампочка и швейная машинка: одно изменило связь, другое — вечера, третье — домашний труд.", "ok": true, "then": "Три разные сферы жизни — стенд получится не списком, а картиной. Арда пишет заголовки маркером." },
+                  { "tr": "Telgraf, telefon ve radyo.", "ru": "Телеграф, телефон и радио.", "ok": false, "then": "Все три — про связь; стенд будет однобоким. Возьми разные сферы: связь, свет, дом." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "План стенда", "unit": "сл.", "hint": "На каждое изобретение — около 70 слов: автор, год, последствие.", "items": [["Заголовок и вступление", 30, "Одна мысль: быт изменился."], ["Телеграф", 70, "Морзе, 1844, 1855, новости за минуты."], ["Лампочка", 70, "Эдисон, 1879, практичная лампа."], ["Швейная машинка", 60, "1850-е, время и заработок."], ["Вывод", 20, "Одна фраза."]] } },
+            { "quirk": "*Pano* — стенд, доска объявлений. *Panoya asmak* — повесить на стенд." }
+          ]
+        }
+      ],
+      "end": "Ты разобрал мифы (Эдисон, Уатт), научился говорить о последствиях через *-mAsIndAn dolayı* и вместе с Ардой собрал стенд на 250 слов: телеграф, лампочка, швейная машинка — связь, свет, дом.",
+      "goals": [
+        ["Edison'dan önce de ampuller yapılmıştı.", "Лампочки делали и до Эдисона."],
+        ["Edison ampulü kullanışlı hale getirdi.", "Эдисон сделал лампу практичной."],
+        ["Telefonun patenti 1876'da Bell tarafından alındı.", "Патент на телефон получил Белл в 1876 году."],
+        ["Telefonun yaygınlaşmasından dolayı insanlar konuşmaya başladı.", "Из-за распространения телефона люди стали разговаривать."],
+        ["Mektuplaşma ise giderek azaldı.", "А переписка постепенно сократилась."],
+        ["Biri iletişimi, biri geceleri, biri ev işini değiştirdi.", "Одно изменило связь, другое — вечера, третье — домашний труд."]
+      ],
+      "words": [
+        ["ampul", "лампочка"],
+        ["mucit", "изобретатель"],
+        ["katkı", "вклад"],
+        ["kullanışlı", "практичный, удобный"],
+        ["gerçekleşmek", "произойти, осуществиться"],
+        ["cihaz", "устройство"],
+        ["patentlemek", "патентовать"],
+        ["disk", "диск (телефона)"],
+        ["mektuplaşma", "переписка"],
+        ["anında", "мгновенно"],
+        ["iletişim", "связь, коммуникация"],
+        ["ev işi", "домашний труд"],
+        ["pano", "стенд"],
+        ["seri üretim", "массовое производство"]
+      ],
+      "yasiz": {
+        "tr": "Hangi icat olmadan bir gün bile yaşayamazsın?",
+        "ru": "Без какого изобретения ты не прожил бы и дня?",
+        "model": "Çamaşır makinesi olmadan zor. Onun yaygınlaşmasından dolayı ev işine ayrılan saatler çok azaldı; elde yıkamayı hiç denemedim."
+      },
+      "grammar": {
+        "title": "Последствие с причиной",
+        "viz": [
+          { "type": "steps", "title": "Абзац стенда", "steps": [
+            { "label": "Что и кем", "tr": "Ampul, Edison tarafından kullanışlı hale getirildi.", "hl": "tarafından", "ru": "Лампа сделана практичной Эдисоном.", "note": "Страдательный + tarafından." },
+            { "label": "Когда", "tr": "Bu 1879'da gerçekleşti.", "hl": "gerçekleşti", "ru": "Это произошло в 1879 году.", "note": "Год — отдельной фразой." },
+            { "label": "Причина", "tr": "Elektriğin evlere gelmesinden dolayı", "hl": "gelmesinden dolayı", "ru": "Из-за прихода электричества в дома", "note": "-mAsIndAn dolayı." },
+            { "label": "Последствие", "tr": "geceler uzadı, insanlar daha geç saatlere kadar çalışabildi.", "hl": "çalışabildi", "ru": "вечера стали длиннее, люди могли работать допоздна.", "note": "Что изменилось в жизни." }
+          ] },
+          { "type": "flow", "title": "Что сделал человек?", "start": "q", "nodes": {
+            "q": { "q": "Его вклад…", "opts": [{ "label": "Создал первым", "to": "icat" }, { "label": "Сделал лучше", "to": "gelistir" }, { "label": "Получил права", "to": "patent" }, { "label": "Сделал массовым", "to": "yaygin" }] },
+            "icat": { "tr": "… tarafından icat edildi.", "ru": "изобретено …", "note": "Только если был первым." },
+            "gelistir": { "tr": "… tarafından geliştirildi.", "ru": "усовершенствовано …", "note": "Watt, Edison." },
+            "patent": { "tr": "Patenti … tarafından alındı.", "ru": "патент получил …", "note": "Bell." },
+            "yaygin": { "tr": "… sayesinde yaygınlaştı.", "ru": "распространилось благодаря …", "note": "sayesinde — благодаря." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Müze kafesi", "seconds": 60,
+        "situation": "Арда репетирует абзац о лампочке для стенда.",
+        "goal": "Рассказать об изобретении точно: вклад, год, последствие.",
+        "steps": ["Развей миф.", "Назови вклад точно.", "Назови год.", "Назови последствие через dolayı."],
+        "model": [
+          ["Arda", "Ampulü Edison icat etti, değil mi?", "Лампочку ведь изобрёл Эдисон?"],
+          ["Sen", "Edison'dan önce de ampuller yapılmıştı.", "Лампочки делали и до Эдисона."],
+          ["Sen", "Edison onu uzun süre yanan ve kullanışlı bir hale getirdi.", "Эдисон сделал её долгогорящей и практичной."],
+          ["Sen", "Bu 1879'da gerçekleşti.", "Это произошло в 1879 году."],
+          ["Arda", "Ne değişti?", "Что изменилось?"],
+          ["Sen", "Elektriğin evlere gelmesinden dolayı geceler uzadı.", "Из-за прихода электричества в дома вечера стали длиннее."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Стенд на 250 слов", "items": [["icat / geliştirme / patent", "точность"], ["… tarafından …", "кем"], ["… -mAsIndAn dolayı …", "последствие"], ["iletişim, ışık, ev", "три сферы"]] }
+      ],
+      "practice": [
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини человека с его вкладом.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "James Watt", "right": "buhar makinesini geliştirdi" },
+              { "left": "Samuel Morse", "right": "telgrafı ekibiyle geliştirdi" },
+              { "left": "Alexander Graham Bell", "right": "telefonun patentini aldı" },
+              { "left": "Thomas Edison", "right": "ampulü kullanışlı hale getirdi" }
+            ], "explanation": "Никто из них не был «первым изобретателем» в строгом смысле — важен точный глагол." }
+          ]
+        },
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 3,
+          "instruction": "Впиши пропущенное слово.",
+          "items": [
+            { "id": "1", "text": "Telefonun ___ 1876'da Bell tarafından alındı.", "answers": [["patenti"]], "explanation": "patent → patenti." },
+            { "id": "2", "text": "Edison'dan önce de ampuller ___.", "answers": [["yapılmıştı"]], "explanation": "Давнопрошедшее страдательное: yapılmıştı." },
+            { "id": "3", "text": "Telefonun yaygınlaşmasından ___ mektuplaşma azaldı.", "answers": [["dolayı"]], "explanation": "-mAsIndAn dolayı." },
+            { "id": "4", "text": "Edison ampulü kullanışlı bir ___ getirdi.", "answers": [["hale"]], "explanation": "hale getirmek — сделать каким-то." }
+          ]
+        }
+      ]
+    }
+  ]
+}

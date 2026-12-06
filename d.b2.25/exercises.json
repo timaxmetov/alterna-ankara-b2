@@ -1,0 +1,678 @@
+{
+  "topic": "d.b2.25",
+  "exercises": [
+    {
+      "id": "d.b2.25.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "custom",
+      "instruction": "Ответь на вопросы безличной фразой.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Buhar makinesini James Watt mı icat etti?",
+          "model": "Hayır, buhar makinesi Watt tarafından icat edilmedi, geliştirildi.",
+          "answer": "Hayır, buhar makinesi Watt tarafından icat edilmedi, geliştirildi.",
+          "explanation": "icat ≠ geliştirme."
+        },
+        {
+          "id": "2",
+          "task": "Osmanlı'da ilk telgraf hattı ne zaman kuruldu?",
+          "model": "Osmanlı'da ilk telgraf hattı 1855'te, Kırım Savaşı sırasında kuruldu.",
+          "answer": "Osmanlı'da ilk telgraf hattı 1855'te, Kırım Savaşı sırasında kuruldu.",
+          "explanation": "Страдательный: kuruldu."
+        },
+        {
+          "id": "3",
+          "task": "Dikiş makinesi ev hayatını nasıl değiştirdi?",
+          "model": "Giysiler evde hızlı dikilebildiği için zaman ve para kazanıldı.",
+          "answer": "Giysiler evde hızlı dikilebildiği için zaman ve para kazanıldı.",
+          "explanation": "Последствие через -DIğI için."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.25.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Дополни предложение подходящей формой.",
+      "description": "Cümleyi tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Telgraf Samuel Morse ___ geliştirildi.",
+          "answers": [
+            [
+              "tarafından"
+            ]
+          ],
+          "options": [
+            [
+              "tarafından",
+              "için",
+              "ile"
+            ]
+          ],
+          "explanation": "tarafından — исполнитель."
+        },
+        {
+          "id": "2",
+          "text": "İlk resmî mesaj 1844'te ___.",
+          "answers": [
+            [
+              "gönderildi"
+            ]
+          ],
+          "options": [
+            [
+              "gönderildi",
+              "gönderdi",
+              "gönderiyordu"
+            ]
+          ],
+          "explanation": "Страдательный залог."
+        },
+        {
+          "id": "3",
+          "text": "Haberlerin hızlı ulaşmasından ___ ticaret hızlandı.",
+          "answers": [
+            [
+              "dolayı"
+            ]
+          ],
+          "options": [
+            [
+              "dolayı",
+              "rağmen",
+              "beri"
+            ]
+          ],
+          "explanation": "-DAn dolayı — причина."
+        },
+        {
+          "id": "4",
+          "text": "Bina bugün müze olarak ___.",
+          "answers": [
+            [
+              "kullanılmaktadır"
+            ]
+          ],
+          "options": [
+            [
+              "kullanılmaktadır",
+              "kullanmaktadır",
+              "kullanıldı mı"
+            ]
+          ],
+          "explanation": "Страдательный + -mAktAdIr."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.25.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "icat etmek",
+          "options": [
+            "Первое официальное сообщение отправлено в 1844 году.",
+            "изобретать",
+            "промышленность",
+            "паровая машина"
+          ],
+          "answer": 1,
+          "explanation": "icat etmek — изобретать"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "verimli",
+          "options": [
+            "линия",
+            "швейная машинка",
+            "эффективный",
+            "совершенствовать, разрабатывать"
+          ],
+          "answer": 2,
+          "explanation": "verimli — эффективный"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Haberlerin dakikalar içinde ulaşmasından dolayı ticaret hızlandı.",
+          "options": [
+            "эффективный",
+            "распространяться",
+            "телеграф",
+            "Из-за того что новости доходили за минуты, ускорилась торговля."
+          ],
+          "answer": 3,
+          "explanation": "Haberlerin dakikalar içinde ulaşmasından dolayı ticaret hızlandı. — Из-за того что новости доходили за минуты, ускорилась торговля."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Gömlek makineyle çok daha kısa sürede dikilebiliyordu.",
+          "options": [
+            "Здание сегодня используется как музей.",
+            "Рубашку на машинке можно было сшить гораздо быстрее.",
+            "Паровая машина усовершенствована Уаттом.",
+            "изобретение"
+          ],
+          "answer": 1,
+          "explanation": "Gömlek makineyle çok daha kısa sürede dikilebiliyordu. — Рубашку на машинке можно было сшить гораздо быстрее."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Buhar makinesi Watt tarafından geliştirildi.",
+          "options": [
+            "Из-за того что новости доходили за минуты, ускорилась торговля.",
+            "линия",
+            "доходить",
+            "Паровая машина усовершенствована Уаттом."
+          ],
+          "answer": 3,
+          "explanation": "Buhar makinesi Watt tarafından geliştirildi. — Паровая машина усовершенствована Уаттом."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.25.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Hayatı değiştiren icatlar",
+      "description": "Музей Ченгельхан, Улус",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Watt icat etmedi; daha önce yapılmış makineleri çok daha verimli hale getirdi. Bu yüzden \"Watt tarafından geliştirildi\" demek daha doğru.",
+            "ru": "Уатт её не изобрёл; он сделал гораздо более эффективными машины, созданные до него. Поэтому правильнее говорить «усовершенствована Уаттом»."
+          },
+          "options": [
+            {
+              "tr": "Buhar makinesi James Watt tarafından icat edilmedi, geliştirildi.",
+              "ru": "Паровая машина не изобретена Джеймсом Уаттом, а усовершенствована им."
+            },
+            {
+              "tr": "James Watt buhar makinesini buldu.",
+              "ru": "Джеймс Уатт нашёл паровую машину.",
+              "hint": "Bulmak для изобретений звучит по-детски, а icat здесь и вовсе неверно. Напиши точно: Watt tarafından geliştirildi."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Buhar makinesi James Watt tarafından icat edilmedi, geliştirildi. — Паровая машина не изобретена Джеймсом Уаттом, а усовершенствована им."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Peki ne değişti?",
+            "ru": "И что изменилось?"
+          },
+          "options": [
+            {
+              "tr": "Haberlerin günler yerine dakikalar içinde ulaşmasından dolayı devlet de ticaret de hızlandı.",
+              "ru": "Из-за того что новости стали доходить за минуты, а не за дни, ускорились и государство, и торговля."
+            },
+            {
+              "tr": "Telgraf çok iyiydi.",
+              "ru": "Телеграф был очень хорошим.",
+              "hint": "Это оценка, а не последствие. Скажи, что изменилось и почему: haberlerin dakikalar içinde ulaşmasından dolayı…."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Haberlerin günler yerine dakikalar içinde ulaşmasından dolayı devlet de ticaret de hızlandı. — Из-за того что новости стали доходить за минуты, а не за дни, ускорились и государство, и торговля."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Babaannemin dikiş makinesi hâlâ çalışıyor!",
+            "ru": "Бабушкина швейная машинка до сих пор работает!"
+          },
+          "options": [
+            {
+              "tr": "Giysiler evde ve hızlı dikilebildiği için hem para hem zaman kazanıldı; birçok kadın evden gelir elde etmeye başladı.",
+              "ru": "Поскольку одежду можно было быстро шить дома, экономились и деньги, и время; многие женщины начали зарабатывать, не выходя из дома."
+            },
+            {
+              "tr": "Dikiş makinesi dikiş diker.",
+              "ru": "Швейная машинка шьёт.",
+              "hint": "Это функция, а не последствие. Скажи, что изменилось в жизни: zaman kazanıldı; kadınlar evden gelir elde etti."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Giysiler evde ve hızlı dikilebildiği için hem para hem zaman kazanıldı; birçok kadın evden gelir elde etmeye başladı. — Поскольку одежду можно было быстро шить дома, экономились и деньги, и время; многие женщины начали зарабатывать, не выходя из дома."
+        }
+      ],
+      "final": {
+        "tr": "Babaannemin dikiş makinesi hâlâ çalışıyor!",
+        "ru": "Бабушкина швейная машинка до сих пор работает!"
+      },
+      "character": {
+        "name": "Çengelhan Rahmi M. Koç Müzesi, Ulus",
+        "role": "Музей Ченгельхан, Улус"
+      }
+    },
+    {
+      "id": "d.b2.25.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«icat etmek» — это…",
+          "options": [
+            "получать доход",
+            "Первое официальное сообщение отправлено в 1844 году.",
+            "изобретать",
+            "изобретение"
+          ],
+          "answer": 2,
+          "explanation": "icat etmek — изобретать"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«İlk resmî mesaj 1844'te gönderildi.» — это…",
+          "options": [
+            "изобретать",
+            "Паровая машина усовершенствована Уаттом.",
+            "доходить",
+            "Первое официальное сообщение отправлено в 1844 году."
+          ],
+          "answer": 3,
+          "explanation": "İlk resmî mesaj 1844'te gönderildi. — Первое официальное сообщение отправлено в 1844 году."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«hat» — это…",
+          "options": [
+            "линия",
+            "Из-за того что новости доходили за минуты, ускорилась торговля.",
+            "Рубашку на машинке можно было сшить гораздо быстрее.",
+            "Первое официальное сообщение отправлено в 1844 году."
+          ],
+          "answer": 0,
+          "explanation": "hat — линия"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «патент»?",
+          "options": [
+            "İlk resmî mesaj 1844'te gönderildi.",
+            "ulaşmak",
+            "patent",
+            "Bina bugün müze olarak kullanılmaktadır."
+          ],
+          "answer": 2,
+          "explanation": "patent — патент"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«yaygınlaşmak» — это…",
+          "options": [
+            "распространяться",
+            "изобретать",
+            "Паровая машина усовершенствована Уаттом.",
+            "эффективный"
+          ],
+          "answer": 0,
+          "explanation": "yaygınlaşmak — распространяться"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.25.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини человека с его вкладом.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "James Watt",
+              "right": "buhar makinesini geliştirdi"
+            },
+            {
+              "left": "Samuel Morse",
+              "right": "telgrafı ekibiyle geliştirdi"
+            },
+            {
+              "left": "Alexander Graham Bell",
+              "right": "telefonun patentini aldı"
+            },
+            {
+              "left": "Thomas Edison",
+              "right": "ampulü kullanışlı hale getirdi"
+            }
+          ],
+          "explanation": "Никто из них не был «первым изобретателем» в строгом смысле — важен точный глагол."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.25.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "gap_fill",
+      "instruction": "Впиши пропущенное слово.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Telefonun ___ 1876'da Bell tarafından alındı.",
+          "answers": [
+            [
+              "patenti"
+            ]
+          ],
+          "explanation": "patent → patenti."
+        },
+        {
+          "id": "2",
+          "text": "Edison'dan önce de ampuller ___.",
+          "answers": [
+            [
+              "yapılmıştı"
+            ]
+          ],
+          "explanation": "Давнопрошедшее страдательное: yapılmıştı."
+        },
+        {
+          "id": "3",
+          "text": "Telefonun yaygınlaşmasından ___ mektuplaşma azaldı.",
+          "answers": [
+            [
+              "dolayı"
+            ]
+          ],
+          "explanation": "-mAsIndAn dolayı."
+        },
+        {
+          "id": "4",
+          "text": "Edison ampulü kullanışlı bir ___ getirdi.",
+          "answers": [
+            [
+              "hale"
+            ]
+          ],
+          "explanation": "hale getirmek — сделать каким-то."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.25.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Mektuplaşma ise giderek azaldı.",
+          "options": [
+            "Лампочки делали и до Эдисона.",
+            "А переписка постепенно сократилась.",
+            "лампочка",
+            "массовое производство"
+          ],
+          "answer": 1,
+          "explanation": "Mektuplaşma ise giderek azaldı. — А переписка постепенно сократилась."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "ev işi",
+          "options": [
+            "Эдисон сделал лампу практичной.",
+            "устройство",
+            "вклад",
+            "домашний труд"
+          ],
+          "answer": 3,
+          "explanation": "ev işi — домашний труд"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Telefonun patenti 1876'da Bell tarafından alındı.",
+          "options": [
+            "Лампочки делали и до Эдисона.",
+            "Эдисон сделал лампу практичной.",
+            "Патент на телефон получил Белл в 1876 году.",
+            "А переписка постепенно сократилась."
+          ],
+          "answer": 2,
+          "explanation": "Telefonun patenti 1876'da Bell tarafından alındı. — Патент на телефон получил Белл в 1876 году."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Edison'dan önce de ampuller yapılmıştı.",
+          "options": [
+            "произойти, осуществиться",
+            "Лампочки делали и до Эдисона.",
+            "лампочка",
+            "стенд"
+          ],
+          "answer": 1,
+          "explanation": "Edison'dan önce de ampuller yapılmıştı. — Лампочки делали и до Эдисона."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Telefonun yaygınlaşmasından dolayı insanlar konuşmaya başladı.",
+          "options": [
+            "переписка",
+            "Из-за распространения телефона люди стали разговаривать.",
+            "массовое производство",
+            "практичный, удобный"
+          ],
+          "answer": 1,
+          "explanation": "Telefonun yaygınlaşmasından dolayı insanlar konuşmaya başladı. — Из-за распространения телефона люди стали разговаривать."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.25.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Hayatı değiştiren icatlar",
+      "description": "Музей Ченгельхан, Улус",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Edison! Herkes bilir.",
+            "ru": "Эдисон! Все знают."
+          },
+          "options": [
+            {
+              "tr": "Edison'dan önce de ampuller yapılmıştı. Edison'un katkısı, ampulü uzun süre yanan ve evlerde kullanışlı bir hale getirmesiydi; bu 1879'da gerçekleşti.",
+              "ru": "Лампочки делали и до Эдисона. Его вклад в том, что он сделал лампу долгогорящей и практичной для домов; это произошло в 1879 году."
+            },
+            {
+              "tr": "Evet, Edison icat etti.",
+              "ru": "Да, изобрёл Эдисон.",
+              "hint": "Это популярный миф. Точнее: Edison'dan önce de ampuller yapılmıştı; Edison onu kullanışlı hale getirdi."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Edison'dan önce de ampuller yapılmıştı. Edison'un katkısı, ampulü uzun süre yanan ve evlerde kullanışlı bir hale getirmesiydi; bu 1879'da gerçekleşti. — Лампочки делали и до Эдисона. Его вклад в том, что он сделал лампу долгогорящей и практичной для домов; это произошло в 1879 году."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Yine de mektupla karşılaştırınca mucize gibiydi. Telefonun yaygınlaşmasından dolayı insanlar birbirine yazmak yerine konuşmaya başladı.",
+            "ru": "И всё же по сравнению с письмом это было как чудо. Из-за распространения телефона люди стали не писать друг другу, а разговаривать."
+          },
+          "options": [
+            {
+              "tr": "Telefonun yaygınlaşmasından dolayı uzaktaki biriyle anında konuşmak mümkün oldu; mektuplaşma ise giderek azaldı.",
+              "ru": "Из-за распространения телефона стало возможно мгновенно говорить с кем-то далеко; а переписка постепенно сократилась."
+            },
+            {
+              "tr": "Telefon ile konuşuluyor.",
+              "ru": "По телефону разговаривают.",
+              "hint": "Это функция, а не последствие. Скажи, что изменилось: -mAsIndAn dolayı … mümkün oldu; … ise azaldı."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Telefonun yaygınlaşmasından dolayı uzaktaki biriyle anında konuşmak mümkün oldu; mektuplaşma ise giderek azaldı. — Из-за распространения телефона стало возможно мгновенно говорить с кем-то далеко; а переписка постепенно сократилась."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Hangi üçünü seçelim?",
+            "ru": "Какие три выберем?"
+          },
+          "options": [
+            {
+              "tr": "Telgraf, ampul ve dikiş makinesi: biri iletişimi, biri geceleri, biri ev işini değiştirdi.",
+              "ru": "Телеграф, лампочка и швейная машинка: одно изменило связь, другое — вечера, третье — домашний труд."
+            },
+            {
+              "tr": "Telgraf, telefon ve radyo.",
+              "ru": "Телеграф, телефон и радио.",
+              "hint": "Все три — про связь; стенд будет однобоким. Возьми разные сферы: связь, свет, дом."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Telgraf, ampul ve dikiş makinesi: biri iletişimi, biri geceleri, biri ev işini değiştirdi. — Телеграф, лампочка и швейная машинка: одно изменило связь, другое — вечера, третье — домашний труд."
+        }
+      ],
+      "final": {
+        "tr": "Hangi üçünü seçelim?",
+        "ru": "Какие три выберем?"
+      },
+      "character": {
+        "name": "Çengelhan Rahmi M. Koç Müzesi, Ulus",
+        "role": "Музей Ченгельхан, Улус"
+      }
+    },
+    {
+      "id": "d.b2.25.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Edison'dan önce de ampuller yapılmıştı.» — это…",
+          "options": [
+            "практичный, удобный",
+            "связь, коммуникация",
+            "Лампочки делали и до Эдисона.",
+            "переписка"
+          ],
+          "answer": 2,
+          "explanation": "Edison'dan önce de ampuller yapılmıştı. — Лампочки делали и до Эдисона."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «произойти, осуществиться»?",
+          "options": [
+            "gerçekleşmek",
+            "katkı",
+            "cihaz",
+            "disk"
+          ],
+          "answer": 0,
+          "explanation": "gerçekleşmek — произойти, осуществиться"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«pano» — это…",
+          "options": [
+            "Эдисон сделал лампу практичной.",
+            "стенд",
+            "домашний труд",
+            "Одно изменило связь, другое — вечера, третье — домашний труд."
+          ],
+          "answer": 1,
+          "explanation": "pano — стенд"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «массовое производство»?",
+          "options": [
+            "ev işi",
+            "patentlemek",
+            "anında",
+            "seri üretim"
+          ],
+          "answer": 3,
+          "explanation": "seri üretim — массовое производство"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«kullanışlı» — это…",
+          "options": [
+            "домашний труд",
+            "практичный, удобный",
+            "Эдисон сделал лампу практичной.",
+            "Патент на телефон получил Белл в 1876 году."
+          ],
+          "answer": 1,
+          "explanation": "kullanışlı — практичный, удобный"
+        }
+      ]
+    }
+  ]
+}
