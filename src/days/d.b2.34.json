@@ -1,0 +1,333 @@
+{
+  "id": "d.b2.34",
+  "day": 34,
+  "title_ru": "Туризм изнутри",
+  "title_tr": "İçeriden turizm",
+  "place_ru": "Офис туроператора на улице Туналы Хильми",
+  "place_tr": "Tunalı Hilmi Caddesi",
+  "can_do": "Я могу описывать зависимость и выбирать между вариантами.",
+  "design": { "name": "b2-turizm", "accent": "#095e84" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Подруга Дениз, Бурджу, работает в турагентстве на Туналы. В сезон им не хватает людей для писем русскоязычным клиентам, и она зовёт тебя на подработку. Первый день: доска бронирований, таблица цен и правило, которое здесь знают все, — чем раньше, тем дешевле.",
+      "can_do": "Я могу понять, как цена зависит от сроков, и посоветовать клиенту вариант.",
+      "opener": {
+        "skills": ["Прочитать условия акции", "Описать зависимость", "Посоветовать вариант"],
+        "grammar": ["-DIkçA: чем …, тем", "-mAktAnsA: вместо того чтобы", "-DAn dolayı: из-за"],
+        "words": ["бронирование и сезон", "скидка", "высокий и низкий сезон"]
+      },
+      "prep": { "q": "Что ты знаешь о туризме? Нажми на знакомые слова.", "chips": ["otel", "rezervasyon", "indirim", "sezon", "uçak", "tatil"] },
+      "culture": "Турецкий туризм живёт по ритму *erken rezervasyon* — ранних бронирований: зимой отели дают большие скидки на лето. Пик — *yüksek sezon*, июль и август, а сентябрь после начала учебного года считают лучшим временем для пар без детей.",
+      "chapters": [
+        {
+          "time": "Pazartesi 09:30 · Acente ofisi",
+          "title": "Доска бронирований",
+          "caption": "Бурджу показывает внутреннюю памятку.",
+          "blocks": [
+            { "b": { "who": "Acente duyurusu", "ava": "AC", "tr": "Erken rezervasyon kampanyası: 31 Mart'a kadar yapılan rezervasyonlarda %25 indirim. Sezon yaklaştıkça fiyatlar artmaktadır; kontenjan dolduğunda kampanya sona erer.", "ru": "Акция раннего бронирования: скидка 25% на бронирования до 31 марта. Чем ближе сезон, тем выше цены; когда квота заполнится, акция заканчивается." } },
+            { "b": { "who": "Burcu", "ava": "BU", "tr": "Kısacası: tarih yaklaştıkça fiyat yükseliyor, oda azaldıkça da daha hızlı yükseliyor.", "ru": "Короче: чем ближе дата, тем выше цена, а чем меньше номеров, тем быстрее она растёт." } },
+            { "choice": {
+                "q": "Как объяснить это правило клиенту своими словами?",
+                "opts": [
+                  { "tr": "Ne kadar erken rezervasyon yaparsanız o kadar ucuz. Sezon yaklaştıkça hem fiyat artıyor hem de seçenek azalıyor.", "ru": "Чем раньше бронируете, тем дешевле. Чем ближе сезон, тем выше цена и меньше выбор.", "ok": true, "then": "Бурджу: «Sen bu işi yaparsın.» Ты описал две зависимости сразу: цена и выбор." },
+                  { "tr": "Fiyatlar her zaman aynı.", "ru": "Цены всегда одинаковые.", "ok": false, "then": "Памятка говорит обратное: *sezon yaklaştıkça fiyatlar artmaktadır*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Одна и та же неделя в июле", "unit": "тыс. ₺", "total": false, "hint": "Если бронировать в июле, а не в январе, та же неделя выходит больше чем в полтора раза дороже. Цены агентства — внутри истории.", "items": [["Бронь в январе", 18, "Ранняя бронь со скидкой."], ["Бронь в марте", 20, "Последние дни акции."], ["Бронь в мае", 25, "Акция закончилась."], ["Бронь в июле", 31, "Последний момент."]] } },
+            { "note": { "h": "чем …, тем: -DIkçA", "text": "[[yaklaştıkça|по мере приближения, чем ближе]] — *-DIkçA* показывает, что одно растёт вместе с другим. Можно и с *ne kadar … o kadar*.", "ex": [["Tarih yaklaştıkça fiyat artıyor.", "Чем ближе дата, тем выше цена."], ["Ne kadar erken alırsanız o kadar ucuz.", "Чем раньше купите, тем дешевле."]] } },
+            { "quirk": "*Kontenjan* — квота, лимит мест: от французского *contingent*." }
+          ]
+        },
+        {
+          "time": "11:00 · Telefon",
+          "title": "Ранняя бронь или горящий тур",
+          "caption": "Клиентка Марина пишет: может, подождать горящих туров?",
+          "blocks": [
+            { "b": { "who": "Burcu", "ava": "BU", "tr": "Ailelere hep aynı şeyi söylüyorum: Temmuz için son dakika fırsatı beklemektense erken rezervasyon yapmak daha güvenli. Çocuklu aile oda bulamazsa tatil iptal olur.", "ru": "Семьям я всегда говорю одно и то же: вместо того чтобы ждать горящих туров на июль, надёжнее забронировать заранее. Если семья с детьми не найдёт номер, отпуск сорвётся." } },
+            { "choice": {
+                "q": "Марина с двумя детьми и только июльским отпуском. Что ей написать?",
+                "opts": [
+                  { "tr": "Son dakika fırsatını beklemektense şimdi rezervasyon yapmanızı öneririm: Temmuz'da aile odaları ilk dolanlar oluyor, üstelik Mart sonuna kadar %25 indirim var.", "ru": "Вместо того чтобы ждать горящего тура, советую бронировать сейчас: в июле семейные номера заканчиваются первыми, к тому же до конца марта действует скидка 25%.", "ok": true, "then": "Через час приходит ответ: «Убедили, бронируем!» Ты сравнил варианты через *-mAktAnsA* и дал две причины." },
+                  { "tr": "Bekleyin, belki daha ucuz bir şey çıkar.", "ru": "Подождите, может, появится что-то дешевле.", "ok": false, "then": "Для семьи с жёсткими датами это риск: номера может не остаться. Сравни: *beklemektense şimdi rezervasyon yapmanızı öneririm*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Стратегия для кого", "left": "надёжно", "right": "рискованно",
+                "items": [
+                  { "tr": "Ocak'ta erken rezervasyon", "ru": "ранняя бронь в январе", "pos": 6, "note": "Семьи, точные даты." },
+                  { "tr": "Mart'ta kampanya bitmeden", "ru": "в марте, до конца акции", "pos": 28, "note": "Почти так же надёжно." },
+                  { "tr": "Mayıs'ta normal fiyat", "ru": "в мае по обычной цене", "pos": 58, "note": "Выбор уже меньше." },
+                  { "tr": "Son dakika fırsatı", "ru": "горящий тур", "pos": 94, "note": "Для гибких и без детей." }
+                ]
+            } },
+            { "note": { "h": "вместо того чтобы: -mAktAnsA", "text": "[[beklemektense|вместо того чтобы ждать, чем ждать]] — инфинитив *-mAk* + *-tAnsA*. Сравнивает два варианта и выбирает второй.", "ex": [["Beklemektense hemen alın.", "Чем ждать, лучше купите сразу."], ["Uçakla gitmektense trenle gitmeyi tercih ederim.", "Я бы лучше поехал поездом, чем полетел."]] } },
+            { "quirk": "*Son dakika* — «последняя минута»: *son dakika fırsatı* — горящий тур, а *son dakika haberi* — срочная новость." }
+          ]
+        },
+        {
+          "time": "14:00 · Masada",
+          "title": "Почему сентябрь",
+          "caption": "Пара пенсионеров спрашивает, когда ехать выгоднее.",
+          "blocks": [
+            { "b": { "who": "Burcu", "ava": "BU", "tr": "Okulların açılmasından dolayı Eylül'de aileler azalıyor, fiyatlar düşüyor. Deniz hâlâ sıcak, kalabalık yok.", "ru": "Из-за начала учебного года в сентябре семей становится меньше, цены падают. Море ещё тёплое, толп нет." } },
+            { "choice": {
+                "q": "Как посоветовать паре?",
+                "opts": [
+                  { "tr": "Okulların açılmasından dolayı Eylül'de hem daha sakin hem daha ucuz. Temmuz'un kalabalığında gitmektense Eylül'ü öneririm.", "ru": "Из-за начала учебного года в сентябре и спокойнее, и дешевле. Чем ехать в июльскую толчею, я бы посоветовал сентябрь.", "ok": true, "then": "Пара переглядывается: «Eylül olsun!» Причина с *dolayı* и сравнение с *-mAktAnsA* — совет готов." },
+                  { "tr": "Temmuz en iyisi, herkes o zaman gidiyor.", "ru": "Июль лучше всего, все тогда едут.", "ok": false, "then": "Как раз поэтому дорого и людно. Для пары без детей лучше: *Eylül'de daha sakin ve ucuz*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "yaklaştıkça", "ru": "чем ближе", "parts": [["yaklaş", "приближаться", "корень"], ["tık", "по мере того как", "причастие"], ["ça", "в той мере", "-CA"]] } },
+            { "quirk": "*Ara sezon* — межсезонье: май, июнь и сентябрь, октябрь. Любимое время турагентов для тех, кто не привязан к школе." }
+          ]
+        }
+      ],
+      "end": "Ты понял, как цена зависит от срока, и описал это через *-DIkçA*, посоветовал семье раннюю бронь через *-mAktAnsA*, а паре — сентябрь с причиной на *dolayı*. Во второй части — планёрка у директора и разговор о карьере в туризме.",
+      "goals": [
+        ["Sezon yaklaştıkça fiyatlar artıyor.", "Чем ближе сезон, тем выше цены."],
+        ["Ne kadar erken, o kadar ucuz.", "Чем раньше, тем дешевле."],
+        ["Beklemektense şimdi rezervasyon yapmanızı öneririm.", "Советую бронировать сейчас, а не ждать."],
+        ["Aile odaları ilk dolanlar oluyor.", "Семейные номера заканчиваются первыми."],
+        ["Okulların açılmasından dolayı Eylül'de fiyatlar düşüyor.", "Из-за начала учёбы в сентябре цены падают."],
+        ["Temmuz'da gitmektense Eylül'ü öneririm.", "Чем ехать в июле, советую сентябрь."]
+      ],
+      "words": [
+        ["acente", "турагентство"],
+        ["rezervasyon", "бронирование"],
+        ["erken rezervasyon", "раннее бронирование"],
+        ["son dakika fırsatı", "горящий тур"],
+        ["yüksek sezon", "высокий сезон"],
+        ["ara sezon", "межсезонье"],
+        ["kontenjan", "квота мест"],
+        ["kampanya", "акция"],
+        ["indirim", "скидка"],
+        ["dolmak", "заполняться"],
+        ["tercih etmek", "предпочитать"],
+        ["önermek", "советовать"],
+        ["-dıkça", "чем …, тем"],
+        ["-maktansa", "вместо того чтобы"]
+      ],
+      "yasiz": {
+        "tr": "Tatil planlarken erken mi ayarlarsın, son dakikaya mı bırakırsın?",
+        "ru": "Планируя отпуск, ты бронируешь заранее или оставляешь на последний момент?",
+        "model": "Eskiden son dakikaya bırakırdım; ama tarih yaklaştıkça hem pahalanıyor hem stres artıyor. Artık beklemektense birkaç ay önceden ayarlıyorum."
+      },
+      "grammar": {
+        "title": "Зависимость и выбор",
+        "viz": [
+          { "type": "steps", "title": "Совет клиенту в четыре хода", "steps": [
+            { "label": "Зависимость", "tr": "Tarih yaklaştıkça fiyat artıyor.", "hl": "yaklaştıkça", "ru": "Чем ближе дата, тем выше цена.", "note": "-DIkçA." },
+            { "label": "Причина", "tr": "Okulların kapanmasından dolayı Temmuz dolu.", "hl": "kapanmasından dolayı", "ru": "Из-за каникул июль забит.", "note": "-DAn dolayı." },
+            { "label": "Выбор", "tr": "Beklemektense şimdi alın.", "hl": "Beklemektense", "ru": "Чем ждать, купите сейчас.", "note": "-mAktAnsA." },
+            { "label": "Бонус", "tr": "Üstelik %25 indirim var.", "hl": "Üstelik", "ru": "К тому же скидка 25%.", "note": "Сильная добавка." }
+          ] },
+          { "type": "flow", "title": "Что ты хочешь сказать?", "start": "q", "nodes": {
+            "q": { "q": "Какая связь между фактами?", "opts": [{ "label": "Растут вместе", "to": "dikca" }, { "label": "Одно вместо другого", "to": "maktansa" }, { "label": "Причина", "to": "dolayi" }, { "label": "Чем …, тем", "to": "kadar" }] },
+            "dikca": { "tr": "Oda azaldıkça fiyat yükseliyor.", "ru": "Чем меньше номеров, тем выше цена.", "note": "-DIkçA." },
+            "maktansa": { "tr": "Uçakla gitmektense trenle gidelim.", "ru": "Давай лучше поездом, чем самолётом.", "note": "-mAktAnsA." },
+            "dolayi": { "tr": "Bayramdan dolayı otobüsler dolu.", "ru": "Из-за праздника автобусы забиты.", "note": "-DAn dolayı." },
+            "kadar": { "tr": "Ne kadar erken, o kadar ucuz.", "ru": "Чем раньше, тем дешевле.", "note": "ne kadar … o kadar." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Acente, müşteri masası", "seconds": 60,
+        "situation": "Клиент спрашивает, стоит ли ждать горящих туров на август.",
+        "goal": "Объяснить зависимость и посоветовать вариант.",
+        "steps": ["Объясни зависимость цены.", "Назови причину.", "Сравни варианты.", "Дай совет."],
+        "model": [
+          ["Müşteri", "Ağustos için son dakika fırsatını beklesem mi?", "Может, подождать горящего тура на август?"],
+          ["Sen", "Tarih yaklaştıkça fiyatlar artıyor ve oda azalıyor.", "Чем ближе дата, тем выше цены и меньше номеров."],
+          ["Sen", "Okulların tatil olmasından dolayı Ağustos çok dolu.", "Из-за школьных каникул август очень загружен."],
+          ["Müşteri", "Ama belki şanslı olurum?", "Но вдруг мне повезёт?"],
+          ["Sen", "Şansa güvenmektense şimdi ayırtmanızı öneririm.", "Чем надеяться на удачу, советую забронировать сейчас."],
+          ["Sen", "Üstelik Mart sonuna kadar indirim var.", "К тому же до конца марта действует скидка."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Язык турагента", "items": [["… -DIkçA …", "зависимость"], ["… -mAktAnsA …", "выбор"], ["… -DAn dolayı …", "причина"], ["Ne kadar … o kadar …", "чем …, тем"]] }
+      ],
+      "practice": [
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь нужную форму.",
+          "items": [
+            { "id": "1", "text": "Sezon ___ fiyatlar artıyor.", "answers": [["yaklaştıkça"]], "options": [["yaklaştıkça", "yaklaşmaktansa", "yaklaştığından"]], "explanation": "Растут вместе: -DIkçA." },
+            { "id": "2", "text": "Son dakikayı ___ şimdi rezervasyon yapın.", "answers": [["beklemektense"]], "options": [["beklemektense", "bekledikçe", "beklediği halde"]], "explanation": "Один вариант вместо другого: -mAktAnsA." },
+            { "id": "3", "text": "Okulların ___ dolayı Eylül'de fiyatlar düşüyor.", "answers": [["açılmasından"]], "options": [["açılmasından", "açılmasına", "açıldıkça"]], "explanation": "Причина: -mAsIndAn dolayı." },
+            { "id": "4", "text": "Ne kadar erken alırsanız ___ kadar ucuz.", "answers": [["o"]], "options": [["o", "bu", "ne"]], "explanation": "ne kadar … o kadar." }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши Марине короткое письмо (3–4 предложения): почему стоит бронировать сейчас.",
+          "items": [
+            { "id": "1", "task": "Marina Hanım'a erken rezervasyonu öneren kısa bir e-posta yazın.", "model": "Merhaba Marina Hanım, Temmuz için son dakika fırsatını beklemektense şimdi rezervasyon yapmanızı öneririm. Sezon yaklaştıkça fiyatlar artıyor ve aile odaları ilk dolanlar oluyor. Üstelik 31 Mart'a kadar %25 indirim var. Sorularınız için buradayım.", "answer": "Merhaba Marina Hanım, Temmuz için son dakika fırsatını beklemektense şimdi rezervasyon yapmanızı öneririm. Sezon yaklaştıkça fiyatlar artıyor ve aile odaları ilk dolanlar oluyor. Üstelik 31 Mart'a kadar %25 indirim var. Sorularınız için buradayım.", "explanation": "Совет, зависимость, бонус, вежливый финал." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Утро вторника — планёрка у директора агентства Каана-бея: цифры прошлой зимы и план на лето. А за обедом Бурджу честно рассказывает, каково строить карьеру в туризме, где зимой работы вдвое меньше.",
+      "can_do": "Я могу понять планёрку на слух и обосновать стратегию в письменном тексте.",
+      "opener": {
+        "skills": ["Понять планёрку на слух", "Обсудить сезонную карьеру", "Написать обоснование стратегии"],
+        "grammar": ["-DIkçA в отчёте", "-mAktAnsA в предложении", "dolayı в обосновании"],
+        "words": ["планёрка и отчёт", "сезонная работа", "стратегия"]
+      },
+      "prep": { "q": "Какие слова о работе ты знаешь? Нажми на знакомые.", "chips": ["toplantı", "rapor", "maaş", "deneyim", "kariyer", "sezonluk"] },
+      "culture": "Многие в турецком туризме работают *sezonluk* — по сезону, с апреля по октябрь, а зимой ищут другую работу или учатся. Для профессиональных гидов есть отдельная лицензия — *rehber kokartı*, и экзамены на неё серьёзные.",
+      "chapters": [
+        {
+          "time": "Salı 09:00 · Sabah toplantısı",
+          "title": "Планёрка у Каана-бея",
+          "caption": "Директор говорит быстро и с цифрами.",
+          "blocks": [
+            { "b": { "who": "Kaan Bey", "ava": "KB", "tr": "Arkadaşlar, bu yıl rezervasyonların yüzde altmışı Mart'tan önce geldi. Kampanya erken başladıkça müşteri de erken davranıyor.", "ru": "Коллеги, в этом году шестьдесят процентов бронирований пришли до марта. Чем раньше начинается акция, тем раньше действуют клиенты." } },
+            { "b": { "who": "Kaan Bey", "ava": "KB", "tr": "Mart kampanyasını uzatmaktansa Haziran için yeni bir paket hazırlayalım: ara sezon boş kalıyor. Bir de yorum sayısı arttıkça satış da artıyor; müşterilerden yorum isteyin.", "ru": "Вместо того чтобы продлевать мартовскую акцию, давайте подготовим новый пакет на июнь: межсезонье пустует. И ещё: чем больше отзывов, тем больше продаж; просите клиентов оставлять отзывы." } },
+            { "choice": {
+                "q": "Бурджу опоздала. Как кратко пересказать ей решения?",
+                "opts": [
+                  { "tr": "Kampanyayı uzatmaktansa Haziran için yeni bir paket hazırlayacağız. Bir de yorum arttıkça satış arttığı için müşterilerden yorum isteyeceğiz.", "ru": "Вместо продления акции готовим новый пакет на июнь. И ещё: раз чем больше отзывов, тем больше продаж, будем просить клиентов об отзывах.", "ok": true, "then": "Бурджу облегчённо: «Sağ ol, kurtardın.» Два решения и их логика — без лишнего." },
+                  { "tr": "Kaan Bey çok konuştu, bir şeyler söyledi.", "ru": "Каан-бей много говорил, что-то сказал.", "ok": false, "then": "Бурджу нужны решения. Назови их: *Haziran için yeni paket; müşterilerden yorum*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Когда пришли бронирования", "unit": "%", "hint": "Больше половины бронирований — до марта: ранняя акция работает лучше всего. Данные агентства — внутри истории.", "items": [["До марта", 60, "Ранняя бронь."], ["Апрель–май", 25, "Обычная цена."], ["Последний месяц", 15, "Горящие туры."]] } },
+            { "quirk": "*Erken davranmak* — «действовать заранее», дословно «вести себя рано»." }
+          ]
+        },
+        {
+          "time": "13:00 · Öğle yemeği",
+          "title": "Карьера по сезонам",
+          "caption": "Бурджу рассказывает о своём пути.",
+          "blocks": [
+            { "b": { "who": "Burcu", "ava": "BU", "tr": "Sezonda çalıştıkça deneyim kazanıyorsun, ama kışın iş yarı yarıya azalıyor. Ben kışları rehberlik sınavına çalıştım; sonunda kokartımı aldım.", "ru": "Чем больше работаешь в сезон, тем больше опыта, но зимой работы вдвое меньше. Я зимой готовилась к экзамену на гида и в итоге получила лицензию." } },
+            { "b": { "who": "Burcu", "ava": "BU", "tr": "Sen ne düşünüyorsun? Bu yaz tam zamanlı mı çalışırsın?", "ru": "А ты что думаешь? Этим летом будешь работать на полную ставку?" } },
+            { "choice": {
+                "q": "Ты хочешь попробовать, но не бросать основную работу. Ответ?",
+                "opts": [
+                  { "tr": "Hemen tam zamanlı başlamaktansa yaz boyunca yarı zamanlı çalışmayı tercih ederim. Çalıştıkça bu işin bana uyup uymadığını göreceğim.", "ru": "Вместо того чтобы сразу выходить на полную ставку, я бы предпочёл летом поработать на полставки. По ходу работы пойму, подходит ли мне это.", "ok": true, "then": "Бурджу: «Çok mantıklı. Kaan Bey'e söylerim.» Ты сравнил варианты и объяснил, как примешь решение." },
+                  { "tr": "Bilmiyorum, bakarız.", "ru": "Не знаю, посмотрим.", "ok": false, "then": "Бурджу нужно планировать смены. Сравни варианты: *tam zamanlı başlamaktansa yarı zamanlı çalışmayı tercih ederim*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Год в туризме", "left": "пусто", "right": "аврал",
+                "items": [
+                  { "tr": "Ocak–Mart: rezervasyon yağmuru", "ru": "январь–март: поток бронирований", "pos": 60, "note": "Много писем, мало поездок." },
+                  { "tr": "Nisan–Haziran: ara sezon", "ru": "апрель–июнь: межсезонье", "pos": 40, "note": "Новый пакет на июнь." },
+                  { "tr": "Temmuz–Ağustos: yüksek sezon", "ru": "июль–август: высокий сезон", "pos": 96, "note": "Все на работе." },
+                  { "tr": "Kasım–Aralık: sessizlik", "ru": "ноябрь–декабрь: затишье", "pos": 8, "note": "Время учиться." }
+                ]
+            } },
+            { "quirk": "*Yarı yarıya* — «наполовину, вдвое»: *iş yarı yarıya azaldı* — работы стало вдвое меньше." }
+          ]
+        },
+        {
+          "time": "Akşam · Strateji notu",
+          "title": "Стратегия на 250 слов",
+          "caption": "Каан-бей просит каждого прислать идею для межсезонья.",
+          "blocks": [
+            { "b": { "who": "Kaan Bey", "ava": "KB", "tr": "Kısa bir not yeterli: durum, neden, öneri. İkna edin beni.", "ru": "Достаточно короткой записки: ситуация, причина, предложение. Убедите меня." } },
+            { "viz": { "type": "bars", "title": "250 слов по частям", "unit": "сл.", "hint": "Обоснование — зависимость и причина — занимает больше места, чем само предложение.", "items": [["Ситуация", 50, "Июнь пустует."], ["Зависимость: -DIkçA", 60, "Чем ближе лето, тем…"], ["Причина: dolayı", 50, "Почему июнь не продаётся."], ["Стратегия: -mAktAnsA", 60, "Что делать вместо скидок."], ["Вывод", 30, "Ожидаемый результат."]] } },
+            { "choice": {
+                "q": "Какой абзац со стратегией убедительнее?",
+                "opts": [
+                  { "tr": "Haziran'da fiyatı daha da düşürmektense paketi zenginleştirmeyi öneriyorum: Kapadokya'da bir gece ve rehberli tur ekleyelim. Hizmet arttıkça müşterinin ödemeye hazır olduğu fiyat da artar.", "ru": "Вместо того чтобы ещё сильнее снижать цену на июнь, предлагаю обогатить пакет: добавим ночь в Каппадокии и экскурсию с гидом. Чем больше услуг, тем больше клиент готов платить.", "ok": true, "then": "Каан-бей отвечает одной строкой: «Yarın konuşalım.» Альтернатива, конкретика и логика *-DIkçA* — записка сработала." },
+                  { "tr": "Haziran'da indirim yapalım, belki satılır.", "ru": "Сделаем скидку в июне, может, продастся.", "ok": false, "then": "Без обоснования и альтернативы это не стратегия. Сравни: *fiyatı düşürmektense paketi zenginleştirelim*, и объясни почему." }
+                ]
+            } },
+            { "quirk": "*İkna etmek* — убеждать; *ikna olmak* — убедиться. Каан-бей ждёт, что ты *onu ikna edeceksin*." }
+          ]
+        }
+      ],
+      "end": "Ты понял планёрку с цифрами и пересказал решения, обсудил сезонную карьеру и выбрал вариант через *-mAktAnsA*, а потом спланировал записку на 250 слов: ситуация, зависимость, причина, стратегия.",
+      "goals": [
+        ["Kampanya erken başladıkça müşteri de erken davranıyor.", "Чем раньше акция, тем раньше действуют клиенты."],
+        ["Uzatmaktansa yeni bir paket hazırlayalım.", "Вместо продления подготовим новый пакет."],
+        ["Yorum arttıkça satış da artıyor.", "Чем больше отзывов, тем больше продаж."],
+        ["Tam zamanlı başlamaktansa yarı zamanlı çalışmayı tercih ederim.", "Предпочту полставки, а не полную ставку сразу."],
+        ["Kışın iş yarı yarıya azalıyor.", "Зимой работы вдвое меньше."],
+        ["Fiyatı düşürmektense paketi zenginleştirelim.", "Вместо снижения цены обогатим пакет."]
+      ],
+      "words": [
+        ["toplantı", "совещание"],
+        ["rapor", "отчёт"],
+        ["paket", "пакет (тур)"],
+        ["yorum", "отзыв"],
+        ["satış", "продажи"],
+        ["sezonluk", "сезонный"],
+        ["tam zamanlı", "на полную ставку"],
+        ["yarı zamanlı", "на полставки"],
+        ["deneyim kazanmak", "набираться опыта"],
+        ["rehber kokartı", "лицензия гида"],
+        ["erken davranmak", "действовать заранее"],
+        ["zenginleştirmek", "обогащать"],
+        ["ikna etmek", "убеждать"],
+        ["yarı yarıya", "наполовину"]
+      ],
+      "yasiz": {
+        "tr": "Sezonluk bir işte çalışmak ister miydin? Neden?",
+        "ru": "Хотел бы ты поработать на сезонной работе? Почему?",
+        "model": "Bir yaz için evet. Ofiste oturmaktansa insanlarla çalışmak bana daha çekici geliyor; üstelik dil pratiği yaptıkça Türkçem de gelişir."
+      },
+      "grammar": {
+        "title": "Обоснование стратегии",
+        "viz": [
+          { "type": "steps", "title": "Записка в четыре хода", "steps": [
+            { "label": "Ситуация", "tr": "Haziran boş kalıyor.", "hl": "boş kalıyor", "ru": "Июнь пустует.", "note": "Факт." },
+            { "label": "Зависимость", "tr": "Yaz yaklaştıkça müşteri Temmuz'a kayıyor.", "hl": "yaklaştıkça", "ru": "Чем ближе лето, тем больше клиентов уходят в июль.", "note": "-DIkçA." },
+            { "label": "Причина", "tr": "Okullardan dolayı aileler Haziran'da gelemiyor.", "hl": "Okullardan dolayı", "ru": "Из-за школы семьи в июне приехать не могут.", "note": "dolayı." },
+            { "label": "Стратегия", "tr": "İndirim yapmaktansa paketi zenginleştirelim.", "hl": "yapmaktansa", "ru": "Вместо скидки обогатим пакет.", "note": "-mAktAnsA." }
+          ] },
+          { "type": "flow", "title": "Как обосновать?", "start": "q", "nodes": {
+            "q": { "q": "Что нужно в записке?", "opts": [{ "label": "Тренд", "to": "trend" }, { "label": "Причина", "to": "neden" }, { "label": "Альтернатива", "to": "alternatif" }, { "label": "Результат", "to": "sonuc" }] },
+            "trend": { "tr": "Yorum arttıkça satış artıyor.", "ru": "Чем больше отзывов, тем больше продаж.", "note": "-DIkçA." },
+            "neden": { "tr": "Sınav döneminden dolayı Haziran başı sakin.", "ru": "Из-за экзаменов начало июня спокойное.", "note": "dolayı." },
+            "alternatif": { "tr": "Uzatmaktansa yeni paket çıkaralım.", "ru": "Вместо продления выпустим новый пакет.", "note": "-mAktAnsA." },
+            "sonuc": { "tr": "Böylece ara sezon da dolar.", "ru": "Так заполнится и межсезонье.", "note": "Вывод." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Toplantı odası", "seconds": 60,
+        "situation": "Каан-бей просит тебя за минуту изложить идею для июня.",
+        "goal": "Обосновать стратегию.",
+        "steps": ["Опиши ситуацию.", "Назови зависимость.", "Предложи альтернативу.", "Назови результат."],
+        "model": [
+          ["Kaan Bey", "Haziran için fikrin ne?", "Какая у тебя идея для июня?"],
+          ["Sen", "Haziran boş kalıyor; okullardan dolayı aileler gelemiyor.", "Июнь пустует: из-за школы семьи не могут приехать."],
+          ["Sen", "Yaz yaklaştıkça herkes Temmuz'a bakıyor.", "Чем ближе лето, тем больше все смотрят на июль."],
+          ["Kaan Bey", "Peki ne yapalım?", "И что делать?"],
+          ["Sen", "İndirim yapmaktansa paketi zenginleştirelim: Kapadokya'da bir gece ekleyelim.", "Вместо скидки обогатим пакет: добавим ночь в Каппадокии."],
+          ["Sen", "Hizmet arttıkça müşteri daha fazla ödemeye hazır oluyor.", "Чем больше услуг, тем больше клиент готов платить."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Стратегия", "items": [["… arttıkça … artıyor", "тренд"], ["… -mAktAnsA …", "альтернатива"], ["… dolayı …", "причина"], ["Böylece …", "результат"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по планёрке и разговору с Бурджу?",
+          "items": [
+            { "id": "1", "statement": "Rezervasyonların yüzde altmışı Mart'tan önce geldi.", "answer": true, "explanation": "«…rezervasyonların yüzde altmışı Mart'tan önce geldi.»" },
+            { "id": "2", "statement": "Kaan Bey Mart kampanyasını uzatmak istiyor.", "answer": false, "explanation": "«Mart kampanyasını uzatmaktansa Haziran için yeni bir paket hazırlayalım.»" },
+            { "id": "3", "statement": "Yorum arttıkça satış azalıyor.", "answer": false, "explanation": "«…yorum sayısı arttıkça satış da artıyor.»" },
+            { "id": "4", "statement": "Burcu kışın rehberlik sınavına çalıştı.", "answer": true, "explanation": "«Ben kışları rehberlik sınavına çalıştım.»" }
+          ]
+        },
+        {
+          "kit": "order", "rubric": "Sıraya koyalım.", "type": "build_sentence", "difficulty": 2,
+          "instruction": "Собери предложение из слов.",
+          "items": [
+            { "id": "1", "translation": "Чем ближе сезон, тем выше цены.", "words": ["Sezon", "yaklaştıkça", "fiyatlar", "artıyor."], "distractors": ["yaklaşmaktansa"], "explanation": "Sezon yaklaştıkça fiyatlar artıyor." },
+            { "id": "2", "translation": "Вместо продления акции подготовим новый пакет.", "words": ["Kampanyayı", "uzatmaktansa", "yeni", "bir", "paket", "hazırlayalım."], "distractors": ["uzattıkça"], "explanation": "Kampanyayı uzatmaktansa yeni bir paket hazırlayalım." },
+            { "id": "3", "translation": "Из-за начала учёбы цены в сентябре падают.", "words": ["Okulların", "açılmasından", "dolayı", "Eylül'de", "fiyatlar", "düşüyor."], "distractors": ["açılmasına"], "explanation": "Okulların açılmasından dolayı Eylül'de fiyatlar düşüyor." }
+          ]
+        }
+      ]
+    }
+  ]
+}

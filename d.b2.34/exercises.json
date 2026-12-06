@@ -1,0 +1,672 @@
+{
+  "topic": "d.b2.34",
+  "exercises": [
+    {
+      "id": "d.b2.34.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь нужную форму.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Sezon ___ fiyatlar artıyor.",
+          "answers": [
+            [
+              "yaklaştıkça"
+            ]
+          ],
+          "options": [
+            [
+              "yaklaştıkça",
+              "yaklaşmaktansa",
+              "yaklaştığından"
+            ]
+          ],
+          "explanation": "Растут вместе: -DIkçA."
+        },
+        {
+          "id": "2",
+          "text": "Son dakikayı ___ şimdi rezervasyon yapın.",
+          "answers": [
+            [
+              "beklemektense"
+            ]
+          ],
+          "options": [
+            [
+              "beklemektense",
+              "bekledikçe",
+              "beklediği halde"
+            ]
+          ],
+          "explanation": "Один вариант вместо другого: -mAktAnsA."
+        },
+        {
+          "id": "3",
+          "text": "Okulların ___ dolayı Eylül'de fiyatlar düşüyor.",
+          "answers": [
+            [
+              "açılmasından"
+            ]
+          ],
+          "options": [
+            [
+              "açılmasından",
+              "açılmasına",
+              "açıldıkça"
+            ]
+          ],
+          "explanation": "Причина: -mAsIndAn dolayı."
+        },
+        {
+          "id": "4",
+          "text": "Ne kadar erken alırsanız ___ kadar ucuz.",
+          "answers": [
+            [
+              "o"
+            ]
+          ],
+          "options": [
+            [
+              "o",
+              "bu",
+              "ne"
+            ]
+          ],
+          "explanation": "ne kadar … o kadar."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.34.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши Марине короткое письмо (3–4 предложения): почему стоит бронировать сейчас.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Marina Hanım'a erken rezervasyonu öneren kısa bir e-posta yazın.",
+          "model": "Merhaba Marina Hanım, Temmuz için son dakika fırsatını beklemektense şimdi rezervasyon yapmanızı öneririm. Sezon yaklaştıkça fiyatlar artıyor ve aile odaları ilk dolanlar oluyor. Üstelik 31 Mart'a kadar %25 indirim var. Sorularınız için buradayım.",
+          "answer": "Merhaba Marina Hanım, Temmuz için son dakika fırsatını beklemektense şimdi rezervasyon yapmanızı öneririm. Sezon yaklaştıkça fiyatlar artıyor ve aile odaları ilk dolanlar oluyor. Üstelik 31 Mart'a kadar %25 indirim var. Sorularınız için buradayım.",
+          "explanation": "Совет, зависимость, бонус, вежливый финал."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.34.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "rezervasyon",
+          "options": [
+            "Советую бронировать сейчас, а не ждать.",
+            "бронирование",
+            "вместо того чтобы",
+            "межсезонье"
+          ],
+          "answer": 1,
+          "explanation": "rezervasyon — бронирование"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "kontenjan",
+          "options": [
+            "скидка",
+            "предпочитать",
+            "квота мест",
+            "раннее бронирование"
+          ],
+          "answer": 2,
+          "explanation": "kontenjan — квота мест"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Aile odaları ilk dolanlar oluyor.",
+          "options": [
+            "квота мест",
+            "высокий сезон",
+            "акция",
+            "Семейные номера заканчиваются первыми."
+          ],
+          "answer": 3,
+          "explanation": "Aile odaları ilk dolanlar oluyor. — Семейные номера заканчиваются первыми."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Okulların açılmasından dolayı Eylül'de fiyatlar düşüyor.",
+          "options": [
+            "Чем ближе сезон, тем выше цены.",
+            "Из-за начала учёбы в сентябре цены падают.",
+            "Чем раньше, тем дешевле.",
+            "турагентство"
+          ],
+          "answer": 1,
+          "explanation": "Okulların açılmasından dolayı Eylül'de fiyatlar düşüyor. — Из-за начала учёбы в сентябре цены падают."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Ne kadar erken, o kadar ucuz.",
+          "options": [
+            "Семейные номера заканчиваются первыми.",
+            "скидка",
+            "заполняться",
+            "Чем раньше, тем дешевле."
+          ],
+          "answer": 3,
+          "explanation": "Ne kadar erken, o kadar ucuz. — Чем раньше, тем дешевле."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.34.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "İçeriden turizm",
+      "description": "Офис туроператора на улице Туналы Хильми",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Kısacası: tarih yaklaştıkça fiyat yükseliyor, oda azaldıkça da daha hızlı yükseliyor.",
+            "ru": "Короче: чем ближе дата, тем выше цена, а чем меньше номеров, тем быстрее она растёт."
+          },
+          "options": [
+            {
+              "tr": "Ne kadar erken rezervasyon yaparsanız o kadar ucuz. Sezon yaklaştıkça hem fiyat artıyor hem de seçenek azalıyor.",
+              "ru": "Чем раньше бронируете, тем дешевле. Чем ближе сезон, тем выше цена и меньше выбор."
+            },
+            {
+              "tr": "Fiyatlar her zaman aynı.",
+              "ru": "Цены всегда одинаковые.",
+              "hint": "Памятка говорит обратное: sezon yaklaştıkça fiyatlar artmaktadır."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ne kadar erken rezervasyon yaparsanız o kadar ucuz. Sezon yaklaştıkça hem fiyat artıyor hem de seçenek azalıyor. — Чем раньше бронируете, тем дешевле. Чем ближе сезон, тем выше цена и меньше выбор."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Ailelere hep aynı şeyi söylüyorum: Temmuz için son dakika fırsatı beklemektense erken rezervasyon yapmak daha güvenli. Çocuklu aile oda bulamazsa tatil iptal olur.",
+            "ru": "Семьям я всегда говорю одно и то же: вместо того чтобы ждать горящих туров на июль, надёжнее забронировать заранее. Если семья с детьми не найдёт номер, отпуск сорвётся."
+          },
+          "options": [
+            {
+              "tr": "Son dakika fırsatını beklemektense şimdi rezervasyon yapmanızı öneririm: Temmuz'da aile odaları ilk dolanlar oluyor, üstelik Mart sonuna kadar %25 indirim var.",
+              "ru": "Вместо того чтобы ждать горящего тура, советую бронировать сейчас: в июле семейные номера заканчиваются первыми, к тому же до конца марта действует скидка 25%."
+            },
+            {
+              "tr": "Bekleyin, belki daha ucuz bir şey çıkar.",
+              "ru": "Подождите, может, появится что-то дешевле.",
+              "hint": "Для семьи с жёсткими датами это риск: номера может не остаться. Сравни: beklemektense şimdi rezervasyon yapmanızı öneririm."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Son dakika fırsatını beklemektense şimdi rezervasyon yapmanızı öneririm: Temmuz'da aile odaları ilk dolanlar oluyor, üstelik Mart sonuna kadar %25 indirim var. — Вместо того чтобы ждать горящего тура, советую бронировать сейчас: в июле семейные номера заканчиваются первыми, к тому же до конца марта действует скидка 25%."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Okulların açılmasından dolayı Eylül'de aileler azalıyor, fiyatlar düşüyor. Deniz hâlâ sıcak, kalabalık yok.",
+            "ru": "Из-за начала учебного года в сентябре семей становится меньше, цены падают. Море ещё тёплое, толп нет."
+          },
+          "options": [
+            {
+              "tr": "Okulların açılmasından dolayı Eylül'de hem daha sakin hem daha ucuz. Temmuz'un kalabalığında gitmektense Eylül'ü öneririm.",
+              "ru": "Из-за начала учебного года в сентябре и спокойнее, и дешевле. Чем ехать в июльскую толчею, я бы посоветовал сентябрь."
+            },
+            {
+              "tr": "Temmuz en iyisi, herkes o zaman gidiyor.",
+              "ru": "Июль лучше всего, все тогда едут.",
+              "hint": "Как раз поэтому дорого и людно. Для пары без детей лучше: Eylül'de daha sakin ve ucuz."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Okulların açılmasından dolayı Eylül'de hem daha sakin hem daha ucuz. Temmuz'un kalabalığında gitmektense Eylül'ü öneririm. — Из-за начала учебного года в сентябре и спокойнее, и дешевле. Чем ехать в июльскую толчею, я бы посоветовал сентябрь."
+        }
+      ],
+      "final": {
+        "tr": "Okulların açılmasından dolayı Eylül'de aileler azalıyor, fiyatlar düşüyor. Deniz hâlâ sıcak, kalabalık yok.",
+        "ru": "Из-за начала учебного года в сентябре семей становится меньше, цены падают. Море ещё тёплое, толп нет."
+      },
+      "character": {
+        "name": "Tunalı Hilmi Caddesi",
+        "role": "Офис туроператора на улице Туналы Хильми"
+      }
+    },
+    {
+      "id": "d.b2.34.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«rezervasyon» — это…",
+          "options": [
+            "советовать",
+            "Советую бронировать сейчас, а не ждать.",
+            "бронирование",
+            "турагентство"
+          ],
+          "answer": 2,
+          "explanation": "rezervasyon — бронирование"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Beklemektense şimdi rezervasyon yapmanızı öneririm.» — это…",
+          "options": [
+            "бронирование",
+            "Чем раньше, тем дешевле.",
+            "заполняться",
+            "Советую бронировать сейчас, а не ждать."
+          ],
+          "answer": 3,
+          "explanation": "Beklemektense şimdi rezervasyon yapmanızı öneririm. — Советую бронировать сейчас, а не ждать."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«indirim» — это…",
+          "options": [
+            "скидка",
+            "Семейные номера заканчиваются первыми.",
+            "Из-за начала учёбы в сентябре цены падают.",
+            "Советую бронировать сейчас, а не ждать."
+          ],
+          "answer": 0,
+          "explanation": "indirim — скидка"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «горящий тур»?",
+          "options": [
+            "Beklemektense şimdi rezervasyon yapmanızı öneririm.",
+            "dolmak",
+            "son dakika fırsatı",
+            "Sezon yaklaştıkça fiyatlar artıyor."
+          ],
+          "answer": 2,
+          "explanation": "son dakika fırsatı — горящий тур"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«yüksek sezon» — это…",
+          "options": [
+            "высокий сезон",
+            "бронирование",
+            "Чем раньше, тем дешевле.",
+            "квота мест"
+          ],
+          "answer": 0,
+          "explanation": "yüksek sezon — высокий сезон"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.34.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по планёрке и разговору с Бурджу?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Rezervasyonların yüzde altmışı Mart'tan önce geldi.",
+          "answer": true,
+          "explanation": "«…rezervasyonların yüzde altmışı Mart'tan önce geldi.»"
+        },
+        {
+          "id": "2",
+          "statement": "Kaan Bey Mart kampanyasını uzatmak istiyor.",
+          "answer": false,
+          "explanation": "«Mart kampanyasını uzatmaktansa Haziran için yeni bir paket hazırlayalım.»"
+        },
+        {
+          "id": "3",
+          "statement": "Yorum arttıkça satış azalıyor.",
+          "answer": false,
+          "explanation": "«…yorum sayısı arttıkça satış da artıyor.»"
+        },
+        {
+          "id": "4",
+          "statement": "Burcu kışın rehberlik sınavına çalıştı.",
+          "answer": true,
+          "explanation": "«Ben kışları rehberlik sınavına çalıştım.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.34.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "build_sentence",
+      "instruction": "Собери предложение из слов.",
+      "description": "Sıraya koyalım.",
+      "items": [
+        {
+          "id": "1",
+          "translation": "Чем ближе сезон, тем выше цены.",
+          "words": [
+            "Sezon",
+            "yaklaştıkça",
+            "fiyatlar",
+            "artıyor."
+          ],
+          "distractors": [
+            "yaklaşmaktansa"
+          ],
+          "explanation": "Sezon yaklaştıkça fiyatlar artıyor."
+        },
+        {
+          "id": "2",
+          "translation": "Вместо продления акции подготовим новый пакет.",
+          "words": [
+            "Kampanyayı",
+            "uzatmaktansa",
+            "yeni",
+            "bir",
+            "paket",
+            "hazırlayalım."
+          ],
+          "distractors": [
+            "uzattıkça"
+          ],
+          "explanation": "Kampanyayı uzatmaktansa yeni bir paket hazırlayalım."
+        },
+        {
+          "id": "3",
+          "translation": "Из-за начала учёбы цены в сентябре падают.",
+          "words": [
+            "Okulların",
+            "açılmasından",
+            "dolayı",
+            "Eylül'de",
+            "fiyatlar",
+            "düşüyor."
+          ],
+          "distractors": [
+            "açılmasına"
+          ],
+          "explanation": "Okulların açılmasından dolayı Eylül'de fiyatlar düşüyor."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.34.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Kışın iş yarı yarıya azalıyor.",
+          "options": [
+            "Чем раньше акция, тем раньше действуют клиенты.",
+            "Зимой работы вдвое меньше.",
+            "совещание",
+            "наполовину"
+          ],
+          "answer": 1,
+          "explanation": "Kışın iş yarı yarıya azalıyor. — Зимой работы вдвое меньше."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "zenginleştirmek",
+          "options": [
+            "Вместо продления подготовим новый пакет.",
+            "сезонный",
+            "пакет (тур)",
+            "обогащать"
+          ],
+          "answer": 3,
+          "explanation": "zenginleştirmek — обогащать"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Yorum arttıkça satış da artıyor.",
+          "options": [
+            "Чем раньше акция, тем раньше действуют клиенты.",
+            "Вместо продления подготовим новый пакет.",
+            "Чем больше отзывов, тем больше продаж.",
+            "Зимой работы вдвое меньше."
+          ],
+          "answer": 2,
+          "explanation": "Yorum arttıkça satış da artıyor. — Чем больше отзывов, тем больше продаж."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Kampanya erken başladıkça müşteri de erken davranıyor.",
+          "options": [
+            "продажи",
+            "Чем раньше акция, тем раньше действуют клиенты.",
+            "совещание",
+            "убеждать"
+          ],
+          "answer": 1,
+          "explanation": "Kampanya erken başladıkça müşteri de erken davranıyor. — Чем раньше акция, тем раньше действуют клиенты."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Tam zamanlı başlamaktansa yarı zamanlı çalışmayı tercih ederim.",
+          "options": [
+            "набираться опыта",
+            "Предпочту полставки, а не полную ставку сразу.",
+            "наполовину",
+            "отзыв"
+          ],
+          "answer": 1,
+          "explanation": "Tam zamanlı başlamaktansa yarı zamanlı çalışmayı tercih ederim. — Предпочту полставки, а не полную ставку сразу."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.34.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "İçeriden turizm",
+      "description": "Офис туроператора на улице Туналы Хильми",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Mart kampanyasını uzatmaktansa Haziran için yeni bir paket hazırlayalım: ara sezon boş kalıyor. Bir de yorum sayısı arttıkça satış da artıyor; müşterilerden yorum isteyin.",
+            "ru": "Вместо того чтобы продлевать мартовскую акцию, давайте подготовим новый пакет на июнь: межсезонье пустует. И ещё: чем больше отзывов, тем больше продаж; просите клиентов оставлять отзывы."
+          },
+          "options": [
+            {
+              "tr": "Kampanyayı uzatmaktansa Haziran için yeni bir paket hazırlayacağız. Bir de yorum arttıkça satış arttığı için müşterilerden yorum isteyeceğiz.",
+              "ru": "Вместо продления акции готовим новый пакет на июнь. И ещё: раз чем больше отзывов, тем больше продаж, будем просить клиентов об отзывах."
+            },
+            {
+              "tr": "Kaan Bey çok konuştu, bir şeyler söyledi.",
+              "ru": "Каан-бей много говорил, что-то сказал.",
+              "hint": "Бурджу нужны решения. Назови их: Haziran için yeni paket; müşterilerden yorum."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kampanyayı uzatmaktansa Haziran için yeni bir paket hazırlayacağız. Bir de yorum arttıkça satış arttığı için müşterilerden yorum isteyeceğiz. — Вместо продления акции готовим новый пакет на июнь. И ещё: раз чем больше отзывов, тем больше продаж, будем просить клиентов об отзывах."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Sen ne düşünüyorsun? Bu yaz tam zamanlı mı çalışırsın?",
+            "ru": "А ты что думаешь? Этим летом будешь работать на полную ставку?"
+          },
+          "options": [
+            {
+              "tr": "Hemen tam zamanlı başlamaktansa yaz boyunca yarı zamanlı çalışmayı tercih ederim. Çalıştıkça bu işin bana uyup uymadığını göreceğim.",
+              "ru": "Вместо того чтобы сразу выходить на полную ставку, я бы предпочёл летом поработать на полставки. По ходу работы пойму, подходит ли мне это."
+            },
+            {
+              "tr": "Bilmiyorum, bakarız.",
+              "ru": "Не знаю, посмотрим.",
+              "hint": "Бурджу нужно планировать смены. Сравни варианты: tam zamanlı başlamaktansa yarı zamanlı çalışmayı tercih ederim."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Hemen tam zamanlı başlamaktansa yaz boyunca yarı zamanlı çalışmayı tercih ederim. Çalıştıkça bu işin bana uyup uymadığını göreceğim. — Вместо того чтобы сразу выходить на полную ставку, я бы предпочёл летом поработать на полставки. По ходу работы пойму, подходит ли мне это."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Kısa bir not yeterli: durum, neden, öneri. İkna edin beni.",
+            "ru": "Достаточно короткой записки: ситуация, причина, предложение. Убедите меня."
+          },
+          "options": [
+            {
+              "tr": "Haziran'da fiyatı daha da düşürmektense paketi zenginleştirmeyi öneriyorum: Kapadokya'da bir gece ve rehberli tur ekleyelim. Hizmet arttıkça müşterinin ödemeye hazır olduğu fiyat da artar.",
+              "ru": "Вместо того чтобы ещё сильнее снижать цену на июнь, предлагаю обогатить пакет: добавим ночь в Каппадокии и экскурсию с гидом. Чем больше услуг, тем больше клиент готов платить."
+            },
+            {
+              "tr": "Haziran'da indirim yapalım, belki satılır.",
+              "ru": "Сделаем скидку в июне, может, продастся.",
+              "hint": "Без обоснования и альтернативы это не стратегия. Сравни: fiyatı düşürmektense paketi zenginleştirelim, и объясни почему."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Haziran'da fiyatı daha da düşürmektense paketi zenginleştirmeyi öneriyorum: Kapadokya'da bir gece ve rehberli tur ekleyelim. Hizmet arttıkça müşterinin ödemeye hazır olduğu fiyat da artar. — Вместо того чтобы ещё сильнее снижать цену на июнь, предлагаю обогатить пакет: добавим ночь в Каппадокии и экскурсию с гидом. Чем больше услуг, тем больше клиент готов платить."
+        }
+      ],
+      "final": {
+        "tr": "Kısa bir not yeterli: durum, neden, öneri. İkna edin beni.",
+        "ru": "Достаточно короткой записки: ситуация, причина, предложение. Убедите меня."
+      },
+      "character": {
+        "name": "Tunalı Hilmi Caddesi",
+        "role": "Офис туроператора на улице Туналы Хильми"
+      }
+    },
+    {
+      "id": "d.b2.34.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Kampanya erken başladıkça müşteri de erken davranıyor.» — это…",
+          "options": [
+            "отзыв",
+            "действовать заранее",
+            "Чем раньше акция, тем раньше действуют клиенты.",
+            "набираться опыта"
+          ],
+          "answer": 2,
+          "explanation": "Kampanya erken başladıkça müşteri de erken davranıyor. — Чем раньше акция, тем раньше действуют клиенты."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «продажи»?",
+          "options": [
+            "satış",
+            "paket",
+            "sezonluk",
+            "yarı zamanlı"
+          ],
+          "answer": 0,
+          "explanation": "satış — продажи"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«ikna etmek» — это…",
+          "options": [
+            "Вместо продления подготовим новый пакет.",
+            "убеждать",
+            "обогащать",
+            "Вместо снижения цены обогатим пакет."
+          ],
+          "answer": 1,
+          "explanation": "ikna etmek — убеждать"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «наполовину»?",
+          "options": [
+            "zenginleştirmek",
+            "tam zamanlı",
+            "rehber kokartı",
+            "yarı yarıya"
+          ],
+          "answer": 3,
+          "explanation": "yarı yarıya — наполовину"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«yorum» — это…",
+          "options": [
+            "обогащать",
+            "отзыв",
+            "Вместо продления подготовим новый пакет.",
+            "Чем больше отзывов, тем больше продаж."
+          ],
+          "answer": 1,
+          "explanation": "yorum — отзыв"
+        }
+      ]
+    }
+  ]
+}
