@@ -1,0 +1,706 @@
+{
+  "topic": "d.b2.33",
+  "exercises": [
+    {
+      "id": "d.b2.33.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини прямой вопрос с пересказом.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "\"Ne zaman başladınız?\"",
+              "right": "Ne zaman başladıklarını sordum."
+            },
+            {
+              "left": "\"Kaç eser var?\"",
+              "right": "Kaç eser olduğunu sordum."
+            },
+            {
+              "left": "\"Zor oldu mu?\"",
+              "right": "Zor olup olmadığını sordum."
+            },
+            {
+              "left": "\"Ne zaman açacaksınız?\"",
+              "right": "Ne zaman açacaklarını sordum."
+            }
+          ],
+          "explanation": "Вопросительное слово + -DIğInI; да/нет — -Ip -mAdIğInI; будущее — -(y)AcAğInI."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.33.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Перескажи ответы куратора одной фразой.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Küratöre ne zaman başladıklarını sordun. Ne dedi?",
+          "model": "Hazırlığa iki yıl önce başladıklarını söyledi.",
+          "answer": "Hazırlığa iki yıl önce başladıklarını söyledi.",
+          "explanation": "-DIklArInI söyledi."
+        },
+        {
+          "id": "2",
+          "task": "Onlara ne ilham vermiş?",
+          "model": "Binanın eskiden bir demiryolu atölyesi olmasının onlara ilham verdiğini söyledi.",
+          "answer": "Binanın eskiden bir demiryolu atölyesi olmasının onlara ilham verdiğini söyledi.",
+          "explanation": "-mAsI + -DIğInI söyledi."
+        },
+        {
+          "id": "3",
+          "task": "Sergide kaç eser var ve bunların kaçı ziyaretçilerden geliyor?",
+          "model": "Sergide kırk iki eser olduğunu, bunların on beşinin ziyaretçilerin getirdiği fotoğraf ve biletler olduğunu söyledi.",
+          "answer": "Sergide kırk iki eser olduğunu, bunların on beşinin ziyaretçilerin getirdiği fotoğraf ve biletler olduğunu söyledi.",
+          "explanation": "Два факта в одном пересказе."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.33.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "röportaj",
+          "options": [
+            "спрашивать",
+            "посетитель",
+            "Как вы собирали эти истории?",
+            "интервью"
+          ],
+          "answer": 3,
+          "explanation": "röportaj — интервью"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "açık soru",
+          "options": [
+            "выставка",
+            "мастерская",
+            "более того",
+            "открытый вопрос"
+          ],
+          "answer": 3,
+          "explanation": "açık soru — открытый вопрос"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "sergi",
+          "options": [
+            "посетитель",
+            "Как родилась идея этой выставки?",
+            "вдохновлять",
+            "выставка"
+          ],
+          "answer": 3,
+          "explanation": "sergi — выставка"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Bu hikâyeleri nasıl topladınız?",
+          "options": [
+            "куратор",
+            "закрытый вопрос",
+            "Как вы собирали эти истории?",
+            "Как родилась идея этой выставки?"
+          ],
+          "answer": 2,
+          "explanation": "Bu hikâyeleri nasıl topladınız? — Как вы собирали эти истории?"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "kapalı soru",
+          "options": [
+            "вдохновлять",
+            "закрытый вопрос",
+            "куратор",
+            "Вдохновило то, что здание было мастерской."
+          ],
+          "answer": 1,
+          "explanation": "kapalı soru — закрытый вопрос"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.33.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Sergi ve röportaj",
+      "description": "ЦерМодерн, центр современного искусства",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "\"Sergi güzel mi?\" diye sorma; \"evet\" der, biter. Açık sorular sor: ne, neden, nasıl.",
+            "ru": "Не спрашивай «Выставка хорошая?» — она скажет «да», и всё. Задавай открытые вопросы: что, почему, как."
+          },
+          "options": [
+            {
+              "tr": "Bu sergi fikri nasıl doğdu?",
+              "ru": "Как родилась идея этой выставки?"
+            },
+            {
+              "tr": "Sergiyi siz mi hazırladınız?",
+              "ru": "Выставку готовили вы?",
+              "hint": "Ответ — да, и разговор встал. Лучше: bu sergi fikri nasıl doğdu?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bu sergi fikri nasıl doğdu? — Как родилась идея этой выставки?"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Sergide kırk iki eser var; bunların on beşi ziyaretçilerin getirdiği eski fotoğraflar ve biletler.",
+            "ru": "На выставке сорок две работы; пятнадцать из них — старые фотографии и билеты, которые принесли посетители."
+          },
+          "options": [
+            {
+              "tr": "Ziyaretçilerin getirdiği fotoğraflar çok ilginç. Bu hikâyeleri nasıl topladınız?",
+              "ru": "Фотографии, которые принесли посетители, очень интересные. Как вы собирали эти истории?"
+            },
+            {
+              "tr": "Peki, sergi kaça kadar açık?",
+              "ru": "А до скольки открыта выставка?",
+              "hint": "Полезно, но это есть на сайте. Уточняй то, что она сказала: bu hikâyeleri nasıl topladınız?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ziyaretçilerin getirdiği fotoğraflar çok ilginç. Bu hikâyeleri nasıl topladınız? — Фотографии, которые принесли посетители, очень интересные. Как вы собирали эти истории?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Ne sordun, ne dedi? Kısaca anlat.",
+            "ru": "Что ты спросил, что она сказала? Коротко расскажи."
+          },
+          "options": [
+            {
+              "tr": "Önce sergi fikrinin nasıl doğduğunu sordum. Binanın eskiden bir atölye olmasının onlara ilham verdiğini söyledi; üstelik trenle gelen ailelerin hikâyelerini toplamak istemişler.",
+              "ru": "Сначала я спросил, как родилась идея выставки. Она сказала, что их вдохновило то, что здание раньше было мастерской; более того, они хотели собрать истории семей, приехавших на поезде."
+            },
+            {
+              "tr": "Ona \"fikir nasıl doğdu\" dedim, o da \"bina ilham verdi\" dedi.",
+              "ru": "Я ей сказал «как родилась идея», а она сказала «здание вдохновило».",
+              "hint": "Так говорят в чате, а для блога нужен пересказ: fikrin nasıl doğduğunu sordum; … ilham verdiğini söyledi."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Önce sergi fikrinin nasıl doğduğunu sordum. Binanın eskiden bir atölye olmasının onlara ilham verdiğini söyledi; üstelik trenle gelen ailelerin hikâyelerini toplamak istemişler. — Сначала я спросил, как родилась идея выставки. Она сказала, что их вдохновило то, что здание раньше было мастерской; более того, они хотели собрать истории семей, приехавших на поезде."
+        }
+      ],
+      "final": {
+        "tr": "Ne sordun, ne dedi? Kısaca anlat.",
+        "ru": "Что ты спросил, что она сказала? Коротко расскажи."
+      },
+      "character": {
+        "name": "CerModern",
+        "role": "ЦерМодерн, центр современного искусства"
+      }
+    },
+    {
+      "id": "d.b2.33.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Binanın atölye olması ilham verdi.» — это…",
+          "options": [
+            "Вдохновило то, что здание было мастерской.",
+            "Она сказала, что работ сорок две.",
+            "произведение, работа",
+            "открытый вопрос"
+          ],
+          "answer": 0,
+          "explanation": "Binanın atölye olması ilham verdi. — Вдохновило то, что здание было мастерской."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «посетитель»?",
+          "options": [
+            "Bu hikâyeleri nasıl topladınız?",
+            "aynen",
+            "ziyaretçi",
+            "Kırk iki eser olduğunu söyledi."
+          ],
+          "answer": 2,
+          "explanation": "ziyaretçi — посетитель"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«demiryolu» — это…",
+          "options": [
+            "произведение, работа",
+            "железная дорога",
+            "Как вы собирали эти истории?",
+            "Вдохновило то, что здание было мастерской."
+          ],
+          "answer": 1,
+          "explanation": "demiryolu — железная дорога"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Fikrin nasıl doğduğunu sordum.» — это…",
+          "options": [
+            "более того",
+            "точно так же",
+            "произведение, работа",
+            "Я спросил, как родилась идея."
+          ],
+          "answer": 3,
+          "explanation": "Fikrin nasıl doğduğunu sordum. — Я спросил, как родилась идея."
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«üstelik» — это…",
+          "options": [
+            "более того",
+            "вдохновлять",
+            "Она сказала, что работ сорок две.",
+            "Вдохновило то, что здание было мастерской."
+          ],
+          "answer": 0,
+          "explanation": "üstelik — более того"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.33.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Дополни пересказ нужной формой.",
+      "description": "Cümleyi tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "\"Gelecek yıl açacağız.\" → Gelecek yıl ___ söyledi.",
+          "answers": [
+            [
+              "açacaklarını"
+            ]
+          ],
+          "options": [
+            [
+              "açacaklarını",
+              "açtıklarını",
+              "açacağız"
+            ]
+          ],
+          "explanation": "Будущее в пересказе: -(y)AcAklArInI."
+        },
+        {
+          "id": "2",
+          "text": "\"Zor oldu mu?\" → Zor olup ___ sordum.",
+          "answers": [
+            [
+              "olmadığını"
+            ]
+          ],
+          "options": [
+            [
+              "olmadığını",
+              "olduğunu",
+              "olmayacak"
+            ]
+          ],
+          "explanation": "Да/нет: -Ip -mAdIğInI."
+        },
+        {
+          "id": "3",
+          "text": "\"Otuz yıl çalıştım.\" → Otuz yıl ___ anlattı.",
+          "answers": [
+            [
+              "çalıştığını"
+            ]
+          ],
+          "options": [
+            [
+              "çalıştığını",
+              "çalışacağını",
+              "çalıştım"
+            ]
+          ],
+          "explanation": "Прошлое в пересказе: -DIğInI."
+        },
+        {
+          "id": "4",
+          "text": "\"Kaç eser var?\" → Kaç eser ___ sordum.",
+          "answers": [
+            [
+              "olduğunu"
+            ]
+          ],
+          "options": [
+            [
+              "olduğunu",
+              "var",
+              "olacak"
+            ]
+          ],
+          "explanation": "var → olduğunu."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.33.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь слово из банка.",
+      "description": "Uygun kelimeleri yerleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Atölyede çalıştığını anlattı; ___ babasının da demiryolcu olduğunu ekledi.",
+          "answers": [
+            [
+              "üstelik"
+            ]
+          ],
+          "options": [
+            [
+              "üstelik",
+              "ama",
+              "yani"
+            ]
+          ],
+          "explanation": "Сильная добавка: üstelik."
+        },
+        {
+          "id": "2",
+          "text": "Bu sergi fikri nasıl ___?",
+          "answers": [
+            [
+              "doğdu"
+            ]
+          ],
+          "options": [
+            [
+              "doğdu",
+              "verdi",
+              "sordu"
+            ]
+          ],
+          "explanation": "Fikir doğmak — идея рождается."
+        },
+        {
+          "id": "3",
+          "text": "Binanın tarihi bize ilham ___.",
+          "answers": [
+            [
+              "verdi"
+            ]
+          ],
+          "options": [
+            [
+              "verdi",
+              "aldı",
+              "doğdu"
+            ]
+          ],
+          "explanation": "İlham vermek — вдохновлять."
+        },
+        {
+          "id": "4",
+          "text": "Size birkaç soru ___ miyim?",
+          "answers": [
+            [
+              "sorabilir"
+            ]
+          ],
+          "options": [
+            [
+              "sorabilir",
+              "söyleyebilir",
+              "ekleyebilir"
+            ]
+          ],
+          "explanation": "Soru sormak — задавать вопрос."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.33.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "buz gibi",
+          "options": [
+            "Можно задать вам несколько вопросов?",
+            "вспоминать",
+            "Он рассказал, что работал тридцать лет.",
+            "ледяной"
+          ],
+          "answer": 3,
+          "explanation": "buz gibi — ледяной"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "tüyleri diken diken olmak",
+          "options": [
+            "добавлять",
+            "покрыться мурашками",
+            "статья, текст",
+            "вспоминать"
+          ],
+          "answer": 1,
+          "explanation": "tüyleri diken diken olmak — покрыться мурашками"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "alıntı",
+          "options": [
+            "добавлять",
+            "покрыться мурашками",
+            "цитата",
+            "статья, текст"
+          ],
+          "answer": 2,
+          "explanation": "alıntı — цитата"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Otuz yıl çalıştığını anlattı.",
+          "options": [
+            "совпадение",
+            "статья, текст",
+            "добавлять",
+            "Он рассказал, что работал тридцать лет."
+          ],
+          "answer": 3,
+          "explanation": "Otuz yıl çalıştığını anlattı. — Он рассказал, что работал тридцать лет."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Fotoğrafları geri alıp almayacaklarını sordum.",
+          "options": [
+            "Она сказала, что в следующем году откроют и в Стамбуле.",
+            "покрыться мурашками",
+            "Я спросил, получат ли фото обратно.",
+            "дитя моё"
+          ],
+          "answer": 2,
+          "explanation": "Fotoğrafları geri alıp almayacaklarını sordum. — Я спросил, получат ли фото обратно."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.33.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Sergi ve röportaj",
+      "description": "ЦерМодерн, центр современного искусства",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "İlk kart! Defne Hanım: \"Gelecek yıl İstanbul'da da açacağız.\"",
+            "ru": "Первая карточка! Дефне-ханым: «В следующем году откроем и в Стамбуле»."
+          },
+          "options": [
+            {
+              "tr": "Sergiyi gelecek yıl İstanbul'da da açacaklarını söyledi.",
+              "ru": "Она сказала, что в следующем году откроют выставку и в Стамбуле."
+            },
+            {
+              "tr": "Gelecek yıl İstanbul'da açacağız dedi.",
+              "ru": "Сказала: «В следующем году откроем в Стамбуле».",
+              "hint": "Это цитата, а не пересказ. Переведи в косвенную речь: açacaklarını söyledi."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sergiyi gelecek yıl İstanbul'da da açacaklarını söyledi. — Она сказала, что в следующем году откроют выставку и в Стамбуле."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "İkinci kart! Senin sorun: \"Ziyaretçiler fotoğraflarını geri alacak mı?\"",
+            "ru": "Вторая карточка! Твой вопрос: «Посетители получат свои фотографии обратно?»"
+          },
+          "options": [
+            {
+              "tr": "Ziyaretçilerin fotoğraflarını geri alıp almayacaklarını sordum.",
+              "ru": "Я спросил, получат ли посетители свои фотографии обратно."
+            },
+            {
+              "tr": "Ziyaretçiler fotoğraf alacak mı diye sordum.",
+              "ru": "Я спросил: «Посетители получат фото?»",
+              "hint": "Diye sordum — разговорный пересказ, но в блог лучше: geri alıp almayacaklarını sordum."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ziyaretçilerin fotoğraflarını geri alıp almayacaklarını sordum. — Я спросил, получат ли посетители свои фотографии обратно."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Bu fotoğraftaki üçüncü adam benim. Bu atölyede otuz yıl çalıştım. Üstelik babam da demiryolcuydu; trenleri sesinden tanırdık.",
+            "ru": "Третий человек на этой фотографии — я. Я тридцать лет работал в этой мастерской. Более того, мой отец тоже был железнодорожником; мы узнавали поезда по звуку."
+          },
+          "options": [
+            {
+              "tr": "Ne güzel bir tesadüf! Bir blog için röportaj yapıyorum; size birkaç soru sorabilir miyim? Mesela burada nasıl bir gün geçirdiğinizi merak ediyorum.",
+              "ru": "Какое прекрасное совпадение! Я делаю интервью для блога; можно задать вам несколько вопросов? Например, мне интересно, каким был ваш рабочий день здесь."
+            },
+            {
+              "tr": "Röportaj verin.",
+              "ru": "Дайте интервью.",
+              "hint": "Звучит как приказ. Объясни, кто ты и зачем: bir blog için röportaj yapıyorum; birkaç soru sorabilir miyim?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ne güzel bir tesadüf! Bir blog için röportaj yapıyorum; size birkaç soru sorabilir miyim? Mesela burada nasıl bir gün geçirdiğinizi merak ediyorum. — Какое прекрасное совпадение! Я делаю интервью для блога; можно задать вам несколько вопросов? Например, мне интересно, каким был ваш рабочий день здесь."
+        }
+      ],
+      "final": {
+        "tr": "Sabah yedide başlardık. Kışın atölye buz gibiydi, ama herkes birbirine yardım ederdi. Buranın sanat merkezi olacağını söyleseler inanmazdım!",
+        "ru": "Начинали в семь утра. Зимой в мастерской был лёд, но все помогали друг другу. Скажи мне кто-нибудь, что здесь будет арт-центр, — не поверил бы!"
+      },
+      "character": {
+        "name": "CerModern",
+        "role": "ЦерМодерн, центр современного искусства"
+      }
+    },
+    {
+      "id": "d.b2.33.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«yazı» — это…",
+          "options": [
+            "совпадение",
+            "статья, текст",
+            "получить обратно",
+            "Можно задать вам несколько вопросов?"
+          ],
+          "answer": 1,
+          "explanation": "yazı — статья, текст"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «дитя моё»?",
+          "options": [
+            "anlatmak",
+            "Size birkaç soru sorabilir miyim?",
+            "evladım",
+            "demiryolcu"
+          ],
+          "answer": 2,
+          "explanation": "evladım — дитя моё"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Gülerek hatırladı.» — это…",
+          "options": [
+            "Вспомнил со смехом.",
+            "железнодорожник",
+            "совпадение",
+            "интересоваться"
+          ],
+          "answer": 0,
+          "explanation": "Gülerek hatırladı. — Вспомнил со смехом."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «совпадение»?",
+          "options": [
+            "tesadüf",
+            "eklemek",
+            "Size birkaç soru sorabilir miyim?",
+            "evladım"
+          ],
+          "answer": 0,
+          "explanation": "tesadüf — совпадение"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«buz gibi» — это…",
+          "options": [
+            "ледяной",
+            "подчёркивать",
+            "добавлять",
+            "получить обратно"
+          ],
+          "answer": 0,
+          "explanation": "buz gibi — ледяной"
+        }
+      ]
+    }
+  ]
+}

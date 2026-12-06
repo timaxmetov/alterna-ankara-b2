@@ -1,0 +1,344 @@
+{
+  "id": "d.b2.33",
+  "day": 33,
+  "title_ru": "Выставка и интервью",
+  "title_tr": "Sergi ve röportaj",
+  "place_ru": "ЦерМодерн, центр современного искусства",
+  "place_tr": "CerModern",
+  "can_do": "Я могу брать интервью и пересказывать ответы.",
+  "design": { "name": "b2-sergi", "accent": "#2c4fa3" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Эмре понравилась твоя рецензия, и теперь у него новое задание: интервью с куратором выставки «Рельсы и следы» в ЦерМодерне. Двадцать минут, восемь вопросов, а потом пересказ для блога. Диктофон — в телефоне, вопросы — пока в голове.",
+      "can_do": "Я могу подготовить вопросы, провести интервью и пересказать ответы.",
+      "opener": {
+        "skills": ["Задать открытый вопрос", "Задать уточняющий вопрос", "Пересказать ответ"],
+        "grammar": ["-DIğInI sordum: косвенный вопрос", "-DIğInI söyledi: пересказ", "üstelik: более того"],
+        "words": ["выставка и куратор", "вопрос и ответ", "пересказ"]
+      },
+      "prep": { "q": "Что бывает на выставке? Нажми на знакомые слова.", "chips": ["sergi", "eser", "sanatçı", "salon", "afiş", "ziyaretçi"] },
+      "culture": "ЦерМодерн — центр современного искусства в Анкаре, открытый в 2010 году в бывших железнодорожных мастерских недалеко от вокзала. Здесь выставки, концерты и мастерские — а сами цеха напоминают, что Анкара выросла вокруг железной дороги.",
+      "chapters": [
+        {
+          "time": "Salı 10:30 · CerModern kafesi",
+          "title": "Вопросы на салфетке",
+          "caption": "До интервью полчаса. Эмре проверяет твои вопросы.",
+          "blocks": [
+            { "b": { "who": "Emre", "ava": "EM", "tr": "\"Sergi güzel mi?\" diye sorma; \"evet\" der, biter. Açık sorular sor: ne, neden, nasıl.", "ru": "Не спрашивай «Выставка хорошая?» — она скажет «да», и всё. Задавай открытые вопросы: что, почему, как." } },
+            { "choice": {
+                "q": "Какой вопрос лучше для начала?",
+                "opts": [
+                  { "tr": "Bu sergi fikri nasıl doğdu?", "ru": "Как родилась идея этой выставки?", "ok": true, "then": "Эмре одобрительно кивает: «Hikâye anlattıran bir soru.» На «как» нельзя ответить одним словом." },
+                  { "tr": "Sergiyi siz mi hazırladınız?", "ru": "Выставку готовили вы?", "ok": false, "then": "Ответ — «да», и разговор встал. Лучше: *bu sergi fikri nasıl doğdu?*" }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Какой вопрос откроет разговор", "left": "закрытый", "right": "открытый",
+                "items": [
+                  { "tr": "Sergi güzel mi?", "ru": "выставка хорошая?", "pos": 6, "note": "Да или нет." },
+                  { "tr": "Kaç eser var?", "ru": "сколько работ?", "pos": 30, "note": "Один факт." },
+                  { "tr": "En sevdiğiniz eser hangisi ve neden?", "ru": "какая работа любимая и почему?", "pos": 70, "note": "Выбор и причина." },
+                  { "tr": "Bu fikir nasıl doğdu?", "ru": "как родилась идея?", "pos": 94, "note": "История." }
+                ]
+            } },
+            { "quirk": "*Röportaj* — интервью в прессе, от французского *reportage*. Сама беседа — *söyleşi*." }
+          ]
+        },
+        {
+          "time": "11:00 · Sergi salonu",
+          "title": "Куратор отвечает",
+          "caption": "Куратор Дефне Арыкан встречает вас у первого зала.",
+          "blocks": [
+            { "b": { "who": "Küratör Defne Arıkan", "ava": "DA", "tr": "Hazırlığa iki yıl önce başladık. Binanın eskiden bir demiryolu atölyesi olması bize ilham verdi. Üstelik Ankara'ya trenle gelen ailelerin hikâyelerini de toplamak istedik.", "ru": "Мы начали подготовку два года назад. Нас вдохновило то, что здание раньше было железнодорожной мастерской. Более того, мы хотели собрать истории семей, которые приехали в Анкару на поезде." } },
+            { "b": { "who": "Küratör Defne Arıkan", "ava": "DA", "tr": "Sergide kırk iki eser var; bunların on beşi ziyaretçilerin getirdiği eski fotoğraflar ve biletler.", "ru": "На выставке сорок две работы; пятнадцать из них — старые фотографии и билеты, которые принесли посетители." } },
+            { "choice": {
+                "q": "Какой уточняющий вопрос задать?",
+                "opts": [
+                  { "tr": "Ziyaretçilerin getirdiği fotoğraflar çok ilginç. Bu hikâyeleri nasıl topladınız?", "ru": "Фотографии, которые принесли посетители, очень интересные. Как вы собирали эти истории?", "ok": true, "then": "Глаза Дефне-ханым загораются: «Ah, en sevdiğim konu!» — и следующие пять минут — лучший материал интервью. Ты зацепился за деталь из её ответа." },
+                  { "tr": "Peki, sergi kaça kadar açık?", "ru": "А до скольки открыта выставка?", "ok": false, "then": "Полезно, но это есть на сайте. Уточняй то, что она сказала: *bu hikâyeleri nasıl topladınız?*" }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Интервью: на что ушло время", "unit": "мин", "hint": "Больше всего времени — на истории семей: уточняющий вопрос раскрыл главную тему.", "items": [["Как родилась идея", 3, "Первый вопрос."], ["Здание-мастерская", 4, "Вдохновение."], ["Истории семей", 8, "Уточняющий вопрос."], ["Посетители и планы", 5, "Финальные вопросы."]] } },
+            { "note": { "h": "более того: üstelik", "text": "[[üstelik|более того, к тому же]] добавляет довод сильнее предыдущего. Ставится в начале второй части.", "ex": [["Bina tarihî; üstelik şehrin tam merkezinde.", "Здание историческое; к тому же в самом центре города."], ["Giriş ücretsiz, üstelik rehberli tur da var.", "Вход бесплатный, более того, есть экскурсия."]] } },
+            { "quirk": "*İlham vermek* — вдохновлять, дословно «давать вдохновение». *İlham almak* — черпать вдохновение." }
+          ]
+        },
+        {
+          "time": "12:00 · Telefon",
+          "title": "Пересказ для Эмре",
+          "caption": "Эмре звонит: «Anlat bakalım!»",
+          "blocks": [
+            { "b": { "who": "Emre", "ava": "EM", "tr": "Ne sordun, ne dedi? Kısaca anlat.", "ru": "Что ты спросил, что она сказала? Коротко расскажи." } },
+            { "choice": {
+                "q": "Как пересказать первую часть?",
+                "opts": [
+                  { "tr": "Önce sergi fikrinin nasıl doğduğunu sordum. Binanın eskiden bir atölye olmasının onlara ilham verdiğini söyledi; üstelik trenle gelen ailelerin hikâyelerini toplamak istemişler.", "ru": "Сначала я спросил, как родилась идея выставки. Она сказала, что их вдохновило то, что здание раньше было мастерской; более того, они хотели собрать истории семей, приехавших на поезде.", "ok": true, "then": "Эмре: «Harika, bunu aynen yaz.» Вопрос — *sordum*, ответ — *söyledi*, добавка — *üstelik*: пересказ уже готов к публикации." },
+                  { "tr": "Ona \"fikir nasıl doğdu\" dedim, o da \"bina ilham verdi\" dedi.", "ru": "Я ей сказал «как родилась идея», а она сказала «здание вдохновило».", "ok": false, "then": "Так говорят в чате, а для блога нужен пересказ: *fikrin nasıl doğduğunu sordum; … ilham verdiğini söyledi*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "doğduğunu", "ru": "то, что (она) родилась", "parts": [["doğ", "рождаться", "корень"], ["duğ", "то, что", "причастие"], ["u", "её", "принадлежность"], ["nu", "что", "винительный"]] } },
+            { "note": { "h": "спросил и сказал", "text": "Вопрос: [[ne zaman başladıklarını sordum|спросил, когда они начали]]. Ответ: [[iki yıl önce başladıklarını söyledi|сказала, что начали два года назад]]. Да/нет: *zor olup olmadığını sordum*.", "ex": [["Kaç eser olduğunu sordum.", "Я спросил, сколько работ."], ["Kırk iki eser olduğunu söyledi.", "Она сказала, что работ сорок две."]] } },
+            { "quirk": "*Aynen yaz* — «так и пиши», от *aynen* «точно так же». В разговоре *aynen!* — «вот именно!»" }
+          ]
+        }
+      ],
+      "end": "Ты подготовил открытые вопросы, зацепился за деталь в ответе куратора и пересказал разговор через *-DIğInI sordum* и *-DIğInI söyledi*, с *üstelik* для сильной добавки. Во второй части — игра в пересказ и разговор с бывшим железнодорожником.",
+      "goals": [
+        ["Bu sergi fikri nasıl doğdu?", "Как родилась идея этой выставки?"],
+        ["Bu hikâyeleri nasıl topladınız?", "Как вы собирали эти истории?"],
+        ["Binanın atölye olması ilham verdi.", "Вдохновило то, что здание было мастерской."],
+        ["Üstelik ailelerin hikâyelerini toplamak istediler.", "Более того, они хотели собрать истории семей."],
+        ["Fikrin nasıl doğduğunu sordum.", "Я спросил, как родилась идея."],
+        ["Kırk iki eser olduğunu söyledi.", "Она сказала, что работ сорок две."]
+      ],
+      "words": [
+        ["sergi", "выставка"],
+        ["küratör", "куратор"],
+        ["eser", "произведение, работа"],
+        ["röportaj", "интервью"],
+        ["açık soru", "открытый вопрос"],
+        ["kapalı soru", "закрытый вопрос"],
+        ["ilham vermek", "вдохновлять"],
+        ["atölye", "мастерская"],
+        ["demiryolu", "железная дорога"],
+        ["ziyaretçi", "посетитель"],
+        ["toplamak", "собирать"],
+        ["üstelik", "более того"],
+        ["sormak", "спрашивать"],
+        ["aynen", "точно так же"]
+      ],
+      "yasiz": {
+        "tr": "Birine röportaj yapabilseydin kime ne sorardın?",
+        "ru": "Если бы ты мог взять интервью у кого угодно, кого и о чём бы спросил?",
+        "model": "Sevdiğim bir yazara kitaplarını nasıl yazdığını sorardım. Üstelik ilk kitabını neden yarıda bıraktığını da merak ediyorum."
+      },
+      "grammar": {
+        "title": "Вопрос → пересказ",
+        "viz": [
+          { "type": "steps", "title": "Как вопрос становится пересказом", "steps": [
+            { "label": "Вопрос", "tr": "\"Ne zaman başladınız?\"", "hl": "Ne zaman", "ru": "«Когда вы начали?»", "note": "Прямая речь." },
+            { "label": "Пересказ вопроса", "tr": "Ne zaman başladıklarını sordum.", "hl": "başladıklarını sordum", "ru": "Я спросил, когда они начали.", "note": "-DIklArInI." },
+            { "label": "Ответ", "tr": "\"İki yıl önce başladık.\"", "hl": "başladık", "ru": "«Мы начали два года назад».", "note": "Прямая речь." },
+            { "label": "Пересказ ответа", "tr": "İki yıl önce başladıklarını söyledi.", "hl": "başladıklarını söyledi", "ru": "Она сказала, что начали два года назад.", "note": "-DIğInI söyledi." }
+          ] },
+          { "type": "flow", "title": "Какой вопрос ты пересказываешь?", "start": "q", "nodes": {
+            "q": { "q": "Тип вопроса?", "opts": [{ "label": "С вопросительным словом", "to": "kelime" }, { "label": "Да/нет", "to": "evethayir" }, { "label": "О будущем", "to": "gelecek" }, { "label": "Ответ", "to": "cevap" }] },
+            "kelime": { "tr": "Kaç eser olduğunu sordum.", "ru": "Я спросил, сколько работ.", "note": "-DIğInI sordum." },
+            "evethayir": { "tr": "Zor olup olmadığını sordum.", "ru": "Я спросил, было ли трудно.", "note": "-Ip -mAdIğInI." },
+            "gelecek": { "tr": "Yeni sergiyi ne zaman açacaklarını sordum.", "ru": "Я спросил, когда они откроют новую выставку.", "note": "-(y)AcAklArInI." },
+            "cevap": { "tr": "Gelecek yıl açacaklarını söyledi.", "ru": "Она сказала, что откроют в следующем году.", "note": "-(y)AcAğInI söyledi." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "CerModern, sergi salonu", "seconds": 60,
+        "situation": "Ты начинаешь интервью с куратором.",
+        "goal": "Задать открытый и уточняющий вопрос.",
+        "steps": ["Поблагодари за время.", "Задай открытый вопрос.", "Зацепись за деталь.", "Задай вопрос о будущем."],
+        "model": [
+          ["Sen", "Zaman ayırdığınız için teşekkürler.", "Спасибо, что нашли время."],
+          ["Sen", "Bu sergi fikri nasıl doğdu?", "Как родилась идея этой выставки?"],
+          ["Defne Hanım", "Binanın eskiden bir atölye olması bize ilham verdi.", "Нас вдохновило то, что здание было мастерской."],
+          ["Sen", "Ziyaretçilerin fotoğraflarından bahsettiniz. Onları nasıl topladınız?", "Вы упомянули фотографии посетителей. Как вы их собирали?"],
+          ["Defne Hanım", "Gazeteye ilan verdik; üstelik insanlar kendileri de getirdi.", "Дали объявление в газету; более того, люди и сами приносили."],
+          ["Sen", "Sırada ne var? Yeni bir sergi planlıyor musunuz?", "Что дальше? Планируете новую выставку?"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Интервью", "items": [["Nasıl? Neden? Ne?", "открытый вопрос"], ["… bahsettiniz. …?", "уточняющий"], ["… -DIğInI sordum", "пересказ вопроса"], ["… -DIğInI söyledi; üstelik …", "пересказ ответа"]] }
+      ],
+      "practice": [
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини прямой вопрос с пересказом.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "\"Ne zaman başladınız?\"", "right": "Ne zaman başladıklarını sordum." },
+              { "left": "\"Kaç eser var?\"", "right": "Kaç eser olduğunu sordum." },
+              { "left": "\"Zor oldu mu?\"", "right": "Zor olup olmadığını sordum." },
+              { "left": "\"Ne zaman açacaksınız?\"", "right": "Ne zaman açacaklarını sordum." }
+            ], "explanation": "Вопросительное слово + -DIğInI; да/нет — -Ip -mAdIğInI; будущее — -(y)AcAğInI." }
+          ]
+        },
+        {
+          "kit": "answer", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Перескажи ответы куратора одной фразой.",
+          "items": [
+            { "id": "1", "task": "Küratöre ne zaman başladıklarını sordun. Ne dedi?", "model": "Hazırlığa iki yıl önce başladıklarını söyledi.", "answer": "Hazırlığa iki yıl önce başladıklarını söyledi.", "explanation": "-DIklArInI söyledi." },
+            { "id": "2", "task": "Onlara ne ilham vermiş?", "model": "Binanın eskiden bir demiryolu atölyesi olmasının onlara ilham verdiğini söyledi.", "answer": "Binanın eskiden bir demiryolu atölyesi olmasının onlara ilham verdiğini söyledi.", "explanation": "-mAsI + -DIğInI söyledi." },
+            { "id": "3", "task": "Sergide kaç eser var ve bunların kaçı ziyaretçilerden geliyor?", "model": "Sergide kırk iki eser olduğunu, bunların on beşinin ziyaretçilerin getirdiği fotoğraf ve biletler olduğunu söyledi.", "answer": "Sergide kırk iki eser olduğunu, bunların on beşinin ziyaretçilerin getirdiği fotoğraf ve biletler olduğunu söyledi.", "explanation": "Два факта в одном пересказе." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Пока ты сводишь интервью, Эмре придумывает игру: он зачитывает прямые цитаты, ты быстро пересказываешь. А потом в зале выставки ты замечаешь пожилого мужчину у старой фотографии: он сорок лет назад работал в этих мастерских.",
+      "can_do": "Я могу быстро пересказывать вопросы и ответы и взять короткое интервью у посетителя.",
+      "opener": {
+        "skills": ["Быстро пересказать цитату", "Взять интервью у посетителя", "Свести интервью в текст"],
+        "grammar": ["-Ip -mAdIğInI sordum", "-(y)AcAğInI söyledi", "üstelik в тексте"],
+        "words": ["посетитель и воспоминание", "цитата", "заголовок"]
+      },
+      "prep": { "q": "Какие глаголы нужны для пересказа? Нажми на знакомые.", "chips": ["sordu", "söyledi", "anlattı", "ekledi", "hatırladı", "açıkladı"] },
+      "culture": "В турецкой журналистике пересказ оживляют разными глаголами вместо одного *söyledi*: *anlattı* «рассказал», *ekledi* «добавил», *vurguladı* «подчеркнул», *hatırlattı* «напомнил». Прямую цитату берут в кавычки и ставят *diyor*.",
+      "chapters": [
+        {
+          "time": "Salı 13:00 · Kafe",
+          "title": "Игра «Пересказ»",
+          "caption": "Эмре зачитывает цитаты, у тебя пять секунд.",
+          "blocks": [
+            { "b": { "who": "Emre", "ava": "EM", "tr": "İlk kart! Defne Hanım: \"Gelecek yıl İstanbul'da da açacağız.\"", "ru": "Первая карточка! Дефне-ханым: «В следующем году откроем и в Стамбуле»." } },
+            { "choice": {
+                "q": "Перескажи!",
+                "opts": [
+                  { "tr": "Sergiyi gelecek yıl İstanbul'da da açacaklarını söyledi.", "ru": "Она сказала, что в следующем году откроют выставку и в Стамбуле.", "ok": true, "then": "«Bir puan!» Будущее время стало *-(y)AcAklArInI*, и «мы» превратилось в «они»." },
+                  { "tr": "Gelecek yıl İstanbul'da açacağız dedi.", "ru": "Сказала: «В следующем году откроем в Стамбуле».", "ok": false, "then": "Это цитата, а не пересказ. Переведи в косвенную речь: *açacaklarını söyledi*." }
+                ]
+            } },
+            { "b": { "who": "Emre", "ava": "EM", "tr": "İkinci kart! Senin sorun: \"Ziyaretçiler fotoğraflarını geri alacak mı?\"", "ru": "Вторая карточка! Твой вопрос: «Посетители получат свои фотографии обратно?»" } },
+            { "choice": {
+                "q": "Перескажи свой вопрос!",
+                "opts": [
+                  { "tr": "Ziyaretçilerin fotoğraflarını geri alıp almayacaklarını sordum.", "ru": "Я спросил, получат ли посетители свои фотографии обратно.", "ok": true, "then": "«İki puan, zor olanı bildin!» Вопрос да/нет в будущем — *-Ip -mAyAcAklArInI*." },
+                  { "tr": "Ziyaretçiler fotoğraf alacak mı diye sordum.", "ru": "Я спросил: «Посетители получат фото?»", "ok": false, "then": "*Diye sordum* — разговорный пересказ, но в блог лучше: *geri alıp almayacaklarını sordum*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "almayacaklarını", "ru": "то, что они не получат", "parts": [["al", "брать", "корень"], ["ma", "не", "отрицание"], ["yacak", "будет", "причастие будущего"], ["ları", "их", "принадлежность"], ["nı", "что", "винительный"]] } },
+            { "quirk": "*Diye sordu* — «спросил так:» с прямым вопросом внутри. Удобно в разговоре, но в тексте чаще причастие." }
+          ]
+        },
+        {
+          "time": "14:00 · Sergi salonu",
+          "title": "Человек у фотографии",
+          "caption": "Пожилой мужчина долго стоит у снимка рабочих 1980-х.",
+          "blocks": [
+            { "b": { "who": "Hüseyin Bey", "ava": "HB", "tr": "Bu fotoğraftaki üçüncü adam benim. Bu atölyede otuz yıl çalıştım. Üstelik babam da demiryolcuydu; trenleri sesinden tanırdık.", "ru": "Третий человек на этой фотографии — я. Я тридцать лет работал в этой мастерской. Более того, мой отец тоже был железнодорожником; мы узнавали поезда по звуку." } },
+            { "choice": {
+                "q": "Как вежливо попросить его об интервью?",
+                "opts": [
+                  { "tr": "Ne güzel bir tesadüf! Bir blog için röportaj yapıyorum; size birkaç soru sorabilir miyim? Mesela burada nasıl bir gün geçirdiğinizi merak ediyorum.", "ru": "Какое прекрасное совпадение! Я делаю интервью для блога; можно задать вам несколько вопросов? Например, мне интересно, каким был ваш рабочий день здесь.", "ok": true, "then": "Хюсейн-бей улыбается: «Sor evladım, sor.» Ты объяснил, зачем спрашиваешь, и сразу дал пример вопроса — ему легко начать." },
+                  { "tr": "Röportaj verin.", "ru": "Дайте интервью.", "ok": false, "then": "Звучит как приказ. Объясни, кто ты и зачем: *bir blog için röportaj yapıyorum; birkaç soru sorabilir miyim?*" }
+                ]
+            } },
+            { "b": { "who": "Hüseyin Bey", "ava": "HB", "tr": "Sabah yedide başlardık. Kışın atölye buz gibiydi, ama herkes birbirine yardım ederdi. Buranın sanat merkezi olacağını söyleseler inanmazdım!", "ru": "Начинали в семь утра. Зимой в мастерской был лёд, но все помогали друг другу. Скажи мне кто-нибудь, что здесь будет арт-центр, — не поверил бы!" } },
+            { "viz": {
+                "type": "scale", "title": "Глагол пересказа", "left": "нейтрально", "right": "выразительно",
+                "items": [
+                  { "tr": "söyledi", "ru": "сказал", "pos": 6, "note": "Базовый." },
+                  { "tr": "anlattı", "ru": "рассказал", "pos": 32, "note": "Для истории." },
+                  { "tr": "ekledi", "ru": "добавил", "pos": 58, "note": "Для «üstelik»." },
+                  { "tr": "gülerek hatırladı", "ru": "вспомнил со смехом", "pos": 92, "note": "С эмоцией." }
+                ]
+            } },
+            { "quirk": "*Evladım* — «дитя моё»: так пожилые люди тепло обращаются к молодым, независимо от пола." }
+          ]
+        },
+        {
+          "time": "Akşam · Blog yazısı",
+          "title": "Интервью в тексте",
+          "caption": "Ты сводишь два разговора в один материал.",
+          "blocks": [
+            { "viz": { "type": "bars", "title": "Материал: 8 вопросов", "unit": "вопр.", "hint": "Самая большая часть — куратор, но самый живой абзац — у Хюсейна-бея.", "items": [["Куратору: идея и здание", 3, "Как родилась, почему здесь."], ["Куратору: истории семей", 2, "Уточняющие вопросы."], ["Куратору: планы", 1, "Стамбул."], ["Хюсейну-бею: работа", 2, "День в мастерской."]] } },
+            { "choice": {
+                "q": "Какой абзац живее?",
+                "opts": [
+                  { "tr": "Hüseyin Bey, fotoğraftaki üçüncü adamın kendisi olduğunu söyledi. Atölyede otuz yıl çalıştığını anlattı; üstelik babasının da demiryolcu olduğunu ekledi. Buranın bir gün sanat merkezi olacağını duysa inanmayacağını gülerek hatırladı.", "ru": "Хюсейн-бей сказал, что третий человек на фото — он сам. Он рассказал, что тридцать лет проработал в мастерской, а ещё добавил, что его отец тоже был железнодорожником. Со смехом вспомнил, что не поверил бы, если бы услышал, что здесь однажды будет арт-центр.", "ok": true, "then": "Эмре: «Okurken tüylerim diken diken oldu.» Разные глаголы — *söyledi, anlattı, ekledi, hatırladı* — и абзац ожил." },
+                  { "tr": "Hüseyin Bey burada çalıştığını söyledi. Babasının demiryolcu olduğunu söyledi. İnanmayacağını söyledi.", "ru": "Хюсейн-бей сказал, что работал здесь. Сказал, что его отец был железнодорожником. Сказал, что не поверил бы.", "ok": false, "then": "Три *söyledi* подряд звучат как протокол. Смени глаголы: *anlattı, ekledi, gülerek hatırladı*." }
+                ]
+            } },
+            { "quirk": "*Tüylerim diken diken oldu* — «у меня мурашки», дословно «волоски встали колючками»." }
+          ]
+        }
+      ],
+      "end": "Ты на скорость пересказывал цитаты, включая вопросы да/нет в будущем, взял интервью у Хюсейна-бея и свёл восемь вопросов в живой текст с разными глаголами пересказа.",
+      "goals": [
+        ["Gelecek yıl İstanbul'da da açacaklarını söyledi.", "Она сказала, что в следующем году откроют и в Стамбуле."],
+        ["Fotoğrafları geri alıp almayacaklarını sordum.", "Я спросил, получат ли фото обратно."],
+        ["Size birkaç soru sorabilir miyim?", "Можно задать вам несколько вопросов?"],
+        ["Otuz yıl çalıştığını anlattı.", "Он рассказал, что работал тридцать лет."],
+        ["Üstelik babasının da demiryolcu olduğunu ekledi.", "Более того, добавил, что отец тоже был железнодорожником."],
+        ["Gülerek hatırladı.", "Вспомнил со смехом."]
+      ],
+      "words": [
+        ["alıntı", "цитата"],
+        ["anlatmak", "рассказывать"],
+        ["eklemek", "добавлять"],
+        ["hatırlamak", "вспоминать"],
+        ["vurgulamak", "подчёркивать"],
+        ["demiryolcu", "железнодорожник"],
+        ["tesadüf", "совпадение"],
+        ["merak etmek", "интересоваться"],
+        ["buz gibi", "ледяной"],
+        ["birbirine yardım etmek", "помогать друг другу"],
+        ["evladım", "дитя моё"],
+        ["geri almak", "получить обратно"],
+        ["yazı", "статья, текст"],
+        ["tüyleri diken diken olmak", "покрыться мурашками"]
+      ],
+      "yasiz": {
+        "tr": "Ailende bir mesleği yıllarca yapmış biri var mı? Ona ne sormak isterdin?",
+        "ru": "Есть ли в твоей семье человек, который много лет работал в одной профессии? Что бы ты хотел у него спросить?",
+        "model": "Dedem kırk yıl öğretmenlik yaptı. Ona ilk günlerinde neyin en zor olduğunu ve öğrencilerinin hâlâ onu arayıp aramadığını sormak isterdim."
+      },
+      "grammar": {
+        "title": "Пересказ в тексте",
+        "viz": [
+          { "type": "steps", "title": "Абзац из интервью", "steps": [
+            { "label": "Кто", "tr": "Hüseyin Bey, fotoğraftaki adamın kendisi olduğunu söyledi.", "hl": "olduğunu söyledi", "ru": "Хюсейн-бей сказал, что человек на фото — он сам.", "note": "-DIğInI söyledi." },
+            { "label": "История", "tr": "Otuz yıl çalıştığını anlattı;", "hl": "anlattı", "ru": "Рассказал, что работал тридцать лет;", "note": "Другой глагол." },
+            { "label": "Добавка", "tr": "üstelik babasının da demiryolcu olduğunu ekledi.", "hl": "üstelik", "ru": "к тому же добавил, что отец тоже был железнодорожником.", "note": "üstelik + ekledi." },
+            { "label": "Эмоция", "tr": "İnanmayacağını gülerek hatırladı.", "hl": "gülerek hatırladı", "ru": "Со смехом вспомнил, что не поверил бы.", "note": "Деепричастие." }
+          ] },
+          { "type": "flow", "title": "Какой глагол выбрать?", "start": "q", "nodes": {
+            "q": { "q": "Что делает говорящий?", "opts": [{ "label": "Сообщает", "to": "soyledi" }, { "label": "Рассказывает историю", "to": "anlatti" }, { "label": "Добавляет", "to": "ekledi" }, { "label": "Спрашивает", "to": "sordu" }] },
+            "soyledi": { "tr": "Kırk iki eser olduğunu söyledi.", "ru": "Сказала, что работ сорок две.", "note": "söyledi." },
+            "anlatti": { "tr": "Sabah yedide başladıklarını anlattı.", "ru": "Рассказал, что начинали в семь утра.", "note": "anlattı." },
+            "ekledi": { "tr": "Üstelik herkesin yardımlaştığını ekledi.", "ru": "К тому же добавил, что все помогали друг другу.", "note": "ekledi." },
+            "sordu": { "tr": "Blogun adını sordu.", "ru": "Он спросил название блога.", "note": "sordu." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Sergi salonu", "seconds": 60,
+        "situation": "Ты берёшь короткое интервью у Хюсейна-бея.",
+        "goal": "Попросить об интервью и задать открытые вопросы.",
+        "steps": ["Объясни, кто ты и зачем.", "Спроси о рабочем дне.", "Зацепись за деталь.", "Поблагодари."],
+        "model": [
+          ["Sen", "Bir blog için röportaj yapıyorum; birkaç soru sorabilir miyim?", "Я делаю интервью для блога; можно задать несколько вопросов?"],
+          ["Hüseyin Bey", "Sor evladım.", "Спрашивай, дитя моё."],
+          ["Sen", "Burada nasıl bir gün geçirirdiniz?", "Каким был ваш день здесь?"],
+          ["Hüseyin Bey", "Sabah yedide başlardık; kışın atölye buz gibiydi.", "Начинали в семь; зимой в мастерской был лёд."],
+          ["Sen", "Babanızın da demiryolcu olduğunu söylediniz. Sizi o mu etkiledi?", "Вы сказали, что отец тоже был железнодорожником. Это он на вас повлиял?"],
+          ["Sen", "Paylaştığınız her şey için çok teşekkür ederim.", "Большое спасибо за всё, чем вы поделились."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Пересказ", "items": [["-(y)AcAğInI söyledi", "будущее"], ["-Ip -mAyAcAğInI sordum", "да/нет"], ["söyledi, anlattı, ekledi", "глаголы"], ["üstelik", "сильная добавка"]] }
+      ],
+      "practice": [
+        {
+          "kit": "complete", "rubric": "Cümleyi tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Дополни пересказ нужной формой.",
+          "items": [
+            { "id": "1", "text": "\"Gelecek yıl açacağız.\" → Gelecek yıl ___ söyledi.", "answers": [["açacaklarını"]], "options": [["açacaklarını", "açtıklarını", "açacağız"]], "explanation": "Будущее в пересказе: -(y)AcAklArInI." },
+            { "id": "2", "text": "\"Zor oldu mu?\" → Zor olup ___ sordum.", "answers": [["olmadığını"]], "options": [["olmadığını", "olduğunu", "olmayacak"]], "explanation": "Да/нет: -Ip -mAdIğInI." },
+            { "id": "3", "text": "\"Otuz yıl çalıştım.\" → Otuz yıl ___ anlattı.", "answers": [["çalıştığını"]], "options": [["çalıştığını", "çalışacağını", "çalıştım"]], "explanation": "Прошлое в пересказе: -DIğInI." },
+            { "id": "4", "text": "\"Kaç eser var?\" → Kaç eser ___ sordum.", "answers": [["olduğunu"]], "options": [["olduğunu", "var", "olacak"]], "explanation": "var → olduğunu." }
+          ]
+        },
+        {
+          "kit": "bank", "rubric": "Uygun kelimeleri yerleştirelim.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь слово из банка.",
+          "items": [
+            { "id": "1", "text": "Atölyede çalıştığını anlattı; ___ babasının da demiryolcu olduğunu ekledi.", "answers": [["üstelik"]], "options": [["üstelik", "ama", "yani"]], "explanation": "Сильная добавка: üstelik." },
+            { "id": "2", "text": "Bu sergi fikri nasıl ___?", "answers": [["doğdu"]], "options": [["doğdu", "verdi", "sordu"]], "explanation": "Fikir doğmak — идея рождается." },
+            { "id": "3", "text": "Binanın tarihi bize ilham ___.", "answers": [["verdi"]], "options": [["verdi", "aldı", "doğdu"]], "explanation": "İlham vermek — вдохновлять." },
+            { "id": "4", "text": "Size birkaç soru ___ miyim?", "answers": [["sorabilir"]], "options": [["sorabilir", "söyleyebilir", "ekleyebilir"]], "explanation": "Soru sormak — задавать вопрос." }
+          ]
+        }
+      ]
+    }
+  ]
+}

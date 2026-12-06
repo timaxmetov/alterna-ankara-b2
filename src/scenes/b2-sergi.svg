@@ -1,0 +1,25 @@
+<svg viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#eef0f5"/>
+  <path d="M90 560 V260 Q640 40 1190 260 V560z" fill="#ffffff"/>
+  <path d="M90 260 Q640 40 1190 260" stroke="#c9cfdd" stroke-width="14" fill="none"/>
+  <g stroke="#dfe3ec" stroke-width="6"><path d="M300 205 V560 M640 160 V560 M980 205 V560"/></g>
+  <rect x="0" y="560" width="1280" height="160" fill="#d9dde7"/>
+  <g stroke="#a9b0c2" stroke-width="8"><path d="M0 610 H1280 M0 660 H1280"/></g>
+  <g stroke="#a9b0c2" stroke-width="6"><path d="M60 600 v70 M180 600 v70 M300 600 v70 M420 600 v70 M540 600 v70 M660 600 v70 M780 600 v70 M900 600 v70 M1020 600 v70 M1140 600 v70 M1260 600 v70"/></g>
+  <g class="an-pop">
+    <rect x="360" y="250" width="220" height="160" rx="6" fill="#2c4fa3"/>
+    <circle cx="430" cy="320" r="34" fill="#f2c14e"/><path d="M380 400 l70 -60 50 40 60 -50 v70z" fill="#8fa9e0"/>
+    <rect x="700" y="230" width="180" height="220" rx="6" fill="#e4572e"/>
+    <path d="M730 420 q60 -160 120 0z" fill="#ffffff" opacity=".85"/>
+  </g>
+  <g class="an-bob">
+    <circle cx="1000" cy="420" r="20" fill="#5b5b66"/><rect x="984" y="440" width="32" height="90" rx="12" fill="#5b5b66"/>
+    <circle cx="1080" cy="425" r="20" fill="#2c4fa3"/><rect x="1064" y="445" width="32" height="85" rx="12" fill="#2c4fa3"/>
+    <rect x="1030" y="440" width="12" height="40" rx="5" fill="#2b2b33"/><circle cx="1036" cy="436" r="9" fill="#2b2b33"/>
+  </g>
+  <g class="an-drift">
+    <rect x="150" y="320" width="120" height="70" rx="16" fill="#2c4fa3"/>
+    <path d="M180 390 l-12 22 30 -22z" fill="#2c4fa3"/>
+    <g fill="#ffffff"><circle cx="185" cy="355" r="7"/><circle cx="210" cy="355" r="7"/><circle cx="235" cy="355" r="7"/></g>
+  </g>
+</svg>
