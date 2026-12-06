@@ -1,0 +1,670 @@
+{
+  "topic": "d.b2.38",
+  "exercises": [
+    {
+      "id": "d.b2.38.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь слово из банка.",
+      "description": "Uygun kelimeleri yerleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Proje belediye___ onaylandı.",
+          "answers": [
+            [
+              "ce"
+            ]
+          ],
+          "options": [
+            [
+              "ce",
+              "de",
+              "den"
+            ]
+          ],
+          "explanation": "Деятель в пассиве: belediyece."
+        },
+        {
+          "id": "2",
+          "text": "Üç haberin ortak ___ aynı: otopark kaldırılacak.",
+          "answers": [
+            [
+              "olgusu"
+            ]
+          ],
+          "options": [
+            [
+              "olgusu",
+              "yorumu",
+              "manşeti"
+            ]
+          ],
+          "explanation": "Olgu — факт."
+        },
+        {
+          "id": "3",
+          "text": "Uzmanlardan söz ediliyor; ___ tek bir isim yok.",
+          "answers": [
+            [
+              "oysa"
+            ]
+          ],
+          "options": [
+            [
+              "oysa",
+              "çünkü",
+              "üstelik"
+            ]
+          ],
+          "explanation": "Ожидание ≠ реальность: oysa."
+        },
+        {
+          "id": "4",
+          "text": "Sorunlu kısım ___ yazılmış: kim yapacak, belli değil.",
+          "answers": [
+            [
+              "edilgen"
+            ]
+          ],
+          "options": [
+            [
+              "edilgen",
+              "etken",
+              "anonim"
+            ]
+          ],
+          "explanation": "Пассив скрывает деятеля."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.38.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Выбери правильный ответ.",
+      "description": "Sorulara cevap verelim.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Какой заголовок самый нейтральный?",
+          "options": [
+            "Kızılay'a nefes aldıracak proje",
+            "Esnaf tepkili: otopark yıkılıyor",
+            "Otoparkın yerine park yapılacak; görüşler farklı"
+          ],
+          "answer": 2,
+          "explanation": "Газета C называет факт и упоминает обе стороны."
+        },
+        {
+          "id": "2",
+          "prompt": "Что скрывает фраза «Çözümler üretilecek»?",
+          "options": [
+            "Кто и когда найдёт решения.",
+            "Сколько стоит парк.",
+            "Где находится парковка."
+          ],
+          "answer": 0,
+          "explanation": "Пассив без деятеля."
+        },
+        {
+          "id": "3",
+          "prompt": "«Bazı çevrelerce eleştirildi» — это…",
+          "options": [
+            "точная ссылка на источник",
+            "анонимный, расплывчатый источник",
+            "прямая цитата"
+          ],
+          "answer": 1,
+          "explanation": "Кто эти «круги» — не сказано."
+        },
+        {
+          "id": "4",
+          "prompt": "Какое слово несёт негативную оценку?",
+          "options": [
+            "dönüşüm",
+            "yıkım",
+            "park"
+          ],
+          "answer": 1,
+          "explanation": "Yıkım — «снос», с негативной окраской."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.38.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "edilgen",
+          "options": [
+            "факт",
+            "страдательный залог",
+            "торговцы, лавочники",
+            "А выдвигает зелень, Б — снос."
+          ],
+          "answer": 1,
+          "explanation": "edilgen — страдательный залог"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "yorum",
+          "options": [
+            "интерпретация, мнение",
+            "между строк",
+            "Приятное — в активе, проблема — в пассиве.",
+            "подлежащее, субъект"
+          ],
+          "answer": 0,
+          "explanation": "yorum — интерпретация, мнение"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "sunuş",
+          "options": [
+            "Общий факт: парковку уберут, на её месте будет парк.",
+            "выдвигать вперёд",
+            "источник",
+            "подача"
+          ],
+          "answer": 3,
+          "explanation": "sunuş — подача"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "öne çıkarmak",
+          "options": [
+            "выдвигать вперёд",
+            "Проект раскритиковали «некоторые круги».",
+            "реакция, протест",
+            "факт"
+          ],
+          "answer": 0,
+          "explanation": "öne çıkarmak — выдвигать вперёд"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Proje bazı çevrelerce eleştirildi.",
+          "options": [
+            "реакция, протест",
+            "Проект раскритиковали «некоторые круги».",
+            "подача",
+            "заголовок"
+          ],
+          "answer": 1,
+          "explanation": "Proje bazı çevrelerce eleştirildi. — Проект раскритиковали «некоторые круги»."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.38.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Haber ve analiz: satır arası",
+      "description": "Газетный киоск на площади Кызылай",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Kızılay'daki katlı otoparkın yerine park yapılacak; esnaf ve sakinlerin görüşleri farklı",
+            "ru": "На месте многоэтажной парковки на Кызылае разобьют парк; мнения торговцев и жителей расходятся"
+          },
+          "options": [
+            {
+              "tr": "Kızılay'daki katlı otopark kaldırılacak ve yerine park yapılacak. Gerisi sunuş: A yeşil alanı, B yıkımı ve esnafı öne çıkarıyor.",
+              "ru": "Многоэтажную парковку на Кызылае уберут, а на её месте сделают парк. Остальное — подача: А выдвигает вперёд зелень, Б — снос и торговцев."
+            },
+            {
+              "tr": "Belediye esnafı mağdur ediyor.",
+              "ru": "Мэрия обижает торговцев.",
+              "hint": "Это подача газеты Б, а не общий факт. Общее у всех трёх: otopark kaldırılacak, yerine park yapılacak."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kızılay'daki katlı otopark kaldırılacak ve yerine park yapılacak. Gerisi sunuş: A yeşil alanı, B yıkımı ve esnafı öne çıkarıyor. — Многоэтажную парковку на Кызылае уберут, а на её месте сделают парк. Остальное — подача: А выдвигает вперёд зелень, Б — снос и торговцев."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Belediyenin kararıyla 800 araçlık otopark yıkılıyor. Yüzlerce esnaf, müşterilerinin artık nereye park edeceğini soruyor.",
+            "ru": "По решению мэрии сносят парковку на 800 машин. Сотни торговцев спрашивают, где теперь будут парковаться их покупатели."
+          },
+          "options": [
+            {
+              "tr": "Hoş haberde belediye özne: \"park kazandırıyor\". Sorunlu kısımda ise edilgen: \"çözümler üretilecek\"; kim üretecek, ne zaman, belli değil.",
+              "ru": "В приятной новости мэрия — подлежащее: «дарит парк». А в проблемной части — пассив: «решения будут найдены»; кто найдёт и когда — неясно."
+            },
+            {
+              "tr": "Gazete A sadece doğruları yazıyor.",
+              "ru": "Газета А пишет только правду.",
+              "hint": "Факты могут быть верными, но подача выборочна. Посмотри на залог: kazandırıyor — действует мэрия, üretilecek — никто конкретно."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Hoş haberde belediye özne: \"park kazandırıyor\". Sorunlu kısımda ise edilgen: \"çözümler üretilecek\"; kim üretecek, ne zaman, belli değil. — В приятной новости мэрия — подлежащее: «дарит парк». А в проблемной части — пассив: «решения будут найдены»; кто найдёт и когда — неясно."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Proje bazı çevrelerce eleştirilse de uzmanlarca olumlu karşılandı.",
+            "ru": "Хотя проект подвергся критике со стороны некоторых кругов, специалисты встретили его положительно."
+          },
+          "options": [
+            {
+              "tr": "Ne eleştirenler ne de uzmanlar belli: \"bazı çevrelerce\", \"uzmanlarca\". Uzmanlardan söz ediliyor; oysa tek bir ismin bile verilmediğini görüyoruz.",
+              "ru": "Неизвестны ни критики, ни специалисты: «некоторыми кругами», «специалистами». О специалистах говорят, а на деле мы не видим ни одного имени."
+            },
+            {
+              "tr": "Uzmanlar projeyi beğenmiş, demek ki iyi.",
+              "ru": "Специалистам проект понравился, значит, хороший.",
+              "hint": "Каким специалистам? Имени нет. Uzmanlarca — расплывчатый источник: oysa tek bir isim bile yok."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ne eleştirenler ne de uzmanlar belli: \"bazı çevrelerce\", \"uzmanlarca\". Uzmanlardan söz ediliyor; oysa tek bir ismin bile verilmediğini görüyoruz. — Неизвестны ни критики, ни специалисты: «некоторыми кругами», «специалистами». О специалистах говорят, а на деле мы не видим ни одного имени."
+        }
+      ],
+      "final": {
+        "tr": "Proje bazı çevrelerce eleştirilse de uzmanlarca olumlu karşılandı.",
+        "ru": "Хотя проект подвергся критике со стороны некоторых кругов, специалисты встретили его положительно."
+      },
+      "character": {
+        "name": "Kızılay Meydanı",
+        "role": "Газетный киоск на площади Кызылай"
+      }
+    },
+    {
+      "id": "d.b2.38.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Kim üretecek, belli değil.» — это…",
+          "options": [
+            "интерпретация, мнение",
+            "Общий факт: парковку уберут, на её месте будет парк.",
+            "Кто найдёт — неясно.",
+            "подача"
+          ],
+          "answer": 2,
+          "explanation": "Kim üretecek, belli değil. — Кто найдёт — неясно."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Ortak olgu: otopark kaldırılacak, yerine park yapılacak.» — это…",
+          "options": [
+            "заголовок",
+            "Общий факт: парковку уберут, на её месте будет парк.",
+            "между строк",
+            "А выдвигает зелень, Б — снос."
+          ],
+          "answer": 1,
+          "explanation": "Ortak olgu: otopark kaldırılacak, yerine park yapılacak. — Общий факт: парковку уберут, на её месте будет парк."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«anonim» — это…",
+          "options": [
+            "страдательный залог",
+            "интерпретация, мнение",
+            "анонимный",
+            "подлежащее, субъект"
+          ],
+          "answer": 2,
+          "explanation": "anonim — анонимный"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «подлежащее, субъект»?",
+          "options": [
+            "yorum",
+            "Uzmanlardan söz ediliyor; oysa tek bir isim yok.",
+            "kaynak",
+            "özne"
+          ],
+          "answer": 3,
+          "explanation": "özne — подлежащее, субъект"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«etken» — это…",
+          "options": [
+            "Приятное — в активе, проблема — в пассиве.",
+            "между строк",
+            "действительный залог",
+            "страдательный залог"
+          ],
+          "answer": 2,
+          "explanation": "etken — действительный залог"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.38.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по двум эфирам?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Yıkım çalışmalarının Haziran'da başlaması planlanıyor.",
+          "answer": true,
+          "explanation": "«…Haziran'da başlaması planlanıyor.»"
+        },
+        {
+          "id": "2",
+          "statement": "Projenin beş yılda bitmesi bekleniyor.",
+          "answer": false,
+          "explanation": "«…iki yıl içinde tamamlanması bekleniyor.»"
+        },
+        {
+          "id": "3",
+          "statement": "Esnaf geçici otopark istiyor.",
+          "answer": true,
+          "explanation": "«Bölge esnafı, geçici otopark talep ediyor.»"
+        },
+        {
+          "id": "4",
+          "statement": "Programcı tarafsız bir dille konuşuyor.",
+          "answer": false,
+          "explanation": "«Ve işte sonunda!», «beton yerine çiçek» — это оценка."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.38.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши абзац (4–5 предложений), сравнивающий две публикации об одном событии: общий факт и по одному приёму у каждой.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "İki haberi karşılaştıran bir paragraf yazın.",
+          "model": "İki haber de aynı olguyu veriyor: Kızılay'daki otopark kaldırılacak. A gazetesi olumlu kelimeler seçiyor ve sorunlu kısımda edilgen yapı kullanıyor; kim çözüm üretecek, belli değil. B gazetesi ise yıkımı ve esnafın tepkisini manşete taşıyor. Biri faydayı, diğeri bedeli öne çıkarıyor; oysa olgu aynı.",
+          "answer": "İki haber de aynı olguyu veriyor: Kızılay'daki otopark kaldırılacak. A gazetesi olumlu kelimeler seçiyor ve sorunlu kısımda edilgen yapı kullanıyor; kim çözüm üretecek, belli değil. B gazetesi ise yıkımı ve esnafın tepkisini manşete taşıyor. Biri faydayı, diğeri bedeli öne çıkarıyor; oysa olgu aynı.",
+          "explanation": "Общий факт, два приёма, oysa в выводе."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.38.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "C iki tarafa da yer veriyor.",
+          "options": [
+            "сторона",
+            "C даёт место обеим сторонам.",
+            "нейтральный",
+            "В выпуске — факты, а ведущий комментирует."
+          ],
+          "answer": 1,
+          "explanation": "C iki tarafa da yer veriyor. — C даёт место обеим сторонам."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "manşete taşımak",
+          "options": [
+            "вынести в заголовок",
+            "C даёт место обеим сторонам.",
+            "Пассив не всегда значит «скрыть».",
+            "нейтральный"
+          ],
+          "answer": 0,
+          "explanation": "manşete taşımak — вынести в заголовок"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "analiz",
+          "options": [
+            "требовать",
+            "анализ",
+            "Мэрия здесь вдруг исчезает.",
+            "C даёт место обеим сторонам."
+          ],
+          "answer": 1,
+          "explanation": "analiz — анализ"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "yer vermek",
+          "options": [
+            "нейтральный",
+            "C даёт место обеим сторонам.",
+            "В выпуске — факты, а ведущий комментирует.",
+            "давать место"
+          ],
+          "answer": 3,
+          "explanation": "yer vermek — давать место"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Belediye burada birden kayboluyor.",
+          "options": [
+            "разговорное шоу",
+            "анализ",
+            "В выпуске — факты, а ведущий комментирует.",
+            "Мэрия здесь вдруг исчезает."
+          ],
+          "answer": 3,
+          "explanation": "Belediye burada birden kayboluyor. — Мэрия здесь вдруг исчезает."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.38.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Haber ve analiz: satır arası",
+      "description": "Газетный киоск на площади Кызылай",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Ve işte sonunda! Kızılay'ın kalbine beton yerine çiçek! Arabasız bir yaşamı düşünemeyenler biraz yürümeyi öğrensin artık, değil mi?",
+            "ru": "И вот наконец-то! В сердце Кызылая — цветы вместо бетона! Те, кто не представляет жизни без машины, пусть уже научатся немного ходить пешком, правда?"
+          },
+          "options": [
+            {
+              "tr": "Bültende olgular var: tarih, süre, esnafın talebi; edilgen yapılar da tarafsız kalıyor. Programcı ise yorum yapıyor: \"sonunda\", \"beton yerine çiçek\" ve esnafı küçümseyen bir ton.",
+              "ru": "В выпуске — факты: дата, срок, требование торговцев; пассив здесь звучит нейтрально. А ведущий шоу комментирует: «наконец-то», «цветы вместо бетона» и пренебрежительный тон к торговцам."
+            },
+            {
+              "tr": "İkisi de aynı haberi veriyor.",
+              "ru": "Оба дают одну и ту же новость.",
+              "hint": "Тема одна, жанр разный: в выпуске — olgu, у ведущего — yorum и оценка: sonunda, beton yerine çiçek."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bültende olgular var: tarih, süre, esnafın talebi; edilgen yapılar da tarafsız kalıyor. Programcı ise yorum yapıyor: \"sonunda\", \"beton yerine çiçek\" ve esnafı küçümseyen bir ton. — В выпуске — факты: дата, срок, требование торговцев; пассив здесь звучит нейтрально. А ведущий шоу комментирует: «наконец-то», «цветы вместо бетона» и пренебрежительный тон к торговцам."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Dikkat: edilgen her zaman bir şey saklamak demek değil. Bültende \"başlaması planlanıyor\" demek normal; özne zaten belli. Önemli olan, sorunlu kısımda öznenin bilerek kaybolması.",
+            "ru": "Внимание: пассив не всегда значит, что что-то скрывают. В выпуске «планируется начать» — нормально; кто действует, и так ясно. Важно, когда деятель намеренно исчезает именно в проблемной части."
+          },
+          "options": [
+            {
+              "tr": "\"Otoparkın kaldırılmasıyla oluşabilecek sorunlar için çözümler üretilecek.\" Haberin geri kalanında belediye özne; burada ise birden kayboluyor.",
+              "ru": "«Для проблем, которые могут возникнуть после сноса парковки, будут найдены решения». В остальном тексте мэрия — подлежащее, а здесь вдруг исчезает."
+            },
+            {
+              "tr": "\"Projenin iki yıl içinde tamamlanması bekleniyor.\"",
+              "ru": "«Ожидается, что проект завершат за два года».",
+              "hint": "Это обычная нейтральная формулировка выпуска. Ищи место, где деятель был — и вдруг исчез: çözümler üretilecek."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: \"Otoparkın kaldırılmasıyla oluşabilecek sorunlar için çözümler üretilecek.\" Haberin geri kalanında belediye özne; burada ise birden kayboluyor. — «Для проблем, которые могут возникнуть после сноса парковки, будут найдены решения». В остальном тексте мэрия — подлежащее, а здесь вдруг исчезает."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Sonuç paragrafında kimseyi suçlama; teknikleri göster, okur kendisi karar versin.",
+            "ru": "В заключении никого не обвиняй; покажи приёмы, а читатель пусть решает сам."
+          },
+          "options": [
+            {
+              "tr": "Sonuç olarak üç gazete aynı olguyu veriyor: otopark kaldırılacak, yerine park yapılacak. A, olumlu kelimeler ve sorunlu kısımda edilgen yapı kullanıyor; B, yıkımı ve esnafı manşete taşıyor; C ise iki tarafa da yer veriyor. Hangisine inanacağınızı değil, nasıl okuyacağınızı seçin.",
+              "ru": "В итоге три газеты дают один и тот же факт: парковку уберут, на её месте сделают парк. А использует позитивные слова и пассив в проблемной части; Б выносит в заголовок снос и торговцев; а C даёт место обеим сторонам. Выбирайте не чему верить, а как читать."
+            },
+            {
+              "tr": "A gazetesi yalan söylüyor, B haklı.",
+              "ru": "Газета А врёт, Б права.",
+              "hint": "Это мнение, а не анализ, — и А не врёт, а подаёт выборочно. Покажи приёмы и оставь вывод читателю."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sonuç olarak üç gazete aynı olguyu veriyor: otopark kaldırılacak, yerine park yapılacak. A, olumlu kelimeler ve sorunlu kısımda edilgen yapı kullanıyor; B, yıkımı ve esnafı manşete taşıyor; C ise iki tarafa da yer veriyor. Hangisine inanacağınızı değil, nasıl okuyacağınızı seçin. — В итоге три газеты дают один и тот же факт: парковку уберут, на её месте сделают парк. А использует позитивные слова и пассив в проблемной части; Б выносит в заголовок снос и торговцев; а C даёт место обеим сторонам. Выбирайте не чему верить, а как читать."
+        }
+      ],
+      "final": {
+        "tr": "Sonuç paragrafında kimseyi suçlama; teknikleri göster, okur kendisi karar versin.",
+        "ru": "В заключении никого не обвиняй; покажи приёмы, а читатель пусть решает сам."
+      },
+      "character": {
+        "name": "Kızılay Meydanı",
+        "role": "Газетный киоск на площади Кызылай"
+      }
+    },
+    {
+      "id": "d.b2.38.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«küçümsemek» — это…",
+          "options": [
+            "Мэрия здесь вдруг исчезает.",
+            "разговорное шоу",
+            "анализ",
+            "пренебрегать"
+          ],
+          "answer": 3,
+          "explanation": "küçümsemek — пренебрегать"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «непоследовательность»?",
+          "options": [
+            "ton",
+            "tutarsızlık",
+            "manşete taşımak",
+            "Belediye burada birden kayboluyor."
+          ],
+          "answer": 1,
+          "explanation": "tutarsızlık — непоследовательность"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«B, yıkımı manşete taşıyor.» — это…",
+          "options": [
+            "Б выносит снос в заголовок.",
+            "обвинять",
+            "сторона",
+            "непоследовательность"
+          ],
+          "answer": 0,
+          "explanation": "B, yıkımı manşete taşıyor. — Б выносит снос в заголовок."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «выпуск новостей»?",
+          "options": [
+            "B, yıkımı manşete taşıyor.",
+            "suçlamak",
+            "haber bülteni",
+            "Belediye burada birden kayboluyor."
+          ],
+          "answer": 2,
+          "explanation": "haber bülteni — выпуск новостей"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«talep etmek» — это…",
+          "options": [
+            "Мэрия здесь вдруг исчезает.",
+            "Выбирайте не чему верить, а как читать.",
+            "требовать",
+            "обвинять"
+          ],
+          "answer": 2,
+          "explanation": "talep etmek — требовать"
+        }
+      ]
+    }
+  ]
+}

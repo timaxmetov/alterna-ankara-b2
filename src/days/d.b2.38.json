@@ -1,0 +1,335 @@
+{
+  "id": "d.b2.38",
+  "day": 38,
+  "title_ru": "Новости и аналитика: между строк",
+  "title_tr": "Haber ve analiz: satır arası",
+  "place_ru": "Газетный киоск на площади Кызылай",
+  "place_tr": "Kızılay Meydanı",
+  "can_do": "Я могу сравнить подачу одного события в разных источниках и назвать приёмы.",
+  "design": { "name": "b2-haber", "accent": "#24477a" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Эмре готовит пост о медиаграмотности и зовёт тебя к киоску на Кызылае. Новость дня: старую многоэтажную парковку в центре снесут, а на её месте разобьют парк. Три газеты — три заголовка. Факт один, а картинки совсем разные.",
+      "can_do": "Я могу найти общий факт в трёх заголовках и заметить, как подача его меняет.",
+      "opener": {
+        "skills": ["Найти факт за заголовком", "Заметить, кто «действует»", "Распознать анонимный источник"],
+        "grammar": ["пассив: кто скрыт", "-CA: belediyece, uzmanlarca", "oysa: а на самом деле"],
+        "words": ["заголовок и подача", "источник", "критика"]
+      },
+      "prep": { "q": "Какие слова о новостях ты знаешь? Нажми на знакомые.", "chips": ["haber", "gazete", "manşet", "muhabir", "kaynak", "yorum"] },
+      "culture": "В турецкой прессе главный заголовок первой полосы называют *manşet*. У разных изданий заметно разная линия, поэтому многие читатели специально сравнивают две-три газеты. Пассивные заголовки вроде *…kararı alındı* — «решение принято» — часто скрывают, кто именно решил.",
+      "chapters": [
+        {
+          "time": "Çarşamba 08:30 · Kızılay büfesi",
+          "title": "Три заголовка",
+          "caption": "Эмре раскладывает газеты на прилавке.",
+          "blocks": [
+            { "b": { "who": "A gazetesi", "ava": "GA", "tr": "Kızılay'a nefes aldıracak proje: Otoparkın yerine yeşil alan geliyor", "ru": "Проект, который даст Кызылаю вздохнуть: вместо парковки появится зелёная зона" } },
+            { "b": { "who": "B gazetesi", "ava": "GB", "tr": "Esnaf tepkili: Belediye 800 araçlık otoparkı yıkıyor", "ru": "Торговцы возмущены: мэрия сносит парковку на 800 машин" } },
+            { "b": { "who": "C gazetesi", "ava": "GC", "tr": "Kızılay'daki katlı otoparkın yerine park yapılacak; esnaf ve sakinlerin görüşleri farklı", "ru": "На месте многоэтажной парковки на Кызылае разобьют парк; мнения торговцев и жителей расходятся" } },
+            { "choice": {
+                "q": "Эмре: «Ortak olgu ne?» Какой общий факт во всех трёх?",
+                "opts": [
+                  { "tr": "Kızılay'daki katlı otopark kaldırılacak ve yerine park yapılacak. Gerisi sunuş: A yeşil alanı, B yıkımı ve esnafı öne çıkarıyor.", "ru": "Многоэтажную парковку на Кызылае уберут, а на её месте сделают парк. Остальное — подача: А выдвигает вперёд зелень, Б — снос и торговцев.", "ok": true, "then": "Эмре: «İşte satır arası okumak bu.» Ты отделил факт от подачи и назвал, что каждая газета ставит вперёд." },
+                  { "tr": "Belediye esnafı mağdur ediyor.", "ru": "Мэрия обижает торговцев.", "ok": false, "then": "Это подача газеты Б, а не общий факт. Общее у всех трёх: *otopark kaldırılacak, yerine park yapılacak*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Одно событие — разные слова", "left": "позитивно", "right": "негативно",
+                "items": [
+                  { "tr": "nefes aldıracak proje", "ru": "проект, который даст вздохнуть", "pos": 6, "note": "Газета А." },
+                  { "tr": "dönüşüm", "ru": "преобразование", "pos": 28, "note": "Мягко-позитивно." },
+                  { "tr": "otoparkın yerine park", "ru": "парк вместо парковки", "pos": 50, "note": "Газета C: нейтрально." },
+                  { "tr": "yıkım", "ru": "снос", "pos": 96, "note": "Газета Б." }
+                ]
+            } },
+            { "quirk": "*Nefes aldırmak* — «дать вздохнуть»: понудительная форма от *nefes almak*. Любимая метафора урбанистов." }
+          ]
+        },
+        {
+          "time": "08:50 · Haberlerin içi",
+          "title": "Кто действует?",
+          "caption": "Вы читаете абзацы под заголовками.",
+          "blocks": [
+            { "b": { "who": "A gazetesi", "ava": "GA", "tr": "Belediye, Kızılay'a 12 bin metrekarelik yeni bir park kazandırıyor. Otoparkın kaldırılmasıyla oluşabilecek sorunlar için alternatif çözümler üretilecek.", "ru": "Мэрия дарит Кызылаю новый парк площадью 12 тысяч квадратных метров. Для проблем, которые могут возникнуть после сноса парковки, будут найдены альтернативные решения." } },
+            { "b": { "who": "B gazetesi", "ava": "GB", "tr": "Belediyenin kararıyla 800 araçlık otopark yıkılıyor. Yüzlerce esnaf, müşterilerinin artık nereye park edeceğini soruyor.", "ru": "По решению мэрии сносят парковку на 800 машин. Сотни торговцев спрашивают, где теперь будут парковаться их покупатели." } },
+            { "choice": {
+                "q": "Какой приём в газете А?",
+                "opts": [
+                  { "tr": "Hoş haberde belediye özne: \"park kazandırıyor\". Sorunlu kısımda ise edilgen: \"çözümler üretilecek\"; kim üretecek, ne zaman, belli değil.", "ru": "В приятной новости мэрия — подлежащее: «дарит парк». А в проблемной части — пассив: «решения будут найдены»; кто найдёт и когда — неясно.", "ok": true, "then": "Эмре записывает: «Hoş haber etken, sorun edilgen. Bunu postta kullanacağım.» Ты заметил, как залог распределяет ответственность." },
+                  { "tr": "Gazete A sadece doğruları yazıyor.", "ru": "Газета А пишет только правду.", "ok": false, "then": "Факты могут быть верными, но подача выборочна. Посмотри на залог: *kazandırıyor* — действует мэрия, *üretilecek* — никто конкретно." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Сколько слов досталось критике", "unit": "сл.", "total": false, "hint": "В газете А критике досталось меньше одного предложения, в газете Б — почти весь текст. Цифры — подсчёт Эмре.", "items": [["Газета А", 20, "Одна фраза в пассиве."], ["Газета Б", 260, "Цитаты торговцев."], ["Газета C", 110, "Примерно поровну со сторонниками."]] } },
+            { "note": { "h": "пассив: кто скрыт", "text": "[[çözümler üretilecek|решения будут найдены]] — пассив убирает действующее лицо. В новостях полезно спрашивать: *kim tarafından?* — «кем?»", "ex": [["Karar alındı.", "Решение принято. (Кем?)"], ["Belediye kararı aldı.", "Мэрия приняла решение. (Ясно, кто.)"]] } },
+            { "quirk": "*Kazandırmak* — «дать выиграть, подарить»: *şehre park kazandırmak* звучит как подарок, а не как решение." }
+          ]
+        },
+        {
+          "time": "09:10 · Satır arası",
+          "title": "«Некоторые круги»",
+          "caption": "Последний абзац газеты А.",
+          "blocks": [
+            { "b": { "who": "A gazetesi", "ava": "GA", "tr": "Proje bazı çevrelerce eleştirilse de uzmanlarca olumlu karşılandı.", "ru": "Хотя проект подвергся критике со стороны некоторых кругов, специалисты встретили его положительно." } },
+            { "choice": {
+                "q": "Что здесь «между строк»?",
+                "opts": [
+                  { "tr": "Ne eleştirenler ne de uzmanlar belli: \"bazı çevrelerce\", \"uzmanlarca\". Uzmanlardan söz ediliyor; oysa tek bir ismin bile verilmediğini görüyoruz.", "ru": "Неизвестны ни критики, ни специалисты: «некоторыми кругами», «специалистами». О специалистах говорят, а на деле мы не видим ни одного имени.", "ok": true, "then": "Эмре: «Mükemmel. Anonim kaynak, ikinci teknik.» *-CA* в пассиве указывает на деятеля, но не называет его." },
+                  { "tr": "Uzmanlar projeyi beğenmiş, demek ki iyi.", "ru": "Специалистам проект понравился, значит, хороший.", "ok": false, "then": "Каким специалистам? Имени нет. *Uzmanlarca* — расплывчатый источник: *oysa tek bir isim bile yok*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "çevrelerce", "ru": "(некими) кругами", "parts": [["çevre", "круг, среда", "корень"], ["ler", "-ы", "множественное"], ["ce", "кем", "-CA: деятель в пассиве"]] } },
+            { "note": { "h": "кем: -CA в пассиве", "text": "[[belediyece onaylandı|утверждено мэрией]] — *-CA* называет деятеля в пассиве. Конкретно: *belediyece*. Расплывчато: *bazı çevrelerce*, *uzmanlarca*.", "ex": [["Proje belediyece onaylandı.", "Проект утверждён мэрией."], ["Karar bazı çevrelerce eleştirildi.", "Решение раскритиковали «некоторые круги»."]] } },
+            { "quirk": "*Bazı çevreler* — «некоторые круги»: классика газетного языка, когда источник не хотят или не могут назвать." }
+          ]
+        }
+      ],
+      "end": "Ты нашёл общий факт под тремя заголовками, заметил, как пассив прячет ответственность в газете А, и распознал анонимные источники с *-CA* — *bazı çevrelerce*, *uzmanlarca*. Во второй части — радиоэфир и сравнительный текст.",
+      "goals": [
+        ["Ortak olgu: otopark kaldırılacak, yerine park yapılacak.", "Общий факт: парковку уберут, на её месте будет парк."],
+        ["A yeşil alanı, B yıkımı öne çıkarıyor.", "А выдвигает зелень, Б — снос."],
+        ["Hoş haber etken, sorun edilgen.", "Приятное — в активе, проблема — в пассиве."],
+        ["Kim üretecek, belli değil.", "Кто найдёт — неясно."],
+        ["Proje bazı çevrelerce eleştirildi.", "Проект раскритиковали «некоторые круги»."],
+        ["Uzmanlardan söz ediliyor; oysa tek bir isim yok.", "О специалистах говорят, а имён нет."]
+      ],
+      "words": [
+        ["manşet", "главный заголовок"],
+        ["başlık", "заголовок"],
+        ["sunuş", "подача"],
+        ["olgu", "факт"],
+        ["yorum", "интерпретация, мнение"],
+        ["öne çıkarmak", "выдвигать вперёд"],
+        ["özne", "подлежащее, субъект"],
+        ["etken", "действительный залог"],
+        ["edilgen", "страдательный залог"],
+        ["kaynak", "источник"],
+        ["anonim", "анонимный"],
+        ["tepki", "реакция, протест"],
+        ["esnaf", "торговцы, лавочники"],
+        ["satır arası", "между строк"]
+      ],
+      "yasiz": {
+        "tr": "Haberleri nereden takip ediyorsun? Farklı kaynakları karşılaştırır mısın?",
+        "ru": "Откуда ты узнаёшь новости? Сравниваешь разные источники?",
+        "model": "Genelde telefondan okuyorum. Önemli bir haber olunca en az iki kaynağa bakıyorum; çünkü aynı olgu farklı kelimelerle bambaşka görünebiliyor."
+      },
+      "grammar": {
+        "title": "Приёмы подачи",
+        "viz": [
+          { "type": "steps", "title": "Как читать новость", "steps": [
+            { "label": "Факт", "tr": "Otopark kaldırılacak, yerine park yapılacak.", "hl": "kaldırılacak", "ru": "Парковку уберут, на её месте будет парк.", "note": "Общее для всех." },
+            { "label": "Слова", "tr": "\"Nefes\" mi, \"yıkım\" mı?", "hl": "yıkım", "ru": "«Вздох» или «снос»?", "note": "Выбор существительного." },
+            { "label": "Залог", "tr": "Çözümler üretilecek. (Kim?)", "hl": "üretilecek", "ru": "Решения будут найдены. (Кем?)", "note": "Пассив прячет." },
+            { "label": "Источник", "tr": "Uzmanlarca olumlu karşılandı. (Hangi uzmanlar?)", "hl": "Uzmanlarca", "ru": "Специалисты одобрили. (Какие?)", "note": "-CA, анонимно." }
+          ] },
+          { "type": "flow", "title": "Какой это приём?", "start": "q", "nodes": {
+            "q": { "q": "Что ты заметил?", "opts": [{ "label": "Неясно, кто действует", "to": "edilgen" }, { "label": "Безымянный источник", "to": "ca" }, { "label": "Оценочное слово", "to": "kelime" }, { "label": "Что поставили первым", "to": "sira" }] },
+            "edilgen": { "tr": "Karar alındı.", "ru": "Решение принято.", "note": "Пассив без деятеля." },
+            "ca": { "tr": "Bazı çevrelerce eleştirildi.", "ru": "Раскритиковано некоторыми кругами.", "note": "-CA, анонимно." },
+            "kelime": { "tr": "Kızılay'a nefes aldıracak proje.", "ru": "Проект, который даст вздохнуть.", "note": "Оценка в слове." },
+            "sira": { "tr": "Esnaf tepkili: otopark yıkılıyor.", "ru": "Торговцы возмущены: парковку сносят.", "note": "Порядок слов." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Kızılay, büfe önü", "seconds": 60,
+        "situation": "Эмре записывает видео для поста и просит тебя сравнить газеты.",
+        "goal": "Назвать общий факт и два приёма подачи.",
+        "steps": ["Назови общий факт.", "Сравни слова в заголовках.", "Назови приём с пассивом.", "Назови анонимный источник."],
+        "model": [
+          ["Emre", "Üç gazete, bir olay. Ne fark ettin?", "Три газеты, одно событие. Что ты заметил?"],
+          ["Sen", "Ortak olgu şu: otopark kaldırılacak, yerine park yapılacak.", "Общий факт такой: парковку уберут, на её месте сделают парк."],
+          ["Sen", "A \"nefes\" diyor, B \"yıkım\" diyor; kelime seçimi bambaşka.", "А говорит «вздох», Б — «снос»; выбор слов совсем разный."],
+          ["Sen", "A'da sorunlu kısım edilgen: \"çözümler üretilecek\", ama kim?", "У А проблемная часть в пассиве: «решения будут найдены», но кем?"],
+          ["Emre", "Başka?", "Ещё?"],
+          ["Sen", "\"Uzmanlarca olumlu karşılandı\" deniyor; oysa tek bir uzmanın adı yok.", "Пишут «специалисты одобрили», а на деле нет ни одного имени."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Между строк", "items": [["ortak olgu", "факт"], ["nefes / yıkım", "слова"], ["… üretilecek (kim?)", "пассив"], ["bazı çevrelerce", "анонимный источник"]] }
+      ],
+      "practice": [
+        {
+          "kit": "bank", "rubric": "Uygun kelimeleri yerleştirelim.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь слово из банка.",
+          "items": [
+            { "id": "1", "text": "Proje belediye___ onaylandı.", "answers": [["ce"]], "options": [["ce", "de", "den"]], "explanation": "Деятель в пассиве: belediyece." },
+            { "id": "2", "text": "Üç haberin ortak ___ aynı: otopark kaldırılacak.", "answers": [["olgusu"]], "options": [["olgusu", "yorumu", "manşeti"]], "explanation": "Olgu — факт." },
+            { "id": "3", "text": "Uzmanlardan söz ediliyor; ___ tek bir isim yok.", "answers": [["oysa"]], "options": [["oysa", "çünkü", "üstelik"]], "explanation": "Ожидание ≠ реальность: oysa." },
+            { "id": "4", "text": "Sorunlu kısım ___ yazılmış: kim yapacak, belli değil.", "answers": [["edilgen"]], "options": [["edilgen", "etken", "anonim"]], "explanation": "Пассив скрывает деятеля." }
+          ]
+        },
+        {
+          "kit": "choose", "rubric": "Sorulara cevap verelim.", "type": "multiple_choice", "difficulty": 2,
+          "instruction": "Выбери правильный ответ.",
+          "items": [
+            { "id": "1", "prompt": "Какой заголовок самый нейтральный?", "options": ["Kızılay'a nefes aldıracak proje", "Esnaf tepkili: otopark yıkılıyor", "Otoparkın yerine park yapılacak; görüşler farklı"], "answer": 2, "explanation": "Газета C называет факт и упоминает обе стороны." },
+            { "id": "2", "prompt": "Что скрывает фраза «Çözümler üretilecek»?", "options": ["Кто и когда найдёт решения.", "Сколько стоит парк.", "Где находится парковка."], "answer": 0, "explanation": "Пассив без деятеля." },
+            { "id": "3", "prompt": "«Bazı çevrelerce eleştirildi» — это…", "options": ["точная ссылка на источник", "анонимный, расплывчатый источник", "прямая цитата"], "answer": 1, "explanation": "Кто эти «круги» — не сказано." },
+            { "id": "4", "prompt": "Какое слово несёт негативную оценку?", "options": ["dönüşüm", "yıkım", "park"], "answer": 1, "explanation": "Yıkım — «снос», с негативной окраской." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Вечером Эмре включает в машине два радиоэфира подряд: короткий выпуск новостей и разговорное шоу о той же парковке. А потом просит тебя написать для блога сравнение трёх газет — «ama yorum değil, analiz».",
+      "can_do": "Я могу отличить новость от комментария на слух и написать сравнительный анализ подачи.",
+      "opener": {
+        "skills": ["Отличить новость от комментария", "Отделить факт от подачи", "Написать сравнительный анализ"],
+        "grammar": ["пассив в новостях", "-CA: деятель", "oysa в анализе"],
+        "words": ["выпуск новостей", "ведущий и комментатор", "анализ"]
+      },
+      "prep": { "q": "Что звучит на радио? Нажми на знакомые слова.", "chips": ["bülten", "spiker", "program", "konuk", "canlı yayın", "dinleyici"] },
+      "culture": "В турецком эфире различают *haber bülteni* — сухой выпуск новостей, где читает *spiker*, и *yorum programı* — разговорное шоу с ведущими и гостями. Фраза *bu bir yorumdur* — «это мнение» — не обязательна, поэтому разницу слушатель должен слышать сам.",
+      "chapters": [
+        {
+          "time": "Çarşamba 18:00 · Arabada radyo",
+          "title": "Два эфира",
+          "caption": "Сначала выпуск новостей, потом шоу.",
+          "blocks": [
+            { "b": { "who": "Spiker", "ava": "SP", "tr": "Kızılay'daki katlı otoparkın yıkım çalışmalarının Haziran'da başlaması planlanıyor. Projenin iki yıl içinde tamamlanması bekleniyor. Bölge esnafı, geçici otopark talep ediyor.", "ru": "Работы по сносу многоэтажной парковки на Кызылае планируется начать в июне. Ожидается, что проект завершат в течение двух лет. Местные торговцы требуют временную парковку." } },
+            { "b": { "who": "Programcı", "ava": "PR", "tr": "Ve işte sonunda! Kızılay'ın kalbine beton yerine çiçek! Arabasız bir yaşamı düşünemeyenler biraz yürümeyi öğrensin artık, değil mi?", "ru": "И вот наконец-то! В сердце Кызылая — цветы вместо бетона! Те, кто не представляет жизни без машины, пусть уже научатся немного ходить пешком, правда?" } },
+            { "choice": {
+                "q": "Как кратко описать разницу между эфирами?",
+                "opts": [
+                  { "tr": "Bültende olgular var: tarih, süre, esnafın talebi; edilgen yapılar da tarafsız kalıyor. Programcı ise yorum yapıyor: \"sonunda\", \"beton yerine çiçek\" ve esnafı küçümseyen bir ton.", "ru": "В выпуске — факты: дата, срок, требование торговцев; пассив здесь звучит нейтрально. А ведущий шоу комментирует: «наконец-то», «цветы вместо бетона» и пренебрежительный тон к торговцам.", "ok": true, "then": "Эмре: «Aynen. Edilgen her zaman saklamak demek değil; bültende tarafsızlık için.» Ты различил факт и комментарий по словам и тону." },
+                  { "tr": "İkisi de aynı haberi veriyor.", "ru": "Оба дают одну и ту же новость.", "ok": false, "then": "Тема одна, жанр разный: в выпуске — *olgu*, у ведущего — *yorum* и оценка: *sonunda, beton yerine çiçek*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Факт или мнение", "left": "факт", "right": "мнение",
+                "items": [
+                  { "tr": "Çalışmalar Haziran'da başlayacak.", "ru": "работы начнутся в июне", "pos": 6, "note": "Проверяемо." },
+                  { "tr": "Esnaf geçici otopark talep ediyor.", "ru": "торговцы требуют временную парковку", "pos": 22, "note": "Проверяемо: кто требует." },
+                  { "tr": "Proje Kızılay'a nefes aldıracak.", "ru": "проект даст Кызылаю вздохнуть", "pos": 70, "note": "Прогноз и оценка." },
+                  { "tr": "Biraz yürümeyi öğrensinler.", "ru": "пусть научатся ходить пешком", "pos": 96, "note": "Мнение и насмешка." }
+                ]
+            } },
+            { "quirk": "*Küçümsemek* — «пренебрегать, смотреть свысока», дословно «считать маленьким»." }
+          ]
+        },
+        {
+          "time": "19:00 · Kafe",
+          "title": "Пассив — не всегда трюк",
+          "caption": "Эмре уточняет важную деталь.",
+          "blocks": [
+            { "b": { "who": "Emre", "ava": "EM", "tr": "Dikkat: edilgen her zaman bir şey saklamak demek değil. Bültende \"başlaması planlanıyor\" demek normal; özne zaten belli. Önemli olan, sorunlu kısımda öznenin bilerek kaybolması.", "ru": "Внимание: пассив не всегда значит, что что-то скрывают. В выпуске «планируется начать» — нормально; кто действует, и так ясно. Важно, когда деятель намеренно исчезает именно в проблемной части." } },
+            { "choice": {
+                "q": "Где пассив действительно прячет ответственность?",
+                "opts": [
+                  { "tr": "\"Otoparkın kaldırılmasıyla oluşabilecek sorunlar için çözümler üretilecek.\" Haberin geri kalanında belediye özne; burada ise birden kayboluyor.", "ru": "«Для проблем, которые могут возникнуть после сноса парковки, будут найдены решения». В остальном тексте мэрия — подлежащее, а здесь вдруг исчезает.", "ok": true, "then": "Эмре: «İşte fark bu: tutarsızlık.» Приём виден не в самом пассиве, а в том, что актив вдруг сменился пассивом." },
+                  { "tr": "\"Projenin iki yıl içinde tamamlanması bekleniyor.\"", "ru": "«Ожидается, что проект завершат за два года».", "ok": false, "then": "Это обычная нейтральная формулировка выпуска. Ищи место, где деятель был — и вдруг исчез: *çözümler üretilecek*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Подлежащее в тексте газеты А", "unit": "предл.", "hint": "Мэрия — подлежащее во всех хороших новостях; в единственной проблемной фразе подлежащего нет.", "items": [["Мэрия делает хорошее", 6, "kazandırıyor, açıyor, dikiyor…"], ["Пассив о проблемах", 1, "çözümler üretilecek"], ["Цитаты специалистов", 1, "uzmanlarca, без имён"]] } },
+            { "quirk": "*Tutarsızlık* — «непоследовательность». Противоположность — *tutarlılık*." }
+          ]
+        },
+        {
+          "time": "Akşam · Blog yazısı",
+          "title": "Сравнительный анализ",
+          "caption": "Ты пишешь заключительный абзац для поста Эмре.",
+          "blocks": [
+            { "b": { "who": "Emre", "ava": "EM", "tr": "Sonuç paragrafında kimseyi suçlama; teknikleri göster, okur kendisi karar versin.", "ru": "В заключении никого не обвиняй; покажи приёмы, а читатель пусть решает сам." } },
+            { "choice": {
+                "q": "Какой финальный абзац лучше?",
+                "opts": [
+                  { "tr": "Sonuç olarak üç gazete aynı olguyu veriyor: otopark kaldırılacak, yerine park yapılacak. A, olumlu kelimeler ve sorunlu kısımda edilgen yapı kullanıyor; B, yıkımı ve esnafı manşete taşıyor; C ise iki tarafa da yer veriyor. Hangisine inanacağınızı değil, nasıl okuyacağınızı seçin.", "ru": "В итоге три газеты дают один и тот же факт: парковку уберут, на её месте сделают парк. А использует позитивные слова и пассив в проблемной части; Б выносит в заголовок снос и торговцев; а C даёт место обеим сторонам. Выбирайте не чему верить, а как читать.", "ok": true, "then": "Эмре публикует и пишет: «Son cümle viral olur.» Факт, приёмы каждой газеты и вывод без обвинений." },
+                  { "tr": "A gazetesi yalan söylüyor, B haklı.", "ru": "Газета А врёт, Б права.", "ok": false, "then": "Это мнение, а не анализ, — и А не врёт, а подаёт выборочно. Покажи приёмы и оставь вывод читателю." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "kaldırılmasıyla", "ru": "с тем, что (её) уберут", "parts": [["kaldır", "убирать", "корень"], ["ıl", "быть", "страдательный"], ["ma", "-ние", "имя действия"], ["sı", "её", "принадлежность"], ["yla", "с", "творительный"]] } },
+            { "quirk": "*Manşete taşımak* — «вынести на первую полосу», дословно «поднять в главный заголовок»." }
+          ]
+        }
+      ],
+      "end": "Ты отличил выпуск новостей от разговорного шоу, понял, что пассив сам по себе не трюк — трюк в непоследовательности, — и написал заключение, которое показывает приёмы и оставляет вывод читателю.",
+      "goals": [
+        ["Bültende olgular var; programcı ise yorum yapıyor.", "В выпуске — факты, а ведущий комментирует."],
+        ["Edilgen her zaman saklamak demek değil.", "Пассив не всегда значит «скрыть»."],
+        ["Belediye burada birden kayboluyor.", "Мэрия здесь вдруг исчезает."],
+        ["B, yıkımı manşete taşıyor.", "Б выносит снос в заголовок."],
+        ["C iki tarafa da yer veriyor.", "C даёт место обеим сторонам."],
+        ["Hangisine inanacağınızı değil, nasıl okuyacağınızı seçin.", "Выбирайте не чему верить, а как читать."]
+      ],
+      "words": [
+        ["haber bülteni", "выпуск новостей"],
+        ["spiker", "диктор"],
+        ["yorum programı", "разговорное шоу"],
+        ["tarafsız", "нейтральный"],
+        ["taraf", "сторона"],
+        ["talep etmek", "требовать"],
+        ["planlanmak", "планироваться"],
+        ["küçümsemek", "пренебрегать"],
+        ["ton", "тон"],
+        ["tutarsızlık", "непоследовательность"],
+        ["suçlamak", "обвинять"],
+        ["yer vermek", "давать место"],
+        ["manşete taşımak", "вынести в заголовок"],
+        ["analiz", "анализ"]
+      ],
+      "yasiz": {
+        "tr": "Bir haberin taraflı olduğunu nasıl anlarsın?",
+        "ru": "Как ты понимаешь, что новость пристрастна?",
+        "model": "Önce kelimelere bakarım: \"yıkım\" mı, \"dönüşüm\" mü? Sonra kimin konuştuğuna: tek bir taraf mı var? Kaynaklar da \"bazı çevreler\" gibiyse dikkatli olurum."
+      },
+      "grammar": {
+        "title": "Анализ без обвинений",
+        "viz": [
+          { "type": "steps", "title": "Сравнительный абзац", "steps": [
+            { "label": "Общий факт", "tr": "Üç gazete aynı olguyu veriyor.", "hl": "aynı olguyu", "ru": "Три газеты дают один факт.", "note": "Начни с общего." },
+            { "label": "Приём А", "tr": "A, sorunlu kısımda edilgen yapı kullanıyor.", "hl": "edilgen", "ru": "А использует пассив в проблемной части.", "note": "Залог." },
+            { "label": "Приём Б", "tr": "B, yıkımı manşete taşıyor.", "hl": "manşete taşıyor", "ru": "Б выносит снос в заголовок.", "note": "Порядок и слова." },
+            { "label": "Вывод", "tr": "Okur nasıl okuyacağını seçsin.", "hl": "seçsin", "ru": "Пусть читатель выбирает, как читать.", "note": "Без обвинений." }
+          ] },
+          { "type": "flow", "title": "Новость или комментарий?", "start": "q", "nodes": {
+            "q": { "q": "Что ты слышишь?", "opts": [{ "label": "Дата и цифры", "to": "olgu" }, { "label": "Оценочные слова", "to": "yorum" }, { "label": "Пассив в выпуске", "to": "notr" }, { "label": "Насмешка", "to": "ton" }] },
+            "olgu": { "tr": "Çalışmalar Haziran'da başlayacak.", "ru": "Работы начнутся в июне.", "note": "Новость." },
+            "yorum": { "tr": "Ve işte sonunda!", "ru": "И вот наконец-то!", "note": "Комментарий." },
+            "notr": { "tr": "Başlaması planlanıyor.", "ru": "Планируется начать.", "note": "Нейтрально." },
+            "ton": { "tr": "Biraz yürümeyi öğrensinler.", "ru": "Пусть научатся ходить.", "note": "Тон, мнение." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Kafe", "seconds": 60,
+        "situation": "Эмре спрашивает, чем выпуск новостей отличался от шоу.",
+        "goal": "Отличить факт от комментария и объяснить роль пассива.",
+        "steps": ["Назови факты из выпуска.", "Назови оценочные слова шоу.", "Скажи, когда пассив нейтрален.", "Скажи, когда он прячет."],
+        "model": [
+          ["Emre", "İki yayın arasında ne fark vardı?", "Какая разница была между эфирами?"],
+          ["Sen", "Bültende tarih, süre ve esnafın talebi vardı; yani olgular.", "В выпуске были дата, срок и требование торговцев — то есть факты."],
+          ["Sen", "Programcı ise \"sonunda\", \"beton yerine çiçek\" diyerek yorum yaptı.", "А ведущий комментировал: «наконец-то», «цветы вместо бетона»."],
+          ["Emre", "Edilgen yapılar?", "А пассив?"],
+          ["Sen", "Bültende tarafsızdı: \"başlaması planlanıyor\".", "В выпуске он нейтральный: «планируется начать»."],
+          ["Sen", "Ama A gazetesinde belediye sorunlu kısımda birden kayboluyor.", "А в газете А мэрия вдруг исчезает именно в проблемной части."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Анализ подачи", "items": [["olgu ≠ yorum", "жанр"], ["edilgen: nötr / saklayan", "пассив"], ["tutarsızlık", "приём"], ["nasıl okuyacağınızı seçin", "вывод"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по двум эфирам?",
+          "items": [
+            { "id": "1", "statement": "Yıkım çalışmalarının Haziran'da başlaması planlanıyor.", "answer": true, "explanation": "«…Haziran'da başlaması planlanıyor.»" },
+            { "id": "2", "statement": "Projenin beş yılda bitmesi bekleniyor.", "answer": false, "explanation": "«…iki yıl içinde tamamlanması bekleniyor.»" },
+            { "id": "3", "statement": "Esnaf geçici otopark istiyor.", "answer": true, "explanation": "«Bölge esnafı, geçici otopark talep ediyor.»" },
+            { "id": "4", "statement": "Programcı tarafsız bir dille konuşuyor.", "answer": false, "explanation": "«Ve işte sonunda!», «beton yerine çiçek» — это оценка." }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши абзац (4–5 предложений), сравнивающий две публикации об одном событии: общий факт и по одному приёму у каждой.",
+          "items": [
+            { "id": "1", "task": "İki haberi karşılaştıran bir paragraf yazın.", "model": "İki haber de aynı olguyu veriyor: Kızılay'daki otopark kaldırılacak. A gazetesi olumlu kelimeler seçiyor ve sorunlu kısımda edilgen yapı kullanıyor; kim çözüm üretecek, belli değil. B gazetesi ise yıkımı ve esnafın tepkisini manşete taşıyor. Biri faydayı, diğeri bedeli öne çıkarıyor; oysa olgu aynı.", "answer": "İki haber de aynı olguyu veriyor: Kızılay'daki otopark kaldırılacak. A gazetesi olumlu kelimeler seçiyor ve sorunlu kısımda edilgen yapı kullanıyor; kim çözüm üretecek, belli değil. B gazetesi ise yıkımı ve esnafın tepkisini manşete taşıyor. Biri faydayı, diğeri bedeli öne çıkarıyor; oysa olgu aynı.", "explanation": "Общий факт, два приёма, oysa в выводе." }
+          ]
+        }
+      ]
+    }
+  ]
+}
