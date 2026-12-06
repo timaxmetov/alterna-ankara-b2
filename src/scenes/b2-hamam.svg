@@ -1,0 +1,23 @@
+<svg viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#f4eef0"/>
+  <path d="M0 210 h90 v-30 h40 v30 h90 v-30 h40 v30 h90 v-30 h40 v30 h1300 v40 H0z" fill="#e2d6da"/>
+  <rect x="0" y="520" width="1280" height="200" fill="#e0d2d6"/>
+  <g class="an-pop">
+    <rect x="380" y="300" width="230" height="220" fill="#f7f1e8"/>
+    <rect x="360" y="250" width="270" height="70" fill="#ffffff"/>
+    <path d="M350 250 l145 -70 145 70z" fill="#7b3a52"/>
+    <g fill="#7b3a52" opacity=".85"><rect x="385" y="268" width="36" height="40"/><rect x="440" y="268" width="36" height="40"/><rect x="495" y="268" width="36" height="40"/><rect x="550" y="268" width="36" height="40"/></g>
+    <rect x="465" y="420" width="60" height="100" fill="#8a5a3c"/>
+    <rect x="650" y="320" width="200" height="200" fill="#efe3d0"/>
+    <rect x="635" y="270" width="230" height="64" fill="#ffffff"/>
+    <path d="M625 270 l125 -60 125 60z" fill="#9b5a6f"/>
+    <g fill="#9b5a6f" opacity=".85"><rect x="660" y="286" width="34" height="36"/><rect x="733" y="286" width="34" height="36"/><rect x="806" y="286" width="34" height="36"/></g>
+    <g stroke="#8a5a3c" stroke-width="5"><path d="M380 320 v200 M610 320 v200 M650 334 v186 M850 334 v186"/></g>
+  </g>
+  <g class="an-bob">
+    <path d="M1010 330 h70 c-6 30 -22 46 -22 70 c0 26 18 40 22 76 h-70 c4 -36 22 -50 22 -76 c0 -24 -16 -40 -22 -70z" fill="#ffffff"/>
+    <path d="M1018 360 h54 c-5 18 -14 28 -14 40 c0 22 14 34 18 66 h-62 c4 -32 18 -44 18 -66 c0 -12 -9 -22 -14 -40z" fill="#b5523b"/>
+    <ellipse cx="1045" cy="486" rx="70" ry="12" fill="#ffffff"/>
+  </g>
+  <g class="an-drift"><circle cx="200" cy="330" r="50" fill="#f2c14e"/></g>
+</svg>

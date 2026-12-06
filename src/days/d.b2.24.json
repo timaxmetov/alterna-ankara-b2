@@ -1,0 +1,1174 @@
+{
+  "id": "d.b2.24",
+  "day": 24,
+  "title_ru": "Чай в Хамамёню и старая Анкара",
+  "title_tr": "Hamamönü'nde çay ve eski Ankara",
+  "place_ru": "Хамамёню и крепость, Алтындаг",
+  "place_tr": "Hamamönü ve Ankara Kalesi, Altındağ",
+  "can_do": "Я могу обсуждать спорную тему, признавая противоположную позицию.",
+  "design": {
+    "name": "b2-hamam",
+    "accent": "#7b3a52"
+  },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Воскресенье в Хамамёню: белые дома с деревянными эркерами, чайный сад у старой бани XV века. Дениз смотрит на улицу и вздыхает: «Güzel, ama sanki film seti.» Ты не согласен. Или согласен? Спор начинается со второго стакана чая.",
+      "can_do": "Я могу понять текст о реставрации и спорить, признавая чужую правоту.",
+      "opener": {
+        "skills": [
+          "Прочитать текст о реставрации",
+          "Признать довод собеседника",
+          "Сформулировать свою позицию"
+        ],
+        "grammar": [
+          "-DIğI halde: хотя",
+          "-mAsInA rağmen: несмотря на",
+          "artık и sanki"
+        ],
+        "words": [
+          "реставрация и реконструкция",
+          "наследие",
+          "жители и туристы"
+        ]
+      },
+      "prep": {
+        "q": "Что видишь в старом квартале? Нажми на знакомые слова.",
+        "chips": [
+          "ahşap",
+          "cumba",
+          "hamam",
+          "restorasyon",
+          "turist",
+          "komşu"
+        ]
+      },
+      "culture": "Квартал назван по бане Караджабей XV века: *hamam önü* — «перед баней». Старые анкарские дома строили из дерева и сырцового кирпича, с выступающим эркером — [[cumba|эркер, выступающая комната]]. Реставрацию квартала одни хвалят, другие называют декорацией. Спор о ней — классика городской дискуссии.",
+      "chapters": [
+        {
+          "time": "Pazar 11:00 · Bilgi panosu",
+          "title": "Табличка у бани",
+          "caption": "Ты читаешь вслух текст муниципалитета.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Pano",
+                "ava": "PN",
+                "tr": "Restorasyon çalışmaları kapsamında sokak dokusu korunmuş, harap durumdaki evler aslına uygun olarak yeniden inşa edilmiştir.",
+                "ru": "В рамках реставрационных работ сохранена структура улиц, а разрушенные дома восстановлены в соответствии с оригиналом."
+              }
+            },
+            {
+              "b": {
+                "who": "Deniz",
+                "ava": "ED",
+                "tr": "\"Aslına uygun\" diyorlar, ama çoğu sıfırdan yapılmış. Artık eski değil; sanki eski gibi.",
+                "ru": "Пишут «в соответствии с оригиналом», но большинство построено с нуля. Это уже не старое; это как будто старое."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как ответить, не отмахиваясь от её довода?",
+                "opts": [
+                  {
+                    "tr": "Haklısın, evlerin çoğu yeniden yapılmış. Ama yıkılmak üzere olduklarını düşünürsen, en azından sokağın dokusu kurtarılmış.",
+                    "ru": "Ты права, большинство домов построено заново. Но если учесть, что они были на грани разрушения, по крайней мере структура улицы спасена.",
+                    "ok": true,
+                    "then": "Дениз задумывается: «Peki, o kadarı doğru.» Ты сначала признал её правоту, а потом добавил свой довод — спор стал разговором."
+                  },
+                  {
+                    "tr": "Hayır, çok güzel olmuş, abartıyorsun.",
+                    "ru": "Нет, получилось очень красиво, ты преувеличиваешь.",
+                    "ok": false,
+                    "then": "Ты отмёл довод, а не ответил на него. Сначала признай: *haklısın, … yeniden yapılmış*, — потом добавь своё: *ama en azından…*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Насколько вмешались в здание",
+                "left": "минимально",
+                "right": "полностью",
+                "items": [
+                  {
+                    "tr": "koruma",
+                    "ru": "консервация",
+                    "pos": 6,
+                    "note": "Остановить разрушение."
+                  },
+                  {
+                    "tr": "onarım",
+                    "ru": "ремонт",
+                    "pos": 34,
+                    "note": "Заменить повреждённое."
+                  },
+                  {
+                    "tr": "restorasyon",
+                    "ru": "реставрация",
+                    "pos": 64,
+                    "note": "Вернуть исторический облик."
+                  },
+                  {
+                    "tr": "rekonstrüksiyon",
+                    "ru": "воссоздание",
+                    "pos": 96,
+                    "note": "Построить заново по образцу."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "artık и sanki",
+                "text": "[[artık eski değil|уже не старое]] — состояние изменилось. [[sanki eski gibi|будто старое]] — сходство без сути. Вместе они дают иронию.",
+                "ex": [
+                  [
+                    "Artık burada kimse oturmuyor.",
+                    "Здесь больше никто не живёт."
+                  ],
+                  [
+                    "Sokak sanki bir müze gibi.",
+                    "Улица — будто музей."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Aslına uygun* — «соответствующий оригиналу». Главное слово в спорах о реставрации: каждый понимает его по-своему."
+            }
+          ]
+        },
+        {
+          "time": "11:40 · Necmiye Teyze'nin kapısı",
+          "title": "Голос жительницы",
+          "caption": "Пожилая соседка продаёт вязаные носки у двери.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Necmiye Teyze",
+                "ava": "NT",
+                "tr": "Elli yıldır bu sokaktayım. Evler güzelleşti, artık turist geliyor; buna rağmen eski komşularımın çoğu taşındı.",
+                "ru": "Пятьдесят лет я на этой улице. Дома похорошели, теперь приезжают туристы; и всё же большинство моих старых соседей переехали."
+              }
+            },
+            {
+              "b": {
+                "who": "Necmiye Teyze",
+                "ava": "NT",
+                "tr": "Karşıdaki ev yenilendiği halde içinde kimse oturmuyor; hafta sonu kafe, hafta içi kapalı.",
+                "ru": "Дом напротив обновили, но в нём никто не живёт: по выходным кафе, в будни закрыто."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как отреагировать?",
+                "opts": [
+                  {
+                    "tr": "Yani evler kurtarılmasına rağmen mahalle hayatı kaybolmuş. Bu çok üzücü.",
+                    "ru": "То есть, несмотря на то что дома спасли, жизнь квартала пропала. Это очень грустно.",
+                    "ok": true,
+                    "then": "Некмие-тейзе кивает: «İşte öyle, evladım.» Ты одной фразой связал её два наблюдения — *rağmen* показал главный парадокс."
+                  },
+                  {
+                    "tr": "Ama turistler para getiriyor, iyi bir şey.",
+                    "ru": "Но туристы приносят деньги, это хорошо.",
+                    "ok": false,
+                    "then": "Может быть, но она говорила о соседях, а не о деньгах. Сначала покажи, что услышал: *evler kurtarılmasına rağmen mahalle hayatı kaybolmuş*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Улица Некмие-тейзе: 20 домов сегодня",
+                "unit": "домов",
+                "hint": "Жилых домов меньше трети — квартал живёт по выходным.",
+                "items": [
+                  [
+                    "Кафе и сувениры",
+                    9,
+                    "Открыты в основном по выходным."
+                  ],
+                  [
+                    "Живут семьи",
+                    6,
+                    "Почти все — старые жители."
+                  ],
+                  [
+                    "Пустуют",
+                    5,
+                    "Ждут арендатора."
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "хотя: -DIğI halde",
+                "text": "[[yenilendiği halde|хотя его обновили]] — факт и неожиданное следствие. Похоже на *-mAsInA rağmen*, но острее подчёркивает противоречие.",
+                "ex": [
+                  [
+                    "Ev yenilendiği halde boş duruyor.",
+                    "Хотя дом обновили, он пустует."
+                  ],
+                  [
+                    "Turist çok olduğu halde dükkânlar hafta içi kapalı.",
+                    "Хотя туристов много, в будни магазины закрыты."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Evladım* — «дитя моё». Так пожилые обращаются к младшим — тепло, а не свысока."
+            }
+          ]
+        },
+        {
+          "time": "12:15 · Çay bahçesi",
+          "title": "Твоя позиция",
+          "caption": "Третий стакан чая, спор подходит к выводу.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Deniz",
+                "ava": "ED",
+                "tr": "Peki sen ne düşünüyorsun? Restorasyon iyi mi, kötü mü?",
+                "ru": "Ну а ты что думаешь? Реставрация — это хорошо или плохо?"
+              }
+            },
+            {
+              "choice": {
+                "q": "Как сформулировать позицию с уступкой?",
+                "opts": [
+                  {
+                    "tr": "Evlerin çoğu yeniden yapıldığı halde, restorasyon olmasaydı bu sokak artık olmayacaktı. Yine de mahalle hayatını korumadan yapılan restorasyon yarım kalıyor.",
+                    "ru": "Хотя большинство домов построено заново, без реставрации этой улицы уже не было бы. И всё же реставрация, которая не сохраняет жизнь квартала, остаётся половинчатой.",
+                    "ok": true,
+                    "then": "Уступка, позиция и оговорка. Дениз поднимает стакан: «Buna itiraz edemem.»"
+                  },
+                  {
+                    "tr": "Bence iyi. Bitti.",
+                    "ru": "По-моему, хорошо. Всё.",
+                    "ok": false,
+                    "then": "Позиция без уступки не убеждает того, кто думает иначе. Признай довод Дениз и добавь свой: *… yapıldığı halde…; yine de…*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "yenilendiği",
+                "ru": "то, что его обновили",
+                "parts": [
+                  [
+                    "yeni",
+                    "новый",
+                    "корень"
+                  ],
+                  [
+                    "le",
+                    "делать",
+                    "глагол из имени"
+                  ],
+                  [
+                    "n",
+                    "быть",
+                    "страдательный"
+                  ],
+                  [
+                    "diğ",
+                    "то, что",
+                    "причастие -DIk"
+                  ],
+                  [
+                    "i",
+                    "его",
+                    "принадлежность"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Yine de* — «и всё же». Лучшее слово, чтобы после уступки вернуться к своей мысли."
+            }
+          ]
+        }
+      ],
+      "end": "Ты прочитал официальный текст и услышал два живых голоса: Дениз, которой квартал кажется декорацией, и Некмие-тейзе, у которой уехали соседи. Твоя позиция прозвучала с уступкой: дома спасли, а жизнь квартала — нет. Во второй части — радиодебаты, чай в управе и твой абзац.",
+      "goals": [
+        [
+          "Haklısın, evlerin çoğu yeniden yapılmış.",
+          "Ты права, большинство домов построено заново."
+        ],
+        [
+          "En azından sokağın dokusu kurtarılmış.",
+          "По крайней мере структура улицы спасена."
+        ],
+        [
+          "Artık eski değil; sanki eski gibi.",
+          "Это уже не старое; это будто старое."
+        ],
+        [
+          "Ev yenilendiği halde içinde kimse oturmuyor.",
+          "Хотя дом обновили, в нём никто не живёт."
+        ],
+        [
+          "Evler kurtarılmasına rağmen mahalle hayatı kaybolmuş.",
+          "Несмотря на то что дома спасли, жизнь квартала пропала."
+        ],
+        [
+          "Yine de mahalle hayatını korumak gerek.",
+          "И всё же нужно сохранить жизнь квартала."
+        ]
+      ],
+      "words": [
+        [
+          "restorasyon",
+          "реставрация"
+        ],
+        [
+          "rekonstrüksiyon",
+          "воссоздание"
+        ],
+        [
+          "aslına uygun",
+          "соответствующий оригиналу"
+        ],
+        [
+          "harap",
+          "разрушенный"
+        ],
+        [
+          "sokak dokusu",
+          "структура улиц"
+        ],
+        [
+          "cumba",
+          "эркер"
+        ],
+        [
+          "ahşap",
+          "деревянный"
+        ],
+        [
+          "kerpiç",
+          "сырцовый кирпич"
+        ],
+        [
+          "miras",
+          "наследие"
+        ],
+        [
+          "sıfırdan",
+          "с нуля"
+        ],
+        [
+          "taşınmak",
+          "переезжать"
+        ],
+        [
+          "mahalle hayatı",
+          "жизнь квартала"
+        ],
+        [
+          "kurtarmak",
+          "спасать"
+        ],
+        [
+          "yine de",
+          "и всё же"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Senin şehrinde restore edilen bir yer var mı? Beğeniyor musun?",
+        "ru": "В твоём городе есть отреставрированное место? Тебе нравится?",
+        "model": "Var, eski bir çarşı. Çok güzel restore edildiği halde fiyatlar yükseldiği için artık oraya sadece turistler gidiyor."
+      },
+      "grammar": {
+        "title": "Уступка в полную силу",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Позиция с уступкой",
+            "steps": [
+              {
+                "label": "Признай",
+                "tr": "Haklısın, evlerin çoğu yeniden yapılmış.",
+                "hl": "Haklısın",
+                "ru": "Ты права, большинство домов построено заново.",
+                "note": "Сначала — чужая правота."
+              },
+              {
+                "label": "Уступи",
+                "tr": "Yeniden yapıldığı halde sokak kurtarıldı.",
+                "hl": "yapıldığı halde",
+                "ru": "Хотя их построили заново, улица спасена.",
+                "note": "-DIğI halde."
+              },
+              {
+                "label": "Позиция",
+                "tr": "Restorasyon olmasaydı bu sokak artık olmayacaktı.",
+                "hl": "olmasaydı",
+                "ru": "Без реставрации этой улицы уже не было бы.",
+                "note": "Нереальное условие."
+              },
+              {
+                "label": "Оговорка",
+                "tr": "Yine de mahalle hayatı korunmalı.",
+                "hl": "Yine de",
+                "ru": "И всё же жизнь квартала нужно сохранить.",
+                "note": "yine de — возврат к мысли."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Какая уступка нужна?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Что ты признаёшь?",
+                "opts": [
+                  {
+                    "label": "Факт-противоречие",
+                    "to": "halde"
+                  },
+                  {
+                    "label": "Действие, вопреки которому",
+                    "to": "ragmen"
+                  },
+                  {
+                    "label": "Целую мысль собеседника",
+                    "to": "hakli"
+                  },
+                  {
+                    "label": "После уступки — своё",
+                    "to": "yine"
+                  }
+                ]
+              },
+              "halde": {
+                "tr": "Yenilendiği halde boş duruyor.",
+                "ru": "Хотя обновили, пустует.",
+                "note": "-DIğI halde."
+              },
+              "ragmen": {
+                "tr": "Kurtarılmasına rağmen mahalle boşaldı.",
+                "ru": "Несмотря на спасение, квартал опустел.",
+                "note": "-mAsInA rağmen."
+              },
+              "hakli": {
+                "tr": "Bu konuda haklısın.",
+                "ru": "В этом ты права.",
+                "note": "Признание целиком."
+              },
+              "yine": {
+                "tr": "Yine de bence gerekliydi.",
+                "ru": "И всё же, по-моему, это было нужно.",
+                "note": "yine de."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Çay bahçesi",
+        "seconds": 60,
+        "situation": "Дениз считает квартал декорацией и ждёт твоего мнения.",
+        "goal": "Признать её довод, сказать свою позицию и оговорку.",
+        "steps": [
+          "Признай её правоту.",
+          "Уступи через halde или rağmen.",
+          "Скажи свою позицию.",
+          "Добавь оговорку через yine de."
+        ],
+        "model": [
+          [
+            "Deniz",
+            "Burası bence bir film seti.",
+            "По-моему, это киношная декорация."
+          ],
+          [
+            "Sen",
+            "Haklısın, evlerin çoğu sıfırdan yapılmış.",
+            "Ты права, большинство домов построено с нуля."
+          ],
+          [
+            "Sen",
+            "Yeniden yapıldığı halde sokağın dokusu korunmuş.",
+            "Хотя их построили заново, структура улицы сохранена."
+          ],
+          [
+            "Sen",
+            "Restorasyon olmasaydı burası artık olmayacaktı.",
+            "Без реставрации этого места уже не было бы."
+          ],
+          [
+            "Deniz",
+            "Ama komşular gitti.",
+            "Но соседи уехали."
+          ],
+          [
+            "Sen",
+            "Evet. Yine de çözüm restorasyonu durdurmak değil, insanları tutmak.",
+            "Да. И всё же решение — не остановить реставрацию, а удержать людей."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Спор о реставрации",
+          "items": [
+            [
+              "Haklısın, …",
+              "признать"
+            ],
+            [
+              "… yapıldığı halde …",
+              "уступка"
+            ],
+            [
+              "… olmasaydı … olmayacaktı.",
+              "позиция"
+            ],
+            [
+              "Yine de …",
+              "оговорка"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "write",
+          "rubric": "Yazalım.",
+          "type": "custom",
+          "difficulty": 3,
+          "instruction": "Напиши 3–4 предложения: признай довод «квартал стал декорацией», уступи и скажи свою позицию.",
+          "items": [
+            {
+              "id": "1",
+              "task": "\"Hamamönü bir film setine döndü\" görüşüne cevap yazın.",
+              "model": "Bu görüşte haklılık payı var: evlerin çoğu sıfırdan yapıldı. Yeniden yapıldığı halde sokağın dokusu korundu. Restorasyon olmasaydı bu mahalle artık olmayacaktı. Yine de eski komşuların kalabilmesi için kiralar kontrol edilmeli.",
+              "answer": "Bu görüşte haklılık payı var: evlerin çoğu sıfırdan yapıldı. Yeniden yapıldığı halde sokağın dokusu korundu. Restorasyon olmasaydı bu mahalle artık olmayacaktı. Yine de eski komşuların kalabilmesi için kiralar kontrol edilmeli.",
+              "explanation": "Признание → уступка → позиция → оговорка."
+            }
+          ]
+        },
+        {
+          "kit": "fix",
+          "rubric": "Hatayı düzeltelim.",
+          "type": "custom",
+          "difficulty": 2,
+          "instruction": "В каждом предложении одна ошибка. Напиши исправленный вариант.",
+          "items": [
+            {
+              "id": "1",
+              "task": "Ev yenilendi halde boş duruyor.",
+              "model": "Ev yenilendiği halde boş duruyor.",
+              "answer": "Ev yenilendiği halde boş duruyor.",
+              "explanation": "Перед halde нужно причастие: yenilendiği."
+            },
+            {
+              "id": "2",
+              "task": "Evler kurtarılmaya rağmen mahalle boşaldı.",
+              "model": "Evler kurtarılmasına rağmen mahalle boşaldı.",
+              "answer": "Evler kurtarılmasına rağmen mahalle boşaldı.",
+              "explanation": "-mAsInA rağmen: kurtarılmasına."
+            },
+            {
+              "id": "3",
+              "task": "Restorasyon eleştirildiği rağmen devam etti.",
+              "model": "Restorasyon eleştirilmesine rağmen devam etti.",
+              "answer": "Restorasyon eleştirilmesine rağmen devam etti.",
+              "explanation": "Перед rağmen нужно -mAsInA: eleştirilmesine."
+            },
+            {
+              "id": "4",
+              "task": "Turist çok olmasına halde dükkânlar kapalı.",
+              "model": "Turist çok olduğu halde dükkânlar kapalı.",
+              "answer": "Turist çok olduğu halde dükkânlar kapalı.",
+              "explanation": "halde требует причастия -DIğI: olduğu halde."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "По радио дебаты о старой Анкаре: архитектор-реставратор против историка города. А в понедельник ты зашёл в районную управу у крепости узнать о планах — и тебе сразу налили чай. Вечером — абзац: позиция, уступка, вывод.",
+      "can_do": "Я могу понять две позиции в дебатах и изложить свою письменно с уступкой.",
+      "opener": {
+        "skills": [
+          "Понять две позиции на слух",
+          "Принять чай и задать вопрос",
+          "Написать абзац с уступкой"
+        ],
+        "grammar": [
+          "-mAsInA rağmen в споре",
+          "-DIğI halde в выводе",
+          "artık: новое положение"
+        ],
+        "words": [
+          "дебаты",
+          "управа и планы",
+          "позиция и вывод"
+        ]
+      },
+      "prep": {
+        "q": "Какие доводы бывают в споре о реставрации? Нажми на знакомые слова.",
+        "chips": [
+          "koruma",
+          "turizm",
+          "kira",
+          "özgünlük",
+          "güvenlik",
+          "bellek"
+        ]
+      },
+      "culture": "Если в учреждении тебе предлагают чай, пить его не обязательно, но стакан лучше принять: отказ может прозвучать как «я тороплюсь и не хочу разговаривать». *Çay söyleyeyim mi?* — это приглашение к разговору, а не вопрос о жажде.",
+      "chapters": [
+        {
+          "time": "Pazartesi 08:30 · Radyo tartışması",
+          "title": "Две позиции",
+          "caption": "Архитектор Керем-бей и профессор Айла-ханым в студии.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Mimar Kerem Bey",
+                "ava": "KB",
+                "tr": "Evler harap durumdaydı; bazıları çökmek üzereydi. Eleştirilmesine rağmen restorasyon bu mirası kurtardı.",
+                "ru": "Дома были в аварийном состоянии; некоторые вот-вот рухнули бы. Несмотря на критику, реставрация спасла это наследие."
+              }
+            },
+            {
+              "b": {
+                "who": "Prof. Ayla Hanım",
+                "ava": "AH",
+                "tr": "Binaları kurtardığımız halde belleği kaybettik. Artık sokakta yaşayanlar değil, ziyaret edenler var.",
+                "ru": "Хотя здания мы спасли, память мы потеряли. Теперь на улице не те, кто живёт, а те, кто приходит посмотреть."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как кратко передать позиции?",
+                "opts": [
+                  {
+                    "tr": "Kerem Bey'e göre restorasyon, eleştirilere rağmen yıkılmak üzere olan evleri kurtardı; Ayla Hanım ise binalar kurtarıldığı halde mahallenin belleğinin kaybolduğunu düşünüyor.",
+                    "ru": "По мнению Керема-бея, реставрация, несмотря на критику, спасла дома на грани разрушения; а Айла-ханым считает, что хотя здания спасли, память квартала утрачена.",
+                    "ok": true,
+                    "then": "Обе позиции с источником и с их собственными уступками. Это честный пересказ: ты не выбрал сторону раньше времени."
+                  },
+                  {
+                    "tr": "Kerem Bey haklı, Ayla Hanım nostaljik.",
+                    "ru": "Керем-бей прав, Айла-ханым — ностальгирует.",
+                    "ok": false,
+                    "then": "Это оценка, а не пересказ, и ярлык для профессора. Передай обе позиции: *Kerem Bey'e göre…; Ayla Hanım ise…*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Кто где в споре",
+                "left": "реставрация — спасение",
+                "right": "реставрация — потеря",
+                "items": [
+                  {
+                    "tr": "Kerem Bey",
+                    "ru": "архитектор",
+                    "pos": 12,
+                    "note": "Спасли здания."
+                  },
+                  {
+                    "tr": "Sen",
+                    "ru": "ты",
+                    "pos": 42,
+                    "note": "Спасли, но не до конца."
+                  },
+                  {
+                    "tr": "Necmiye Teyze",
+                    "ru": "жительница",
+                    "pos": 66,
+                    "note": "Красиво, но соседи уехали."
+                  },
+                  {
+                    "tr": "Ayla Hanım",
+                    "ru": "историк",
+                    "pos": 90,
+                    "note": "Потеряли память."
+                  }
+                ]
+              }
+            },
+            {
+              "quirk": "*Bellek* — память места или общества. *Hafıza* — тоже память, но чаще личная: *hafızam zayıf*."
+            }
+          ]
+        },
+        {
+          "time": "Pazartesi 10:00 · Muhtarlık",
+          "title": "Чай в управе",
+          "caption": "Ты зашёл к мухтару квартала у крепости узнать о планах.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Muhtar",
+                "ava": "MH",
+                "tr": "Hoş geldiniz! Oturun, bir çay söyleyeyim.",
+                "ru": "Добро пожаловать! Садитесь, сейчас закажу вам чаю."
+              }
+            },
+            {
+              "choice": {
+                "q": "Что ответить?",
+                "opts": [
+                  {
+                    "tr": "Çok teşekkür ederim, memnuniyetle. Aslında kale içindeki evlerle ilgili birkaç sorum vardı.",
+                    "ru": "Большое спасибо, с удовольствием. Вообще-то у меня есть пара вопросов о домах внутри крепости.",
+                    "ok": true,
+                    "then": "Мухтар улыбается и откидывается на стуле: стакан чая открыл двадцатиминутный разговор. Ты узнал больше, чем было на сайте управы."
+                  },
+                  {
+                    "tr": "Yok, istemem, acelem var. Sadece bir soru soracağım.",
+                    "ru": "Нет, не надо, я тороплюсь. Задам только один вопрос.",
+                    "ok": false,
+                    "then": "Формально вежливо, но звучит как «не хочу разговаривать». Прими стакан — пить не обязательно: *memnuniyetle; birkaç sorum vardı*."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Muhtar",
+                "ava": "MH",
+                "tr": "Kale içinde de çalışmalar sürüyor. Ama bu sefer ev sahiplerinin taşınmaması için onlarla birlikte planlıyoruz.",
+                "ru": "Внутри крепости тоже идут работы. Но на этот раз мы планируем вместе с хозяевами домов, чтобы они не уезжали."
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "kurtarılmasına",
+                "ru": "тому, что (его) спасли",
+                "parts": [
+                  [
+                    "kurtar",
+                    "спасать",
+                    "корень"
+                  ],
+                  [
+                    "ıl",
+                    "быть",
+                    "страдательный"
+                  ],
+                  [
+                    "ma",
+                    "действие",
+                    "отглагольное имя"
+                  ],
+                  [
+                    "sı",
+                    "его",
+                    "принадлежность"
+                  ],
+                  [
+                    "na",
+                    "к",
+                    "дательный"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Muhtar* — выборный староста квартала. К нему идут за справками о месте жительства — и за новостями района."
+            }
+          ]
+        },
+        {
+          "time": "Pazartesi akşamı · Yazma",
+          "title": "Абзац: позиция, уступка, вывод",
+          "caption": "Ты пишешь для форума курсов турецкого.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Deniz",
+                "ava": "ED",
+                "tr": "Karşı görüşü ne kadar güçlü yazarsan, senin görüşün o kadar ikna edici olur.",
+                "ru": "Чем сильнее ты изложишь противоположную позицию, тем убедительнее будет твоя."
+              }
+            },
+            {
+              "choice": {
+                "q": "Какой вывод сильнее?",
+                "opts": [
+                  {
+                    "tr": "Sonuç olarak restorasyon, eleştirilmesine rağmen Hamamönü'nü yok olmaktan kurtardı. Ancak artık asıl soru binaları değil, insanları nasıl koruyacağımızdır.",
+                    "ru": "В итоге реставрация, несмотря на критику, спасла Хамамёню от исчезновения. Но теперь главный вопрос — не как сохранить здания, а как сохранить людей.",
+                    "ok": true,
+                    "then": "Вывод признаёт критику, подтверждает позицию и открывает новый вопрос через *artık*. Дениз: «Bunu forumda tartışırlar.»"
+                  },
+                  {
+                    "tr": "Sonuç olarak herkesin fikri farklı.",
+                    "ru": "В итоге у всех разные мнения.",
+                    "ok": false,
+                    "then": "Это не вывод, а отказ от него. Подтверди позицию с уступкой и сделай шаг дальше: *… rağmen kurtardı. Ancak artık asıl soru…*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Абзац на 180 слов",
+                "unit": "сл.",
+                "hint": "На противоположную позицию — почти столько же слов, сколько на свою.",
+                "items": [
+                  [
+                    "Позиция",
+                    40,
+                    "Одно ясное утверждение."
+                  ],
+                  [
+                    "Противоположная позиция и уступка",
+                    50,
+                    "Сильно и честно."
+                  ],
+                  [
+                    "Доводы",
+                    60,
+                    "Факты: дома, соседи, планы."
+                  ],
+                  [
+                    "Вывод",
+                    30,
+                    "artık + новый вопрос."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*İkna edici* — убедительный. *İkna etmek* — убедить: *seni ikna edemedim mi?*"
+            }
+          ]
+        }
+      ],
+      "end": "Ты пересказал обе стороны дебатов, не встав ни на одну раньше времени, принял чай в управе и узнал о новых планах. Абзац получился с сильной противоположной позицией и выводом, который открывает новый вопрос.",
+      "goals": [
+        [
+          "Eleştirilmesine rağmen restorasyon mirası kurtardı.",
+          "Несмотря на критику, реставрация спасла наследие."
+        ],
+        [
+          "Binaları kurtardığımız halde belleği kaybettik.",
+          "Хотя мы спасли здания, мы потеряли память."
+        ],
+        [
+          "Kerem Bey'e göre…; Ayla Hanım ise…",
+          "По мнению Керема-бея…; а Айла-ханым…"
+        ],
+        [
+          "Çok teşekkür ederim, memnuniyetle.",
+          "Большое спасибо, с удовольствием."
+        ],
+        [
+          "Ev sahiplerinin taşınmaması için onlarla planlıyoruz.",
+          "Планируем вместе с хозяевами, чтобы они не уезжали."
+        ],
+        [
+          "Artık asıl soru insanları nasıl koruyacağımız.",
+          "Теперь главный вопрос — как сохранить людей."
+        ]
+      ],
+      "words": [
+        [
+          "tartışma",
+          "дискуссия, дебаты"
+        ],
+        [
+          "eleştiri",
+          "критика"
+        ],
+        [
+          "çökmek",
+          "рухнуть"
+        ],
+        [
+          "bellek",
+          "память (места)"
+        ],
+        [
+          "ziyaretçi",
+          "посетитель"
+        ],
+        [
+          "özgünlük",
+          "подлинность"
+        ],
+        [
+          "muhtar",
+          "староста квартала"
+        ],
+        [
+          "muhtarlık",
+          "управа квартала"
+        ],
+        [
+          "memnuniyetle",
+          "с удовольствием"
+        ],
+        [
+          "ev sahibi",
+          "хозяин дома"
+        ],
+        [
+          "karşı görüş",
+          "противоположная позиция"
+        ],
+        [
+          "ikna edici",
+          "убедительный"
+        ],
+        [
+          "sonuç olarak",
+          "в итоге"
+        ],
+        [
+          "asıl soru",
+          "главный вопрос"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Bir tartışmada karşı tarafın haklı olduğunu kabul etmek senin için zor mu?",
+        "ru": "Тебе трудно признать в споре правоту другой стороны?",
+        "model": "Eskiden zordu. Artık önce karşı tarafın haklı olduğu noktayı söylüyorum; buna rağmen kendi fikrimi değiştirmiyorsam nedenini açıklıyorum."
+      },
+      "grammar": {
+        "title": "Пересказать спор",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Две позиции в одном абзаце",
+            "steps": [
+              {
+                "label": "Позиция А",
+                "tr": "Kerem Bey'e göre restorasyon mirası kurtardı.",
+                "hl": "Kerem Bey'e göre",
+                "ru": "По мнению Керема-бея, реставрация спасла наследие.",
+                "note": "-A göre — источник."
+              },
+              {
+                "label": "Её уступка",
+                "tr": "Eleştirilmesine rağmen.",
+                "hl": "rağmen",
+                "ru": "Несмотря на критику.",
+                "note": "-mAsInA rağmen."
+              },
+              {
+                "label": "Позиция Б",
+                "tr": "Ayla Hanım ise belleğin kaybolduğunu düşünüyor.",
+                "hl": "ise",
+                "ru": "А Айла-ханым считает, что память утрачена.",
+                "note": "ise — противопоставление тем."
+              },
+              {
+                "label": "Её уступка",
+                "tr": "Binalar kurtarıldığı halde.",
+                "hl": "kurtarıldığı halde",
+                "ru": "Хотя здания спасли.",
+                "note": "-DIğI halde."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Как ответить на чай?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Что ты хочешь?",
+                "opts": [
+                  {
+                    "label": "Принять и поговорить",
+                    "to": "evet"
+                  },
+                  {
+                    "label": "Не пить, но не обидеть",
+                    "to": "su"
+                  },
+                  {
+                    "label": "Правда спешишь",
+                    "to": "acele"
+                  },
+                  {
+                    "label": "Уже выпил много",
+                    "to": "yeter"
+                  }
+                ]
+              },
+              "evet": {
+                "tr": "Memnuniyetle, teşekkür ederim.",
+                "ru": "С удовольствием, спасибо.",
+                "note": "Лучший вариант."
+              },
+              "su": {
+                "tr": "Teşekkürler, bir su alabilirim.",
+                "ru": "Спасибо, я бы выпил воды.",
+                "note": "Отказ без отказа."
+              },
+              "acele": {
+                "tr": "Çok naziksiniz; bugün biraz acelem var, bir dahaki sefere mutlaka.",
+                "ru": "Вы очень любезны; сегодня я немного спешу, в следующий раз обязательно.",
+                "note": "Отказ с обещанием."
+              },
+              "yeter": {
+                "tr": "Sağ olun, az önce içtim.",
+                "ru": "Спасибо, только что пил.",
+                "note": "Вежливая причина."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Muhtarlık",
+        "seconds": 60,
+        "situation": "Мухтар предлагает чай; тебе нужно узнать о планах в крепости.",
+        "goal": "Принять чай, задать вопросы и пересказать спор.",
+        "steps": [
+          "Прими чай вежливо.",
+          "Спроси о планах.",
+          "Перескажи обе позиции спора.",
+          "Спроси его мнение."
+        ],
+        "model": [
+          [
+            "Muhtar",
+            "Hoş geldiniz, bir çay söyleyeyim.",
+            "Добро пожаловать, сейчас закажу чаю."
+          ],
+          [
+            "Sen",
+            "Memnuniyetle, teşekkür ederim.",
+            "С удовольствием, спасибо."
+          ],
+          [
+            "Sen",
+            "Kale içindeki evlerle ilgili planları merak ediyorum.",
+            "Мне интересны планы по домам в крепости."
+          ],
+          [
+            "Muhtar",
+            "Bu sefer ev sahipleriyle birlikte planlıyoruz.",
+            "На этот раз планируем вместе с хозяевами."
+          ],
+          [
+            "Sen",
+            "Radyoda bir mimar, eleştirilere rağmen restorasyonun evleri kurtardığını söyledi; bir tarihçi ise belleğin kaybolduğunu.",
+            "По радио архитектор сказал, что, несмотря на критику, реставрация спасла дома; а историк — что память утрачена."
+          ],
+          [
+            "Sen",
+            "Siz ne düşünüyorsunuz?",
+            "А что вы думаете?"
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Спор и вывод",
+          "items": [
+            [
+              "… göre…; … ise…",
+              "две позиции"
+            ],
+            [
+              "Memnuniyetle.",
+              "чай"
+            ],
+            [
+              "… rağmen kurtardı.",
+              "уступка"
+            ],
+            [
+              "Artık asıl soru…",
+              "вывод"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "listen",
+          "rubric": "Dinleyelim ve işaretleyelim.",
+          "type": "true_false",
+          "difficulty": 2,
+          "instruction": "Верно или нет по радиодебатам и разговору?",
+          "items": [
+            {
+              "id": "1",
+              "statement": "Kerem Bey'e göre bazı evler çökmek üzereydi.",
+              "answer": true,
+              "explanation": "«…bazıları çökmek üzereydi.»"
+            },
+            {
+              "id": "2",
+              "statement": "Ayla Hanım binaların kurtarılmadığını söylüyor.",
+              "answer": false,
+              "explanation": "Она говорит, что здания спасли, но память утрачена."
+            },
+            {
+              "id": "3",
+              "statement": "Kale içinde çalışmalar ev sahipleriyle birlikte planlanıyor.",
+              "answer": true,
+              "explanation": "«…ev sahipleriyle birlikte planlıyoruz.»"
+            },
+            {
+              "id": "4",
+              "statement": "Muhtarlıkta çay teklif edilince reddetmek en kibar cevaptır.",
+              "answer": false,
+              "explanation": "Лучше принять: «Memnuniyetle»."
+            }
+          ]
+        },
+        {
+          "kit": "answer",
+          "rubric": "Soruları cevaplayalım.",
+          "type": "custom",
+          "difficulty": 3,
+          "instruction": "Ответь на вопросы полным предложением, используя уступку.",
+          "items": [
+            {
+              "id": "1",
+              "task": "Kerem Bey restorasyon hakkında ne düşünüyor?",
+              "model": "Kerem Bey'e göre restorasyon, eleştirilmesine rağmen yıkılmak üzere olan evleri kurtardı.",
+              "answer": "Kerem Bey'e göre restorasyon, eleştirilmesine rağmen yıkılmak üzere olan evleri kurtardı.",
+              "explanation": "-A göre + -mAsInA rağmen."
+            },
+            {
+              "id": "2",
+              "task": "Ayla Hanım'ın itirazı ne?",
+              "model": "Ayla Hanım, binalar kurtarıldığı halde mahallenin belleğinin kaybolduğunu düşünüyor.",
+              "answer": "Ayla Hanım, binalar kurtarıldığı halde mahallenin belleğinin kaybolduğunu düşünüyor.",
+              "explanation": "-DIğI halde."
+            },
+            {
+              "id": "3",
+              "task": "Senin sonucun ne?",
+              "model": "Restorasyon eleştirilmesine rağmen mahalleyi kurtardı; ancak artık asıl soru insanları nasıl koruyacağımız.",
+              "answer": "Restorasyon eleştirilmesine rağmen mahalleyi kurtardı; ancak artık asıl soru insanları nasıl koruyacağımız.",
+              "explanation": "Уступка + позиция + новый вопрос с artık."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
