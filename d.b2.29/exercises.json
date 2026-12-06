@@ -1,0 +1,703 @@
+{
+  "topic": "d.b2.29",
+  "exercises": [
+    {
+      "id": "d.b2.29.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Выбери подходящую связку.",
+      "description": "Sorulara cevap verelim.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Нужно назвать причину: «Из-за засухи урожай уменьшился».",
+          "options": [
+            "Kuraklıktan dolayı hasat azaldı.",
+            "Kuraklığa rağmen hasat azaldı.",
+            "Kuraklık oysa hasat azaldı."
+          ],
+          "answer": 0,
+          "explanation": "Причина: -DAn dolayı."
+        },
+        {
+          "id": "2",
+          "prompt": "Нужна уступка: «Хотя дорого, проект продолжается».",
+          "options": [
+            "Pahalı olduğundan dolayı proje devam ediyor.",
+            "Pahalı olmasına rağmen proje devam ediyor.",
+            "Pahalı oysa proje devam ediyor."
+          ],
+          "answer": 1,
+          "explanation": "Уступка: -mAsInA rağmen."
+        },
+        {
+          "id": "3",
+          "prompt": "Нужен контраст ожидания и факта.",
+          "options": [
+            "Panellerin pahalı olduğu sanılıyor; oysa ucuzladı.",
+            "Paneller pahalı olduğundan dolayı ucuzladı.",
+            "Panellere rağmen ucuzladı."
+          ],
+          "answer": 0,
+          "explanation": "oysa сталкивает мнение и факт."
+        },
+        {
+          "id": "4",
+          "prompt": "Самое мягкое начало возражения:",
+          "options": [
+            "Hayır, yanılıyorsun.",
+            "Haklısın; buna rağmen başka bir açıdan bakalım.",
+            "Bu saçma."
+          ],
+          "answer": 1,
+          "explanation": "Сначала уступка, потом возражение."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.29.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь нужную форму.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Depolama ___ dolayı geçiş yavaş.",
+          "answers": [
+            [
+              "sorunundan"
+            ]
+          ],
+          "options": [
+            [
+              "sorunundan",
+              "sorununa",
+              "sorunu"
+            ]
+          ],
+          "explanation": "Перед dolayı — исходный падеж: sorunundan."
+        },
+        {
+          "id": "2",
+          "text": "Pahalı ___ rağmen paneller kendini amorti ediyor.",
+          "answers": [
+            [
+              "olmasına"
+            ]
+          ],
+          "options": [
+            [
+              "olmasına",
+              "olmasından",
+              "olduğu"
+            ]
+          ],
+          "explanation": "Перед rağmen — дательный: olmasına."
+        },
+        {
+          "id": "3",
+          "text": "Herkes pahalı sanıyor; ___ fiyatlar düştü.",
+          "answers": [
+            [
+              "oysa"
+            ]
+          ],
+          "options": [
+            [
+              "oysa",
+              "çünkü",
+              "dolayı"
+            ]
+          ],
+          "explanation": "Контраст мнения и факта: oysa."
+        },
+        {
+          "id": "4",
+          "text": "Haklısın; ___ rağmen beklemek daha pahalı.",
+          "answers": [
+            [
+              "buna"
+            ]
+          ],
+          "options": [
+            [
+              "buna",
+              "bundan",
+              "bu"
+            ]
+          ],
+          "explanation": "buna rağmen — несмотря на это."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.29.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "maliyet",
+          "options": [
+            "ветряк",
+            "стоимость, издержки",
+            "несмотря на то что",
+            "Из-за проблемы хранения переход медленный."
+          ],
+          "answer": 1,
+          "explanation": "maliyet — стоимость, издержки"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "kömür",
+          "options": [
+            "уголь",
+            "а между тем",
+            "Ты прав, переход дорогой.",
+            "хранение"
+          ],
+          "answer": 0,
+          "explanation": "kömür — уголь"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "güneş santrali",
+          "options": [
+            "Из-за обилия солнечных дней регион подходит.",
+            "ископаемое топливо",
+            "цена (в переносном смысле)",
+            "солнечная электростанция"
+          ],
+          "answer": 3,
+          "explanation": "güneş santrali — солнечная электростанция"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "fosil yakıt",
+          "options": [
+            "ископаемое топливо",
+            "Хотя дорого, окупается.",
+            "из-за",
+            "ветряк"
+          ],
+          "answer": 0,
+          "explanation": "fosil yakıt — ископаемое топливо"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Pahalı olmasına rağmen kendini amorti ediyor.",
+          "options": [
+            "из-за",
+            "Хотя дорого, окупается.",
+            "солнечная электростанция",
+            "возобновляемая энергия"
+          ],
+          "answer": 1,
+          "explanation": "Pahalı olmasına rağmen kendini amorti ediyor. — Хотя дорого, окупается."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.29.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "İklim ve enerji",
+      "description": "Университет ОДТЮ, открытый семинар",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Ama santral kurmak yetmiyor. Güneş battığında elektrik nereden gelecek? Depolama sorunundan dolayı geçiş sanıldığından yavaş.",
+            "ru": "Но построить станцию мало. Откуда возьмётся электричество, когда сядет солнце? Из-за проблемы хранения переход идёт медленнее, чем думают."
+          },
+          "options": [
+            {
+              "tr": "Güneşli gün çok olduğundan dolayı bölge uygun, ama depolama sorunundan dolayı geçiş yavaş.",
+              "ru": "Из-за обилия солнечных дней регион подходит, но из-за проблемы хранения переход медленный."
+            },
+            {
+              "tr": "Konya'da güneş var.",
+              "ru": "В Конье есть солнце.",
+              "hint": "Верно, но это не резюме: потерян минус. Добавь причину с dolayı: depolama sorunundan dolayı geçiş yavaş."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Güneşli gün çok olduğundan dolayı bölge uygun, ama depolama sorunundan dolayı geçiş yavaş. — Из-за обилия солнечных дней регион подходит, но из-за проблемы хранения переход медленный."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Çok yerinde bir soru. Geçişin bedelini kimin ödeyeceği, bugünkü seminerin asıl konusu.",
+            "ru": "Очень уместный вопрос. Кто заплатит цену перехода — главная тема сегодняшнего семинара."
+          },
+          "options": [
+            {
+              "tr": "Haklısın, geçiş maliyetli ve bazı bölgeler için zor olacak. Buna rağmen beklemenin bedeli daha yüksek olabilir.",
+              "ru": "Ты прав, переход дорогой, и некоторым регионам будет трудно. Несмотря на это, цена ожидания может быть выше."
+            },
+            {
+              "tr": "Hayır, yanılıyorsun. Kömür geçmişte kaldı.",
+              "ru": "Нет, ты ошибаешься. Уголь в прошлом.",
+              "hint": "Мерт скрещивает руки: ты отмахнулся от его довода. Сначала уступка: haklısın, geçiş maliyetli; buna rağmen…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Haklısın, geçiş maliyetli ve bazı bölgeler için zor olacak. Buna rağmen beklemenin bedeli daha yüksek olabilir. — Ты прав, переход дорогой, и некоторым регионам будет трудно. Несмотря на это, цена ожидания может быть выше."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Panel ucuzladı, doğru. Oysa şebekeyi yenilemek hâlâ çok pahalı.",
+            "ru": "Панели подешевели, верно. А вот обновить сеть по-прежнему очень дорого."
+          },
+          "options": [
+            {
+              "tr": "Bir yandan paneller ucuzladı; oysa depolama ve şebeke hâlâ pahalı. Asıl tartışma bence orada.",
+              "ru": "С одной стороны, панели подешевели; а между тем хранение и сеть всё ещё дорогие. Главный спор, по-моему, там."
+            },
+            {
+              "tr": "Paneller ucuzladı oysa güzel.",
+              "ru": "Панели подешевели а между тем красиво.",
+              "hint": "Oysa соединяет противоположные факты, а здесь противопоставления нет. Попробуй: paneller ucuzladı; oysa depolama hâlâ pahalı."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bir yandan paneller ucuzladı; oysa depolama ve şebeke hâlâ pahalı. Asıl tartışma bence orada. — С одной стороны, панели подешевели; а между тем хранение и сеть всё ещё дорогие. Главный спор, по-моему, там."
+        }
+      ],
+      "final": {
+        "tr": "Panel ucuzladı, doğru. Oysa şebekeyi yenilemek hâlâ çok pahalı.",
+        "ru": "Панели подешевели, верно. А вот обновить сеть по-прежнему очень дорого."
+      },
+      "character": {
+        "name": "ODTÜ",
+        "role": "Университет ОДТЮ, открытый семинар"
+      }
+    },
+    {
+      "id": "d.b2.29.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Buna rağmen beklemenin bedeli daha yüksek.» — это…",
+          "options": [
+            "уголь",
+            "Из-за обилия солнечных дней регион подходит.",
+            "Несмотря на это, цена ожидания выше.",
+            "солнечная электростанция"
+          ],
+          "answer": 2,
+          "explanation": "Buna rağmen beklemenin bedeli daha yüksek. — Несмотря на это, цена ожидания выше."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Güneşli gün çok olduğundan dolayı bölge uygun.» — это…",
+          "options": [
+            "возобновляемая энергия",
+            "Из-за обилия солнечных дней регион подходит.",
+            "а между тем",
+            "Из-за проблемы хранения переход медленный."
+          ],
+          "answer": 1,
+          "explanation": "Güneşli gün çok olduğundan dolayı bölge uygun. — Из-за обилия солнечных дней регион подходит."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«kendini amorti etmek» — это…",
+          "options": [
+            "стоимость, издержки",
+            "уголь",
+            "окупаться",
+            "хранение"
+          ],
+          "answer": 2,
+          "explanation": "kendini amorti etmek — окупаться"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «хранение»?",
+          "options": [
+            "kömür",
+            "Paneller ucuzladı; oysa şebeke hâlâ pahalı.",
+            "bedel",
+            "depolama"
+          ],
+          "answer": 3,
+          "explanation": "depolama — хранение"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«şebeke» — это…",
+          "options": [
+            "Ты прав, переход дорогой.",
+            "а между тем",
+            "энергосеть",
+            "стоимость, издержки"
+          ],
+          "answer": 2,
+          "explanation": "şebeke — энергосеть"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.29.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини довод соперника с лучшим ответом.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Güneş enerjisi pahalı.",
+              "right": "Pahalı olmasına rağmen kendini amorti ediyor."
+            },
+            {
+              "left": "Rüzgâr her zaman esmez.",
+              "right": "Bu doğru; buna rağmen depolama gelişiyor."
+            },
+            {
+              "left": "Kömür yerli bir kaynak.",
+              "right": "Doğru; oysa güneş de yerli."
+            },
+            {
+              "left": "İnsanlar işsiz kalır.",
+              "right": "Haklısınız; bu yüzden yeni iş alanları planlanmalı."
+            }
+          ],
+          "explanation": "Каждый ответ сначала признаёт довод, потом возражает."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.29.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Ответь на вопросы 1–2 предложениями, используя связку из скобок.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Konya neden güneş enerjisi için uygun? (dolayı)",
+          "model": "Güneşli gün sayısı fazla olduğundan dolayı Konya güneş enerjisi için çok uygun.",
+          "answer": "Güneşli gün sayısı fazla olduğundan dolayı Konya güneş enerjisi için çok uygun.",
+          "explanation": "Причина: -DIğIndAn dolayı."
+        },
+        {
+          "id": "2",
+          "task": "Geçiş pahalıysa neden beklememeliyiz? (rağmen)",
+          "model": "Geçişin pahalı olmasına rağmen beklemenin bedeli daha yüksek olabilir.",
+          "answer": "Geçişin pahalı olmasına rağmen beklemenin bedeli daha yüksek olabilir.",
+          "explanation": "Уступка: -mAsInA rağmen."
+        },
+        {
+          "id": "3",
+          "task": "İnsanlar güneş paneli hakkında ne düşünüyor, gerçek ne? (oysa)",
+          "model": "Çoğu insan panellerin çok pahalı olduğunu düşünüyor; oysa fiyatlar son yıllarda çok düştü.",
+          "answer": "Çoğu insan panellerin çok pahalı olduğunu düşünüyor; oysa fiyatlar son yıllarda çok düştü.",
+          "explanation": "Контраст мнения и факта: oysa."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.29.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Kısacası: geçiş zor, oysa geçişsizlik daha zor.",
+          "options": [
+            "доказательство",
+            "Короче: переход труден, а без него ещё труднее.",
+            "противоположная точка зрения",
+            "Это верно; несмотря на это…"
+          ],
+          "answer": 1,
+          "explanation": "Kısacası: geçiş zor, oysa geçişsizlik daha zor. — Короче: переход труден, а без него ещё труднее."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "yazıya dökmek",
+          "options": [
+            "записать, изложить",
+            "Короче: переход труден, а без него ещё труднее.",
+            "То, что он местный, — преимущество, признаю.",
+            "противоположная точка зрения"
+          ],
+          "answer": 0,
+          "explanation": "yazıya dökmek — записать, изложить"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "bülten",
+          "options": [
+            "возражать",
+            "бюллетень",
+            "А между тем солнце и ветер тоже местные.",
+            "Короче: переход труден, а без него ещё труднее."
+          ],
+          "answer": 1,
+          "explanation": "bülten — бюллетень"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "sonuç",
+          "options": [
+            "противоположная точка зрения",
+            "Короче: переход труден, а без него ещё труднее.",
+            "Это верно; несмотря на это…",
+            "вывод"
+          ],
+          "answer": 3,
+          "explanation": "sonuç — вывод"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Oysa güneş ve rüzgâr da yerli.",
+          "options": [
+            "обоснование",
+            "бюллетень",
+            "Это верно; несмотря на это…",
+            "А между тем солнце и ветер тоже местные."
+          ],
+          "answer": 3,
+          "explanation": "Oysa güneş ve rüzgâr da yerli. — А между тем солнце и ветер тоже местные."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.29.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "İklim ve enerji",
+      "description": "Университет ОДТЮ, открытый семинар",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Yenilenebilir enerji hava durumuna bağlı. Güneş ve rüzgâr her zaman yok.",
+            "ru": "Возобновляемая энергия зависит от погоды. Солнца и ветра бывает не всегда."
+          },
+          "options": [
+            {
+              "tr": "Bu doğru, üretim hava durumuna bağlı. Buna rağmen depolama ve farklı kaynakları birleştirmek bu sorunu azaltıyor.",
+              "ru": "Это верно, выработка зависит от погоды. Несмотря на это, хранение и сочетание разных источников уменьшают проблему."
+            },
+            {
+              "tr": "Hayır, güneş her zaman var.",
+              "ru": "Нет, солнце есть всегда.",
+              "hint": "Керем качает головой: Olgu hatası, puan yok. Признай правду и возрази: bu doğru; buna rağmen…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bu doğru, üretim hava durumuna bağlı. Buna rağmen depolama ve farklı kaynakları birleştirmek bu sorunu azaltıyor. — Это верно, выработка зависит от погоды. Несмотря на это, хранение и сочетание разных источников уменьшают проблему."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Kömür yerli bir kaynak. Kapatırsak enerjide dışa bağımlılık artar.",
+            "ru": "Уголь — местный ресурс. Если закрыть станции, энергетическая зависимость от импорта вырастет."
+          },
+          "options": [
+            {
+              "tr": "Yerli olması önemli bir avantaj, kabul ediyorum. Oysa güneş ve rüzgâr da yerli; üstelik yakıt ithal etmeye gerek yok.",
+              "ru": "То, что он местный, — важное преимущество, признаю. А между тем солнце и ветер тоже местные; к тому же топливо импортировать не нужно."
+            },
+            {
+              "tr": "Bağımlılık önemli değil.",
+              "ru": "Зависимость не важна.",
+              "hint": "Слабо: ты отрицаешь очевидное. Признай и переверни: yerli olması avantaj; oysa güneş de yerli."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Yerli olması önemli bir avantaj, kabul ediyorum. Oysa güneş ve rüzgâr da yerli; üstelik yakıt ithal etmeye gerek yok. — То, что он местный, — важное преимущество, признаю. А между тем солнце и ветер тоже местные; к тому же топливо импортировать не нужно."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Bir dakikanız var. Tez, gerekçe, karşı görüş ve sonuç. Başlayın!",
+            "ru": "У вас минута. Тезис, обоснование, контрдовод и вывод. Начинайте!"
+          },
+          "options": [
+            {
+              "tr": "Kısacası: geçiş zor, oysa geçişsizlik daha zor. Bu yüzden 2035 hedefi gerçekçi ve gerekli.",
+              "ru": "Короче говоря: переход труден, а без перехода — ещё труднее. Поэтому цель 2035 года реалистична и необходима."
+            },
+            {
+              "tr": "Yani… bilmiyorum, belki.",
+              "ru": "То есть… не знаю, может быть.",
+              "hint": "Речь без вывода разваливается. Верни тезис: kısacası…, bu yüzden…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kısacası: geçiş zor, oysa geçişsizlik daha zor. Bu yüzden 2035 hedefi gerçekçi ve gerekli. — Короче говоря: переход труден, а без перехода — ещё труднее. Поэтому цель 2035 года реалистична и необходима."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Konuşman çok iyiydi. Yazıya dökersen kulübün bültenine koyarız: üç yüz kelime yeter.",
+            "ru": "Твоя речь была очень хорошей. Если запишешь, поместим в бюллетень клуба: трёхсот слов хватит."
+          },
+          "options": [
+            {
+              "tr": "Karşı görüşün haklı olduğu bir nokta var: geçiş kısa vadede pahalı ve kömür bölgelerinde iş kaybına yol açabilir. Buna rağmen…",
+              "ru": "Есть пункт, в котором противоположная точка зрения права: переход в краткосрочной перспективе дорог и может привести к потере работы в угольных регионах. Несмотря на это…"
+            },
+            {
+              "tr": "Bazıları kömürün iyi olduğunu düşünüyor ama yanılıyorlar.",
+              "ru": "Некоторые считают, что уголь — это хорошо, но они ошибаются.",
+              "hint": "Это не уступка, а отмахивание. Назови реальный довод соперника и признай его: karşı görüşün haklı olduğu bir nokta var…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Karşı görüşün haklı olduğu bir nokta var: geçiş kısa vadede pahalı ve kömür bölgelerinde iş kaybına yol açabilir. Buna rağmen… — Есть пункт, в котором противоположная точка зрения права: переход в краткосрочной перспективе дорог и может привести к потере работы в угольных регионах. Несмотря на это…"
+        }
+      ],
+      "final": {
+        "tr": "Konuşman çok iyiydi. Yazıya dökersen kulübün bültenine koyarız: üç yüz kelime yeter.",
+        "ru": "Твоя речь была очень хорошей. Если запишешь, поместим в бюллетень клуба: трёхсот слов хватит."
+      },
+      "character": {
+        "name": "ODTÜ",
+        "role": "Университет ОДТЮ, открытый семинар"
+      }
+    },
+    {
+      "id": "d.b2.29.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«dışa bağımlılık» — это…",
+          "options": [
+            "А между тем солнце и ветер тоже местные.",
+            "обоснование",
+            "бюллетень",
+            "зависимость от импорта"
+          ],
+          "answer": 3,
+          "explanation": "dışa bağımlılık — зависимость от импорта"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «к тому же»?",
+          "options": [
+            "yerli kaynak",
+            "üstelik",
+            "yazıya dökmek",
+            "Oysa güneş ve rüzgâr da yerli."
+          ],
+          "answer": 1,
+          "explanation": "üstelik — к тому же"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«İklim krizinden dolayı kuraklık artıyor.» — это…",
+          "options": [
+            "Из-за климатического кризиса засуха усиливается.",
+            "короче говоря",
+            "доказательство",
+            "к тому же"
+          ],
+          "answer": 0,
+          "explanation": "İklim krizinden dolayı kuraklık artıyor. — Из-за климатического кризиса засуха усиливается."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «дебаты»?",
+          "options": [
+            "İklim krizinden dolayı kuraklık artıyor.",
+            "kısacası",
+            "münazara",
+            "Oysa güneş ve rüzgâr da yerli."
+          ],
+          "answer": 2,
+          "explanation": "münazara — дебаты"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«itiraz etmek» — это…",
+          "options": [
+            "А между тем солнце и ветер тоже местные.",
+            "Есть пункт, в котором противоположная сторона права.",
+            "возражать",
+            "короче говоря"
+          ],
+          "answer": 2,
+          "explanation": "itiraz etmek — возражать"
+        }
+      ]
+    }
+  ]
+}

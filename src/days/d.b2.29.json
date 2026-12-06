@@ -1,0 +1,346 @@
+{
+  "id": "d.b2.29",
+  "day": 29,
+  "title_ru": "Климат и энергия",
+  "title_tr": "İklim ve enerji",
+  "place_ru": "Университет ОДТЮ, открытый семинар",
+  "place_tr": "ODTÜ",
+  "can_do": "Я могу вести спор о сложной теме, признавая контрдовод.",
+  "design": { "name": "b2-iklim", "accent": "#7a5f00" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Элиф позвала тебя на открытый семинар в ОДТЮ: «Enerji dönüşümü: kim öder?» На слайде — солнечные поля под Коньей. Тема простая только на первый взгляд: выгодно, но не сразу и не всем.",
+      "can_do": "Я могу назвать причину, признать контрдовод и всё равно возразить.",
+      "opener": {
+        "skills": ["Понять аргумент на семинаре", "Признать чужой довод", "Возразить без резкости"],
+        "grammar": ["-DAn dolayı: из-за", "-mAsInA rağmen: несмотря на", "oysa: а между тем"],
+        "words": ["климат и энергия", "стоимость перехода", "довод и контрдовод"]
+      },
+      "prep": { "q": "Что ты знаешь об энергии? Нажми на знакомые слова.", "chips": ["güneş", "rüzgâr", "kömür", "elektrik", "fatura", "iklim"] },
+      "culture": "В турецком академическом споре ценят вежливую уступку: прежде чем возразить, признают правоту собеседника — [[haklısınız, ama…|вы правы, но…]] или *bu doğru; buna rağmen…*. Резкое «нет» без уступки звучит как личный выпад.",
+      "chapters": [
+        {
+          "time": "Perşembe 15:00 · Kültür ve Kongre Merkezi",
+          "title": "Слайд про Конью",
+          "caption": "Доцент Джерен Аксой показывает карту солнечной Анатолии.",
+          "blocks": [
+            { "b": { "who": "Doç. Dr. Ceren Aksoy", "ava": "CA", "tr": "Konya Karapınar'daki güneş santrali, Avrupa'nın en büyük güneş santrallerinden biri. İç Anadolu, güneşli gün sayısının fazla olmasından dolayı bu iş için çok uygun.", "ru": "Солнечная электростанция в Карапынаре под Коньей — одна из крупнейших в Европе. Центральная Анатолия из-за большого числа солнечных дней очень подходит для этого." } },
+            { "b": { "who": "Doç. Dr. Ceren Aksoy", "ava": "CA", "tr": "Ama santral kurmak yetmiyor. Güneş battığında elektrik nereden gelecek? Depolama sorunundan dolayı geçiş sanıldığından yavaş.", "ru": "Но построить станцию мало. Откуда возьмётся электричество, когда сядет солнце? Из-за проблемы хранения переход идёт медленнее, чем думают." } },
+            { "choice": {
+                "q": "Элиф шепчет: «Özetle?» Как одной фразой передать причину?",
+                "opts": [
+                  { "tr": "Güneşli gün çok olduğundan dolayı bölge uygun, ama depolama sorunundan dolayı geçiş yavaş.", "ru": "Из-за обилия солнечных дней регион подходит, но из-за проблемы хранения переход медленный.", "ok": true, "then": "Элиф показывает большой палец. Две причины, два *dolayı* — и в одной фразе и плюс, и минус." },
+                  { "tr": "Konya'da güneş var.", "ru": "В Конье есть солнце.", "ok": false, "then": "Верно, но это не резюме: потерян минус. Добавь причину с *dolayı*: *depolama sorunundan dolayı geçiş yavaş*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "olmasından dolayı", "ru": "из-за того, что есть", "parts": [["ol", "быть", "корень"], ["ma", "-ние", "имя действия"], ["sı", "его", "принадлежность"], ["ndan", "от", "исходный падеж"], ["dolayı", "из-за", "послелог"]] } },
+            { "note": { "h": "причина: -DAn dolayı", "text": "[[kuraklıktan dolayı|из-за засухи]] — существительное в исходном падеже + *dolayı*. С глаголом: *-mAsIndAn dolayı* или *-DIğIndAn dolayı*. Чуть книжнее, чем *yüzünden* и *için*.", "ex": [["Kuraklıktan dolayı barajlar boşaldı.", "Из-за засухи водохранилища опустели."], ["Maliyeti yüksek olduğundan dolayı proje ertelendi.", "Из-за высокой стоимости проект отложили."]] } },
+            { "quirk": "*Yüzünden* — тоже «из-за», но с упрёком: *senin yüzünden geç kaldık*. Для нейтральной причины на семинаре лучше *dolayı*." }
+          ]
+        },
+        {
+          "time": "15:40 · Soru-cevap",
+          "title": "Возражение Мерта",
+          "caption": "Студент-экономист Мерт берёт микрофон.",
+          "blocks": [
+            { "b": { "who": "Mert", "ava": "MR", "tr": "Hocam, güzel ama pahalı. Kömür santralleri kapanırsa o bölgelerde çalışan insanlar ne olacak?", "ru": "Профессор, это прекрасно, но дорого. Если угольные станции закроются, что будет с людьми, которые работают в тех регионах?" } },
+            { "b": { "who": "Doç. Dr. Ceren Aksoy", "ava": "CA", "tr": "Çok yerinde bir soru. Geçişin bedelini kimin ödeyeceği, bugünkü seminerin asıl konusu.", "ru": "Очень уместный вопрос. Кто заплатит цену перехода — главная тема сегодняшнего семинара." } },
+            { "choice": {
+                "q": "Ты хочешь ответить Мерту. Как начать?",
+                "opts": [
+                  { "tr": "Haklısın, geçiş maliyetli ve bazı bölgeler için zor olacak. Buna rağmen beklemenin bedeli daha yüksek olabilir.", "ru": "Ты прав, переход дорогой, и некоторым регионам будет трудно. Несмотря на это, цена ожидания может быть выше.", "ok": true, "then": "Мерт кивает: «Tamam, onu tartışabiliriz.» Ты признал его довод и только потом возразил — спор остался спором, а не ссорой." },
+                  { "tr": "Hayır, yanılıyorsun. Kömür geçmişte kaldı.", "ru": "Нет, ты ошибаешься. Уголь в прошлом.", "ok": false, "then": "Мерт скрещивает руки: ты отмахнулся от его довода. Сначала уступка: *haklısın, geçiş maliyetli; buna rağmen…*" }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Как звучит возражение", "left": "мягко", "right": "резко",
+                "items": [
+                  { "tr": "Haklısın; buna rağmen…", "ru": "ты прав; несмотря на это…", "pos": 8, "note": "Уступка, потом возражение." },
+                  { "tr": "Bu doğru, ama…", "ru": "это верно, но…", "pos": 28, "note": "Короткая уступка." },
+                  { "tr": "Pek katılmıyorum.", "ru": "не очень согласен", "pos": 62, "note": "Прямо, но вежливо." },
+                  { "tr": "Hayır, yanılıyorsun.", "ru": "нет, ты ошибаешься", "pos": 94, "note": "Звучит как выпад." }
+                ]
+            } },
+            { "note": { "h": "уступка: -mAsInA rağmen", "text": "[[pahalı olmasına rağmen|несмотря на то что дорого]] — имя действия *-mA* + принадлежность + дательный + *rağmen*. С существительным: *her şeye rağmen*. Отдельной фразой: *buna rağmen*.", "ex": [["Pahalı olmasına rağmen paneller on yılda kendini amorti ediyor.", "Хотя панели дорогие, они окупаются за десять лет."], ["Rüzgâr az esmesine rağmen santral çalışıyor.", "Хотя ветер слабый, станция работает."]] } },
+            { "quirk": "*Hocam* — «мой учитель»: так в Турции обращаются к любому преподавателю, от школы до профессора." }
+          ]
+        },
+        {
+          "time": "16:10 · Çay arası",
+          "title": "А между тем",
+          "caption": "В перерыве Элиф продолжает спор с Мертом.",
+          "blocks": [
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Herkes güneş enerjisinin pahalı olduğunu düşünüyor; oysa son on beş yılda panel fiyatları çok düştü.", "ru": "Все думают, что солнечная энергия дорогая; а между тем за последние пятнадцать лет цены на панели сильно упали." } },
+            { "b": { "who": "Mert", "ava": "MR", "tr": "Panel ucuzladı, doğru. Oysa şebekeyi yenilemek hâlâ çok pahalı.", "ru": "Панели подешевели, верно. А вот обновить сеть по-прежнему очень дорого." } },
+            { "choice": {
+                "q": "Как связать два наблюдения через «oysa»?",
+                "opts": [
+                  { "tr": "Bir yandan paneller ucuzladı; oysa depolama ve şebeke hâlâ pahalı. Asıl tartışma bence orada.", "ru": "С одной стороны, панели подешевели; а между тем хранение и сеть всё ещё дорогие. Главный спор, по-моему, там.", "ok": true, "then": "Элиф и Мерт одновременно: «Aynen!» *Oysa* противопоставил ожидание и реальность — и помирил спорщиков." },
+                  { "tr": "Paneller ucuzladı oysa güzel.", "ru": "Панели подешевели а между тем красиво.", "ok": false, "then": "*Oysa* соединяет противоположные факты, а здесь противопоставления нет. Попробуй: *paneller ucuzladı; oysa depolama hâlâ pahalı*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Опрос в зале: главное препятствие", "unit": "чел.", "hint": "Цену назвали чаще всего, но хранение энергии — на втором месте, хотя о нём говорят реже.", "items": [["Стоимость перехода", 18, "Голос Мерта."], ["Хранение энергии", 12, "Тема слайда."], ["Рабочие места", 9, "Угольные регионы."], ["Бюрократия", 5, "Разрешения и сети."]] } },
+            { "quirk": "*Oysa ki* — то же самое, чуть разговорнее. В эссе пиши просто *oysa*." }
+          ]
+        }
+      ],
+      "end": "Ты передал причину через *dolayı*, признал довод Мерта и всё равно возразил через *buna rağmen*, а *oysa* помогло столкнуть ожидание с фактом. Во второй части — дебатный клуб и план текста на 300 слов.",
+      "goals": [
+        ["Güneşli gün çok olduğundan dolayı bölge uygun.", "Из-за обилия солнечных дней регион подходит."],
+        ["Depolama sorunundan dolayı geçiş yavaş.", "Из-за проблемы хранения переход медленный."],
+        ["Haklısın, geçiş maliyetli.", "Ты прав, переход дорогой."],
+        ["Buna rağmen beklemenin bedeli daha yüksek.", "Несмотря на это, цена ожидания выше."],
+        ["Pahalı olmasına rağmen kendini amorti ediyor.", "Хотя дорого, окупается."],
+        ["Paneller ucuzladı; oysa şebeke hâlâ pahalı.", "Панели подешевели, а сеть всё ещё дорогая."]
+      ],
+      "words": [
+        ["iklim değişikliği", "изменение климата"],
+        ["yenilenebilir enerji", "возобновляемая энергия"],
+        ["güneş santrali", "солнечная электростанция"],
+        ["rüzgâr türbini", "ветряк"],
+        ["kömür", "уголь"],
+        ["fosil yakıt", "ископаемое топливо"],
+        ["depolama", "хранение"],
+        ["şebeke", "энергосеть"],
+        ["maliyet", "стоимость, издержки"],
+        ["bedel", "цена (в переносном смысле)"],
+        ["kendini amorti etmek", "окупаться"],
+        ["-dan dolayı", "из-за"],
+        ["-masına rağmen", "несмотря на то что"],
+        ["oysa", "а между тем"]
+      ],
+      "yasiz": {
+        "tr": "Senin şehrinde elektrik daha çok nereden geliyor?",
+        "ru": "Откуда в твоём городе в основном берётся электричество?",
+        "model": "Bildiğim kadarıyla bizde hâlâ çoğunlukla fosil yakıt kullanılıyor; oysa güneş ve rüzgâr potansiyeli çok yüksek. Buna rağmen geçiş yavaş ilerliyor."
+      },
+      "grammar": {
+        "title": "Аргумент с уступкой",
+        "viz": [
+          { "type": "steps", "title": "Аргумент в четыре хода", "steps": [
+            { "label": "Тезис", "tr": "Geçiş hızlanmalı.", "hl": "hızlanmalı", "ru": "Переход надо ускорить.", "note": "Твоя позиция." },
+            { "label": "Причина", "tr": "İklim krizinden dolayı bekleyemeyiz.", "hl": "krizinden dolayı", "ru": "Из-за климатического кризиса ждать нельзя.", "note": "-DAn dolayı." },
+            { "label": "Уступка", "tr": "Pahalı olmasına rağmen…", "hl": "olmasına rağmen", "ru": "Хотя это дорого…", "note": "-mAsInA rağmen." },
+            { "label": "Контраст", "tr": "…oysa beklemek daha pahalı.", "hl": "oysa", "ru": "…а ждать ещё дороже.", "note": "oysa." }
+          ] },
+          { "type": "flow", "title": "Какую связку выбрать?", "start": "q", "nodes": {
+            "q": { "q": "Что ты хочешь сделать?", "opts": [{ "label": "Назвать причину", "to": "dolayi" }, { "label": "Признать минус", "to": "ragmen" }, { "label": "Столкнуть с фактом", "to": "oysa" }, { "label": "Сделать вывод", "to": "sonuc" }] },
+            "dolayi": { "tr": "Kuraklıktan dolayı hasat azaldı.", "ru": "Из-за засухи урожай уменьшился.", "note": "-DAn dolayı." },
+            "ragmen": { "tr": "Pahalı olmasına rağmen yatırım yapıldı.", "ru": "Хотя это дорого, вложились.", "note": "-mAsInA rağmen." },
+            "oysa": { "tr": "Pahalı sanılıyor; oysa ucuzladı.", "ru": "Считается дорогим, а между тем подешевело.", "note": "oysa." },
+            "sonuc": { "tr": "Bu yüzden geçiş ertelenmemeli.", "ru": "Поэтому переход нельзя откладывать.", "note": "bu yüzden." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "ODTÜ, çay arası", "seconds": 60,
+        "situation": "Мерт снова говорит, что переход слишком дорогой.",
+        "goal": "Признать его довод и возразить.",
+        "steps": ["Признай, что он прав в чём-то.", "Назови причину с dolayı.", "Сделай уступку с rağmen.", "Противопоставь факт через oysa."],
+        "model": [
+          ["Mert", "Bu geçiş çok pahalı, bence acele etmeyelim.", "Этот переход очень дорогой, по-моему, не надо спешить."],
+          ["Sen", "Haklısın, kısa vadede pahalı.", "Ты прав, в краткосрочной перспективе дорого."],
+          ["Sen", "Ama kuraklıktan dolayı tarım şimdiden zarar görüyor.", "Но из-за засухи сельское хозяйство уже страдает."],
+          ["Mert", "Yine de para nereden gelecek?", "И всё же, откуда возьмутся деньги?"],
+          ["Sen", "Maliyetli olmasına rağmen paneller kendini amorti ediyor.", "Хоть это и затратно, панели окупаются."],
+          ["Sen", "Herkes beklemeyi ucuz sanıyor; oysa en pahalısı o.", "Все думают, что ждать дёшево; а между тем это дороже всего."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Связки спора", "items": [["… -dan dolayı …", "причина"], ["Haklısın; buna rağmen …", "уступка"], ["… -masına rağmen …", "несмотря на"], ["…; oysa …", "контраст"]] }
+      ],
+      "practice": [
+        {
+          "kit": "choose", "rubric": "Sorulara cevap verelim.", "type": "multiple_choice", "difficulty": 2,
+          "instruction": "Выбери подходящую связку.",
+          "items": [
+            { "id": "1", "prompt": "Нужно назвать причину: «Из-за засухи урожай уменьшился».", "options": ["Kuraklıktan dolayı hasat azaldı.", "Kuraklığa rağmen hasat azaldı.", "Kuraklık oysa hasat azaldı."], "answer": 0, "explanation": "Причина: -DAn dolayı." },
+            { "id": "2", "prompt": "Нужна уступка: «Хотя дорого, проект продолжается».", "options": ["Pahalı olduğundan dolayı proje devam ediyor.", "Pahalı olmasına rağmen proje devam ediyor.", "Pahalı oysa proje devam ediyor."], "answer": 1, "explanation": "Уступка: -mAsInA rağmen." },
+            { "id": "3", "prompt": "Нужен контраст ожидания и факта.", "options": ["Panellerin pahalı olduğu sanılıyor; oysa ucuzladı.", "Paneller pahalı olduğundan dolayı ucuzladı.", "Panellere rağmen ucuzladı."], "answer": 0, "explanation": "oysa сталкивает мнение и факт." },
+            { "id": "4", "prompt": "Самое мягкое начало возражения:", "options": ["Hayır, yanılıyorsun.", "Haklısın; buna rağmen başka bir açıdan bakalım.", "Bu saçma."], "answer": 1, "explanation": "Сначала уступка, потом возражение." }
+          ]
+        },
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь нужную форму.",
+          "items": [
+            { "id": "1", "text": "Depolama ___ dolayı geçiş yavaş.", "answers": [["sorunundan"]], "options": [["sorunundan", "sorununa", "sorunu"]], "explanation": "Перед dolayı — исходный падеж: sorunundan." },
+            { "id": "2", "text": "Pahalı ___ rağmen paneller kendini amorti ediyor.", "answers": [["olmasına"]], "options": [["olmasına", "olmasından", "olduğu"]], "explanation": "Перед rağmen — дательный: olmasına." },
+            { "id": "3", "text": "Herkes pahalı sanıyor; ___ fiyatlar düştü.", "answers": [["oysa"]], "options": [["oysa", "çünkü", "dolayı"]], "explanation": "Контраст мнения и факта: oysa." },
+            { "id": "4", "text": "Haklısın; ___ rağmen beklemek daha pahalı.", "answers": [["buna"]], "options": [["buna", "bundan", "bu"]], "explanation": "buna rağmen — несмотря на это." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Вечером Элиф тащит тебя в дебатный клуб ОДТЮ. Модератор Керем раздаёт карточки: тебе выпала позиция, с которой ты сам согласен лишь наполовину. Минута на речь — и потом текст на 300 слов.",
+      "can_do": "Я могу парировать контрдовод в игре и выстроить речь с уступкой.",
+      "opener": {
+        "skills": ["Парировать карточку соперника", "Сказать речь за минуту", "Спланировать текст на 300 слов"],
+        "grammar": ["buna rağmen в ответе", "dolayı и oysa в речи", "структура аргумента"],
+        "words": ["дебаты", "контраргумент", "вывод"]
+      },
+      "prep": { "q": "Какие слова пригодятся в споре? Нажми на знакомые.", "chips": ["tez", "karşı görüş", "kanıt", "sonuç", "katılıyorum", "katılmıyorum"] },
+      "culture": "Дебатные клубы — *münazara kulübü* — есть почти в каждом турецком университете. Позицию часто дают по жребию: важно не мнение, а умение аргументировать и честно признать сильную сторону соперника.",
+      "chapters": [
+        {
+          "time": "Perşembe 19:00 · Münazara kulübü",
+          "title": "Карточки Керема",
+          "caption": "Игра: соперник выкладывает довод, ты отвечаешь.",
+          "blocks": [
+            { "b": { "who": "Kerem", "ava": "KR", "tr": "Kural basit: karşı takım bir argüman okur, siz önce kabul edilebilir kısmını söyler, sonra itiraz edersiniz. Konumuz: \"Kömür santralleri 2035'e kadar kapatılmalı.\" Siz savunuyorsunuz.", "ru": "Правило простое: команда соперника читает довод, вы сначала называете то, с чем можно согласиться, потом возражаете. Тема: «Угольные станции нужно закрыть к 2035 году». Вы — за." } },
+            { "b": { "who": "Karşı takım", "ava": "KT", "tr": "Yenilenebilir enerji hava durumuna bağlı. Güneş ve rüzgâr her zaman yok.", "ru": "Возобновляемая энергия зависит от погоды. Солнца и ветра бывает не всегда." } },
+            { "choice": {
+                "q": "Твой ход. Как ответить на карточку?",
+                "opts": [
+                  { "tr": "Bu doğru, üretim hava durumuna bağlı. Buna rağmen depolama ve farklı kaynakları birleştirmek bu sorunu azaltıyor.", "ru": "Это верно, выработка зависит от погоды. Несмотря на это, хранение и сочетание разных источников уменьшают проблему.", "ok": true, "then": "Керем поднимает табличку: «+2 puan!» Уступка плюс возражение — ровно то, что требует правило." },
+                  { "tr": "Hayır, güneş her zaman var.", "ru": "Нет, солнце есть всегда.", "ok": false, "then": "Керем качает головой: «Olgu hatası, puan yok.» Признай правду и возрази: *bu doğru; buna rağmen…*" }
+                ]
+            } },
+            { "b": { "who": "Karşı takım", "ava": "KT", "tr": "Kömür yerli bir kaynak. Kapatırsak enerjide dışa bağımlılık artar.", "ru": "Уголь — местный ресурс. Если закрыть станции, энергетическая зависимость от импорта вырастет." } },
+            { "choice": {
+                "q": "Второй ход. Какой ответ сильнее?",
+                "opts": [
+                  { "tr": "Yerli olması önemli bir avantaj, kabul ediyorum. Oysa güneş ve rüzgâr da yerli; üstelik yakıt ithal etmeye gerek yok.", "ru": "То, что он местный, — важное преимущество, признаю. А между тем солнце и ветер тоже местные; к тому же топливо импортировать не нужно.", "ok": true, "then": "Зал аплодирует: ты развернул довод соперника против него самого. *Oysa* сработало как рычаг." },
+                  { "tr": "Bağımlılık önemli değil.", "ru": "Зависимость не важна.", "ok": false, "then": "Слабо: ты отрицаешь очевидное. Признай и переверни: *yerli olması avantaj; oysa güneş de yerli*." }
+                ]
+            } },
+            { "quirk": "*Üstelik* — «к тому же, более того»: добавляет довод сверху. *Üstelik ucuz.*" }
+          ]
+        },
+        {
+          "time": "19:40 · Bir dakikalık konuşma",
+          "title": "Речь за минуту",
+          "caption": "Керем включает таймер.",
+          "blocks": [
+            { "b": { "who": "Kerem", "ava": "KR", "tr": "Bir dakikanız var. Tez, gerekçe, karşı görüş ve sonuç. Başlayın!", "ru": "У вас минута. Тезис, обоснование, контрдовод и вывод. Начинайте!" } },
+            { "b": { "who": "Sen", "tr": "Bence kömürden çıkış ertelenmemeli. İklim krizinden dolayı kuraklık her yıl artıyor. Geçişin pahalı olduğunu kabul ediyorum; buna rağmen beklemek daha büyük bir bedel demek.", "ru": "По-моему, отказ от угля нельзя откладывать. Из-за климатического кризиса засуха усиливается с каждым годом. Признаю, что переход дорогой; несмотря на это, ожидание означает ещё большую цену." } },
+            { "choice": {
+                "q": "Осталось 15 секунд. Как закончить?",
+                "opts": [
+                  { "tr": "Kısacası: geçiş zor, oysa geçişsizlik daha zor. Bu yüzden 2035 hedefi gerçekçi ve gerekli.", "ru": "Короче говоря: переход труден, а без перехода — ещё труднее. Поэтому цель 2035 года реалистична и необходима.", "ok": true, "then": "Таймер пищит ровно на последнем слове. Керем: «Net bir sonuç. Tebrikler.» Ты вернулся к тезису и закрыл речь выводом." },
+                  { "tr": "Yani… bilmiyorum, belki.", "ru": "То есть… не знаю, может быть.", "ok": false, "then": "Речь без вывода разваливается. Верни тезис: *kısacası…, bu yüzden…*" }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Минута по секундам", "left": "0 с", "right": "60 с",
+                "items": [
+                  { "tr": "Tez", "ru": "тезис", "pos": 6, "note": "Первые 10 секунд." },
+                  { "tr": "Gerekçe: … dolayı", "ru": "обоснование", "pos": 32, "note": "До 25-й секунды." },
+                  { "tr": "Karşı görüş: … rağmen", "ru": "уступка", "pos": 62, "note": "До 45-й." },
+                  { "tr": "Sonuç: bu yüzden", "ru": "вывод", "pos": 94, "note": "Последние 15." }
+                ]
+            } },
+            { "quirk": "*Kısacası* — «короче говоря». Сигнал выводу: слушатели сразу понимают, что ты заканчиваешь." }
+          ]
+        },
+        {
+          "time": "Gece · Yazma planı",
+          "title": "План на 300 слов",
+          "caption": "Дома ты превращаешь речь в текст.",
+          "blocks": [
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Konuşman çok iyiydi. Yazıya dökersen kulübün bültenine koyarız: üç yüz kelime yeter.", "ru": "Твоя речь была очень хорошей. Если запишешь, поместим в бюллетень клуба: трёхсот слов хватит." } },
+            { "viz": { "type": "bars", "title": "300 слов по частям", "unit": "сл.", "hint": "Самая длинная часть — довод, но на уступку тоже уходит почти четверть текста.", "items": [["Введение и тезис", 50, "Позиция в первом абзаце."], ["Довод с dolayı", 90, "Причины и примеры."], ["Уступка с rağmen", 70, "Сильная сторона соперника."], ["Контраст с oysa", 60, "Почему твоя позиция всё же сильнее."], ["Вывод", 30, "Kısacası…, bu yüzden…"]] } },
+            { "choice": {
+                "q": "Какой абзац уступки лучше?",
+                "opts": [
+                  { "tr": "Karşı görüşün haklı olduğu bir nokta var: geçiş kısa vadede pahalı ve kömür bölgelerinde iş kaybına yol açabilir. Buna rağmen…", "ru": "Есть пункт, в котором противоположная точка зрения права: переход в краткосрочной перспективе дорог и может привести к потере работы в угольных регионах. Несмотря на это…", "ok": true, "then": "Элиф: «İşte bu!» Ты честно назвал минус и подготовил возражение — читатель тебе доверяет." },
+                  { "tr": "Bazıları kömürün iyi olduğunu düşünüyor ama yanılıyorlar.", "ru": "Некоторые считают, что уголь — это хорошо, но они ошибаются.", "ok": false, "then": "Это не уступка, а отмахивание. Назови реальный довод соперника и признай его: *karşı görüşün haklı olduğu bir nokta var…*" }
+                ]
+            } },
+            { "quirk": "*Yazıya dökmek* — «перенести на бумагу», дословно «вылить в письмо»." }
+          ]
+        }
+      ],
+      "end": "Ты парировал карточки соперника уступкой и возражением, уложил речь в минуту и спланировал текст на 300 слов: тезис, довод, уступка, контраст, вывод.",
+      "goals": [
+        ["Bu doğru; buna rağmen …", "Это верно; несмотря на это…"],
+        ["Yerli olması avantaj, kabul ediyorum.", "То, что он местный, — преимущество, признаю."],
+        ["Oysa güneş ve rüzgâr da yerli.", "А между тем солнце и ветер тоже местные."],
+        ["İklim krizinden dolayı kuraklık artıyor.", "Из-за климатического кризиса засуха усиливается."],
+        ["Kısacası: geçiş zor, oysa geçişsizlik daha zor.", "Короче: переход труден, а без него ещё труднее."],
+        ["Karşı görüşün haklı olduğu bir nokta var.", "Есть пункт, в котором противоположная сторона права."]
+      ],
+      "words": [
+        ["münazara", "дебаты"],
+        ["tez", "тезис"],
+        ["gerekçe", "обоснование"],
+        ["karşı görüş", "противоположная точка зрения"],
+        ["kanıt", "доказательство"],
+        ["itiraz etmek", "возражать"],
+        ["kabul etmek", "признавать"],
+        ["dışa bağımlılık", "зависимость от импорта"],
+        ["yerli kaynak", "местный ресурс"],
+        ["üstelik", "к тому же"],
+        ["kısacası", "короче говоря"],
+        ["sonuç", "вывод"],
+        ["yazıya dökmek", "записать, изложить"],
+        ["bülten", "бюллетень"]
+      ],
+      "yasiz": {
+        "tr": "Hiç katılmadığın bir görüşü savunman gerekti mi?",
+        "ru": "Приходилось ли тебе защищать позицию, с которой ты не согласен?",
+        "model": "Evet, okulda bir münazarada. Başta çok zor geldi; oysa karşı tarafı anlamak kendi görüşümü güçlendirdi."
+      },
+      "grammar": {
+        "title": "Ответ на контрдовод",
+        "viz": [
+          { "type": "steps", "title": "Парирование в три хода", "steps": [
+            { "label": "Признай", "tr": "Bu doğru, üretim havaya bağlı.", "hl": "Bu doğru", "ru": "Это верно, выработка зависит от погоды.", "note": "Честная уступка." },
+            { "label": "Возрази", "tr": "Buna rağmen depolama sorunu azaltıyor.", "hl": "Buna rağmen", "ru": "Несмотря на это, хранение уменьшает проблему.", "note": "buna rağmen." },
+            { "label": "Переверни", "tr": "Oysa güneş de yerli bir kaynak.", "hl": "Oysa", "ru": "А между тем солнце — тоже местный ресурс.", "note": "oysa." }
+          ] },
+          { "type": "flow", "title": "Соперник сказал…", "start": "q", "nodes": {
+            "q": { "q": "Какой довод соперника?", "opts": [{ "label": "Дорого", "to": "pahali" }, { "label": "Зависит от погоды", "to": "hava" }, { "label": "Рабочие места", "to": "is" }, { "label": "Уголь местный", "to": "yerli" }] },
+            "pahali": { "tr": "Pahalı olmasına rağmen kendini amorti ediyor.", "ru": "Хотя дорого, окупается.", "note": "rağmen." },
+            "hava": { "tr": "Bu doğru; buna rağmen depolama gelişiyor.", "ru": "Это верно; несмотря на это, хранение развивается.", "note": "buna rağmen." },
+            "is": { "tr": "Haklısınız; bu yüzden yeni iş alanları planlanmalı.", "ru": "Вы правы; поэтому надо планировать новые рабочие места.", "note": "Уступка + решение." },
+            "yerli": { "tr": "Yerli, doğru; oysa güneş de yerli.", "ru": "Местный, верно; а солнце тоже местное.", "note": "oysa." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Münazara kulübü", "seconds": 60,
+        "situation": "Таймер включён. Твоя позиция: отказ от угля к 2035 году.",
+        "goal": "Сказать речь: тезис, причина, уступка, вывод.",
+        "steps": ["Назови тезис.", "Дай причину с dolayı.", "Признай минус с rağmen.", "Закончи выводом."],
+        "model": [
+          ["Kerem", "Süreniz başladı.", "Ваше время пошло."],
+          ["Sen", "Bence kömürden çıkış ertelenmemeli.", "По-моему, отказ от угля нельзя откладывать."],
+          ["Sen", "İklim krizinden dolayı kuraklık her yıl artıyor.", "Из-за климатического кризиса засуха усиливается каждый год."],
+          ["Sen", "Geçişin pahalı olmasına rağmen beklemek daha pahalı.", "Хотя переход дорогой, ждать ещё дороже."],
+          ["Sen", "Kısacası: bu yüzden 2035 hedefi gerekli.", "Короче говоря: поэтому цель 2035 года необходима."],
+          ["Kerem", "Süre doldu. Tebrikler!", "Время вышло. Поздравляю!"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Дебаты и текст", "items": [["Bu doğru; buna rağmen …", "парировать"], ["…; oysa …", "перевернуть довод"], ["Kısacası …, bu yüzden …", "вывод"], ["50 + 90 + 70 + 60 + 30", "план на 300 слов"]] }
+      ],
+      "practice": [
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини довод соперника с лучшим ответом.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "Güneş enerjisi pahalı.", "right": "Pahalı olmasına rağmen kendini amorti ediyor." },
+              { "left": "Rüzgâr her zaman esmez.", "right": "Bu doğru; buna rağmen depolama gelişiyor." },
+              { "left": "Kömür yerli bir kaynak.", "right": "Doğru; oysa güneş de yerli." },
+              { "left": "İnsanlar işsiz kalır.", "right": "Haklısınız; bu yüzden yeni iş alanları planlanmalı." }
+            ], "explanation": "Каждый ответ сначала признаёт довод, потом возражает." }
+          ]
+        },
+        {
+          "kit": "answer", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Ответь на вопросы 1–2 предложениями, используя связку из скобок.",
+          "items": [
+            { "id": "1", "task": "Konya neden güneş enerjisi için uygun? (dolayı)", "model": "Güneşli gün sayısı fazla olduğundan dolayı Konya güneş enerjisi için çok uygun.", "answer": "Güneşli gün sayısı fazla olduğundan dolayı Konya güneş enerjisi için çok uygun.", "explanation": "Причина: -DIğIndAn dolayı." },
+            { "id": "2", "task": "Geçiş pahalıysa neden beklememeliyiz? (rağmen)", "model": "Geçişin pahalı olmasına rağmen beklemenin bedeli daha yüksek olabilir.", "answer": "Geçişin pahalı olmasına rağmen beklemenin bedeli daha yüksek olabilir.", "explanation": "Уступка: -mAsInA rağmen." },
+            { "id": "3", "task": "İnsanlar güneş paneli hakkında ne düşünüyor, gerçek ne? (oysa)", "model": "Çoğu insan panellerin çok pahalı olduğunu düşünüyor; oysa fiyatlar son yıllarda çok düştü.", "answer": "Çoğu insan panellerin çok pahalı olduğunu düşünüyor; oysa fiyatlar son yıllarda çok düştü.", "explanation": "Контраст мнения и факта: oysa." }
+          ]
+        }
+      ]
+    }
+  ]
+}
