@@ -1,0 +1,1214 @@
+{
+  "id": "d.b2.16",
+  "day": 16,
+  "title_ru": "Письмо в три инстанции: регистр",
+  "title_tr": "Üç kuruma yazı: üslup",
+  "place_ru": "Чанкая",
+  "place_tr": "Çankaya",
+  "can_do": "Я могу выбрать регистр письма и выдержать его до конца.",
+  "design": {
+    "name": "b2-uslup",
+    "accent": "#3f3d8f"
+  },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "После потопа ты переезжаешь: с 1 марта — новая квартира в Айранджи. Об этом надо сообщить трём адресатам: консульству, хозяину квартиры и Дениз. Новость одна, а писем три — и в каждом своя дистанция.",
+      "can_do": "Я могу написать официальное и полуофициальное письмо об одном и том же событии.",
+      "opener": {
+        "skills": [
+          "Выбрать обращение по адресату",
+          "Выдержать регистр до подписи",
+          "Вежливо попросить в письме"
+        ],
+        "grammar": [
+          "tarafımdan: мной",
+          "просьба: arz ederim / rica ederim",
+          "üstelik: к тому же"
+        ],
+        "words": [
+          "обращения и подписи",
+          "переезд и адрес",
+          "регистры письма"
+        ]
+      },
+      "prep": {
+        "q": "Как начать письмо? Нажми на знакомые слова.",
+        "chips": [
+          "Merhaba",
+          "Selam",
+          "Sayın",
+          "Bey",
+          "Hanım",
+          "Saygılarımla"
+        ]
+      },
+      "culture": "*Sayın* ставят перед фамилией или должностью: [[Sayın Yılmaz|уважаемый господин Йылмаз]], *Sayın Yetkili*. *Bey* и *Hanım* — после имени: [[Mehmet Bey|Мехмет-бей]]. «Sayın Mehmet Bey» тоже бывает — это вежливо и официально одновременно.",
+      "chapters": [
+        {
+          "time": "Pazartesi akşamı · Taslak",
+          "title": "Одно письмо на всех",
+          "caption": "Ты написал одно сообщение и уже хотел отправить его всем трём.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Selam! 1 Mart'ta taşınıyorum, yeni adresim Ayrancı'da. Haberin olsun!",
+                "ru": "Привет! 1 марта переезжаю, новый адрес в Айранджи. Чтобы ты знал!"
+              }
+            },
+            {
+              "b": {
+                "who": "Deniz",
+                "ava": "ED",
+                "tr": "Bunu konsolosluğa da mı göndereceksin? «Selam» ve «haberin olsun» ile mi?",
+                "ru": "Ты это и в консульство отправишь? С «привет» и «чтобы ты знал»?"
+              }
+            },
+            {
+              "choice": {
+                "q": "Что делать?",
+                "opts": [
+                  {
+                    "tr": "Haklısın. Aynı haberi üç farklı üslupla yazayım: konsolosluk, ev sahibi, sen.",
+                    "ru": "Ты права. Напишу ту же новость в трёх регистрах: консульство, хозяин, ты.",
+                    "ok": true,
+                    "then": "Дениз кивает: «Konsolosluğa resmî, Mehmet Bey'e kibar ama sıcak, bana nasıl istersen.» Три адресата — три дистанции."
+                  },
+                  {
+                    "tr": "Fark etmez, herkes anlar.",
+                    "ru": "Неважно, все поймут.",
+                    "ok": false,
+                    "then": "Поймут — но консульство воспримет «Selam» как неуважение, а дело могут отложить. Регистр — часть сообщения."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Обращение и дистанция",
+                "left": "близко",
+                "right": "далеко",
+                "items": [
+                  {
+                    "tr": "Selam Deniz,",
+                    "ru": "Привет, Дениз,",
+                    "pos": 6,
+                    "note": "Друг, соседка."
+                  },
+                  {
+                    "tr": "Merhaba Mehmet Bey,",
+                    "ru": "Здравствуйте, Мехмет-бей,",
+                    "pos": 38,
+                    "note": "Знакомый человек, вежливо и тепло."
+                  },
+                  {
+                    "tr": "Sayın Yılmaz,",
+                    "ru": "Уважаемый господин Йылмаз,",
+                    "pos": 70,
+                    "note": "Официально, по фамилии."
+                  },
+                  {
+                    "tr": "Sayın Yetkili,",
+                    "ru": "Уважаемый сотрудник,",
+                    "pos": 96,
+                    "note": "Учреждение, имя неизвестно."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "Sayın и Bey",
+                "text": "[[Sayın|уважаемый]] — перед фамилией или должностью: *Sayın Yılmaz*, *Sayın Konsolos*. [[Bey|господин]] и *Hanım* — после имени: *Mehmet Bey*, *Ayşe Hanım*.",
+                "ex": [
+                  [
+                    "Sayın Yetkili,",
+                    "Уважаемый сотрудник,"
+                  ],
+                  [
+                    "Merhaba Ayşe Hanım,",
+                    "Здравствуйте, Айше-ханым,"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Üslup* — стиль, манера речи. *Üslubuna dikkat et* — «следи за тоном»: так говорят и про письмо, и про разговор."
+            }
+          ]
+        },
+        {
+          "time": "Salı · Konsolosluk",
+          "title": "Официальное письмо",
+          "caption": "Первое письмо — в консульство: обновить адрес в регистрации.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Taslak",
+                "ava": "TS",
+                "tr": "Sayın Yetkili, 1 Mart 2027 tarihinden itibaren adresim değişmektedir. Yeni kira sözleşmem tarafımdan ekte sunulmuştur.",
+                "ru": "Уважаемый сотрудник, с 1 марта 2027 года мой адрес меняется. Новый договор аренды прилагается мной."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как закончить просьбу?",
+                "opts": [
+                  {
+                    "tr": "Adres değişikliğimin kayıtlara işlenmesini saygılarımla arz ederim.",
+                    "ru": "Почтительно прошу внести изменение адреса в учётные данные.",
+                    "ok": true,
+                    "then": "*Arz ederim* — самое почтительное «прошу»: так пишут в госучреждения. Регистр выдержан до конца."
+                  },
+                  {
+                    "tr": "Adresimi değiştirin lütfen, teşekkürler!",
+                    "ru": "Поменяйте адрес, пожалуйста, спасибо!",
+                    "ok": false,
+                    "then": "Начал с «Sayın Yetkili» — значит, и закончить надо в том же ключе: *kayıtlara işlenmesini saygılarımla arz ederim*."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Deniz",
+                "ava": "ED",
+                "tr": "Sona «Saygılarımla» ve adını yaz. Pasaport numaranı da ekle.",
+                "ru": "В конце напиши «С уважением» и имя. И номер паспорта добавь."
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Три письма за вечер",
+                "unit": "слов",
+                "hint": "Чем официальнее адресат, тем длиннее письмо: формулы занимают место.",
+                "items": [
+                  [
+                    "Консульству",
+                    120,
+                    "Обращение, дата, приложение, формула просьбы."
+                  ],
+                  [
+                    "Мехмет-бею",
+                    80,
+                    "Вежливо, но тепло, с просьбой о залоге."
+                  ],
+                  [
+                    "Дениз",
+                    30,
+                    "Две строки и смайлик."
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "мной: tarafımdan",
+                "text": "[[tarafımdan|мной]] — пассив + *tarafımdan*: официально о своих действиях. *Ekte sunulmuştur* — «приложено».",
+                "ex": [
+                  [
+                    "Kira sözleşmesi tarafımdan ekte sunulmuştur.",
+                    "Договор аренды приложен мной."
+                  ],
+                  [
+                    "Belgeler tarafımdan imzalanmıştır.",
+                    "Документы подписаны мной."
+                  ]
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "tarafımdan",
+                "ru": "мной, с моей стороны",
+                "parts": [
+                  [
+                    "taraf",
+                    "сторона",
+                    "корень"
+                  ],
+                  [
+                    "ım",
+                    "моя",
+                    "принадлежность"
+                  ],
+                  [
+                    "dan",
+                    "от",
+                    "исходный падеж"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "time": "Salı · Ev sahibi",
+          "title": "Вежливо и тепло",
+          "caption": "Второе письмо — хозяину квартиры Мехмет-бею. Он добрый, но про залог нужно сказать чётко.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Taslak",
+                "ava": "TS",
+                "tr": "Merhaba Mehmet Bey, umarım iyisinizdir. Su baskınından sonra 1 Mart'ta daireden çıkmaya karar verdim.",
+                "ru": "Здравствуйте, Мехмет-бей, надеюсь, у вас всё хорошо. После потопа я решил съехать из квартиры 1 марта."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как попросить вернуть залог?",
+                "opts": [
+                  {
+                    "tr": "Depozitonun iadesini rica ederim. Üstelik daireyi boyatıp temiz teslim edeceğim.",
+                    "ru": "Прошу вернуть залог. К тому же я покрашу квартиру и сдам её чистой.",
+                    "ok": true,
+                    "then": "*Rica ederim* — вежливо, но не канцелярски. А *üstelik* добавил довод, который Мехмет-бею приятно прочитать."
+                  },
+                  {
+                    "tr": "Depozitonun iadesini saygılarımla arz ederim.",
+                    "ru": "Почтительно прошу вернуть залог.",
+                    "ok": false,
+                    "then": "Слишком официально для человека, с которым ты пил чай. *Arz ederim* — для учреждений; хозяину — *rica ederim*."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Taslak",
+                "ava": "TS",
+                "tr": "Anahtarları 28 Şubat akşamı teslim edebilirim. Size uygun mu?",
+                "ru": "Ключи могу передать вечером 28 февраля. Вам удобно?"
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "«Прошу» в трёх регистрах",
+                "left": "дружески",
+                "right": "почтительно",
+                "items": [
+                  {
+                    "tr": "Bir bakar mısın?",
+                    "ru": "Глянешь?",
+                    "pos": 8,
+                    "note": "Другу."
+                  },
+                  {
+                    "tr": "… iade eder misiniz?",
+                    "ru": "…вернёте?",
+                    "pos": 40,
+                    "note": "Вежливая просьба."
+                  },
+                  {
+                    "tr": "… iadesini rica ederim.",
+                    "ru": "Прошу вернуть…",
+                    "pos": 70,
+                    "note": "Письмо знакомому человеку."
+                  },
+                  {
+                    "tr": "… işlenmesini saygılarımla arz ederim.",
+                    "ru": "Почтительно прошу внести…",
+                    "pos": 96,
+                    "note": "Учреждение."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "к тому же: üstelik",
+                "text": "[[üstelik|к тому же]] в вежливом письме — не только для спора: добавь приятный довод, и просьбу легче выполнить.",
+                "ex": [
+                  [
+                    "Üstelik daireyi temiz teslim edeceğim.",
+                    "К тому же я сдам квартиру чистой."
+                  ],
+                  [
+                    "Üstelik yeni kiracı için ilanı paylaşabilirim.",
+                    "К тому же могу поделиться объявлением для нового жильца."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Umarım iyisinizdir* — «надеюсь, у вас всё хорошо». В турецком письме знакомому человеку без этой строки начало звучит сухо."
+            }
+          ]
+        }
+      ],
+      "end": "Одна новость — два письма готовы: консульству с «Sayın» и «arz ederim», Мехмет-бею с «Merhaba» и «rica ederim». Во второй части — звонок Гёкхана и сообщение Дениз.",
+      "goals": [
+        [
+          "Sayın Yetkili, … adresim değişmektedir.",
+          "Уважаемый сотрудник, … мой адрес меняется."
+        ],
+        [
+          "Yeni kira sözleşmem tarafımdan ekte sunulmuştur.",
+          "Новый договор аренды приложен мной."
+        ],
+        [
+          "Kayıtlara işlenmesini saygılarımla arz ederim.",
+          "Почтительно прошу внести в учётные данные."
+        ],
+        [
+          "Merhaba Mehmet Bey, umarım iyisinizdir.",
+          "Здравствуйте, Мехмет-бей, надеюсь, у вас всё хорошо."
+        ],
+        [
+          "Depozitonun iadesini rica ederim.",
+          "Прошу вернуть залог."
+        ],
+        [
+          "Üstelik daireyi temiz teslim edeceğim.",
+          "К тому же я сдам квартиру чистой."
+        ]
+      ],
+      "words": [
+        [
+          "üslup",
+          "стиль, регистр"
+        ],
+        [
+          "Sayın",
+          "уважаемый"
+        ],
+        [
+          "Sayın Yetkili",
+          "уважаемый сотрудник"
+        ],
+        [
+          "arz etmek",
+          "почтительно просить, представлять"
+        ],
+        [
+          "rica etmek",
+          "просить"
+        ],
+        [
+          "Saygılarımla",
+          "с уважением"
+        ],
+        [
+          "taşınmak",
+          "переезжать"
+        ],
+        [
+          "ev sahibi",
+          "хозяин квартиры"
+        ],
+        [
+          "daireden çıkmak",
+          "съехать из квартиры"
+        ],
+        [
+          "depozito iadesi",
+          "возврат залога"
+        ],
+        [
+          "kayıtlara işlemek",
+          "внести в учётные данные"
+        ],
+        [
+          "umarım iyisinizdir",
+          "надеюсь, у вас всё хорошо"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Patronuna, öğretmenine ve arkadaşına aynı haberi nasıl yazardın?",
+        "ru": "Как бы ты написал одну и ту же новость начальнику, учителю и другу?",
+        "model": "Patronuma «Sayın Demir» diye başlar, «Saygılarımla» diye bitirirdim. Öğretmenime «Merhaba Ayşe Hanım» yazardım. Arkadaşıma ise sadece «Selam, haberin olsun!»"
+      },
+      "grammar": {
+        "title": "Регистр письма",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Одна просьба — три письма",
+            "steps": [
+              {
+                "label": "Другу",
+                "tr": "Adresimi not eder misin?",
+                "hl": "eder misin",
+                "ru": "Запишешь мой адрес?",
+                "note": "Аорист на «ты»."
+              },
+              {
+                "label": "Знакомому",
+                "tr": "Yeni adresimi not eder misiniz?",
+                "hl": "eder misiniz",
+                "ru": "Не запишете мой новый адрес?",
+                "note": "Аорист на «вы»."
+              },
+              {
+                "label": "Вежливо",
+                "tr": "Yeni adresimin not edilmesini rica ederim.",
+                "hl": "rica ederim",
+                "ru": "Прошу записать мой новый адрес.",
+                "note": "Номинализация + rica ederim."
+              },
+              {
+                "label": "Учреждению",
+                "tr": "Yeni adresimin kayıtlara işlenmesini saygılarımla arz ederim.",
+                "hl": "arz ederim",
+                "ru": "Почтительно прошу внести мой новый адрес в учётные данные.",
+                "note": "Самый официальный конец."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Как начать и закончить?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Кому пишешь?",
+                "opts": [
+                  {
+                    "label": "Учреждению",
+                    "to": "kurum"
+                  },
+                  {
+                    "label": "Человеку по фамилии",
+                    "to": "soyad"
+                  },
+                  {
+                    "label": "Знакомому по имени",
+                    "to": "isim"
+                  },
+                  {
+                    "label": "Другу",
+                    "to": "arkadas"
+                  }
+                ]
+              },
+              "kurum": {
+                "tr": "Sayın Yetkili, … Saygılarımla arz ederim.",
+                "ru": "Уважаемый сотрудник, … Почтительно прошу.",
+                "note": "Самый официальный."
+              },
+              "soyad": {
+                "tr": "Sayın Yılmaz, … Saygılarımla.",
+                "ru": "Уважаемый господин Йылмаз, … С уважением.",
+                "note": "Sayın + фамилия."
+              },
+              "isim": {
+                "tr": "Merhaba Mehmet Bey, … İyi günler dilerim.",
+                "ru": "Здравствуйте, Мехмет-бей, … Хорошего дня.",
+                "note": "Bey/Hanım после имени."
+              },
+              "arkadas": {
+                "tr": "Selam Deniz, … Görüşürüz!",
+                "ru": "Привет, Дениз, … До встречи!",
+                "note": "Без формул."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Ev · Deniz ile",
+        "seconds": 60,
+        "situation": "Дениз проверяет твои черновики и спрашивает, как ты начнёшь и закончишь каждое письмо.",
+        "goal": "Назвать обращение и концовку для каждого адресата.",
+        "steps": [
+          "Скажи, как начнёшь письмо в консульство.",
+          "Скажи, как закончишь его.",
+          "Скажи, как обратишься к хозяину.",
+          "Скажи, как попросишь вернуть залог."
+        ],
+        "model": [
+          [
+            "Deniz",
+            "Konsolosluğa nasıl başlıyorsun?",
+            "Как начнёшь письмо в консульство?"
+          ],
+          [
+            "Sen",
+            "«Sayın Yetkili» diye başlıyorum.",
+            "С «Sayın Yetkili»."
+          ],
+          [
+            "Sen",
+            "«Kayıtlara işlenmesini saygılarımla arz ederim» diye bitiriyorum.",
+            "Закончу: «почтительно прошу внести в учётные данные»."
+          ],
+          [
+            "Deniz",
+            "Peki Mehmet Bey'e?",
+            "А Мехмет-бею?"
+          ],
+          [
+            "Sen",
+            "«Merhaba Mehmet Bey, umarım iyisinizdir.»",
+            "«Здравствуйте, Мехмет-бей, надеюсь, у вас всё хорошо»."
+          ],
+          [
+            "Sen",
+            "Depozito için «iadesini rica ederim» yazıyorum.",
+            "Про залог пишу: «прошу вернуть»."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Три регистра",
+          "items": [
+            [
+              "Sayın Yetkili, … arz ederim.",
+              "учреждение"
+            ],
+            [
+              "Merhaba Mehmet Bey, … rica ederim.",
+              "знакомый"
+            ],
+            [
+              "Selam Deniz, … Görüşürüz!",
+              "друг"
+            ],
+            [
+              "… tarafımdan ekte sunulmuştur.",
+              "приложение"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "choose",
+          "rubric": "Doğru seçeneği bulalım.",
+          "type": "multiple_choice",
+          "difficulty": 2,
+          "instruction": "Выбери подходящий вариант.",
+          "items": [
+            {
+              "id": "1",
+              "prompt": "Konsolosluğa yazılan bir mektup nasıl başlar?",
+              "options": [
+                "Sayın Yetkili,",
+                "Selam,",
+                "Merhaba arkadaşlar,"
+              ],
+              "answer": 0,
+              "explanation": "Учреждению — Sayın Yetkili."
+            },
+            {
+              "id": "2",
+              "prompt": "Ev sahibine depozito için hangisi uygun?",
+              "options": [
+                "Depozitonun iadesini rica ederim.",
+                "Depozitoyu ver.",
+                "Depozitonun iadesini saygılarımla arz ederim."
+              ],
+              "answer": 0,
+              "explanation": "Знакомому — rica ederim: вежливо, но не канцелярски."
+            },
+            {
+              "id": "3",
+              "prompt": "Hangisi doğru?",
+              "options": [
+                "Mehmet Bey",
+                "Bey Mehmet",
+                "Sayın Mehmet Yılmaz Bey'im"
+              ],
+              "answer": 0,
+              "explanation": "Bey — после имени."
+            }
+          ]
+        },
+        {
+          "kit": "match",
+          "rubric": "Eşleştirelim.",
+          "type": "matching",
+          "difficulty": 2,
+          "instruction": "Соедини обращение с адресатом.",
+          "items": [
+            {
+              "id": "1",
+              "pairs": [
+                {
+                  "left": "Sayın Yetkili,",
+                  "right": "консульство"
+                },
+                {
+                  "left": "Sayın Yılmaz,",
+                  "right": "чиновник, которого знаешь по фамилии"
+                },
+                {
+                  "left": "Merhaba Mehmet Bey,",
+                  "right": "хозяин квартиры"
+                },
+                {
+                  "left": "Selam Deniz,",
+                  "right": "соседка по квартире"
+                }
+              ],
+              "explanation": "Чем дальше дистанция, тем официальнее обращение."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Звонит Гёкхан: страховой тоже нужно письмо об адресе — но не такое, как консульству. А Дениз ждёт своё сообщение. Последняя проверка — ответы: по ним видно, угадал ли ты регистр.",
+      "can_do": "Я могу на слух понять, какой регистр ждут, и написать короткое неформальное сообщение.",
+      "opener": {
+        "skills": [
+          "Понять на слух, что нужно письменно",
+          "Написать сообщение другу",
+          "Прочитать регистр ответа"
+        ],
+        "grammar": [
+          "tarafınızdan: вами",
+          "üstelik в разговоре",
+          "просьба аористом"
+        ],
+        "words": [
+          "уведомление",
+          "неформальное сообщение",
+          "ответы"
+        ]
+      },
+      "prep": {
+        "q": "Как пишут другу? Нажми на знакомые слова.",
+        "chips": [
+          "Selam",
+          "haber",
+          "taşınıyorum",
+          "yardım",
+          "pizza",
+          "görüşürüz"
+        ]
+      },
+      "culture": "Сообщение другу по-турецки — коротко, тепло и часто со смайликом. Даже здесь есть вежливость: [[müsait misin?|ты свободен?]] вместо прямого «приходи помочь».",
+      "chapters": [
+        {
+          "time": "Çarşamba · Telefon",
+          "title": "Гёкхан: письмо для страховой",
+          "caption": "Звонит агент Гёкхан.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Konut poliçeniz eski adrese bağlı. Adres değişikliğinin tarafınızdan yazılı olarak bildirilmesi gerekiyor.",
+                "ru": "Ваш полис на жильё привязан к старому адресу. Изменение адреса нужно сообщить вами письменно."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Konsolosluğa yazdığım gibi resmî mi olmalı?",
+                "ru": "Так же официально, как в консульство?"
+              }
+            },
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Bana yazacaksınız, o kadar resmî olmasına gerek yok. «Merhaba Gökhan Bey» yeterli; poliçe numarasını yazmayı unutmayın.",
+                "ru": "Вы пишете мне, так официально не нужно. «Здравствуйте, Гёкхан-бей» достаточно; не забудьте номер полиса."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как начать письмо Гёкхану?",
+                "opts": [
+                  {
+                    "tr": "Merhaba Gökhan Bey, 1 Mart itibarıyla adresim değişiyor. Poliçe no: KS-20417. Yeni adresin poliçeye işlenmesini rica ederim.",
+                    "ru": "Здравствуйте, Гёкхан-бей, с 1 марта мой адрес меняется. Полис № KS-20417. Прошу внести новый адрес в полис.",
+                    "ok": true,
+                    "then": "Точно по регистру: знакомый человек, деловой тон, номер полиса и *rica ederim*. Гёкхан отвечает за десять минут."
+                  },
+                  {
+                    "tr": "Sayın Yetkili, adres değişikliğimin kayıtlara işlenmesini saygılarımla arz ederim.",
+                    "ru": "Уважаемый сотрудник, почтительно прошу внести изменение адреса в учётные данные.",
+                    "ok": false,
+                    "then": "Слишком официально для человека, который сам сказал «Merhaba Gökhan Bey yeterli». И главное забыто: номер полиса."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Письмо страховой: какой регистр",
+                "left": "мало",
+                "right": "много",
+                "items": [
+                  {
+                    "tr": "Selam Gökhan, taşındım.",
+                    "ru": "Привет, Гёкхан, я переехал.",
+                    "pos": 6,
+                    "note": "Слишком фамильярно и без номера полиса."
+                  },
+                  {
+                    "tr": "Merhaba Gökhan Bey, adresim değişti.",
+                    "ru": "Здравствуйте, Гёкхан-бей, мой адрес изменился.",
+                    "pos": 40,
+                    "note": "Тон верный, но нет данных."
+                  },
+                  {
+                    "tr": "Merhaba Gökhan Bey, … Poliçe no: … rica ederim.",
+                    "ru": "Здравствуйте, Гёкхан-бей, … Полис № … прошу.",
+                    "pos": 66,
+                    "note": "Как раз."
+                  },
+                  {
+                    "tr": "Sayın Yetkili, … arz ederim.",
+                    "ru": "Уважаемый сотрудник, … почтительно прошу.",
+                    "pos": 96,
+                    "note": "Перебор для знакомого агента."
+                  }
+                ]
+              }
+            },
+            {
+              "quirk": "*Tarafınızdan* — «вами». Пара к *tarafımdan*: так официальный собеседник говорит, что действие за тобой."
+            }
+          ]
+        },
+        {
+          "time": "Çarşamba akşamı · Mesaj",
+          "title": "Сообщение Дениз",
+          "caption": "Последнее и самое простое — сообщение соседке.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Taslak",
+                "ava": "TS",
+                "tr": "Selam Deniz! Resmî olarak haber veriyorum: 1 Mart'ta taşınıyorum 😊",
+                "ru": "Привет, Дениз! Официально сообщаю: 1 марта переезжаю 😊"
+              }
+            },
+            {
+              "choice": {
+                "q": "Как попросить помочь с переездом?",
+                "opts": [
+                  {
+                    "tr": "28 Şubat akşamı müsait misin? Kutuları taşırken yardım edersen pizza benden! Üstelik yeni ev metroya iki dakika.",
+                    "ru": "Ты свободна вечером 28 февраля? Поможешь с коробками — пицца с меня! К тому же новый дом в двух минутах от метро.",
+                    "ok": true,
+                    "then": "Дениз отвечает через минуту: «Tabii ki! Pizza büyük olsun 😄» Тот же *üstelik*, что в письме хозяину, — но теперь как шутка."
+                  },
+                  {
+                    "tr": "28 Şubat'ta taşınma işlemlerinde tarafınızdan yardım edilmesini rica ederim.",
+                    "ru": "Прошу вас оказать помощь в процессе переезда 28 февраля.",
+                    "ok": false,
+                    "then": "Дениз решит, что ты шутишь — или обиделся. Другу: *müsait misin? Yardım edersen pizza benden!*"
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "просьба другу",
+                "text": "[[müsait misin?|ты свободен?]] — мягкий вход в просьбу. Потом условие с *-sA*: *yardım edersen…* — «если поможешь…».",
+                "ex": [
+                  [
+                    "Cumartesi müsait misin?",
+                    "Ты свободен в субботу?"
+                  ],
+                  [
+                    "Yardım edersen kahve benden!",
+                    "Поможешь — кофе с меня!"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*… benden!* — «с меня!». *Pizza benden*, *çay benden* — самый тёплый способ поблагодарить заранее."
+            }
+          ]
+        },
+        {
+          "time": "Cuma · Cevaplar",
+          "title": "Три ответа",
+          "caption": "К пятнице пришли все ответы — каждый в своём регистре.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Konsolosluk",
+                "ava": "KS",
+                "tr": "Sayın …, adres değişikliğiniz kayıtlarımıza işlenmiştir. Bilgilerinize sunarız.",
+                "ru": "Уважаемый …, изменение вашего адреса внесено в наши учётные данные. Доводим до вашего сведения."
+              }
+            },
+            {
+              "b": {
+                "who": "Mehmet Bey",
+                "ava": "MB",
+                "tr": "Merhaba, haber verdiğiniz için teşekkürler. Depozitoyu anahtar tesliminde iade ederim. Yeni evinizde mutlu olun!",
+                "ru": "Здравствуйте, спасибо, что предупредили. Залог верну при передаче ключей. Будьте счастливы в новом доме!"
+              }
+            },
+            {
+              "choice": {
+                "q": "Как ответить Мехмет-бею?",
+                "opts": [
+                  {
+                    "tr": "Çok teşekkür ederim Mehmet Bey, her şey için. 28 Şubat'ta görüşmek üzere.",
+                    "ru": "Большое спасибо, Мехмет-бей, за всё. До встречи 28 февраля.",
+                    "ok": true,
+                    "then": "Тепло и вежливо, в его же регистре. Отношения закрыты так же хорошо, как и договор."
+                  },
+                  {
+                    "tr": "Bilgilerinize sunarım.",
+                    "ru": "Довожу до вашего сведения.",
+                    "ok": false,
+                    "then": "Канцелярит в ответ на «будьте счастливы» звучит холодно. Ответь в его тоне: *çok teşekkür ederim, görüşmek üzere*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "tarafınızdan",
+                "ru": "вами",
+                "parts": [
+                  [
+                    "taraf",
+                    "сторона",
+                    "корень"
+                  ],
+                  [
+                    "ınız",
+                    "ваша",
+                    "принадлежность"
+                  ],
+                  [
+                    "dan",
+                    "от",
+                    "исходный падеж"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "end": "Четыре адресата — четыре регистра, и каждый ответил в том же тоне. Новый адрес внесён везде, залог вернут, а Дениз поможет с коробками.",
+      "goals": [
+        [
+          "Adres değişikliği tarafınızdan yazılı olarak bildirilmeli.",
+          "Изменение адреса нужно сообщить вами письменно."
+        ],
+        [
+          "Merhaba Gökhan Bey, … Poliçe no: …",
+          "Здравствуйте, Гёкхан-бей, … Полис № …"
+        ],
+        [
+          "Yeni adresin poliçeye işlenmesini rica ederim.",
+          "Прошу внести новый адрес в полис."
+        ],
+        [
+          "28 Şubat akşamı müsait misin?",
+          "Ты свободна вечером 28 февраля?"
+        ],
+        [
+          "Yardım edersen pizza benden!",
+          "Поможешь — пицца с меня!"
+        ],
+        [
+          "Çok teşekkür ederim, görüşmek üzere.",
+          "Большое спасибо, до встречи."
+        ]
+      ],
+      "words": [
+        [
+          "bildirmek",
+          "сообщить, уведомить"
+        ],
+        [
+          "tarafınızdan",
+          "вами"
+        ],
+        [
+          "itibarıyla",
+          "начиная с"
+        ],
+        [
+          "poliçe no",
+          "номер полиса"
+        ],
+        [
+          "müsait",
+          "свободный"
+        ],
+        [
+          "taşımak",
+          "носить, перевозить"
+        ],
+        [
+          "kutu",
+          "коробка"
+        ],
+        [
+          "… benden",
+          "…с меня"
+        ],
+        [
+          "bilgilerinize sunarız",
+          "доводим до вашего сведения"
+        ],
+        [
+          "anahtar teslimi",
+          "передача ключей"
+        ],
+        [
+          "görüşmek üzere",
+          "до встречи"
+        ],
+        [
+          "haber vermek",
+          "предупредить, сообщить"
+        ]
+      ],
+      "yasiz": {
+        "tr": "En son kime resmî bir yazı yazdın? Nasıl başladın?",
+        "ru": "Кому ты в последний раз писал официальное письмо? Как начал?",
+        "model": "Bankaya yazdım. «Sayın Yetkili» diye başladım, «Saygılarımla» diye bitirdim. Üstelik hesap numaramı yazmayı da unutmadım."
+      },
+      "grammar": {
+        "title": "Кто действует: tarafından",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Мной, вами, ими",
+            "steps": [
+              {
+                "label": "Актив",
+                "tr": "Adres değişikliğini bildirmelisiniz.",
+                "hl": "bildirmelisiniz",
+                "ru": "Вы должны сообщить об изменении адреса.",
+                "note": "Прямо и немного резко."
+              },
+              {
+                "label": "Пассив",
+                "tr": "Adres değişikliği bildirilmeli.",
+                "hl": "bildirilmeli",
+                "ru": "Изменение адреса должно быть сообщено.",
+                "note": "Кем — не сказано."
+              },
+              {
+                "label": "+ tarafınızdan",
+                "tr": "Adres değişikliği tarafınızdan bildirilmeli.",
+                "hl": "tarafınızdan",
+                "ru": "Изменение адреса должно быть сообщено вами.",
+                "note": "Вежливо, но ясно, чья задача."
+              },
+              {
+                "label": "+ tarafımdan",
+                "tr": "Değişiklik tarafımdan bildirilmiştir.",
+                "hl": "tarafımdan",
+                "ru": "Изменение сообщено мной.",
+                "note": "Ответ: сделано."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Чьей стороной?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Кто делает?",
+                "opts": [
+                  {
+                    "label": "Я",
+                    "to": "ben"
+                  },
+                  {
+                    "label": "Вы",
+                    "to": "siz"
+                  },
+                  {
+                    "label": "Мы (учреждение)",
+                    "to": "biz"
+                  },
+                  {
+                    "label": "Третье лицо",
+                    "to": "o"
+                  }
+                ]
+              },
+              "ben": {
+                "tr": "Belgeler tarafımdan sunulmuştur.",
+                "ru": "Документы представлены мной.",
+                "note": "tarafımdan."
+              },
+              "siz": {
+                "tr": "Formun tarafınızdan doldurulması gerekir.",
+                "ru": "Форму нужно заполнить вам.",
+                "note": "tarafınızdan."
+              },
+              "biz": {
+                "tr": "Değişiklik tarafımızdan işlenmiştir.",
+                "ru": "Изменение внесено нами.",
+                "note": "tarafımızca / tarafımızdan."
+              },
+              "o": {
+                "tr": "Daire ev sahibi tarafından kontrol edilecek.",
+                "ru": "Квартиру проверит хозяин.",
+                "note": "… tarafından."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Telefon · Gökhan",
+        "seconds": 60,
+        "situation": "Гёкхан говорит, что страховой нужно письменное уведомление о новом адресе.",
+        "goal": "Уточнить, какой регистр нужен и какие данные указать.",
+        "steps": [
+          "Спроси, нужно ли письмо так же официально, как в консульство.",
+          "Уточни, что указать в письме.",
+          "Скажи, с чего начнёшь письмо.",
+          "Скажи, когда отправишь."
+        ],
+        "model": [
+          [
+            "Acente Gökhan",
+            "Adres değişikliği tarafınızdan yazılı olarak bildirilmeli.",
+            "Изменение адреса нужно сообщить вами письменно."
+          ],
+          [
+            "Sen",
+            "Konsolosluğa yazdığım gibi resmî mi olmalı?",
+            "Так же официально, как в консульство?"
+          ],
+          [
+            "Acente Gökhan",
+            "Gerek yok, «Merhaba Gökhan Bey» yeterli.",
+            "Не нужно, «Здравствуйте, Гёкхан-бей» хватит."
+          ],
+          [
+            "Sen",
+            "Poliçe numarası dışında ne yazmalıyım?",
+            "Что указать, кроме номера полиса?"
+          ],
+          [
+            "Acente Gökhan",
+            "Yeni adres ve taşınma tarihi.",
+            "Новый адрес и дату переезда."
+          ],
+          [
+            "Sen",
+            "Bu akşam gönderiyorum: «Merhaba Gökhan Bey, 1 Mart itibarıyla…»",
+            "Отправлю сегодня вечером: «Здравствуйте, Гёкхан-бей, с 1 марта…»"
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Подобрать регистр",
+          "items": [
+            [
+              "Merhaba Gökhan Bey, … rica ederim.",
+              "агенту"
+            ],
+            [
+              "Selam Deniz! … müsait misin?",
+              "другу"
+            ],
+            [
+              "… tarafınızdan bildirilmeli.",
+              "понять задачу"
+            ],
+            [
+              "Çok teşekkür ederim, görüşmek üzere.",
+              "ответить в тон"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "listen",
+          "rubric": "Dinleyelim ve işaretleyelim.",
+          "type": "true_false",
+          "difficulty": 2,
+          "instruction": "Верно или нет по истории?",
+          "items": [
+            {
+              "id": "1",
+              "statement": "Gökhan Bey çok resmî bir yazı istiyor.",
+              "answer": false,
+              "explanation": "«O kadar resmî olmasına gerek yok.»"
+            },
+            {
+              "id": "2",
+              "statement": "Yazıda poliçe numarası olmalı.",
+              "answer": true,
+              "explanation": "«Poliçe numarasını yazmayı unutmayın.»"
+            },
+            {
+              "id": "3",
+              "statement": "Mehmet Bey depozitoyu anahtar tesliminde iade edecek.",
+              "answer": true,
+              "explanation": "«Depozitoyu anahtar tesliminde iade ederim.»"
+            },
+            {
+              "id": "4",
+              "statement": "Konsolosluk aynı gün cevap verdi.",
+              "answer": false,
+              "explanation": "Консульство ответило через три дня."
+            }
+          ]
+        },
+        {
+          "kit": "culture",
+          "rubric": "Kültür notu.",
+          "type": "multiple_choice",
+          "difficulty": 1,
+          "instruction": "Выбери верный ответ про турецкие обращения.",
+          "items": [
+            {
+              "id": "1",
+              "prompt": "Как правильно?",
+              "options": [
+                "Sayın Yılmaz и Ahmet Bey",
+                "Yılmaz Sayın и Bey Ahmet",
+                "Sayın Ahmet и Yılmaz Bey"
+              ],
+              "answer": 0,
+              "explanation": "Sayın — перед фамилией, Bey — после имени."
+            },
+            {
+              "id": "2",
+              "prompt": "Как закончить письмо в учреждение?",
+              "options": [
+                "Saygılarımla arz ederim.",
+                "Görüşürüz!",
+                "Pizza benden!"
+              ],
+              "answer": 0,
+              "explanation": "Учреждению — Saygılarımla arz ederim."
+            },
+            {
+              "id": "3",
+              "prompt": "Что значит «Pizza benden»?",
+              "options": [
+                "Пицца с меня",
+                "Пицца от меня ушла",
+                "Я не ем пиццу"
+              ],
+              "answer": 0,
+              "explanation": "… benden — «с меня»: благодарность заранее."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

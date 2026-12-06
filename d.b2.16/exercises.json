@@ -1,0 +1,639 @@
+{
+  "topic": "d.b2.16",
+  "exercises": [
+    {
+      "id": "d.b2.16.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Выбери подходящий вариант.",
+      "description": "Doğru seçeneği bulalım.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Konsolosluğa yazılan bir mektup nasıl başlar?",
+          "options": [
+            "Sayın Yetkili,",
+            "Selam,",
+            "Merhaba arkadaşlar,"
+          ],
+          "answer": 0,
+          "explanation": "Учреждению — Sayın Yetkili."
+        },
+        {
+          "id": "2",
+          "prompt": "Ev sahibine depozito için hangisi uygun?",
+          "options": [
+            "Depozitonun iadesini rica ederim.",
+            "Depozitoyu ver.",
+            "Depozitonun iadesini saygılarımla arz ederim."
+          ],
+          "answer": 0,
+          "explanation": "Знакомому — rica ederim: вежливо, но не канцелярски."
+        },
+        {
+          "id": "3",
+          "prompt": "Hangisi doğru?",
+          "options": [
+            "Mehmet Bey",
+            "Bey Mehmet",
+            "Sayın Mehmet Yılmaz Bey'im"
+          ],
+          "answer": 0,
+          "explanation": "Bey — после имени."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.16.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини обращение с адресатом.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Sayın Yetkili,",
+              "right": "консульство"
+            },
+            {
+              "left": "Sayın Yılmaz,",
+              "right": "чиновник, которого знаешь по фамилии"
+            },
+            {
+              "left": "Merhaba Mehmet Bey,",
+              "right": "хозяин квартиры"
+            },
+            {
+              "left": "Selam Deniz,",
+              "right": "соседка по квартире"
+            }
+          ],
+          "explanation": "Чем дальше дистанция, тем официальнее обращение."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.16.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Sayın",
+          "options": [
+            "уважаемый",
+            "возврат залога",
+            "Здравствуйте, Мехмет-бей, надеюсь, у вас всё хорошо.",
+            "хозяин квартиры"
+          ],
+          "answer": 0,
+          "explanation": "Sayın — уважаемый"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "taşınmak",
+          "options": [
+            "Уважаемый сотрудник, … мой адрес меняется.",
+            "хозяин квартиры",
+            "Почтительно прошу внести в учётные данные.",
+            "переезжать"
+          ],
+          "answer": 3,
+          "explanation": "taşınmak — переезжать"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Üstelik daireyi temiz teslim edeceğim.",
+          "options": [
+            "К тому же я сдам квартиру чистой.",
+            "почтительно просить, представлять",
+            "Новый договор аренды приложен мной.",
+            "просить"
+          ],
+          "answer": 0,
+          "explanation": "Üstelik daireyi temiz teslim edeceğim. — К тому же я сдам квартиру чистой."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Merhaba Mehmet Bey, umarım iyisinizdir.",
+          "options": [
+            "съехать из квартиры",
+            "хозяин квартиры",
+            "переезжать",
+            "Здравствуйте, Мехмет-бей, надеюсь, у вас всё хорошо."
+          ],
+          "answer": 3,
+          "explanation": "Merhaba Mehmet Bey, umarım iyisinizdir. — Здравствуйте, Мехмет-бей, надеюсь, у вас всё хорошо."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Saygılarımla",
+          "options": [
+            "уважаемый сотрудник",
+            "уважаемый",
+            "с уважением",
+            "стиль, регистр"
+          ],
+          "answer": 2,
+          "explanation": "Saygılarımla — с уважением"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.16.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Üç kuruma yazı: üslup",
+      "description": "Чанкая",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Bunu konsolosluğa da mı göndereceksin? «Selam» ve «haberin olsun» ile mi?",
+            "ru": "Ты это и в консульство отправишь? С «привет» и «чтобы ты знал»?"
+          },
+          "options": [
+            {
+              "tr": "Haklısın. Aynı haberi üç farklı üslupla yazayım: konsolosluk, ev sahibi, sen.",
+              "ru": "Ты права. Напишу ту же новость в трёх регистрах: консульство, хозяин, ты."
+            },
+            {
+              "tr": "Fark etmez, herkes anlar.",
+              "ru": "Неважно, все поймут.",
+              "hint": "Поймут — но консульство воспримет Selam как неуважение, а дело могут отложить. Регистр — часть сообщения."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Haklısın. Aynı haberi üç farklı üslupla yazayım: konsolosluk, ev sahibi, sen. — Ты права. Напишу ту же новость в трёх регистрах: консульство, хозяин, ты."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Sayın Yetkili, 1 Mart 2027 tarihinden itibaren adresim değişmektedir. Yeni kira sözleşmem tarafımdan ekte sunulmuştur.",
+            "ru": "Уважаемый сотрудник, с 1 марта 2027 года мой адрес меняется. Новый договор аренды прилагается мной."
+          },
+          "options": [
+            {
+              "tr": "Adres değişikliğimin kayıtlara işlenmesini saygılarımla arz ederim.",
+              "ru": "Почтительно прошу внести изменение адреса в учётные данные."
+            },
+            {
+              "tr": "Adresimi değiştirin lütfen, teşekkürler!",
+              "ru": "Поменяйте адрес, пожалуйста, спасибо!",
+              "hint": "Начал с Sayın Yetkili — значит, и закончить надо в том же ключе: kayıtlara işlenmesini saygılarımla arz ederim."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Adres değişikliğimin kayıtlara işlenmesini saygılarımla arz ederim. — Почтительно прошу внести изменение адреса в учётные данные."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Merhaba Mehmet Bey, umarım iyisinizdir. Su baskınından sonra 1 Mart'ta daireden çıkmaya karar verdim.",
+            "ru": "Здравствуйте, Мехмет-бей, надеюсь, у вас всё хорошо. После потопа я решил съехать из квартиры 1 марта."
+          },
+          "options": [
+            {
+              "tr": "Depozitonun iadesini rica ederim. Üstelik daireyi boyatıp temiz teslim edeceğim.",
+              "ru": "Прошу вернуть залог. К тому же я покрашу квартиру и сдам её чистой."
+            },
+            {
+              "tr": "Depozitonun iadesini saygılarımla arz ederim.",
+              "ru": "Почтительно прошу вернуть залог.",
+              "hint": "Слишком официально для человека, с которым ты пил чай. Arz ederim — для учреждений; хозяину — rica ederim."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Depozitonun iadesini rica ederim. Üstelik daireyi boyatıp temiz teslim edeceğim. — Прошу вернуть залог. К тому же я покрашу квартиру и сдам её чистой."
+        }
+      ],
+      "final": {
+        "tr": "Anahtarları 28 Şubat akşamı teslim edebilirim. Size uygun mu?",
+        "ru": "Ключи могу передать вечером 28 февраля. Вам удобно?"
+      },
+      "character": {
+        "name": "Çankaya",
+        "role": "Чанкая"
+      }
+    },
+    {
+      "id": "d.b2.16.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«umarım iyisinizdir» — это…",
+          "options": [
+            "К тому же я сдам квартиру чистой.",
+            "надеюсь, у вас всё хорошо",
+            "внести в учётные данные",
+            "Здравствуйте, Мехмет-бей, надеюсь, у вас всё хорошо."
+          ],
+          "answer": 1,
+          "explanation": "umarım iyisinizdir — надеюсь, у вас всё хорошо"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Yeni kira sözleşmem tarafımdan ekte sunulmuştur.» — это…",
+          "options": [
+            "Новый договор аренды приложен мной.",
+            "съехать из квартиры",
+            "уважаемый",
+            "почтительно просить, представлять"
+          ],
+          "answer": 0,
+          "explanation": "Yeni kira sözleşmem tarafımdan ekte sunulmuştur. — Новый договор аренды приложен мной."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Saygılarımla» — это…",
+          "options": [
+            "надеюсь, у вас всё хорошо",
+            "Прошу вернуть залог.",
+            "К тому же я сдам квартиру чистой.",
+            "с уважением"
+          ],
+          "answer": 3,
+          "explanation": "Saygılarımla — с уважением"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «хозяин квартиры»?",
+          "options": [
+            "Yeni kira sözleşmem tarafımdan ekte sunulmuştur.",
+            "Kayıtlara işlenmesini saygılarımla arz ederim.",
+            "ev sahibi",
+            "Merhaba Mehmet Bey, umarım iyisinizdir."
+          ],
+          "answer": 2,
+          "explanation": "ev sahibi — хозяин квартиры"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Merhaba Mehmet Bey, umarım iyisinizdir.» — это…",
+          "options": [
+            "Здравствуйте, Мехмет-бей, надеюсь, у вас всё хорошо.",
+            "Уважаемый сотрудник, … мой адрес меняется.",
+            "Почтительно прошу внести в учётные данные.",
+            "хозяин квартиры"
+          ],
+          "answer": 0,
+          "explanation": "Merhaba Mehmet Bey, umarım iyisinizdir. — Здравствуйте, Мехмет-бей, надеюсь, у вас всё хорошо."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.16.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по истории?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Gökhan Bey çok resmî bir yazı istiyor.",
+          "answer": false,
+          "explanation": "«O kadar resmî olmasına gerek yok.»"
+        },
+        {
+          "id": "2",
+          "statement": "Yazıda poliçe numarası olmalı.",
+          "answer": true,
+          "explanation": "«Poliçe numarasını yazmayı unutmayın.»"
+        },
+        {
+          "id": "3",
+          "statement": "Mehmet Bey depozitoyu anahtar tesliminde iade edecek.",
+          "answer": true,
+          "explanation": "«Depozitoyu anahtar tesliminde iade ederim.»"
+        },
+        {
+          "id": "4",
+          "statement": "Konsolosluk aynı gün cevap verdi.",
+          "answer": false,
+          "explanation": "Консульство ответило через три дня."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.16.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Выбери верный ответ про турецкие обращения.",
+      "description": "Kültür notu.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Как правильно?",
+          "options": [
+            "Sayın Yılmaz и Ahmet Bey",
+            "Yılmaz Sayın и Bey Ahmet",
+            "Sayın Ahmet и Yılmaz Bey"
+          ],
+          "answer": 0,
+          "explanation": "Sayın — перед фамилией, Bey — после имени."
+        },
+        {
+          "id": "2",
+          "prompt": "Как закончить письмо в учреждение?",
+          "options": [
+            "Saygılarımla arz ederim.",
+            "Görüşürüz!",
+            "Pizza benden!"
+          ],
+          "answer": 0,
+          "explanation": "Учреждению — Saygılarımla arz ederim."
+        },
+        {
+          "id": "3",
+          "prompt": "Что значит «Pizza benden»?",
+          "options": [
+            "Пицца с меня",
+            "Пицца от меня ушла",
+            "Я не ем пиццу"
+          ],
+          "answer": 0,
+          "explanation": "… benden — «с меня»: благодарность заранее."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.16.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "28 Şubat akşamı müsait misin?",
+          "options": [
+            "Ты свободна вечером 28 февраля?",
+            "предупредить, сообщить",
+            "начиная с",
+            "носить, перевозить"
+          ],
+          "answer": 0,
+          "explanation": "28 Şubat akşamı müsait misin? — Ты свободна вечером 28 февраля?"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "kutu",
+          "options": [
+            "носить, перевозить",
+            "номер полиса",
+            "коробка",
+            "до встречи"
+          ],
+          "answer": 2,
+          "explanation": "kutu — коробка"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "itibarıyla",
+          "options": [
+            "Большое спасибо, до встречи.",
+            "Здравствуйте, Гёкхан-бей, … Полис № …",
+            "до встречи",
+            "начиная с"
+          ],
+          "answer": 3,
+          "explanation": "itibarıyla — начиная с"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "haber vermek",
+          "options": [
+            "предупредить, сообщить",
+            "свободный",
+            "сообщить, уведомить",
+            "Изменение адреса нужно сообщить вами письменно."
+          ],
+          "answer": 0,
+          "explanation": "haber vermek — предупредить, сообщить"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Merhaba Gökhan Bey, … Poliçe no: …",
+          "options": [
+            "Поможешь — пицца с меня!",
+            "начиная с",
+            "номер полиса",
+            "Здравствуйте, Гёкхан-бей, … Полис № …"
+          ],
+          "answer": 3,
+          "explanation": "Merhaba Gökhan Bey, … Poliçe no: … — Здравствуйте, Гёкхан-бей, … Полис № …"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.16.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Üç kuruma yazı: üslup",
+      "description": "Чанкая",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Bana yazacaksınız, o kadar resmî olmasına gerek yok. «Merhaba Gökhan Bey» yeterli; poliçe numarasını yazmayı unutmayın.",
+            "ru": "Вы пишете мне, так официально не нужно. «Здравствуйте, Гёкхан-бей» достаточно; не забудьте номер полиса."
+          },
+          "options": [
+            {
+              "tr": "Merhaba Gökhan Bey, 1 Mart itibarıyla adresim değişiyor. Poliçe no: KS-20417. Yeni adresin poliçeye işlenmesini rica ederim.",
+              "ru": "Здравствуйте, Гёкхан-бей, с 1 марта мой адрес меняется. Полис № KS-20417. Прошу внести новый адрес в полис."
+            },
+            {
+              "tr": "Sayın Yetkili, adres değişikliğimin kayıtlara işlenmesini saygılarımla arz ederim.",
+              "ru": "Уважаемый сотрудник, почтительно прошу внести изменение адреса в учётные данные.",
+              "hint": "Слишком официально для человека, который сам сказал Merhaba Gökhan Bey yeterli. И главное забыто: номер полиса."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Merhaba Gökhan Bey, 1 Mart itibarıyla adresim değişiyor. Poliçe no: KS-20417. Yeni adresin poliçeye işlenmesini rica ederim. — Здравствуйте, Гёкхан-бей, с 1 марта мой адрес меняется. Полис № KS-20417. Прошу внести новый адрес в полис."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Selam Deniz! Resmî olarak haber veriyorum: 1 Mart'ta taşınıyorum 😊",
+            "ru": "Привет, Дениз! Официально сообщаю: 1 марта переезжаю 😊"
+          },
+          "options": [
+            {
+              "tr": "28 Şubat akşamı müsait misin? Kutuları taşırken yardım edersen pizza benden! Üstelik yeni ev metroya iki dakika.",
+              "ru": "Ты свободна вечером 28 февраля? Поможешь с коробками — пицца с меня! К тому же новый дом в двух минутах от метро."
+            },
+            {
+              "tr": "28 Şubat'ta taşınma işlemlerinde tarafınızdan yardım edilmesini rica ederim.",
+              "ru": "Прошу вас оказать помощь в процессе переезда 28 февраля.",
+              "hint": "Дениз решит, что ты шутишь — или обиделся. Другу: müsait misin? Yardım edersen pizza benden!"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: 28 Şubat akşamı müsait misin? Kutuları taşırken yardım edersen pizza benden! Üstelik yeni ev metroya iki dakika. — Ты свободна вечером 28 февраля? Поможешь с коробками — пицца с меня! К тому же новый дом в двух минутах от метро."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Merhaba, haber verdiğiniz için teşekkürler. Depozitoyu anahtar tesliminde iade ederim. Yeni evinizde mutlu olun!",
+            "ru": "Здравствуйте, спасибо, что предупредили. Залог верну при передаче ключей. Будьте счастливы в новом доме!"
+          },
+          "options": [
+            {
+              "tr": "Çok teşekkür ederim Mehmet Bey, her şey için. 28 Şubat'ta görüşmek üzere.",
+              "ru": "Большое спасибо, Мехмет-бей, за всё. До встречи 28 февраля."
+            },
+            {
+              "tr": "Bilgilerinize sunarım.",
+              "ru": "Довожу до вашего сведения.",
+              "hint": "Канцелярит в ответ на будьте счастливы звучит холодно. Ответь в его тоне: çok teşekkür ederim, görüşmek üzere."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Çok teşekkür ederim Mehmet Bey, her şey için. 28 Şubat'ta görüşmek üzere. — Большое спасибо, Мехмет-бей, за всё. До встречи 28 февраля."
+        }
+      ],
+      "final": {
+        "tr": "Merhaba, haber verdiğiniz için teşekkürler. Depozitoyu anahtar tesliminde iade ederim. Yeni evinizde mutlu olun!",
+        "ru": "Здравствуйте, спасибо, что предупредили. Залог верну при передаче ключей. Будьте счастливы в новом доме!"
+      },
+      "character": {
+        "name": "Çankaya",
+        "role": "Чанкая"
+      }
+    },
+    {
+      "id": "d.b2.16.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Yardım edersen pizza benden!» — это…",
+          "options": [
+            "Поможешь — пицца с меня!",
+            "Прошу внести новый адрес в полис.",
+            "номер полиса",
+            "доводим до вашего сведения"
+          ],
+          "answer": 0,
+          "explanation": "Yardım edersen pizza benden! — Поможешь — пицца с меня!"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «начиная с»?",
+          "options": [
+            "görüşmek üzere",
+            "tarafınızdan",
+            "itibarıyla",
+            "Adres değişikliği tarafınızdan yazılı olarak bildirilmeli."
+          ],
+          "answer": 2,
+          "explanation": "itibarıyla — начиная с"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«görüşmek üzere» — это…",
+          "options": [
+            "свободный",
+            "до встречи",
+            "Прошу внести новый адрес в полис.",
+            "коробка"
+          ],
+          "answer": 1,
+          "explanation": "görüşmek üzere — до встречи"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «передача ключей»?",
+          "options": [
+            "anahtar teslimi",
+            "bildirmek",
+            "itibarıyla",
+            "müsait"
+          ],
+          "answer": 0,
+          "explanation": "anahtar teslimi — передача ключей"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«tarafınızdan» — это…",
+          "options": [
+            "Изменение адреса нужно сообщить вами письменно.",
+            "вами",
+            "Ты свободна вечером 28 февраля?",
+            "до встречи"
+          ],
+          "answer": 1,
+          "explanation": "tarafınızdan — вами"
+        }
+      ]
+    }
+  ]
+}
