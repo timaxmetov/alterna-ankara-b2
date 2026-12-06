@@ -1,0 +1,346 @@
+{
+  "id": "d.b2.07",
+  "day": 7,
+  "title_ru": "Нотариус и присяжный перевод",
+  "title_tr": "Noter ve yeminli tercüme",
+  "place_ru": "Нотариальная контора на Кызылае",
+  "place_tr": "Noter, Kızılay",
+  "can_do": "Я могу понять нотариальный документ и проверить его соответствие.",
+  "design": { "name": "b2-noter", "accent": "#8a4b2c" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Ты улетаешь с временным документом, а новая карта придёт в банк без тебя. Забрать её сможет Дениз — по доверенности. Нотариальный текст: один абзац на полстраницы.",
+      "can_do": "Я могу оформить доверенность у нотариуса, понять её текст и проверить свои данные.",
+      "opener": {
+        "skills": ["Объяснить нотариусу, какая доверенность нужна", "Попросить присяжного переводчика", "Проверить данные в тексте перед подписью"],
+        "grammar": ["-DIğI · olduğu", "пассив в документе", "номинализация -mAsI"],
+        "words": ["доверенность и полномочия", "переводчик и подпись", "личные данные"]
+      },
+      "prep": { "q": "Что нужно, чтобы друг сделал дело вместо тебя? Нажми на знакомые слова.", "chips": ["noter", "imza", "arkadaş", "kimlik", "kart", "banka"] },
+      "culture": "Иностранец, который не владеет турецким свободно, подписывает нотариальный документ только с присяжным переводчиком. Сказать [[Hukuki metinlerde zorlanıyorum|мне трудно с юридическими текстами]] — не стыдно, а правильно: подпись под непонятым текстом нотариус не примет.",
+      "chapters": [
+        {
+          "time": "10:00 · Noter, Kızılay",
+          "title": "Какая доверенность",
+          "caption": "Очередь у окна секретаря, на стене — лицензия нотариуса.",
+          "blocks": [
+            { "b": { "who": "Kâtip Zeynep", "ava": "KZ", "tr": "Hoş geldiniz. Ne tür bir işlem yaptırmak istiyorsunuz?", "ru": "Добро пожаловать. Какое действие хотите оформить?" } },
+            { "b": { "who": "Sen", "tr": "Ben yokken arkadaşımın yeni banka kartımı teslim almasını istiyorum.", "ru": "Хочу, чтобы в моё отсутствие подруга получила мою новую банковскую карту." } },
+            { "b": { "who": "Kâtip Zeynep", "ava": "KZ", "tr": "O hâlde vekâletname düzenlenecek. Vekilin yetkili olduğu işlemleri tek tek yazmamız gerekiyor.", "ru": "Тогда оформим доверенность. Нужно по пунктам перечислить, на что у поверенного будут полномочия." } },
+            { "choice": {
+                "q": "Зейнеп спрашивает: «Genel mi olsun, özel mi?» Что выберешь?",
+                "opts": [
+                  { "tr": "Özel olsun: sadece kartı teslim alma yetkisi.", "ru": "Специальную: только право получить карту.", "ok": true, "then": "Зейнеп кивает: «Doğru tercih.» Специальная доверенность даёт ровно одно право. Деньги со счёта по ней снять нельзя." },
+                  { "tr": "Genel olsun, her şeyi yapabilsin.", "ru": "Генеральную, пусть может всё.", "ok": false, "then": "«Emin misiniz?» По генеральной доверенности можно распоряжаться счётом, подписывать договоры и даже продавать имущество. Для одной карты это лишний риск." }
+                ]
+            } },
+            { "b": { "who": "Kâtip Zeynep", "ava": "KZ", "tr": "Vekilinizin kimlik bilgileri lazım. Kendisi burada mı?", "ru": "Нужны данные вашего поверенного. Он здесь?" } },
+            { "b": { "who": "Sen", "tr": "Gelmesine gerek var mı? Kimlik fotokopisi bende.", "ru": "Ей обязательно приходить? Копия её удостоверения у меня." } },
+            { "b": { "who": "Kâtip Zeynep", "ava": "KZ", "tr": "Gerek yok, vekilin gelmesi zorunlu değil. Fotokopi yeterli.", "ru": "Не нужно, присутствие поверенного не обязательно. Копии достаточно." } },
+            { "viz": {
+                "type": "scale", "title": "Насколько широкие полномочия", "left": "узко", "right": "широко",
+                "items": [
+                  { "tr": "Sadece kartı teslim almak", "ru": "Только получить карту", "pos": 8, "note": "Специальная доверенность на одно действие. Безопаснее всего." },
+                  { "tr": "Banka hesabından bilgi almak", "ru": "Получать справки по счёту", "pos": 34, "note": "Видеть, но не распоряжаться." },
+                  { "tr": "Her türlü banka işlemi", "ru": "Любые банковские операции", "pos": 68, "note": "Снимать деньги, закрывать счета. Только близкому человеку." },
+                  { "tr": "Genel vekâletname", "ru": "Генеральная доверенность", "pos": 96, "note": "Почти любые действия от твоего имени. Для одной карты — слишком." }
+                ]
+            } },
+            { "note": { "h": "на что есть полномочия", "text": "[[yetkili olduğu işlemler|действия, на которые он уполномочен]]: *ol-duğ-u* превращает «он уполномочен» в определение к слову «действия». В нотариальных текстах так собирают длинные определения.", "ex": [["Vekilin yetkili olduğu işlemler aşağıda yazılıdır.", "Действия, на которые уполномочен поверенный, перечислены ниже."], ["Kartın bulunduğu şube Kızılay şubesidir.", "Отделение, где находится карта, — на Кызылае."]] } },
+            { "quirk": "*Vekil* — поверенный, тот, кто действует за тебя. Тот, кто выдаёт доверенность, — *vekâlet veren*. Слово *avukat* тут ни при чём: поверенным может быть любой взрослый." }
+          ]
+        },
+        {
+          "time": "10:20 · Tercüman",
+          "title": "Присяжный переводчик",
+          "caption": "Нотариус выходит из кабинета с черновиком в руке.",
+          "blocks": [
+            { "b": { "who": "Noter Aydın Bey", "ava": "NA", "tr": "Türkçeyi ne kadar biliyorsunuz? Anlamadığınız bir metni imzalayamazsınız.", "ru": "Насколько вы знаете турецкий? Текст, который вы не понимаете, вы подписать не можете." } },
+            { "choice": {
+                "q": "Как честно ответить нотариусу?",
+                "opts": [
+                  { "tr": "Günlük konuşmayı anlıyorum ama hukuki metinlerde zorlanıyorum. Tercüman olmasını tercih ederim.", "ru": "Бытовую речь понимаю, но с юридическими текстами трудно. Предпочту, чтобы был переводчик.", "ok": true, "then": "Айдын-бей звонит присяжному переводчику: «Yirmi dakikaya gelir.» Честный ответ защищает тебя: потом никто не скажет, что ты подписал, не поняв." },
+                  { "tr": "Her şeyi anlıyorum, tercümana gerek yok.", "ru": "Я всё понимаю, переводчик не нужен.", "ok": false, "then": "Нотариус зачитывает строчку: «Vekâlet verenin yetkili kıldığı hususlarda…» — и ждёт перевода. Если споткнёшься, всё равно позовут переводчика, только позже." }
+                ]
+            } },
+            { "b": { "who": "Noter Aydın Bey", "ava": "NA", "tr": "Yeminli tercüman birazdan gelecek. Senet ona okunup size tercüme edilecek.", "ru": "Присяжный переводчик сейчас придёт. Документ прочтут, а он переведёт его вам." } },
+            { "b": { "who": "Yeminli tercüman Irina", "ava": "YI", "tr": "Merhaba. Metni önce Türkçe okuyacağım, sonra cümle cümle çevireceğim.", "ru": "Здравствуйте. Сначала прочитаю текст по-турецки, потом переведу по предложению." } },
+            { "viz": { "type": "bars", "title": "Сколько длится оформление", "unit": "мин", "hint": "Дольше всего — ждать переводчика. Позвони в контору заранее.", "items": [["Ждать переводчика", 20, "Присяжных переводчиков вызывают по телефону."], ["Подготовить текст", 15, "Секретарь вносит данные и пункты полномочий."], ["Чтение и перевод", 10, "Предложение за предложением, с вопросами."], ["Подписи и печать", 5, "Ты, переводчик и нотариус."]] } },
+            { "quirk": "*Yeminli tercüman* — переводчик, принёсший присягу у нотариуса. Его подпись под переводом нотариус может заверить, и тогда перевод становится официальным документом." }
+          ]
+        },
+        {
+          "time": "10:50 · Senet",
+          "title": "Проверить каждую цифру",
+          "caption": "Две страницы, нумерованные пункты и строка «Vekâlet Veren».",
+          "blocks": [
+            { "b": { "who": "Yeminli tercüman Irina", "ava": "YI", "tr": "«Aşağıda kimlik bilgileri yazılı olan Deniz Yılmaz'ı vekil tayin ettim.»", "ru": "«Назначаю своим поверенным Дениз Йылмаз, чьи данные указаны ниже»." } },
+            { "b": { "who": "Sen", "tr": "Bir dakika. Doğum tarihim yanlış yazılmış: 1997 değil, 1994.", "ru": "Минуту. Мою дату рождения написали неверно: не 1997, а 1994." } },
+            { "b": { "who": "Kâtip Zeynep", "ava": "KZ", "tr": "Haklısınız, geçici belgedeki tarihi yanlış okumuşum. Hemen düzeltiyorum.", "ru": "Вы правы, я неверно прочитала дату во временном документе. Сейчас исправлю." } },
+            { "choice": {
+                "q": "Имя в тексте: «Aleksandr», во временном документе — «Aleksander». Что делаешь?",
+                "opts": [
+                  { "tr": "Adım belgede «Aleksander» diye yazılı. Senette de aynı olması gerekiyor.", "ru": "В документе моё имя написано «Aleksander». В доверенности должно быть так же.", "ok": true, "then": "Зейнеп исправляет. Банк сверит доверенность с данными в системе: одна буква — и Дениз отправят домой без карты." },
+                  { "tr": "Önemli değil, bir harf sadece.", "ru": "Неважно, всего одна буква.", "ok": false, "then": "Через неделю в банке: «Vekâletnamedeki isim kayıtla uyuşmuyor.» Для банка «Aleksandr» и «Aleksander» — два разных человека." }
+                ]
+            } },
+            { "b": { "who": "Noter Aydın Bey", "ava": "NA", "tr": "Senet okunup tercüme edildi, içeriğinin anlaşıldığı beyan edildi. Lütfen imzalayın.", "ru": "Документ прочитан и переведён, заявлено, что содержание понятно. Пожалуйста, подпишите." } },
+            { "note": { "h": "факт внутри документа", "text": "[[anlaşıldığı beyan edildi|заявлено, что понятно]]: *anla-ş-ıl-dığ-ı* — «то, что понято». В нотариальном тексте каждое действие становится фактом, а факт — объектом другого глагола.", "ex": [["İçeriğin anlaşıldığı beyan edildi.", "Заявлено, что содержание понятно."], ["Senedin okunduğu tutanağa geçirildi.", "В протокол внесено, что документ прочитан."]] } },
+            { "viz": { "type": "anatomy", "word": "yazılı olduğu", "ru": "то, что (это) написано", "parts": [["yaz", "писать", "корень"], ["ılı", "написанный", "состояние"], ["ol", "быть", "связка"], ["duğ", "то, что", "причастие"], ["u", "его", "принадлежность"]] } },
+            { "quirk": "Латиница в турецких документах пишется по паспорту, а не «как слышится». Если паспорта нет, берут написание из временного документа. Сверь его с банком и билетом." }
+          ]
+        }
+      ],
+      "end": "Специальная доверенность подписана: имя и дата исправлены, переводчик перевёл каждый пункт. Дениз сможет забрать карту. Во второй части — перевод протокола для страховой дома.",
+      "goals": [
+        ["Arkadaşımın kartımı teslim almasını istiyorum.", "Хочу, чтобы подруга получила мою карту."],
+        ["Özel olsun: sadece kartı teslim alma yetkisi.", "Специальную: только право получить карту."],
+        ["Hukuki metinlerde zorlanıyorum, tercüman olmasını tercih ederim.", "С юридическими текстами трудно, предпочту переводчика."],
+        ["Doğum tarihim yanlış yazılmış.", "Мою дату рождения написали неверно."],
+        ["Adım belgede «Aleksander» diye yazılı.", "В документе моё имя написано «Aleksander»."],
+        ["Senette de aynı olması gerekiyor.", "В доверенности должно быть так же."]
+      ],
+      "words": [
+        ["noter", "нотариус"],
+        ["vekâletname", "доверенность"],
+        ["vekil", "поверенный"],
+        ["vekil tayin etmek", "назначить поверенным"],
+        ["yetkili kılmak", "уполномочить"],
+        ["özel vekâletname", "специальная доверенность"],
+        ["genel vekâletname", "генеральная доверенность"],
+        ["yeminli tercüman", "присяжный переводчик"],
+        ["senet", "нотариальный документ"],
+        ["beyan etmek", "заявлять"],
+        ["doğum tarihi", "дата рождения"],
+        ["yazılı", "написанный, указанный"]
+      ],
+      "yasiz": {
+        "tr": "Senin ülkende vekâletname için nereye gidilir?",
+        "ru": "Куда у тебя на родине идут за доверенностью?",
+        "model": "Bizde de notere gidilir. Ama bazı işlemler için artık online vekâletname verilebiliyor."
+      },
+      "grammar": {
+        "title": "Факт внутри факта: -DIğI и olduğu",
+        "viz": [
+          { "type": "steps", "title": "Как растёт нотариальная фраза", "steps": [
+            { "label": "Простое предложение", "tr": "Deniz yetkili.", "hl": "yetkili", "ru": "Дениз уполномочена.", "note": "Обычное утверждение." },
+            { "label": "Факт как существительное", "tr": "Deniz'in yetkili olduğu", "hl": "olduğu", "ru": "то, что Дениз уполномочена", "note": "С прилагательным нужна связка: ol-duğ-u." },
+            { "label": "Определение к слову", "tr": "Deniz'in yetkili olduğu işlemler", "hl": "yetkili olduğu", "ru": "действия, на которые уполномочена Дениз", "note": "Тот же оборот стоит перед существительным и описывает его." },
+            { "label": "Язык нотариуса", "tr": "Vekilin yetkili olduğu işlemler aşağıda sayılmıştır.", "hl": "sayılmıştır", "ru": "Действия, на которые уполномочен поверенный, перечислены ниже.", "note": "Определение + пассив + -mIştIr — типичная строка доверенности." }
+          ] },
+          { "type": "flow", "title": "Какая бумага нужна?", "start": "q", "nodes": {
+            "q": { "q": "Что нужно сделать?", "opts": [{ "label": "Друг получит карту за меня", "to": "vek" }, { "label": "Перевести протокол для страховой дома", "to": "ter" }, { "label": "Чтобы документ признали за границей", "to": "apo" }, { "label": "Заверенная копия документа", "to": "sur" }] },
+            "vek": { "tr": "Özel vekâletname düzenletmem gerekiyor.", "ru": "Мне нужно оформить специальную доверенность.", "note": "Только нужные пункты, с переводчиком, если турецкий не свободный." },
+            "ter": { "tr": "Tutanağın yeminli tercümesi ve noter onayı gerekiyor.", "ru": "Нужен присяжный перевод протокола и заверение нотариуса.", "note": "Переводчик переводит, нотариус заверяет его подпись." },
+            "apo": { "tr": "Belgeye apostil şerhi koyulması gerekiyor.", "ru": "На документ нужно поставить апостиль.", "note": "Для стран Гаагской конвенции вместо консульской легализации." },
+            "sur": { "tr": "Noter onaylı suret istiyorum.", "ru": "Мне нужна нотариально заверенная копия.", "note": "suret — копия, заверенная как соответствующая оригиналу." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Noter, Kızılay", "seconds": 60,
+        "situation": "Ты у нотариуса: нужна доверенность, чтобы подруга забрала карту, а юридический турецкий даётся трудно.",
+        "goal": "Объяснить, какая доверенность нужна, попросить переводчика и исправить ошибку в данных.",
+        "steps": ["Скажи, зачем пришёл.", "Попроси специальную доверенность только на получение карты.", "Честно скажи про уровень турецкого и попроси переводчика.", "Найди ошибку в дате рождения и попроси исправить."],
+        "model": [
+          ["Sen", "Ben yokken arkadaşımın kartımı teslim almasını istiyorum.", "Хочу, чтобы в моё отсутствие подруга получила мою карту."],
+          ["Kâtip Zeynep", "Genel mi olsun, özel mi?", "Генеральную или специальную?"],
+          ["Sen", "Özel olsun, sadece kartı teslim alma yetkisi.", "Специальную, только право получить карту."],
+          ["Noter Aydın Bey", "Türkçeyi ne kadar biliyorsunuz?", "Насколько вы знаете турецкий?"],
+          ["Sen", "Hukuki metinlerde zorlanıyorum, tercüman olmasını tercih ederim.", "С юридическими текстами трудно, предпочту переводчика."],
+          ["Sen", "Doğum tarihim yanlış yazılmış: 1997 değil, 1994.", "Дату рождения написали неверно: не 1997, а 1994."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "У нотариуса", "items": [["Arkadaşımın kartımı teslim almasını istiyorum.", "объяснить цель"], ["Özel olsun.", "выбрать доверенность"], ["Tercüman olmasını tercih ederim.", "попросить переводчика"], ["Doğum tarihim yanlış yazılmış.", "проверить данные"]] }
+      ],
+      "practice": [
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Заполни пропуски.",
+          "items": [
+            { "id": "1", "text": "Vekilin yetkili ___ işlemler aşağıda yazılıdır.", "answers": [["olduğu"]], "explanation": "Vekilin yetkili olduğu işlemler aşağıda yazılıdır." },
+            { "id": "2", "text": "Arkadaşımın kartımı teslim ___ istiyorum.", "answers": [["almasını"]], "explanation": "Arkadaşımın kartımı teslim almasını istiyorum." },
+            { "id": "3", "text": "Doğum tarihim yanlış ___.", "answers": [["yazılmış", "yazılmıştır"]], "explanation": "Doğum tarihim yanlış yazılmış." },
+            { "id": "4", "text": "Senet okunup tercüme ___.", "answers": [["edildi", "edilmiştir"]], "explanation": "Senet okunup tercüme edildi." }
+          ]
+        },
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини слово и значение.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "vekil", "right": "тот, кто действует за тебя" },
+              { "left": "özel vekâletname", "right": "доверенность на одно действие" },
+              { "left": "yeminli tercüman", "right": "переводчик под присягой" },
+              { "left": "senet", "right": "документ, оформленный у нотариуса" }
+            ], "explanation": "vekil — поверенный; özel vekâletname — специальная доверенность; yeminli tercüman — присяжный переводчик; senet — нотариальный документ." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Страховая дома просит протокол из полиции на родном языке и с печатью. Перевод, заверение, апостиль — три слоя официальности на одной бумаге.",
+      "can_do": "Я могу заказать официальный перевод, проверить его и понять, какое заверение нужно.",
+      "opener": {
+        "skills": ["Заказать присяжный перевод", "Проверить перевод по оригиналу", "Узнать, нужен ли апостиль"],
+        "grammar": ["пассив + tarafından", "aslına uygun olduğu", "bağlı olduğu"],
+        "words": ["бюро переводов", "заверение и копия", "апостиль"]
+      },
+      "prep": { "q": "Что нужно, чтобы турецкий документ приняли дома? Нажми на знакомые слова.", "chips": ["tercüme", "noter", "mühür", "kopya", "sigorta", "imza"] },
+      "culture": "Формула [[aslına uygun olduğu onaylanır|заверяется, что соответствует оригиналу]] стоит почти на каждой заверенной копии и переводе. Видишь её — значит, бумага официальная.",
+      "chapters": [
+        {
+          "time": "11:30 · Tercüme bürosu",
+          "title": "Перевод к сроку",
+          "caption": "Бюро переводов через дорогу, на двери — список языков.",
+          "blocks": [
+            { "b": { "who": "Sen", "tr": "Polis tutanağının yeminli tercümesini istiyorum. Sigorta şirketim tarafından isteniyor.", "ru": "Мне нужен присяжный перевод протокола полиции. Его требует моя страховая." } },
+            { "b": { "who": "Tercüman Irina", "ava": "YI", "tr": "Normalde iki iş günü sürer. Noter onayı da ayrıca yapılır.", "ru": "Обычно это занимает два рабочих дня. Заверение у нотариуса делается отдельно." } },
+            { "b": { "who": "Sen", "tr": "Sigorta beş gün içinde istiyor ve ben cuma uçuyorum.", "ru": "Страховая ждёт в течение пяти дней, а я в пятницу улетаю." } },
+            { "choice": {
+                "q": "Срок поджимает. Что предложишь?",
+                "opts": [
+                  { "tr": "Ekspres tercüme mümkün mü? Ücreti farklıysa ödeyebilirim.", "ru": "Можно срочный перевод? Если стоит дороже, я заплачу.", "ok": true, "then": "Ирина смотрит календарь: «Yarın öğlen hazır olur, noter onayıyla birlikte.» Срочность за доплату — обычная услуга бюро." },
+                  { "tr": "O zaman tercümeyi kendim yaparım.", "ru": "Тогда переведу сам.", "ok": false, "then": "Свой перевод страховая не примет: нужна подпись присяжного переводчика и печать нотариуса. Спроси про *ekspres tercüme*." }
+                ]
+            } },
+            { "b": { "who": "Tercüman Irina", "ava": "YI", "tr": "Yarın öğlen hazır olur. Noter onayı bizim tarafımızdan yaptırılır.", "ru": "Будет готово завтра в полдень. Заверение у нотариуса мы организуем сами." } },
+            { "viz": { "type": "bars", "title": "Сколько ждать перевод", "unit": "раб. дня", "hint": "Срочный перевод с заверением укладывается в срок страховой.", "items": [["Обычный перевод", 2, "Плюс день на заверение у нотариуса."], ["Срочный перевод", 1, "Завтра в полдень, заверение включено."], ["Апостиль сверху", 1, "Если документ требует апостиля — ещё день."]] } },
+            { "quirk": "Бюро переводов в Турции обычно само носит переводы к нотариусу на заверение. Это удобнее, чем идти туда второй раз." }
+          ]
+        },
+        {
+          "time": "Ertesi gün 12:00 · Kontrol",
+          "title": "Переводчик тоже ошибается",
+          "caption": "Оригинал протокола слева, перевод справа.",
+          "blocks": [
+            { "b": { "who": "Tercüman Irina", "ava": "YI", "tr": "Buyurun. Tercümenin aslına uygun olduğu noter tarafından onaylandı.", "ru": "Пожалуйста. Нотариус заверил, что перевод соответствует оригиналу." } },
+            { "b": { "who": "Sen", "tr": "Bir şeyi kontrol edebilir miyim? Burada «kaybolmuş» diye çevrilmiş, ama tutanakta «çalınmıştır» yazıyor.", "ru": "Можно кое-что проверить? Здесь переведено «пропал», а в протоколе написано «украден»." } },
+            { "choice": {
+                "q": "Ирина говорит: «Anlam yakın, sorun olmaz». Что ответишь?",
+                "opts": [
+                  { "tr": "Sigorta için fark önemli: kayıp karşılanmıyor, hırsızlık karşılanıyor. Düzeltilmesini rica ederim.", "ru": "Для страховой разница важна: потерю не покрывают, кражу — покрывают. Прошу исправить.", "ok": true, "then": "Ирина перечитывает: «Haklısınız.» Через час — новый лист с печатью. Та же ловушка, что в протоколе на третий день." },
+                  { "tr": "Peki, olsun.", "ru": "Ладно, пусть так.", "ok": false, "then": "Страховая дома прочитает «пропал» и откажет. *Kayıp* и *hırsızlık* — разные страховые случаи. Попроси исправить." }
+                ]
+            } },
+            { "b": { "who": "Tercüman Irina", "ava": "YI", "tr": "Haklısınız. Düzeltilmiş nüsha bir saat içinde yeniden onaylatılır.", "ru": "Вы правы. Исправленный экземпляр заверят заново в течение часа." } },
+            { "viz": {
+                "type": "scale", "title": "Сколько официальности на бумаге", "left": "для себя", "right": "для другой страны",
+                "items": [
+                  { "tr": "Fotokopi", "ru": "Ксерокопия", "pos": 6, "note": "Для себя. Юридической силы нет." },
+                  { "tr": "Noter onaylı suret", "ru": "Нотариальная копия", "pos": 34, "note": "Копия «aslı gibidir» — как оригинал, но только в Турции." },
+                  { "tr": "Yeminli tercüme + noter onayı", "ru": "Присяжный перевод с заверением", "pos": 66, "note": "Официальный перевод. Часто этого достаточно." },
+                  { "tr": "Tercüme + noter + apostil", "ru": "Перевод, нотариус и апостиль", "pos": 96, "note": "Документ признают в странах Гаагской конвенции." }
+                ]
+            } },
+            { "note": { "h": "соответствует оригиналу", "text": "[[aslına uygun olduğu|то, что соответствует оригиналу]]: *asıl* — оригинал, *uygun* — соответствующий, *olduğu* — «то, что является». Формула превращает утверждение в заверенный факт.", "ex": [["Tercümenin aslına uygun olduğu onaylanır.", "Заверяется, что перевод соответствует оригиналу."], ["Suretin aslı gibi olduğu tasdik edilir.", "Удостоверяется, что копия равна оригиналу."]] } }
+          ]
+        },
+        {
+          "time": "13:30 · Apostil",
+          "title": "Последний слой",
+          "caption": "Сотрудник страховой из дома отвечает на письмо.",
+          "blocks": [
+            { "b": { "who": "Sigorta (e-posta)", "ava": "SG", "tr": "Belgenin ülkemizde geçerli olması için apostil şerhi gerekmektedir.", "ru": "Чтобы документ был действителен в нашей стране, нужен апостиль." } },
+            { "b": { "who": "Sen", "tr": "Irina Hanım, apostil nereden alınıyor?", "ru": "Ирина-ханым, где ставят апостиль?" } },
+            { "b": { "who": "Tercüman Irina", "ava": "YI", "tr": "Noterin bağlı olduğu kaymakamlıktan alınır. İsterseniz onu da biz yaptırırız.", "ru": "В каймакамлыке, к которому относится нотариус. Если хотите, это тоже сделаем мы." } },
+            { "choice": {
+                "q": "Как уточнить, что получишь в итоге?",
+                "opts": [
+                  { "tr": "Lütfen yaptırın. Apostilli nüshayı ne zaman ve kimden teslim alabilirim?", "ru": "Пожалуйста, сделайте. Когда и у кого я смогу забрать экземпляр с апостилем?", "ok": true, "then": "«Yarın sabah dokuzda, buradan.» Время, место и кто выдаёт — всё, что нужно до вылета в пятницу." },
+                  { "tr": "Apostil gerekmez, sigorta öyle kabul eder.", "ru": "Апостиль не нужен, страховая и так примет.", "ok": false, "then": "Страховая прямо написала *apostil şerhi gerekmektedir* — «необходим». Без него документ вернут, а ты будешь уже дома." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "yaptırılır", "ru": "организуют, чтобы сделали", "parts": [["yap", "делать", "корень"], ["tır", "чужими руками", "каузатив"], ["ıl", "«быть сделанным»", "пассив"], ["ır", "обычно", "аорист"]] } },
+            { "quirk": "Апостиль ставят на документы для стран — участниц Гаагской конвенции 1961 года. В Турции его ставят каймакамлык или губернаторство, а на судебные документы — суд." }
+          ]
+        }
+      ],
+      "end": "Перевод исправлен, заверен, апостиль заказан: завтра утром — бумага, которую примут дома. Неделя «когда всё пропало» почти закрыта.",
+      "goals": [
+        ["Polis tutanağının yeminli tercümesini istiyorum.", "Мне нужен присяжный перевод протокола."],
+        ["Ekspres tercüme mümkün mü?", "Можно срочный перевод?"],
+        ["Burada «kaybolmuş» diye çevrilmiş, ama tutanakta «çalınmıştır» yazıyor.", "Здесь переведено «пропал», а в протоколе — «украден»."],
+        ["Düzeltilmesini rica ederim.", "Прошу исправить."],
+        ["Apostil nereden alınıyor?", "Где ставят апостиль?"],
+        ["Apostilli nüshayı ne zaman teslim alabilirim?", "Когда я смогу забрать экземпляр с апостилем?"]
+      ],
+      "words": [
+        ["tercüme bürosu", "бюро переводов"],
+        ["yeminli tercüme", "присяжный перевод"],
+        ["noter onayı", "нотариальное заверение"],
+        ["ekspres", "срочный"],
+        ["asıl", "оригинал"],
+        ["aslına uygun", "соответствует оригиналу"],
+        ["suret", "заверенная копия"],
+        ["çevirmek", "переводить"],
+        ["apostil şerhi", "апостиль"],
+        ["kaymakamlık", "районная администрация"],
+        ["bağlı olmak", "относиться, подчиняться"],
+        ["rica etmek", "просить"]
+      ],
+      "yasiz": {
+        "tr": "Hiç bir belgeyi başka bir ülke için tercüme ettirdin mi?",
+        "ru": "Ты когда-нибудь заказывал перевод документа для другой страны?",
+        "model": "Evet, diplomamı tercüme ettirdim. Tercümenin aslına uygun olduğu noter tarafından onaylandı, sonra apostil yaptırdım."
+      },
+      "grammar": {
+        "title": "Пассив нотариуса",
+        "viz": [
+          { "type": "steps", "title": "От «нотариус заверил» к формуле", "steps": [
+            { "label": "Актив", "tr": "Noter tercümeyi onayladı.", "hl": "onayladı", "ru": "Нотариус заверил перевод.", "note": "Обычный рассказ." },
+            { "label": "Пассив", "tr": "Tercüme onaylandı.", "hl": "onaylandı", "ru": "Перевод заверен.", "note": "Важен документ, а не нотариус." },
+            { "label": "+ tarafından", "tr": "Tercüme noter tarafından onaylandı.", "hl": "tarafından", "ru": "Перевод заверен нотариусом.", "note": "Кто заверил — снова в предложении, но официально." },
+            { "label": "Формула", "tr": "Tercümenin aslına uygun olduğu onaylanır.", "hl": "aslına uygun olduğu", "ru": "Заверяется, что перевод соответствует оригиналу.", "note": "Факт на -duğu + пассив в аористе: так звучит печать нотариуса." }
+          ] },
+          { "type": "flow", "title": "Что значит фраза в документе?", "start": "q", "nodes": {
+            "q": { "q": "Какая формула на бумаге?", "opts": [{ "label": "aslına uygundur", "to": "asl" }, { "label": "huzurumda imzalandı", "to": "huz" }, { "label": "okunup tercüme edildi", "to": "oku" }, { "label": "yetkili kılınmıştır", "to": "yet" }] },
+            "asl": { "tr": "Bu suret aslına uygundur.", "ru": "Эта копия соответствует оригиналу.", "note": "Копия или перевод равны оригиналу." },
+            "huz": { "tr": "Senet huzurumda imzalandı.", "ru": "Документ подписан в моём присутствии.", "note": "Нотариус видел подпись своими глазами." },
+            "oku": { "tr": "Senet okunup tercüme edildi.", "ru": "Документ прочитан и переведён.", "note": "Значит, ты понимал, что подписываешь." },
+            "yet": { "tr": "Vekil bu işlemde yetkili kılınmıştır.", "ru": "Поверенный уполномочен на это действие.", "note": "Пассив от yetkili kılmak — «наделить полномочиями»." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Tercüme bürosu, Kızılay", "seconds": 60,
+        "situation": "Страховой дома нужен перевод протокола с заверением, а ты улетаешь в пятницу.",
+        "goal": "Заказать срочный перевод, исправить ошибку в нём и договориться об апостиле.",
+        "steps": ["Скажи, какой перевод нужен и для кого.", "Объясни срок и попроси срочный вариант.", "Укажи ошибку в переводе и попроси исправить.", "Спроси про апостиль и когда забрать документ."],
+        "model": [
+          ["Sen", "Polis tutanağının yeminli tercümesini istiyorum, sigorta için.", "Нужен присяжный перевод протокола, для страховой."],
+          ["Tercüman Irina", "Normalde iki iş günü sürer.", "Обычно два рабочих дня."],
+          ["Sen", "Cuma uçuyorum. Ekspres tercüme mümkün mü?", "Я в пятницу улетаю. Можно срочный перевод?"],
+          ["Sen", "Burada «kaybolmuş» yazıyor, ama aslında «çalınmıştır». Düzeltilmesini rica ederim.", "Здесь «пропал», а в оригинале «украден». Прошу исправить."],
+          ["Tercüman Irina", "Haklısınız, hemen düzeltiyoruz.", "Вы правы, сейчас исправим."],
+          ["Sen", "Apostil de gerekiyor. Apostilli nüshayı ne zaman alabilirim?", "Нужен ещё апостиль. Когда смогу забрать экземпляр с ним?"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Три слоя на одной бумаге", "items": [["Yeminli tercümesini istiyorum.", "заказать перевод"], ["Ekspres tercüme mümkün mü?", "успеть к сроку"], ["Düzeltilmesini rica ederim.", "исправить ошибку"], ["Apostil nereden alınıyor?", "поставить апостиль"]] }
+      ],
+      "practice": [
+        {
+          "kit": "build", "rubric": "Cümle kuralım.", "type": "build_sentence", "difficulty": 3,
+          "instruction": "Собери предложение из слов.",
+          "items": [
+            { "id": "1", "translation": "Заверяется, что перевод соответствует оригиналу.", "words": ["Tercümenin", "aslına", "uygun", "olduğu", "onaylanır."], "distractors": ["olduğunu"], "explanation": "Tercümenin aslına uygun olduğu onaylanır." },
+            { "id": "2", "translation": "Перевод заверен нотариусом.", "words": ["Tercüme", "noter", "tarafından", "onaylandı."], "distractors": ["için"], "explanation": "Tercüme noter tarafından onaylandı." },
+            { "id": "3", "translation": "Апостиль ставят в каймакамлыке, к которому относится нотариус.", "words": ["Apostil", "noterin", "bağlı", "olduğu", "kaymakamlıktan", "alınır."], "distractors": ["alır."], "explanation": "Apostil noterin bağlı olduğu kaymakamlıktan alınır." }
+          ]
+        },
+        {
+          "kit": "open", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 2,
+          "instruction": "Ответь на вопросы по сценам одним-двумя предложениями.",
+          "items": [
+            { "id": "1", "task": "Tercümedeki hata neden önemliydi?", "model": "Çünkü sigorta kaybı karşılamıyor, hırsızlığı karşılıyor. «Kaybolmuş» yazarsa ödeme yapılmaz.", "answer": "Çünkü sigorta kaybı karşılamıyor, hırsızlığı karşılıyor. «Kaybolmuş» yazarsa ödeme yapılmaz.", "explanation": "Можно так: Çünkü sigorta kaybı karşılamıyor, hırsızlığı karşılıyor. «Kaybolmuş» yazarsa ödeme yapılmaz." },
+            { "id": "2", "task": "Apostil neden gerekti ve nereden alınıyor?", "model": "Belgenin başka bir ülkede geçerli olması için gerekti. Noterin bağlı olduğu kaymakamlıktan alınıyor.", "answer": "Belgenin başka bir ülkede geçerli olması için gerekti. Noterin bağlı olduğu kaymakamlıktan alınıyor.", "explanation": "Можно так: Belgenin başka bir ülkede geçerli olması için gerekti. Noterin bağlı olduğu kaymakamlıktan alınıyor." }
+          ]
+        }
+      ]
+    }
+  ]
+}
