@@ -1,0 +1,33 @@
+<svg viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#e7edf3"/>
+  <rect x="0" y="540" width="1280" height="180" fill="#cfd9e3"/>
+  <rect x="0" y="540" width="1280" height="14" fill="#bccad7"/>
+  <g class="an-pop">
+    <rect x="470" y="130" width="300" height="400" rx="10" fill="#f2f5f8" transform="rotate(-5 620 330)"/>
+    <rect x="510" y="120" width="300" height="400" rx="10" fill="#ffffff"/>
+    <rect x="536" y="150" width="140" height="14" rx="7" fill="#1f4e79"/>
+    <g fill="#dbe3ea">
+      <rect x="536" y="190" width="248" height="10" rx="5"/><rect x="536" y="212" width="230" height="10" rx="5"/>
+      <rect x="536" y="252" width="248" height="10" rx="5"/><rect x="536" y="274" width="200" height="10" rx="5"/>
+      <rect x="536" y="356" width="248" height="10" rx="5"/><rect x="536" y="378" width="220" height="10" rx="5"/>
+      <rect x="536" y="460" width="160" height="10" rx="5"/>
+    </g>
+    <rect x="530" y="306" width="260" height="34" rx="6" fill="#f2c46b" opacity=".55"/>
+    <rect x="536" y="318" width="236" height="10" rx="5" fill="#8a6a1e"/>
+    <rect x="530" y="404" width="260" height="34" rx="6" fill="#f2c46b" opacity=".55"/>
+    <rect x="536" y="416" width="200" height="10" rx="5" fill="#8a6a1e"/>
+  </g>
+  <g class="an-bob">
+    <circle cx="880" cy="380" r="78" fill="none" stroke="#1f4e79" stroke-width="16"/>
+    <circle cx="880" cy="380" r="62" fill="#ffffff" opacity=".35"/>
+    <path d="M936 436 l80 80" stroke="#1f4e79" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g class="an-drift">
+    <rect x="0" y="0" width="1280" height="40" fill="#cfd9e3"/>
+    <path d="M220 40 q0 20 -6 30" stroke="#9fb6cc" stroke-width="6" fill="none"/>
+    <path d="M214 120 c-14 20 -14 34 0 34 c14 0 14 -14 0 -34z" fill="#6fa3d2"/>
+    <path d="M250 200 c-12 18 -12 30 0 30 c12 0 12 -12 0 -30z" fill="#6fa3d2"/>
+    <path d="M200 270 c-10 15 -10 25 0 25 c10 0 10 -10 0 -25z" fill="#6fa3d2"/>
+    <ellipse cx="220" cy="550" rx="120" ry="16" fill="#9fc3e3"/>
+  </g>
+</svg>

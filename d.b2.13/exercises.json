@@ -1,0 +1,700 @@
+{
+  "topic": "d.b2.13",
+  "exercises": [
+    {
+      "id": "d.b2.13.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Выбери слово из банка.",
+      "description": "Kelime bankasından seçelim.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Bu ___ ödeme yapılması mümkün görülmemektedir.",
+          "answers": [
+            [
+              "aşamada"
+            ]
+          ],
+          "options": [
+            [
+              "aşamada",
+              "maddede",
+              "kapsamda",
+              "sürede"
+            ]
+          ],
+          "explanation": "Bu aşamada — на данном этапе."
+        },
+        {
+          "id": "2",
+          "text": "Poliçe 10 Ocak'ta başladı; ___ olay 20 Şubat'ta oldu.",
+          "answers": [
+            [
+              "oysa"
+            ]
+          ],
+          "options": [
+            [
+              "oysa",
+              "üstelik",
+              "sanki",
+              "çünkü"
+            ]
+          ],
+          "explanation": "oysa — а между тем."
+        },
+        {
+          "id": "3",
+          "text": "Hasar sızıntıdan değil, ___ boru patlamasından kaynaklanmıştır.",
+          "answers": [
+            [
+              "ani"
+            ]
+          ],
+          "options": [
+            [
+              "ani",
+              "yavaş",
+              "eski",
+              "küçük"
+            ]
+          ],
+          "explanation": "ani — внезапный: такие случаи покрываются."
+        },
+        {
+          "id": "4",
+          "text": "Talebiniz poliçe ___ değerlendirilememektedir.",
+          "answers": [
+            [
+              "kapsamında"
+            ]
+          ],
+          "options": [
+            [
+              "kapsamında",
+              "aşamasında",
+              "süresinde",
+              "maddesinde"
+            ]
+          ],
+          "explanation": "poliçe kapsamında — в рамках полиса."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.13.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "gap_fill",
+      "instruction": "Заполни пропуски.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Ödeme yapılması mümkün ___.",
+          "answers": [
+            [
+              "görülmemektedir"
+            ]
+          ],
+          "explanation": "mümkün görülmemektedir — не представляется возможным."
+        },
+        {
+          "id": "2",
+          "text": "Bina yöneticisinin tutanağı ___.",
+          "answers": [
+            [
+              "ektedir"
+            ]
+          ],
+          "explanation": "ektedir — прилагается."
+        },
+        {
+          "id": "3",
+          "text": "Ek belge sunulması ___ dosya yeniden değerlendirilebilir.",
+          "answers": [
+            [
+              "hâlinde",
+              "halinde"
+            ]
+          ],
+          "explanation": "… sunulması hâlinde — в случае предоставления."
+        },
+        {
+          "id": "4",
+          "text": "___ «belki» diyorlar, ama aslında «hayır» diyorlar.",
+          "answers": [
+            [
+              "Sanki",
+              "sanki"
+            ]
+          ],
+          "explanation": "Sanki — будто."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.13.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Sanki «belki» diyorlar, ama aslında «hayır» diyorlar.",
+          "options": [
+            "пункт",
+            "период ожидания",
+            "Будто говорят «может быть», а на деле — «нет».",
+            "Чеки я отправил 22 февраля; могу отправить снова."
+          ],
+          "answer": 2,
+          "explanation": "Sanki «belki» diyorlar, ama aslında «hayır» diyorlar. — Будто говорят «может быть», а на деле — «нет»."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Faturaları 22 Şubat'ta gönderdim; tekrar gönderebilirim.",
+          "options": [
+            "не представляться возможным",
+            "прорыв трубы",
+            "протечка",
+            "Чеки я отправил 22 февраля; могу отправить снова."
+          ],
+          "answer": 3,
+          "explanation": "Faturaları 22 Şubat'ta gönderdim; tekrar gönderebilirim. — Чеки я отправил 22 февраля; могу отправить снова."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "bu aşamada",
+          "options": [
+            "вне покрытия",
+            "Общие условия",
+            "Акт управляющего прилагается.",
+            "на данном этапе"
+          ],
+          "answer": 3,
+          "explanation": "bu aşamada — на данном этапе"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "madde",
+          "options": [
+            "Ущерб вызван внезапным прорывом трубы.",
+            "рассматривать, оценивать",
+            "Полис начался 10 января, а событие случилось 20 февраля.",
+            "пункт"
+          ],
+          "answer": 3,
+          "explanation": "madde — пункт"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "ret",
+          "options": [
+            "Чеки я отправил 22 февраля; могу отправить снова.",
+            "отказ",
+            "Полис начался 10 января, а событие случилось 20 февраля.",
+            "пункт"
+          ],
+          "answer": 1,
+          "explanation": "ret — отказ"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.13.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Satır aralarında ret",
+      "description": "Страховое агентство в Чанкае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Bu aşamada ödeme yapılması mümkün görülmemektedir.",
+            "ru": "На данном этапе выплата не представляется возможной."
+          },
+          "options": [
+            {
+              "tr": "Bu bir ret. «Bu aşamada» ise belki kapının tamamen kapanmadığını gösteriyor.",
+              "ru": "Это отказ. А «на данном этапе», возможно, значит, что дверь закрыта не до конца."
+            },
+            {
+              "tr": "Ret yok, demek ki ödeyecekler.",
+              "ru": "Отказа нет, значит, заплатят.",
+              "hint": "Слова ret нет, но ödeme yapılması mümkün görülmemektedir — это и есть отказ. Читай глаголы с отрицанием."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bu bir ret. «Bu aşamada» ise belki kapının tamamen kapanmadığını gösteriyor. — Это отказ. А «на данном этапе», возможно, значит, что дверь закрыта не до конца."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Birinci madde: hasarın 15 günlük bekleme süresi içinde olduğunu söylüyorlar.",
+            "ru": "Пункт первый: пишут, что ущерб случился в 15-дневный период ожидания."
+          },
+          "options": [
+            {
+              "tr": "Poliçe 10 Ocak'ta başladı; oysa olay 20 Şubat'ta oldu. Arada 41 gün var.",
+              "ru": "Полис начался 10 января, а событие случилось 20 февраля. Между ними 41 день."
+            },
+            {
+              "tr": "Bekleme süresi saçmalık.",
+              "ru": "Период ожидания — глупость.",
+              "hint": "Условие в полисе есть, спорить с ним бессмысленно. Спорь с фактом: poliçe 10 Ocak'ta başladı; oysa olay 20 Şubat'ta."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Poliçe 10 Ocak'ta başladı; oysa olay 20 Şubat'ta oldu. Arada 41 gün var. — Полис начался 10 января, а событие случилось 20 февраля. Между ними 41 день."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "İkinci madde: hasarın «sızıntı kaynaklı» olduğunu, yani ani olmadığını söylüyorlar.",
+            "ru": "Пункт второй: пишут, что ущерб «от протечки», то есть не внезапный."
+          },
+          "options": [
+            {
+              "tr": "Hasar sızıntıdan değil, ani boru patlamasından kaynaklanmıştır; bina yöneticisinin 20 Şubat tarihli tutanağı ektedir.",
+              "ru": "Ущерб вызван не протечкой, а внезапным прорывом трубы; акт управляющего от 20 февраля прилагается."
+            },
+            {
+              "tr": "Su su işte, ne fark eder?",
+              "ru": "Вода есть вода, какая разница?",
+              "hint": "Для страховой разница огромная: медленная протечка не покрывается, внезапный прорыв — да. Скажи ani boru patlaması и приложи акт."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Hasar sızıntıdan değil, ani boru patlamasından kaynaklanmıştır; bina yöneticisinin 20 Şubat tarihli tutanağı ektedir. — Ущерб вызван не протечкой, а внезапным прорывом трубы; акт управляющего от 20 февраля прилагается."
+        }
+      ],
+      "final": {
+        "tr": "Üçüncü madde: faturalar dosyada yok diyorlar.",
+        "ru": "Пункт третий: пишут, что чеков в деле нет."
+      },
+      "character": {
+        "name": "Sigorta acentesi, Çankaya",
+        "role": "Страховое агентство в Чанкае"
+      }
+    },
+    {
+      "id": "d.b2.13.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«değerlendirmek» — это…",
+          "options": [
+            "покрытие, рамки",
+            "пункт",
+            "рассматривать, оценивать",
+            "Ущерб вызван внезапным прорывом трубы."
+          ],
+          "answer": 2,
+          "explanation": "değerlendirmek — рассматривать, оценивать"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «Общие условия»?",
+          "options": [
+            "Genel Şartlar",
+            "Bu aşamada ödeme yapılması mümkün görülmemektedir.",
+            "Hasar ani boru patlamasından kaynaklanmıştır.",
+            "Faturaları 22 Şubat'ta gönderdim; tekrar gönderebilirim."
+          ],
+          "answer": 0,
+          "explanation": "Genel Şartlar — Общие условия"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«kapsam dışı» — это…",
+          "options": [
+            "Ущерб вызван внезапным прорывом трубы.",
+            "прорыв трубы",
+            "на данном этапе",
+            "вне покрытия"
+          ],
+          "answer": 3,
+          "explanation": "kapsam dışı — вне покрытия"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «прорыв трубы»?",
+          "options": [
+            "Genel Şartlar",
+            "boru patlaması",
+            "Hasar ani boru patlamasından kaynaklanmıştır.",
+            "Bina yöneticisinin tutanağı ektedir."
+          ],
+          "answer": 1,
+          "explanation": "boru patlaması — прорыв трубы"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«madde» — это…",
+          "options": [
+            "протечка",
+            "отказ",
+            "период ожидания",
+            "пункт"
+          ],
+          "answer": 3,
+          "explanation": "madde — пункт"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.13.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Выбери верный ответ по истории.",
+      "description": "Sorulara cevap verelim.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "«Hasar üst kat sakininin sorumluluğundadır» ne demek istiyor?",
+          "options": [
+            "Komşunuzla kendiniz uğraşın",
+            "Ödemeyi hemen yapacağız",
+            "Dosya eksik"
+          ],
+          "answer": 0,
+          "explanation": "Страховая перекладывает работу на тебя."
+        },
+        {
+          "id": "2",
+          "prompt": "Rücu ne demek?",
+          "options": [
+            "Şirketin önce ödeyip sonra sorumluya başvurması",
+            "Poliçenin iptali",
+            "Bekleme süresi"
+          ],
+          "answer": 0,
+          "explanation": "Регресс: заплатить и взыскать с виновного."
+        },
+        {
+          "id": "3",
+          "prompt": "Sonunda ne kadar ödendi?",
+          "options": [
+            "8.500 TL",
+            "9.500 TL",
+            "1.000 TL"
+          ],
+          "answer": 0,
+          "explanation": "9.500 − 1.000 muafiyet = 8.500 TL."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.13.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "matching",
+      "instruction": "Соедини формулу из письма с тем, что она значит.",
+      "description": "Dönüştürelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Ödeme yapılması mümkün görülmemektedir.",
+              "right": "Мы не заплатим."
+            },
+            {
+              "left": "Bu aşamada…",
+              "right": "Пока нет, но можно пересмотреть."
+            },
+            {
+              "left": "Kapsam dışıdır.",
+              "right": "Полис этого не покрывает."
+            },
+            {
+              "left": "Üst kat sakininin sorumluluğundadır.",
+              "right": "Разбирайтесь с соседом сами."
+            },
+            {
+              "left": "Ek belge sunulması hâlinde yeniden değerlendirilebilir.",
+              "right": "Принесите документы."
+            }
+          ],
+          "explanation": "Отказ спрятан в безличных формулах: ищи отрицание и «на данном этапе»."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.13.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "sakin",
+          "options": [
+            "пересмотр",
+            "Сообщите, пожалуйста, дату выплаты.",
+            "жилец",
+            "ответственность"
+          ],
+          "answer": 2,
+          "explanation": "sakin — жилец"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "üçüncü kişi",
+          "options": [
+            "Можно записать номер дела?",
+            "недостающий",
+            "пересмотр",
+            "третье лицо"
+          ],
+          "answer": 3,
+          "explanation": "üçüncü kişi — третье лицо"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "tamamlamak",
+          "options": [
+            "дополнить, завершить",
+            "сообщить",
+            "Ваша компания может взыскать с жильца сверху.",
+            "жилец"
+          ],
+          "answer": 0,
+          "explanation": "tamamlamak — дополнить, завершить"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Eksik belgeler artık tamamlanmıştır.",
+          "options": [
+            "пересмотр",
+            "Недостающие документы теперь предоставлены.",
+            "записать",
+            "Можно записать номер дела?"
+          ],
+          "answer": 1,
+          "explanation": "Eksik belgeler artık tamamlanmıştır. — Недостающие документы теперь предоставлены."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "not almak",
+          "options": [
+            "Ответственность третьего лица не мешает выплате.",
+            "ответственность",
+            "записать",
+            "недостающий"
+          ],
+          "answer": 2,
+          "explanation": "not almak — записать"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.13.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Satır aralarında ret",
+      "description": "Страховое агентство в Чанкае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Yani «komşunuzla uğraşın» diyorlar. Oysa poliçe size ödeme yapıp komşuya rücu etmelerini sağlıyor.",
+            "ru": "То есть: «разбирайтесь с соседом». А по полису они должны заплатить вам и потом взыскать с соседа."
+          },
+          "options": [
+            {
+              "tr": "Üçüncü kişinin sorumluluğu, poliçe kapsamındaki ödemeyi engellememektedir; şirketiniz ödeme sonrasında üst kat sakinine rücu edebilir.",
+              "ru": "Ответственность третьего лица не мешает выплате по полису; ваша компания может после выплаты предъявить регресс жильцу сверху."
+            },
+            {
+              "tr": "Komşuyla ben uğraşmam, siz uğraşın.",
+              "ru": "С соседом я разбираться не буду, разбирайтесь вы.",
+              "hint": "Мысль верная, тон — нет. Скажи языком письма: üçüncü kişinin sorumluluğu ödemeyi engellememektedir; rücu edebilirsiniz."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Üçüncü kişinin sorumluluğu, poliçe kapsamındaki ödemeyi engellememektedir; şirketiniz ödeme sonrasında üst kat sakinine rücu edebilir. — Ответственность третьего лица не мешает выплате по полису; ваша компания может после выплаты предъявить регресс жильцу сверху."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Dosyanız ret olarak kapandı görünüyor.",
+            "ru": "Ваше дело, похоже, закрыто с отказом."
+          },
+          "options": [
+            {
+              "tr": "Dün beş maddeye yazılı cevap ve eksik belgeleri gönderdim. Dosyayı yeniden değerlendirmeye alır mısınız?",
+              "ru": "Вчера я отправил письменный ответ по пяти пунктам и недостающие документы. Не возьмёте ли дело на пересмотр?"
+            },
+            {
+              "tr": "Bu ret haksız, hemen ödeyin.",
+              "ru": "Отказ несправедлив, платите немедленно.",
+              "hint": "Оператор не может просто заплатить. Попроси о действии, которое он может сделать: dosyayı yeniden değerlendirmeye alır mısınız?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Dün beş maddeye yazılı cevap ve eksik belgeleri gönderdim. Dosyayı yeniden değerlendirmeye alır mısınız? — Вчера я отправил письменный ответ по пяти пунктам и недостающие документы. Не возьмёте ли дело на пересмотр?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Dosyanız yeniden değerlendirilmiştir. 9.500 TL hasardan 1.000 TL muafiyet düşülerek 8.500 TL ödenecektir.",
+            "ru": "Ваше дело пересмотрено. Из 9500 лир ущерба за вычетом франшизы в 1000 будет выплачено 8500."
+          },
+          "options": [
+            {
+              "tr": "Yeniden değerlendirme için teşekkür ederim. Ödemenin yapıldığı tarihi bildirir misiniz?",
+              "ru": "Спасибо за пересмотр. Сообщите, пожалуйста, дату выплаты."
+            },
+            {
+              "tr": "Sonunda! Neden baştan ödemediniz?",
+              "ru": "Наконец-то! Почему сразу не заплатили?",
+              "hint": "Упрёк ничего не изменит. Поблагодари и уточни дату: ödemenin yapıldığı tarihi bildirir misiniz?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Yeniden değerlendirme için teşekkür ederim. Ödemenin yapıldığı tarihi bildirir misiniz? — Спасибо за пересмотр. Сообщите, пожалуйста, дату выплаты."
+        }
+      ],
+      "final": {
+        "tr": "Dosyanız yeniden değerlendirilmiştir. 9.500 TL hasardan 1.000 TL muafiyet düşülerek 8.500 TL ödenecektir.",
+        "ru": "Ваше дело пересмотрено. Из 9500 лир ущерба за вычетом франшизы в 1000 будет выплачено 8500."
+      },
+      "character": {
+        "name": "Sigorta acentesi, Çankaya",
+        "role": "Страховое агентство в Чанкае"
+      }
+    },
+    {
+      "id": "d.b2.13.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Ödemenin yapıldığı tarihi bildirir misiniz?» — это…",
+          "options": [
+            "Сообщите, пожалуйста, дату выплаты.",
+            "Ответственность третьего лица не мешает выплате.",
+            "Недостающие документы теперь предоставлены.",
+            "недостающий"
+          ],
+          "answer": 0,
+          "explanation": "Ödemenin yapıldığı tarihi bildirir misiniz? — Сообщите, пожалуйста, дату выплаты."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «пересмотр»?",
+          "options": [
+            "Ödemenin yapıldığı tarihi bildirir misiniz?",
+            "Dosyayı yeniden değerlendirmeye alır mısınız?",
+            "yeniden değerlendirme",
+            "Şirketiniz üst kat sakinine rücu edebilir."
+          ],
+          "answer": 2,
+          "explanation": "yeniden değerlendirme — пересмотр"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«üçüncü kişi» — это…",
+          "options": [
+            "третье лицо",
+            "Можно записать номер дела?",
+            "Не возьмёте ли дело на пересмотр?",
+            "Сообщите, пожалуйста, дату выплаты."
+          ],
+          "answer": 0,
+          "explanation": "üçüncü kişi — третье лицо"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Eksik belgeler artık tamamlanmıştır.» — это…",
+          "options": [
+            "Недостающие документы теперь предоставлены.",
+            "пересмотр",
+            "Ответственность третьего лица не мешает выплате.",
+            "третье лицо"
+          ],
+          "answer": 0,
+          "explanation": "Eksik belgeler artık tamamlanmıştır. — Недостающие документы теперь предоставлены."
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«sorumluluk» — это…",
+          "options": [
+            "взыскать в порядке регресса",
+            "Ваша компания может взыскать с жильца сверху.",
+            "ответственность",
+            "мешать, препятствовать"
+          ],
+          "answer": 2,
+          "explanation": "sorumluluk — ответственность"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1360 @@
+{
+  "id": "d.b2.13",
+  "day": 13,
+  "title_ru": "Отказ между строк",
+  "title_tr": "Satır aralarında ret",
+  "place_ru": "Страховое агентство в Чанкае",
+  "place_tr": "Sigorta acentesi, Çankaya",
+  "can_do": "Я могу понять косвенный отказ и ответить на него по пунктам.",
+  "design": {
+    "name": "b2-ret",
+    "accent": "#1f4e79"
+  },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "У соседей сверху прорвало трубу: вода залила твой ковёр, лампу и книги. Страховая ответила письмом на две страницы. Слова «отказ» в нём нет ни разу, но и денег тоже нет.",
+      "can_do": "Я могу распознать отказ за вежливыми формулами и разобрать его по пунктам.",
+      "opener": {
+        "skills": [
+          "Узнать отказ без слова «отказ»",
+          "Разобрать ссылки на пункты",
+          "Противопоставить факт: oysa"
+        ],
+        "grammar": [
+          "безличное: görülmektedir",
+          "oysa: а между тем",
+          "sanki: будто"
+        ],
+        "words": [
+          "формулы отказа",
+          "условия полиса",
+          "протечка и ущерб"
+        ]
+      },
+      "prep": {
+        "q": "Что значит письмо страховой? Нажми на знакомые слова.",
+        "chips": [
+          "poliçe",
+          "madde",
+          "ödeme",
+          "belge",
+          "hasar",
+          "kapsam"
+        ]
+      },
+      "culture": "Турецкие официальные письма редко говорят «нет» прямо. Отказ прячется в формулах: [[mümkün görülmemektedir|не представляется возможным]], [[değerlendirilememektedir|не может быть рассмотрено]]. Ищи глаголы с *-mAmAktAdIr* — там и отказ.",
+      "chapters": [
+        {
+          "time": "Salı 09:00 · E-posta",
+          "title": "Две страницы без «нет»",
+          "caption": "Письмо от страховой: пять пунктов и ссылки на «Общие условия».",
+          "blocks": [
+            {
+              "b": {
+                "who": "Sigorta şirketi",
+                "ava": "SŞ",
+                "tr": "Hasar dosyanız incelenmiş olup talebiniz poliçe kapsamında değerlendirilememektedir.",
+                "ru": "Ваше дело о страховом случае изучено; ваше требование не может быть рассмотрено в рамках полиса."
+              }
+            },
+            {
+              "b": {
+                "who": "Sigorta şirketi",
+                "ava": "SŞ",
+                "tr": "Bu aşamada ödeme yapılması mümkün görülmemektedir.",
+                "ru": "На данном этапе выплата не представляется возможной."
+              }
+            },
+            {
+              "choice": {
+                "q": "Что это значит?",
+                "opts": [
+                  {
+                    "tr": "Bu bir ret. «Bu aşamada» ise belki kapının tamamen kapanmadığını gösteriyor.",
+                    "ru": "Это отказ. А «на данном этапе», возможно, значит, что дверь закрыта не до конца.",
+                    "ok": true,
+                    "then": "Верно. *Mümkün görülmemektedir* — отказ. *Bu aşamada* — лазейка: при новых документах дело могут пересмотреть."
+                  },
+                  {
+                    "tr": "Ret yok, demek ki ödeyecekler.",
+                    "ru": "Отказа нет, значит, заплатят.",
+                    "ok": false,
+                    "then": "Слова *ret* нет, но *ödeme yapılması mümkün görülmemektedir* — это и есть отказ. Читай глаголы с отрицанием."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Как звучит отказ",
+                "left": "прямо",
+                "right": "между строк",
+                "items": [
+                  {
+                    "tr": "Talebiniz reddedilmiştir.",
+                    "ru": "Ваше требование отклонено.",
+                    "pos": 6,
+                    "note": "Прямо. Встречается редко."
+                  },
+                  {
+                    "tr": "Talebiniz kapsam dışıdır.",
+                    "ru": "Ваше требование вне покрытия.",
+                    "pos": 36,
+                    "note": "Отказ со ссылкой на полис."
+                  },
+                  {
+                    "tr": "Talebiniz değerlendirilememektedir.",
+                    "ru": "Требование не может быть рассмотрено.",
+                    "pos": 68,
+                    "note": "Безлично: «не может быть»."
+                  },
+                  {
+                    "tr": "Bu aşamada ödeme yapılması mümkün görülmemektedir.",
+                    "ru": "На данном этапе выплата не представляется возможной.",
+                    "pos": 96,
+                    "note": "Самый мягкий отказ — и намёк на пересмотр."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "безличное: -mAktAdIr",
+                "text": "[[görülmemektedir|не усматривается]] — пассив + отрицание + *-mAktAdIr*. Никто не говорит «мы отказываем»: «не усматривается», «не представляется».",
+                "ex": [
+                  [
+                    "Ödeme yapılması mümkün görülmemektedir.",
+                    "Выплата не представляется возможной."
+                  ],
+                  [
+                    "Ek belge sunulması hâlinde dosya yeniden değerlendirilebilir.",
+                    "При предоставлении документов дело может быть пересмотрено."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Bu aşamada* — «на данном этапе». В отказе это почти всегда лазейка: принеси недостающее, и ответ может измениться."
+            }
+          ]
+        },
+        {
+          "time": "Salı 14:00 · Acente",
+          "title": "Гёкхан переводит",
+          "caption": "Тот же агент, что помогал с ноутбуком. Письмо распечатано, пункты обведены.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Sanki «belki» diyorlar, ama aslında «hayır» diyorlar. Maddelere tek tek bakalım.",
+                "ru": "Будто говорят «может быть», а на деле — «нет». Давайте разберём пункты по одному."
+              }
+            },
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Birinci madde: hasarın 15 günlük bekleme süresi içinde olduğunu söylüyorlar.",
+                "ru": "Пункт первый: пишут, что ущерб случился в 15-дневный период ожидания."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как ответить на первый пункт?",
+                "opts": [
+                  {
+                    "tr": "Poliçe 10 Ocak'ta başladı; oysa olay 20 Şubat'ta oldu. Arada 41 gün var.",
+                    "ru": "Полис начался 10 января, а событие случилось 20 февраля. Между ними 41 день.",
+                    "ok": true,
+                    "then": "Гёкхан проверяет полис: «Doğru, bekleme süresi çoktan bitmiş.» Первый пункт снят датами и одним *oysa*."
+                  },
+                  {
+                    "tr": "Bekleme süresi saçmalık.",
+                    "ru": "Период ожидания — глупость.",
+                    "ok": false,
+                    "then": "Условие в полисе есть, спорить с ним бессмысленно. Спорь с фактом: *poliçe 10 Ocak'ta başladı; oysa olay 20 Şubat'ta*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "41 день от начала полиса",
+                "unit": "дней",
+                "hint": "Период ожидания кончился за 26 дней до протечки.",
+                "items": [
+                  [
+                    "Период ожидания",
+                    15,
+                    "10–25 января: случаи не покрываются."
+                  ],
+                  [
+                    "Полис действует",
+                    26,
+                    "25 января — 20 февраля: протечка в этот период."
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "а между тем: oysa",
+                "text": "[[oysa|а между тем]] — когда в письме одно, а в документах другое. Это твой главный инструмент против отказа.",
+                "ex": [
+                  [
+                    "Bekleme süresi içinde olduğu belirtilmiş; oysa arada 41 gün var.",
+                    "Написано, что в период ожидания, а между тем прошёл 41 день."
+                  ],
+                  [
+                    "Fatura yok denmiş; oysa faturalar 22 Şubat'ta gönderildi.",
+                    "Написано, что чеков нет, а между тем их отправили 22 февраля."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Bekleme süresi* — период ожидания после покупки полиса. Обычно 15–30 дней, и это записано в «Genel Şartlar»."
+            }
+          ]
+        },
+        {
+          "time": "14:30 · Maddeler",
+          "title": "Пункты два и три",
+          "caption": "Гёкхан открывает «Общие условия» на экране.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "İkinci madde: hasarın «sızıntı kaynaklı» olduğunu, yani ani olmadığını söylüyorlar.",
+                "ru": "Пункт второй: пишут, что ущерб «от протечки», то есть не внезапный."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Ama boru patladı! Yönetici bunu tutanakla tespit etti.",
+                "ru": "Но трубу прорвало! Управляющий зафиксировал это в акте."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как сформулировать ответ на второй пункт?",
+                "opts": [
+                  {
+                    "tr": "Hasar sızıntıdan değil, ani boru patlamasından kaynaklanmıştır; bina yöneticisinin 20 Şubat tarihli tutanağı ektedir.",
+                    "ru": "Ущерб вызван не протечкой, а внезапным прорывом трубы; акт управляющего от 20 февраля прилагается.",
+                    "ok": true,
+                    "then": "«Ani» — ключевое слово: внезапные события полис покрывает. И сразу документ, который это подтверждает."
+                  },
+                  {
+                    "tr": "Su su işte, ne fark eder?",
+                    "ru": "Вода есть вода, какая разница?",
+                    "ok": false,
+                    "then": "Для страховой разница огромная: медленная протечка не покрывается, внезапный прорыв — да. Скажи *ani boru patlaması* и приложи акт."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Üçüncü madde: faturalar dosyada yok diyorlar.",
+                "ru": "Пункт третий: пишут, что чеков в деле нет."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Oysa 22 Şubat'ta e-postayla gönderdim. Tekrar gönderebilirim.",
+                "ru": "А я отправил их по почте 22 февраля. Могу отправить снова."
+              }
+            },
+            {
+              "viz": {
+                "type": "map",
+                "title": "Откуда пришла вода",
+                "hint": "нажми на точку",
+                "points": [
+                  {
+                    "id": "boru",
+                    "tr": "Boru",
+                    "ru": "Труба у соседей",
+                    "x": 70,
+                    "y": 90,
+                    "note": "Ночью 20 февраля прорвало трубу в ванной сверху."
+                  },
+                  {
+                    "id": "tavan",
+                    "tr": "Tavan",
+                    "ru": "Потолок",
+                    "x": 230,
+                    "y": 300,
+                    "note": "Вода прошла сквозь потолок за полчаса."
+                  },
+                  {
+                    "id": "salon",
+                    "tr": "Salon",
+                    "ru": "Гостиная",
+                    "x": 400,
+                    "y": 100,
+                    "note": "Залиты ковёр, лампа и книжная полка."
+                  },
+                  {
+                    "id": "yonetici",
+                    "tr": "Yönetici",
+                    "ru": "Управляющий",
+                    "x": 600,
+                    "y": 300,
+                    "note": "Утром составил акт: «ani boru patlaması»."
+                  }
+                ],
+                "route": [
+                  "boru",
+                  "tavan",
+                  "salon",
+                  "yonetici"
+                ],
+                "legs": [
+                  "gece",
+                  "30 dk",
+                  "sabah"
+                ],
+                "streets": [],
+                "areas": []
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "görülmemektedir",
+                "ru": "не усматривается",
+                "parts": [
+                  [
+                    "gör",
+                    "видеть",
+                    "корень"
+                  ],
+                  [
+                    "ül",
+                    "кем-то",
+                    "пассив"
+                  ],
+                  [
+                    "me",
+                    "не",
+                    "отрицание"
+                  ],
+                  [
+                    "mekte",
+                    "сейчас",
+                    "длительность"
+                  ],
+                  [
+                    "dir",
+                    "официально",
+                    "утверждение"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "end": "Отказ найден за вежливыми формулами. Три пункта из пяти уже есть чем закрыть: даты, акт управляющего, повторная отправка чеков. Во второй части — ответ по пунктам и звонок в отдел урегулирования.",
+      "goals": [
+        [
+          "Bu aşamada ödeme yapılması mümkün görülmemektedir.",
+          "На данном этапе выплата не представляется возможной."
+        ],
+        [
+          "Sanki «belki» diyorlar, ama aslında «hayır» diyorlar.",
+          "Будто говорят «может быть», а на деле — «нет»."
+        ],
+        [
+          "Poliçe 10 Ocak'ta başladı; oysa olay 20 Şubat'ta oldu.",
+          "Полис начался 10 января, а событие случилось 20 февраля."
+        ],
+        [
+          "Hasar ani boru patlamasından kaynaklanmıştır.",
+          "Ущерб вызван внезапным прорывом трубы."
+        ],
+        [
+          "Bina yöneticisinin tutanağı ektedir.",
+          "Акт управляющего прилагается."
+        ],
+        [
+          "Faturaları 22 Şubat'ta gönderdim; tekrar gönderebilirim.",
+          "Чеки я отправил 22 февраля; могу отправить снова."
+        ]
+      ],
+      "words": [
+        [
+          "ret",
+          "отказ"
+        ],
+        [
+          "kapsam",
+          "покрытие, рамки"
+        ],
+        [
+          "kapsam dışı",
+          "вне покрытия"
+        ],
+        [
+          "değerlendirmek",
+          "рассматривать, оценивать"
+        ],
+        [
+          "bu aşamada",
+          "на данном этапе"
+        ],
+        [
+          "mümkün görülmemek",
+          "не представляться возможным"
+        ],
+        [
+          "madde",
+          "пункт"
+        ],
+        [
+          "Genel Şartlar",
+          "Общие условия"
+        ],
+        [
+          "bekleme süresi",
+          "период ожидания"
+        ],
+        [
+          "sızıntı",
+          "протечка"
+        ],
+        [
+          "ani",
+          "внезапный"
+        ],
+        [
+          "boru patlaması",
+          "прорыв трубы"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Sence resmî yazılar neden bu kadar dolaylı?",
+        "ru": "Как думаешь, почему официальные письма такие уклончивые?",
+        "model": "Bence şirketler sorumluluk almak istemiyor. «Reddettik» demek yerine «mümkün görülmemektedir» diyorlar; sanki karar kendiliğinden verilmiş gibi."
+      },
+      "grammar": {
+        "title": "Отказ без «нет»",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "От «мы не заплатим» к письму страховой",
+            "steps": [
+              {
+                "label": "Прямо",
+                "tr": "Ödemeyeceğiz.",
+                "hl": "Ödemeyeceğiz",
+                "ru": "Мы не заплатим.",
+                "note": "Есть «мы» — есть ответственность."
+              },
+              {
+                "label": "Пассив",
+                "tr": "Ödeme yapılmayacaktır.",
+                "hl": "yapılmayacaktır",
+                "ru": "Выплата произведена не будет.",
+                "note": "«Мы» исчезло."
+              },
+              {
+                "label": "Номинализация",
+                "tr": "Ödeme yapılması mümkün değildir.",
+                "hl": "yapılması mümkün değildir",
+                "ru": "Выплата невозможна.",
+                "note": "Действие стало существительным."
+              },
+              {
+                "label": "Язык страховой",
+                "tr": "Bu aşamada ödeme yapılması mümkün görülmemektedir.",
+                "hl": "mümkün görülmemektedir",
+                "ru": "На данном этапе выплата не представляется возможной.",
+                "note": "Ни «мы», ни «нет» — но это отказ."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Что на самом деле сказано?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Какая формула в письме?",
+                "opts": [
+                  {
+                    "label": "değerlendirilememektedir",
+                    "to": "deger"
+                  },
+                  {
+                    "label": "bu aşamada",
+                    "to": "asama"
+                  },
+                  {
+                    "label": "kapsam dışıdır",
+                    "to": "kapsam"
+                  },
+                  {
+                    "label": "… hâlinde yeniden değerlendirilebilir",
+                    "to": "halinde"
+                  }
+                ]
+              },
+              "deger": {
+                "tr": "Talebiniz değerlendirilememektedir.",
+                "ru": "Требование не может быть рассмотрено.",
+                "note": "Отказ."
+              },
+              "asama": {
+                "tr": "Bu aşamada ödeme yapılamamaktadır.",
+                "ru": "На данном этапе выплата невозможна.",
+                "note": "Отказ с лазейкой: сейчас — нет."
+              },
+              "kapsam": {
+                "tr": "Hasar poliçe kapsamı dışındadır.",
+                "ru": "Ущерб вне покрытия полиса.",
+                "note": "Отказ со ссылкой на полис: проверь пункт."
+              },
+              "halinde": {
+                "tr": "Ek belge sunulması hâlinde yeniden değerlendirilebilir.",
+                "ru": "При предоставлении документов может быть пересмотрено.",
+                "note": "Приглашение: принеси документы."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Sigorta acentesi, Çankaya",
+        "seconds": 60,
+        "situation": "Ты разбираешь письмо страховой вместе с агентом Гёкханом.",
+        "goal": "Назвать отказ своими словами и ответить на первые три пункта.",
+        "steps": [
+          "Скажи, что письмо — это отказ.",
+          "Ответь на пункт о периоде ожидания через oysa.",
+          "Ответь на пункт о протечке: внезапный прорыв и акт.",
+          "Скажи, что чеки отправлены и можешь отправить снова."
+        ],
+        "model": [
+          [
+            "Acente Gökhan",
+            "Mektubu nasıl anladınız?",
+            "Как вы поняли письмо?"
+          ],
+          [
+            "Sen",
+            "Sanki «belki» diyorlar, ama bu bir ret.",
+            "Будто говорят «может быть», но это отказ."
+          ],
+          [
+            "Sen",
+            "Bekleme süresi dediler; oysa poliçe 10 Ocak'ta başladı, olay 20 Şubat'ta.",
+            "Пишут про период ожидания; а полис начался 10 января, событие — 20 февраля."
+          ],
+          [
+            "Acente Gökhan",
+            "Peki sızıntı meselesi?",
+            "А что с протечкой?"
+          ],
+          [
+            "Sen",
+            "Sızıntı değil, ani boru patlaması. Yöneticinin tutanağı var.",
+            "Не протечка, а внезапный прорыв трубы. Есть акт управляющего."
+          ],
+          [
+            "Sen",
+            "Faturaları 22 Şubat'ta gönderdim; tekrar gönderebilirim.",
+            "Чеки я отправил 22 февраля; могу отправить снова."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Разобрать отказ",
+          "items": [
+            [
+              "… mümkün görülmemektedir.",
+              "узнать отказ"
+            ],
+            [
+              "Bu aşamada…",
+              "найти лазейку"
+            ],
+            [
+              "…; oysa olay 20 Şubat'ta.",
+              "снять пункт датой"
+            ],
+            [
+              "… tutanağı ektedir.",
+              "приложить документ"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "bank",
+          "rubric": "Kelime bankasından seçelim.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Выбери слово из банка.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Bu ___ ödeme yapılması mümkün görülmemektedir.",
+              "answers": [
+                [
+                  "aşamada"
+                ]
+              ],
+              "options": [
+                [
+                  "aşamada",
+                  "maddede",
+                  "kapsamda",
+                  "sürede"
+                ]
+              ],
+              "explanation": "Bu aşamada — на данном этапе."
+            },
+            {
+              "id": "2",
+              "text": "Poliçe 10 Ocak'ta başladı; ___ olay 20 Şubat'ta oldu.",
+              "answers": [
+                [
+                  "oysa"
+                ]
+              ],
+              "options": [
+                [
+                  "oysa",
+                  "üstelik",
+                  "sanki",
+                  "çünkü"
+                ]
+              ],
+              "explanation": "oysa — а между тем."
+            },
+            {
+              "id": "3",
+              "text": "Hasar sızıntıdan değil, ___ boru patlamasından kaynaklanmıştır.",
+              "answers": [
+                [
+                  "ani"
+                ]
+              ],
+              "options": [
+                [
+                  "ani",
+                  "yavaş",
+                  "eski",
+                  "küçük"
+                ]
+              ],
+              "explanation": "ani — внезапный: такие случаи покрываются."
+            },
+            {
+              "id": "4",
+              "text": "Talebiniz poliçe ___ değerlendirilememektedir.",
+              "answers": [
+                [
+                  "kapsamında"
+                ]
+              ],
+              "options": [
+                [
+                  "kapsamında",
+                  "aşamasında",
+                  "süresinde",
+                  "maddesinde"
+                ]
+              ],
+              "explanation": "poliçe kapsamında — в рамках полиса."
+            }
+          ]
+        },
+        {
+          "kit": "gap",
+          "rubric": "Boşlukları dolduralım.",
+          "type": "gap_fill",
+          "difficulty": 3,
+          "instruction": "Заполни пропуски.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Ödeme yapılması mümkün ___.",
+              "answers": [
+                [
+                  "görülmemektedir"
+                ]
+              ],
+              "explanation": "mümkün görülmemektedir — не представляется возможным."
+            },
+            {
+              "id": "2",
+              "text": "Bina yöneticisinin tutanağı ___.",
+              "answers": [
+                [
+                  "ektedir"
+                ]
+              ],
+              "explanation": "ektedir — прилагается."
+            },
+            {
+              "id": "3",
+              "text": "Ek belge sunulması ___ dosya yeniden değerlendirilebilir.",
+              "answers": [
+                [
+                  "hâlinde",
+                  "halinde"
+                ]
+              ],
+              "explanation": "… sunulması hâlinde — в случае предоставления."
+            },
+            {
+              "id": "4",
+              "text": "___ «belki» diyorlar, ama aslında «hayır» diyorlar.",
+              "answers": [
+                [
+                  "Sanki",
+                  "sanki"
+                ]
+              ],
+              "explanation": "Sanki — будто."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Остались два пункта, и самый хитрый — «обращайтесь к соседу». Ответь письменно по всем пяти пунктам, а потом позвони в отдел урегулирования и вежливо добейся пересмотра.",
+      "can_do": "Я могу ответить на отказ по пунктам и вежливо добиться пересмотра.",
+      "opener": {
+        "skills": [
+          "Ответить на каждый пункт",
+          "Отвести «обращайтесь к соседу»",
+          "Вежливо добиться пересмотра"
+        ],
+        "grammar": [
+          "просьба аористом",
+          "artık: уже, теперь",
+          "oysa в ответе"
+        ],
+        "words": [
+          "ответ по пунктам",
+          "регресс",
+          "пересмотр дела"
+        ]
+      },
+      "prep": {
+        "q": "Что нужно для пересмотра? Нажми на знакомые слова.",
+        "chips": [
+          "madde",
+          "belge",
+          "tutanak",
+          "fatura",
+          "tarih",
+          "dosya"
+        ]
+      },
+      "culture": "Если ущерб причинил сосед, турецкая страховая платит тебе, а потом сама взыскивает с соседа. Это называется [[rücu|регресс]]. Ссылка «обращайтесь к соседу» — попытка переложить работу на тебя.",
+      "chapters": [
+        {
+          "time": "Çarşamba · Cevap",
+          "title": "Пункты четыре и пять",
+          "caption": "Ты пишешь ответ: пять пунктов, пять абзацев.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Sigorta şirketi",
+                "ava": "SŞ",
+                "tr": "4. Hasarın üst kat sakininin sorumluluğunda olduğu değerlendirilmektedir.",
+                "ru": "4. Считается, что ответственность за ущерб лежит на жильце сверху."
+              }
+            },
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Yani «komşunuzla uğraşın» diyorlar. Oysa poliçe size ödeme yapıp komşuya rücu etmelerini sağlıyor.",
+                "ru": "То есть: «разбирайтесь с соседом». А по полису они должны заплатить вам и потом взыскать с соседа."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как ответить на четвёртый пункт?",
+                "opts": [
+                  {
+                    "tr": "Üçüncü kişinin sorumluluğu, poliçe kapsamındaki ödemeyi engellememektedir; şirketiniz ödeme sonrasında üst kat sakinine rücu edebilir.",
+                    "ru": "Ответственность третьего лица не мешает выплате по полису; ваша компания может после выплаты предъявить регресс жильцу сверху.",
+                    "ok": true,
+                    "then": "Тем же языком, что и письмо: безлично, со ссылкой на право регресса. Гёкхан: «Bunu okuyunca geri adım atarlar.»"
+                  },
+                  {
+                    "tr": "Komşuyla ben uğraşmam, siz uğraşın.",
+                    "ru": "С соседом я разбираться не буду, разбирайтесь вы.",
+                    "ok": false,
+                    "then": "Мысль верная, тон — нет. Скажи языком письма: *üçüncü kişinin sorumluluğu ödemeyi engellememektedir; rücu edebilirsiniz*."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Beşinci maddeye ne yazayım? «Bu aşamada ödeme mümkün görülmemektedir» diyor.",
+                "ru": "А что написать на пятый пункт? Там: «на данном этапе выплата не представляется возможной»."
+              }
+            },
+            {
+              "b": {
+                "who": "Acente Gökhan",
+                "ava": "AG",
+                "tr": "Artık «bu aşama» bitti diyeceksiniz: eksik belgeler tamamlandı.",
+                "ru": "Напишете, что этот «этап» уже пройден: недостающие документы предоставлены."
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Ответ на пункт 4: тон",
+                "left": "эмоция",
+                "right": "язык письма",
+                "items": [
+                  {
+                    "tr": "Komşuyla siz uğraşın!",
+                    "ru": "Сами разбирайтесь с соседом!",
+                    "pos": 6,
+                    "note": "Верная мысль, неверный тон."
+                  },
+                  {
+                    "tr": "Komşu sorumlu, ben değilim.",
+                    "ru": "Виноват сосед, а не я.",
+                    "pos": 34,
+                    "note": "Факт, но страховая с этим и не спорит."
+                  },
+                  {
+                    "tr": "Komşunun sorumluluğu ödemeyi engellemez.",
+                    "ru": "Вина соседа не мешает выплате.",
+                    "pos": 66,
+                    "note": "Уже довод."
+                  },
+                  {
+                    "tr": "Üçüncü kişinin sorumluluğu, poliçe kapsamındaki ödemeyi engellememektedir.",
+                    "ru": "Ответственность третьего лица не мешает выплате по полису.",
+                    "pos": 96,
+                    "note": "Тем же языком, что и письмо."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "уже, теперь: artık",
+                "text": "[[artık|теперь уже]] — граница: раньше было так, теперь иначе. В ответе страховой: этап пройден.",
+                "ex": [
+                  [
+                    "Eksik belgeler artık tamamlanmıştır.",
+                    "Недостающие документы теперь предоставлены."
+                  ],
+                  [
+                    "Artık «bu aşamada» gerekçesi geçerli değildir.",
+                    "Теперь довод «на данном этапе» не действует."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Rücu etmek* — взыскать в порядке регресса. Слово стоит выучить: оно возвращает страховой её работу."
+            }
+          ]
+        },
+        {
+          "time": "Perşembe · Telefon",
+          "title": "Отдел урегулирования",
+          "caption": "Ты звонишь в отдел урегулирования убытков страховой.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Hasar birimi",
+                "ava": "HB",
+                "tr": "Dosyanız ret olarak kapandı görünüyor.",
+                "ru": "Ваше дело, похоже, закрыто с отказом."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как попросить пересмотра?",
+                "opts": [
+                  {
+                    "tr": "Dün beş maddeye yazılı cevap ve eksik belgeleri gönderdim. Dosyayı yeniden değerlendirmeye alır mısınız?",
+                    "ru": "Вчера я отправил письменный ответ по пяти пунктам и недостающие документы. Не возьмёте ли дело на пересмотр?",
+                    "ok": true,
+                    "then": "Пауза, стук клавиш: «Yazınızı gördüm. Dosyayı yeniden açıyorum.» Вежливая просьба аористом и ссылка на твоё письмо сработали."
+                  },
+                  {
+                    "tr": "Bu ret haksız, hemen ödeyin.",
+                    "ru": "Отказ несправедлив, платите немедленно.",
+                    "ok": false,
+                    "then": "Оператор не может просто заплатить. Попроси о действии, которое он может сделать: *dosyayı yeniden değerlendirmeye alır mısınız?*"
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Hasar birimi",
+                "ava": "HB",
+                "tr": "Yeniden değerlendirme on iş günü sürebilir.",
+                "ru": "Пересмотр может занять десять рабочих дней."
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Anladım. Dosya numarasını ve görüşme kaydını not alabilir miyim?",
+                "ru": "Понятно. Можно записать номер дела и номер этого обращения?"
+              }
+            },
+            {
+              "note": {
+                "h": "просьба аористом",
+                "text": "[[değerlendirmeye alır mısınız|не возьмёте ли на рассмотрение]] — аорист + *mı*: обычная вежливая просьба о действии.",
+                "ex": [
+                  [
+                    "Dosyayı yeniden açar mısınız?",
+                    "Не откроете ли дело заново?"
+                  ],
+                  [
+                    "Kararı yazılı olarak iletir misiniz?",
+                    "Пришлите, пожалуйста, решение письменно."
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "time": "İki hafta sonra · Sonuç",
+          "title": "Пересмотр",
+          "caption": "Новое письмо, на этот раз короткое.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Sigorta şirketi",
+                "ava": "SŞ",
+                "tr": "Dosyanız yeniden değerlendirilmiştir. 9.500 TL hasardan 1.000 TL muafiyet düşülerek 8.500 TL ödenecektir.",
+                "ru": "Ваше дело пересмотрено. Из 9500 лир ущерба за вычетом франшизы в 1000 будет выплачено 8500."
+              }
+            },
+            {
+              "choice": {
+                "q": "Что ответить?",
+                "opts": [
+                  {
+                    "tr": "Yeniden değerlendirme için teşekkür ederim. Ödemenin yapıldığı tarihi bildirir misiniz?",
+                    "ru": "Спасибо за пересмотр. Сообщите, пожалуйста, дату выплаты.",
+                    "ok": true,
+                    "then": "Вежливо и с просьбой о следующем шаге. Через пять дней 8500 лир на счёте."
+                  },
+                  {
+                    "tr": "Sonunda! Neden baştan ödemediniz?",
+                    "ru": "Наконец-то! Почему сразу не заплатили?",
+                    "ok": false,
+                    "then": "Упрёк ничего не изменит. Поблагодари и уточни дату: *ödemenin yapıldığı tarihi bildirir misiniz?*"
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Как делятся 9500",
+                "unit": "TL",
+                "hint": "Из 9500 ущерба 8500 платит страховая, 1000 — франшиза.",
+                "items": [
+                  [
+                    "К выплате",
+                    8500,
+                    "Ковёр, лампа, книги."
+                  ],
+                  [
+                    "Франшиза",
+                    1000,
+                    "По полису — на тебе."
+                  ]
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "değerlendirilmiştir",
+                "ru": "было рассмотрено",
+                "parts": [
+                  [
+                    "değer",
+                    "ценность",
+                    "корень"
+                  ],
+                  [
+                    "lendir",
+                    "оценивать",
+                    "глагол"
+                  ],
+                  [
+                    "il",
+                    "кем-то",
+                    "пассив"
+                  ],
+                  [
+                    "miş",
+                    "уже сделано",
+                    "перфект"
+                  ],
+                  [
+                    "tir",
+                    "официально",
+                    "утверждение"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "Сравни два письма: в отказе было *değerlendirilememektedir*, в решении — *değerlendirilmiştir*. Разница в двух слогах — и в 8500 лирах."
+            }
+          ]
+        }
+      ],
+      "end": "Пять пунктов — пять ответов, регресс вернул работу страховой, вежливый звонок открыл дело заново. 8500 лир выплачены.",
+      "goals": [
+        [
+          "Üçüncü kişinin sorumluluğu ödemeyi engellememektedir.",
+          "Ответственность третьего лица не мешает выплате."
+        ],
+        [
+          "Şirketiniz üst kat sakinine rücu edebilir.",
+          "Ваша компания может взыскать с жильца сверху."
+        ],
+        [
+          "Eksik belgeler artık tamamlanmıştır.",
+          "Недостающие документы теперь предоставлены."
+        ],
+        [
+          "Dosyayı yeniden değerlendirmeye alır mısınız?",
+          "Не возьмёте ли дело на пересмотр?"
+        ],
+        [
+          "Dosya numarasını not alabilir miyim?",
+          "Можно записать номер дела?"
+        ],
+        [
+          "Ödemenin yapıldığı tarihi bildirir misiniz?",
+          "Сообщите, пожалуйста, дату выплаты."
+        ]
+      ],
+      "words": [
+        [
+          "üçüncü kişi",
+          "третье лицо"
+        ],
+        [
+          "sorumluluk",
+          "ответственность"
+        ],
+        [
+          "engellemek",
+          "мешать, препятствовать"
+        ],
+        [
+          "rücu etmek",
+          "взыскать в порядке регресса"
+        ],
+        [
+          "sakin",
+          "жилец"
+        ],
+        [
+          "eksik",
+          "недостающий"
+        ],
+        [
+          "tamamlamak",
+          "дополнить, завершить"
+        ],
+        [
+          "hasar birimi",
+          "отдел урегулирования"
+        ],
+        [
+          "yeniden değerlendirme",
+          "пересмотр"
+        ],
+        [
+          "görüşme kaydı",
+          "номер обращения"
+        ],
+        [
+          "not almak",
+          "записать"
+        ],
+        [
+          "bildirmek",
+          "сообщить"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Bir reddi hiç kabul etmeyip itiraz ettin mi?",
+        "ru": "Ты когда-нибудь не принимал отказ и добивался своего?",
+        "model": "Evet, vize başvurumda. Eksik belge var denmişti; oysa belge dosyadaydı. Yazılı olarak açıkladım ve başvurum yeniden değerlendirildi."
+      },
+      "grammar": {
+        "title": "Ответ на отказ",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Пункт письма → твой ответ",
+            "steps": [
+              {
+                "label": "Пункт",
+                "tr": "Hasar üst kat sakininin sorumluluğundadır.",
+                "hl": "sorumluluğundadır",
+                "ru": "Ущерб — ответственность жильца сверху.",
+                "note": "Что пишет страховая."
+              },
+              {
+                "label": "Признать",
+                "tr": "Üst kat sakininin sorumlu olduğu doğrudur.",
+                "hl": "doğrudur",
+                "ru": "Что жилец сверху виноват — верно.",
+                "note": "Не спорим с фактом."
+              },
+              {
+                "label": "Противопоставить",
+                "tr": "Oysa bu, poliçe kapsamındaki ödemeyi engellememektedir.",
+                "hl": "Oysa",
+                "ru": "Однако это не мешает выплате по полису.",
+                "note": "oysa + твой довод."
+              },
+              {
+                "label": "Предложить выход",
+                "tr": "Şirketiniz ödeme sonrasında rücu edebilir.",
+                "hl": "rücu edebilir",
+                "ru": "Ваша компания может после выплаты взыскать с него.",
+                "note": "Даём страховой законный путь."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Как ответить на пункт?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Что не так в пункте?",
+                "opts": [
+                  {
+                    "label": "Неверная дата",
+                    "to": "tarih"
+                  },
+                  {
+                    "label": "Неверная причина",
+                    "to": "neden"
+                  },
+                  {
+                    "label": "Нет документа",
+                    "to": "belge"
+                  },
+                  {
+                    "label": "Отсылают к другому",
+                    "to": "rucu"
+                  }
+                ]
+              },
+              "tarih": {
+                "tr": "…; oysa olay 20 Şubat'ta oldu.",
+                "ru": "…; а событие случилось 20 февраля.",
+                "note": "oysa + дата."
+              },
+              "neden": {
+                "tr": "Hasar sızıntıdan değil, ani boru patlamasından kaynaklanmıştır.",
+                "ru": "Ущерб вызван не протечкой, а внезапным прорывом трубы.",
+                "note": "değil … -dAn kaynaklanmak."
+              },
+              "belge": {
+                "tr": "Faturalar ekte yeniden sunulmuştur.",
+                "ru": "Чеки повторно прилагаются.",
+                "note": "Просто приложи снова."
+              },
+              "rucu": {
+                "tr": "Şirketiniz ödeme sonrasında rücu edebilir.",
+                "ru": "Компания может после выплаты взыскать с виновного.",
+                "note": "Регресс."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Telefon · Hasar birimi",
+        "seconds": 60,
+        "situation": "Оператор говорит, что дело закрыто с отказом.",
+        "goal": "Сослаться на письменный ответ, попросить пересмотра и записать номер обращения.",
+        "steps": [
+          "Скажи, что отправил ответ по пяти пунктам.",
+          "Попроси взять дело на пересмотр.",
+          "Уточни срок.",
+          "Попроси номер обращения."
+        ],
+        "model": [
+          [
+            "Hasar birimi",
+            "Dosyanız ret olarak kapanmış.",
+            "Ваше дело закрыто с отказом."
+          ],
+          [
+            "Sen",
+            "Dün beş maddeye yazılı cevap gönderdim; eksik belgeler artık tamam.",
+            "Вчера я ответил письменно по пяти пунктам; документы теперь в порядке."
+          ],
+          [
+            "Sen",
+            "Dosyayı yeniden değerlendirmeye alır mısınız?",
+            "Не возьмёте ли дело на пересмотр?"
+          ],
+          [
+            "Hasar birimi",
+            "Alıyorum. On iş günü sürebilir.",
+            "Беру. Может занять десять рабочих дней."
+          ],
+          [
+            "Sen",
+            "Anladım. Görüşme kaydını not alabilir miyim?",
+            "Понятно. Можно записать номер обращения?"
+          ],
+          [
+            "Hasar birimi",
+            "Tabii: 77-4120.",
+            "Конечно: 77-4120."
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Добиться пересмотра",
+          "items": [
+            [
+              "… ödemeyi engellememektedir.",
+              "снять пункт 4"
+            ],
+            [
+              "Eksik belgeler artık tamamlanmıştır.",
+              "снять пункт 5"
+            ],
+            [
+              "Yeniden değerlendirmeye alır mısınız?",
+              "попросить пересмотра"
+            ],
+            [
+              "Görüşme kaydını not alabilir miyim?",
+              "записать номер"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "choose",
+          "rubric": "Sorulara cevap verelim.",
+          "type": "multiple_choice",
+          "difficulty": 2,
+          "instruction": "Выбери верный ответ по истории.",
+          "items": [
+            {
+              "id": "1",
+              "prompt": "«Hasar üst kat sakininin sorumluluğundadır» ne demek istiyor?",
+              "options": [
+                "Komşunuzla kendiniz uğraşın",
+                "Ödemeyi hemen yapacağız",
+                "Dosya eksik"
+              ],
+              "answer": 0,
+              "explanation": "Страховая перекладывает работу на тебя."
+            },
+            {
+              "id": "2",
+              "prompt": "Rücu ne demek?",
+              "options": [
+                "Şirketin önce ödeyip sonra sorumluya başvurması",
+                "Poliçenin iptali",
+                "Bekleme süresi"
+              ],
+              "answer": 0,
+              "explanation": "Регресс: заплатить и взыскать с виновного."
+            },
+            {
+              "id": "3",
+              "prompt": "Sonunda ne kadar ödendi?",
+              "options": [
+                "8.500 TL",
+                "9.500 TL",
+                "1.000 TL"
+              ],
+              "answer": 0,
+              "explanation": "9.500 − 1.000 muafiyet = 8.500 TL."
+            }
+          ]
+        },
+        {
+          "kit": "transform",
+          "rubric": "Dönüştürelim.",
+          "type": "matching",
+          "difficulty": 3,
+          "instruction": "Соедини формулу из письма с тем, что она значит.",
+          "items": [
+            {
+              "id": "1",
+              "pairs": [
+                {
+                  "left": "Ödeme yapılması mümkün görülmemektedir.",
+                  "right": "Мы не заплатим."
+                },
+                {
+                  "left": "Bu aşamada…",
+                  "right": "Пока нет, но можно пересмотреть."
+                },
+                {
+                  "left": "Kapsam dışıdır.",
+                  "right": "Полис этого не покрывает."
+                },
+                {
+                  "left": "Üst kat sakininin sorumluluğundadır.",
+                  "right": "Разбирайтесь с соседом сами."
+                },
+                {
+                  "left": "Ek belge sunulması hâlinde yeniden değerlendirilebilir.",
+                  "right": "Принесите документы."
+                }
+              ],
+              "explanation": "Отказ спрятан в безличных формулах: ищи отрицание и «на данном этапе»."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
