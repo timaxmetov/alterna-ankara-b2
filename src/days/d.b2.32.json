@@ -1,0 +1,333 @@
+{
+  "id": "d.b2.32",
+  "day": 32,
+  "title_ru": "Турецкое кино",
+  "title_tr": "Türk sineması",
+  "place_ru": "Кинотеатр на Кызылае, фестивальный показ",
+  "place_tr": "Kızılay Meydanı",
+  "can_do": "Я могу разобрать фильм и сформулировать взвешенную оценку.",
+  "design": { "name": "b2-kino", "accent": "#a12f5b" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "В Анкаре кинофестиваль, и Дениз достала билеты на показ в старом зале на Кызылае. Фильм на турецком, без дубляжа и без субтитров. Её друг Эмре ведёт кино-блог и после сеанса обязательно спросит: «Eee, nasıldı?» Ответ «güzeldi» не принимается.",
+      "can_do": "Я могу прочитать аннотацию фильма и дать взвешенную оценку.",
+      "opener": {
+        "skills": ["Прочитать аннотацию", "Оценить фильм с оговоркой", "Понять рецензию"],
+        "grammar": ["olan: который (есть)", "-DIğI halde: хотя", "-CA: bence, eleştirmenlerce"],
+        "words": ["режиссёр и роли", "сюжет и темп", "оценка"]
+      },
+      "prep": { "q": "Какие слова о кино ты знаешь? Нажми на знакомые.", "chips": ["film", "yönetmen", "oyuncu", "sahne", "son", "bilet"] },
+      "culture": "Турецкое авторское кино известно медленным, созерцательным ритмом. Нури Бильге Джейлан получил Золотую пальмовую ветвь в Каннах в 2014 году за «Зимнюю спячку» — фильм длиной больше трёх часов. Поэтому «uzun ama değer» — частая формула турецких рецензий.",
+      "chapters": [
+        {
+          "time": "Cuma 19:30 · Sinema fuayesi",
+          "title": "Аннотация в буклете",
+          "caption": "Пока ждёте начала, ты читаешь фестивальный буклет.",
+          "blocks": [
+            { "b": { "who": "Festival kitapçığı", "ava": "FK", "tr": "\"Bozkırda Bir Yaz\": Eskişehir yakınlarındaki bir köyde görev yapan genç bir öğretmenin hikâyesi. Yönetmen Aslı Demir'in ilk uzun metrajlı filmi olan yapım, yurt dışındaki festivallerde ödül almış ve eleştirmenlerce \"sessiz ama güçlü\" bulunmuştur. Süre: 2 saat 40 dakika.", "ru": "«Лето в степи»: история молодой учительницы, работающей в деревне под Эскишехиром. Фильм, ставший первым полнометражным для режиссёра Аслы Демир, получил награды на зарубежных фестивалях, и критики назвали его «тихим, но сильным». Длительность: 2 часа 40 минут." } },
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "İki saat kırk dakika mı? Mısırı büyük alalım.", "ru": "Два часа сорок минут? Берём большой попкорн." } },
+            { "choice": {
+                "q": "Что ты понял из аннотации?",
+                "opts": [
+                  { "tr": "Ödül almış olan bir ilk film; eleştirmenlere göre sessiz ama güçlü. Ama uzun olan bir film, sabır isteyecek.", "ru": "Это дебют, уже получивший награды; по мнению критиков, тихий, но сильный. Но фильм длинный — потребуется терпение.", "ok": true, "then": "Дениз смеётся: «Sabır ve mısır.» Ты вытащил из аннотации и плюсы, и предупреждение — длительность." },
+                  { "tr": "Bir komedi filmi, kısa ve eğlenceli.", "ru": "Это комедия, короткая и весёлая.", "ok": false, "then": "Перечитай: *sessiz ama güçlü*, *2 saat 40 dakika* — это не короткая комедия, а неторопливая драма." }
+                ]
+            } },
+            { "note": { "h": "который есть: olan", "text": "[[ilk filmi olan yapım|фильм, который является первым]] — *olan* делает определение из существительного или прилагательного: «который есть». С глаголами нужно обычное причастие: *ödül alan*, *ödül almış olan*.", "ex": [["Başrolde olan oyuncu tiyatrodan geliyor.", "Актриса, которая в главной роли, пришла из театра."], ["En etkileyici olan sahne finaldi.", "Самой впечатляющей была финальная сцена."]] } },
+            { "viz": { "type": "anatomy", "word": "eleştirmenlerce", "ru": "критиками", "parts": [["eleştir", "критиковать", "корень"], ["men", "тот, кто", "профессия"], ["ler", "-и", "множественное"], ["ce", "кем, по мнению", "-CA"]] } },
+            { "quirk": "*Uzun metrajlı* — полнометражный, *kısa metrajlı* — короткометражный: от французского *métrage*." }
+          ]
+        },
+        {
+          "time": "22:15 · Sinema çıkışı",
+          "title": "«Ну как?»",
+          "caption": "Эмре ждёт вас у выхода с телефоном наготове.",
+          "blocks": [
+            { "b": { "who": "Emre", "ava": "EM", "tr": "Eee, nasıldı? Ama \"güzeldi\" deme, blog için gerçek bir yorum lazım!", "ru": "Ну, как? Только не говори «было хорошо», для блога нужен настоящий отзыв!" } },
+            { "choice": {
+                "q": "Как дать взвешенную оценку?",
+                "opts": [
+                  { "tr": "Görüntüler çok güzel olduğu halde film bana biraz uzun geldi. Ortadaki köy sahneleri tekrar ediyor. Yine de final o kadar güçlü ki her şeye değdi.", "ru": "Хотя картинка очень красивая, фильм показался мне немного затянутым. Деревенские сцены в середине повторяются. И всё же финал такой сильный, что всё того стоило.", "ok": true, "then": "Эмре записывает: «Mükemmel, bunu alıntılayabilir miyim?» Плюс, оговорка, конкретный пример и итог — это уже рецензия." },
+                  { "tr": "Çok güzeldi, her şey mükemmeldi.", "ru": "Очень хорошо, всё было идеально.", "ok": false, "then": "Эмре закатывает глаза: «Ama neden?» Добавь оговорку: *…olduğu halde biraz uzun geldi*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Тон отзыва", "left": "восторг", "right": "разгром",
+                "items": [
+                  { "tr": "Kusursuz bir başyapıt!", "ru": "безупречный шедевр", "pos": 4, "note": "Без оговорок — неубедительно." },
+                  { "tr": "Uzun olduğu halde değdi.", "ru": "хоть и длинный, стоило того", "pos": 32, "note": "Взвешенно, с плюсом." },
+                  { "tr": "Güzel anları olduğu halde sıkıcıydı.", "ru": "хоть и были хорошие моменты, скучно", "pos": 66, "note": "Взвешенно, с минусом." },
+                  { "tr": "Tam bir zaman kaybı.", "ru": "пустая трата времени", "pos": 96, "note": "Разгром." }
+                ]
+            } },
+            { "note": { "h": "хотя: -DIğI halde", "text": "[[uzun olduğu halde|хотя (он) длинный]] — причастие *-DIk* + принадлежность + *halde*. Почти как *-mAsInA rağmen*, но чаще подчёркивает неожиданный результат.", "ex": [["Film uzun olduğu halde hiç sıkılmadım.", "Хотя фильм длинный, я ни разу не заскучал."], ["Ünlü oyuncular oynadığı halde film tutmadı.", "Хотя играли звёзды, фильм не пошёл."]] } },
+            { "quirk": "*Bana uzun geldi* — «мне показалось длинным», дословно «пришло ко мне длинным». Так мягко дают субъективную оценку." }
+          ]
+        },
+        {
+          "time": "Cumartesi · Emre'nin blogu",
+          "title": "Рецензия Эмре",
+          "caption": "Утром Эмре публикует рецензию — с твоей цитатой.",
+          "blocks": [
+            { "b": { "who": "Emre'nin blogu", "ava": "EB", "tr": "Bence \"Bozkırda Bir Yaz\" yıllarca hatırlanacak sahneler içeriyor. Oyunculuk sade ve inandırıcı. Senaryo ortada dağıldığı halde final her şeyi topluyor. Bir izleyicinin dediği gibi: \"Uzun, ama değdi.\"", "ru": "По-моему, в «Лете в степи» есть сцены, которые будут помнить годами. Игра актёров простая и убедительная. Хотя в середине сценарий рассыпается, финал собирает всё воедино. Как сказал один зритель: «Длинно, но того стоило»." } },
+            { "choice": {
+                "q": "Эмре спрашивает, согласен ли ты с рецензией. Ответ?",
+                "opts": [
+                  { "tr": "Büyük ölçüde katılıyorum. Yalnız bence oyunculuk \"sade\" olduğu kadar biraz da soğuktu; özellikle köy muhtarını oynayan oyuncu.", "ru": "В основном согласен. Только, по-моему, игра была не только «простой», но и немного холодной; особенно у актёра, который играет старосту деревни.", "ok": true, "then": "Эмре: «Haklı olabilirsin, ekleyeyim.» Ты согласился и добавил свою оговорку с конкретным примером." },
+                  { "tr": "Bilmem, sen yazdın.", "ru": "Не знаю, ты же написал.", "ok": false, "then": "Эмре ждал твоего мнения. Начни с *bence* и добавь хотя бы одну оговорку." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Оценки Эмре", "unit": "из 10", "total": false, "hint": "Картинка — почти идеал, а темп — самое слабое место фильма.", "items": [["Görüntü", 9, "Степь на рассвете — главный герой фильма."], ["Oyunculuk", 8, "Просто и убедительно."], ["Senaryo", 6, "Рассыпается в середине."], ["Tempo", 4, "2 часа 40 минут."]] } },
+            { "note": { "h": "-CA: по мнению, кем, как долго", "text": "[[bence|по-моему]], [[eleştirmenlerce|критиками]], [[yıllarca|годами]] — один суффикс *-CA*, три значения: точка зрения, деятель в пассиве и долгий срок.", "ex": [["Bence final çok güçlü.", "По-моему, финал очень сильный."], ["Film izleyicilerce çok sevildi.", "Зрители очень полюбили фильм."]] } },
+            { "quirk": "*Tutmak* о фильме или песне — «стать популярным»: *film tuttu* — фильм пошёл, *tutmadı* — провалился." }
+          ]
+        }
+      ],
+      "end": "Ты понял аннотацию с *olan* и *eleştirmenlerce*, дал Эмре взвешенный отзыв через *-DIğI halde* и разобрал его рецензию. Во второй части — встреча с режиссёром и твоя рецензия на 300 слов.",
+      "goals": [
+        ["Ödül almış olan bir ilk film.", "Дебют, уже получивший награды."],
+        ["Eleştirmenlerce \"sessiz ama güçlü\" bulunmuş.", "Критики назвали его «тихим, но сильным»."],
+        ["Görüntüler güzel olduğu halde film biraz uzun geldi.", "Хотя картинка красивая, фильм показался затянутым."],
+        ["Yine de final her şeye değdi.", "И всё же финал того стоил."],
+        ["Bence yıllarca hatırlanacak sahneler var.", "По-моему, там есть сцены, которые будут помнить годами."],
+        ["Büyük ölçüde katılıyorum. Yalnız …", "В основном согласен. Только…"]
+      ],
+      "words": [
+        ["yönetmen", "режиссёр"],
+        ["başrol", "главная роль"],
+        ["oyunculuk", "актёрская игра"],
+        ["senaryo", "сценарий"],
+        ["sahne", "сцена"],
+        ["görüntü", "изображение, картинка"],
+        ["tempo", "темп"],
+        ["final", "финал"],
+        ["uzun metrajlı", "полнометражный"],
+        ["eleştirmen", "критик"],
+        ["altyazı", "субтитры"],
+        ["değmek", "стоить того"],
+        ["sade", "простой, сдержанный"],
+        ["inandırıcı", "убедительный"]
+      ],
+      "yasiz": {
+        "tr": "Son izlediğin film nasıldı? Bir artı ve bir eksi söyle.",
+        "ru": "Каким был последний фильм, который ты смотрел? Назови один плюс и один минус.",
+        "model": "Son izlediğim film görsel olarak çok etkileyiciydi. Hikâyesi tahmin edilebilir olduğu halde sonuna kadar izledim; bence müzikleri filmi kurtardı."
+      },
+      "grammar": {
+        "title": "Взвешенная оценка",
+        "viz": [
+          { "type": "steps", "title": "Отзыв в четыре хода", "steps": [
+            { "label": "Позиция", "tr": "Bence etkileyici bir film.", "hl": "Bence", "ru": "По-моему, впечатляющий фильм.", "note": "-CA." },
+            { "label": "Плюс", "tr": "Başrolde olan oyuncu çok inandırıcı.", "hl": "olan", "ru": "Актриса в главной роли очень убедительна.", "note": "olan." },
+            { "label": "Оговорка", "tr": "Görüntüler güzel olduğu halde biraz uzun.", "hl": "olduğu halde", "ru": "Хотя картинка красивая, немного длинно.", "note": "-DIğI halde." },
+            { "label": "Итог", "tr": "Yine de değdi.", "hl": "Yine de", "ru": "И всё же стоило того.", "note": "Вывод." }
+          ] },
+          { "type": "flow", "title": "Что ты хочешь сказать?", "start": "q", "nodes": {
+            "q": { "q": "Что сказать о фильме?", "opts": [{ "label": "Своё мнение", "to": "bence" }, { "label": "Мнение критиков", "to": "elestirmen" }, { "label": "Плюс с минусом", "to": "halde" }, { "label": "Описать героя", "to": "olan" }] },
+            "bence": { "tr": "Bence finali çok güçlü.", "ru": "По-моему, финал очень сильный.", "note": "bence." },
+            "elestirmen": { "tr": "Film eleştirmenlerce çok beğenildi.", "ru": "Критики очень высоко оценили фильм.", "note": "-CA в пассиве." },
+            "halde": { "tr": "Uzun olduğu halde sıkılmadım.", "ru": "Хотя длинно, я не заскучал.", "note": "-DIğI halde." },
+            "olan": { "tr": "Öğretmen olan kahraman köye yeni gelmiş.", "ru": "Героиня-учительница недавно приехала в деревню.", "note": "olan." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Sinema çıkışı", "seconds": 60,
+        "situation": "Эмре записывает голосовую заметку для блога.",
+        "goal": "Дать взвешенный отзыв о фильме.",
+        "steps": ["Начни с bence.", "Назови сильную сторону.", "Сделай оговорку с -DIğI halde.", "Подведи итог."],
+        "model": [
+          ["Emre", "Kayıttayız. Film hakkında ne düşünüyorsun?", "Записываем. Что думаешь о фильме?"],
+          ["Sen", "Bence sessiz ama çok güçlü bir film.", "По-моему, это тихий, но очень сильный фильм."],
+          ["Sen", "Başrolde olan oyuncu inanılmaz doğal.", "Актриса в главной роли невероятно естественна."],
+          ["Emre", "Eksisi var mı?", "А минусы есть?"],
+          ["Sen", "Görüntüler çok güzel olduğu halde ortası biraz uzun.", "Хотя картинка прекрасная, середина немного затянута."],
+          ["Sen", "Yine de final her şeye değiyor.", "И всё же финал того стоит."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Язык отзыва", "items": [["… olan …", "который есть"], ["… -DIğI halde …", "хотя"], ["bence, eleştirmenlerce", "-CA"], ["Yine de …", "итог"]] }
+      ],
+      "practice": [
+        {
+          "kit": "build", "rubric": "Cümle kuralım.", "type": "build_sentence", "difficulty": 2,
+          "instruction": "Собери предложение из слов.",
+          "items": [
+            { "id": "1", "translation": "Хотя фильм длинный, я не заскучал.", "words": ["Film", "uzun", "olduğu", "halde", "sıkılmadım."], "distractors": ["rağmen"], "explanation": "Film uzun olduğu halde sıkılmadım." },
+            { "id": "2", "translation": "Актриса в главной роли очень убедительна.", "words": ["Başrolde", "olan", "oyuncu", "çok", "inandırıcı."], "distractors": ["olduğu"], "explanation": "Başrolde olan oyuncu çok inandırıcı." },
+            { "id": "3", "translation": "Критики назвали фильм сильным.", "words": ["Film", "eleştirmenlerce", "güçlü", "bulundu."], "distractors": ["eleştirmen"], "explanation": "Film eleştirmenlerce güçlü bulundu." }
+          ]
+        },
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь нужную форму.",
+          "items": [
+            { "id": "1", "text": "Görüntüler güzel ___ halde film biraz uzun geldi.", "answers": [["olduğu"]], "options": [["olduğu", "olan", "olmasına"]], "explanation": "-DIğI halde: olduğu halde." },
+            { "id": "2", "text": "En etkileyici ___ sahne finaldi.", "answers": [["olan"]], "options": [["olan", "olduğu", "oldu"]], "explanation": "Определение из прилагательного: olan." },
+            { "id": "3", "text": "___ final çok güçlü.", "answers": [["Bence"]], "options": [["Bence", "Benim", "Bana"]], "explanation": "Точка зрения: bence." },
+            { "id": "4", "text": "Bu sahneler ___ hatırlanacak.", "answers": [["yıllarca"]], "options": [["yıllarca", "yıllık", "yılda"]], "explanation": "Долгий срок: yıllarca." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "После субботнего повтора — встреча с режиссёром Аслы Демир. Зал задаёт вопросы, ты тоже решаешься. А Эмре предлагает тебе гостевую колонку в блоге: рецензия на 300 слов и, как он говорит, «en az iki çekince».",
+      "can_do": "Я могу понять ответы режиссёра на слух и написать рецензию с двумя оговорками.",
+      "opener": {
+        "skills": ["Понять ответы режиссёра", "Задать вопрос со сцены", "Написать рецензию с оговорками"],
+        "grammar": ["-DIğI halde в рецензии", "olan в описании", "косвенный вопрос"],
+        "words": ["замысел и финал", "оговорка", "спойлер"]
+      },
+      "prep": { "q": "О чём спрашивают режиссёра? Нажми на знакомые слова.", "chips": ["neden", "nasıl", "son", "oyuncu", "çekim", "mesaj"] },
+      "culture": "На турецких фестивалях после показа часто бывает *söyleşi* — разговор со съёмочной группой. Вопрос принято начинать с благодарности: *öncelikle film için teşekkürler*. А в рецензиях спойлеры предупреждают словами *spoiler uyarısı*.",
+      "chapters": [
+        {
+          "time": "Cumartesi 17:00 · Söyleşi",
+          "title": "Режиссёр отвечает",
+          "caption": "Аслы Демир на сцене, у зрителей микрофон.",
+          "blocks": [
+            { "b": { "who": "Aslı Demir", "ava": "AD", "tr": "Filmin uzun olduğunu biliyorum. Bilerek yavaş çektim: bozkırda zaman yavaş akar, izleyicinin bunu hissetmesini istedim.", "ru": "Я знаю, что фильм длинный. Я снимала медленно намеренно: в степи время течёт медленно, и я хотела, чтобы зритель это почувствовал." } },
+            { "b": { "who": "Aslı Demir", "ava": "AD", "tr": "Oyuncuların çoğu profesyonel değil, köyde yaşayan insanlar. Bu yüzden bazı sahneler sanki belgesel gibi görünüyor.", "ru": "Большинство актёров — не профессионалы, а жители деревни. Поэтому некоторые сцены выглядят почти как документальное кино." } },
+            { "choice": {
+                "q": "Твоя очередь. Как спросить про финал вежливо и без спойлеров?",
+                "opts": [
+                  { "tr": "Öncelikle film için teşekkürler. Finalin açık olduğu halde çok doyurucuydu. Sonunu bilerek mi açık bıraktınız, yoksa çekim sırasında mı karar verdiniz?", "ru": "Прежде всего спасибо за фильм. Хотя финал открытый, он очень насыщенный. Вы намеренно оставили конец открытым или решили это уже во время съёмок?", "ok": true, "then": "Аслы Демир улыбается: «Çok güzel bir soru. Aslında senaryoda başka bir son vardı…» Благодарность, оговорка и конкретный вопрос — ты разговорил режиссёра." },
+                  { "tr": "Sonunda öğretmen köyden gidiyor, neden?", "ru": "В конце учительница уезжает из деревни, почему?", "ok": false, "then": "Спойлер на весь зал! Спрашивай без пересказа: *sonunu bilerek mi açık bıraktınız?*" }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Что сказала режиссёр", "left": "замысел", "right": "случайность",
+                "items": [
+                  { "tr": "Yavaş tempo", "ru": "медленный темп", "pos": 6, "note": "«Bilerek yavaş çektim.»" },
+                  { "tr": "Amatör oyuncular", "ru": "непрофессиональные актёры", "pos": 26, "note": "Выбор ради правды." },
+                  { "tr": "Belgesel havası", "ru": "документальный дух", "pos": 58, "note": "Следствие этого выбора." },
+                  { "tr": "Açık final", "ru": "открытый финал", "pos": 82, "note": "Решили на съёмках." }
+                ]
+            } },
+            { "quirk": "*Doyurucu* — «насыщенный, сытный»: так говорят и о еде, и о фильме, который оставил полное ощущение." }
+          ]
+        },
+        {
+          "time": "19:00 · Kafe",
+          "title": "Две оговорки",
+          "caption": "Эмре помогает сформулировать критику.",
+          "blocks": [
+            { "b": { "who": "Emre", "ava": "EM", "tr": "Çekince yazarken somut ol. \"Biraz sıkıcı\" yetmez; hangi sahne, neden?", "ru": "Когда пишешь оговорку, будь конкретным. «Немного скучно» — мало; какая сцена, почему?" } },
+            { "choice": {
+                "q": "Какая оговорка конкретнее?",
+                "opts": [
+                  { "tr": "Pazar yerinde geçen uzun sahne güzel çekildiği halde hikâyeye bir şey katmıyor; on dakika kısalsa film daha akıcı olurdu.", "ru": "Хотя длинная сцена на базаре снята красиво, она ничего не добавляет к истории; если бы её сократили на десять минут, фильм шёл бы живее.", "ok": true, "then": "Эмре: «İşte çekince budur!» Сцена, причина и предложение — критика, с которой можно спорить, а не просто настроение." },
+                  { "tr": "Bazı yerler sıkıcıydı.", "ru": "Местами было скучно.", "ok": false, "then": "Где именно? Назови сцену и причину: *… sahne güzel çekildiği halde hikâyeye bir şey katmıyor*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Рецензия: 300 слов", "unit": "сл.", "hint": "На оговорки уходит столько же места, сколько на похвалу: баланс — это и есть взвешенная оценка.", "items": [["Введение", 40, "Фильм, режиссёр, фестиваль."], ["Сюжет без спойлеров", 60, "Кто, где, какой конфликт."], ["Сильные стороны", 80, "Картинка, актёры."], ["Две оговорки", 80, "Сцена на базаре и темп."], ["Итог и оценка", 40, "Yine de…, 7/10."]] } },
+            { "quirk": "*Çekince* — «оговорка, сомнение»; *çekinmek* — «стесняться, опасаться». Оговорка — это вежливое «опасение»." }
+          ]
+        },
+        {
+          "time": "Pazar · Yazma",
+          "title": "Колонка в блоге",
+          "caption": "Ты пишешь финальный абзац рецензии.",
+          "blocks": [
+            { "b": { "who": "Emre", "ava": "EM", "tr": "Son paragraf en önemlisi: okur filme gidip gitmeyeceğine orada karar verir.", "ru": "Последний абзац — самый важный: там читатель решает, идти ли ему на фильм." } },
+            { "choice": {
+                "q": "Какой финальный абзац лучше?",
+                "opts": [
+                  { "tr": "Sonuç olarak \"Bozkırda Bir Yaz\", temposu yavaş olduğu halde sabırlı izleyiciyi fazlasıyla ödüllendiren bir film. Hızlı bir akşam filmi arıyorsanız size göre değil; ama bozkırın sessizliğini duymak istiyorsanız kaçırmayın. Puanım: 7/10.", "ru": "В итоге «Лето в степи» — фильм, который, хотя и медленный, щедро вознаграждает терпеливого зрителя. Если ищете быстрое кино на вечер — это не для вас; но если хотите услышать тишину степи — не пропустите. Моя оценка: 7/10.", "ok": true, "then": "Эмре публикует без правок: «Konuk yazarımız!» Итог честно говорит, кому фильм подойдёт, а кому нет." },
+                  { "tr": "Herkes gitsin, harika bir film.", "ru": "Пусть все идут, отличный фильм.", "ok": false, "then": "Без оговорки финал звучит как реклама. Скажи, кому фильм подойдёт: *… arıyorsanız size göre değil; ama …*" }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "ödüllendiren", "ru": "вознаграждающий", "parts": [["ödül", "награда", "корень"], ["len", "становиться", "глагол из имени"], ["dir", "делать", "понудительный"], ["en", "который", "причастие"]] } },
+            { "quirk": "*Size göre değil* — «не для вас», дословно «не по вам»." }
+          ]
+        }
+      ],
+      "end": "Ты понял ответы режиссёра, задал вопрос без спойлеров, сформулировал две конкретные оговорки и написал финал рецензии, который честно говорит, кому этот фильм.",
+      "goals": [
+        ["Bilerek yavaş çektim.", "Я снимала медленно намеренно."],
+        ["Öncelikle film için teşekkürler.", "Прежде всего спасибо за фильм."],
+        ["Sonunu bilerek mi açık bıraktınız?", "Вы намеренно оставили финал открытым?"],
+        ["Güzel çekildiği halde hikâyeye bir şey katmıyor.", "Хотя снято красиво, к истории ничего не добавляет."],
+        ["Temposu yavaş olduğu halde sabırlı izleyiciyi ödüllendiriyor.", "Хотя темп медленный, терпеливого зрителя вознаграждает."],
+        ["Hızlı bir film arıyorsanız size göre değil.", "Если ищете быстрое кино — это не для вас."]
+      ],
+      "words": [
+        ["söyleşi", "встреча-беседа"],
+        ["çekim", "съёмка"],
+        ["çekmek", "снимать (фильм)"],
+        ["belgesel", "документальный фильм"],
+        ["amatör", "непрофессиональный"],
+        ["açık final", "открытый финал"],
+        ["doyurucu", "насыщенный"],
+        ["çekince", "оговорка"],
+        ["somut", "конкретный"],
+        ["akıcı", "живой, плавный"],
+        ["katmak", "добавлять"],
+        ["spoiler uyarısı", "предупреждение о спойлере"],
+        ["ödüllendirmek", "вознаграждать"],
+        ["kaçırmamak", "не пропустить"]
+      ],
+      "yasiz": {
+        "tr": "Bir filmi arkadaşına önerirken neye dikkat edersin?",
+        "ru": "На что ты обращаешь внимание, когда советуешь фильм другу?",
+        "model": "Önce arkadaşımın neyi sevdiğini düşünürüm. Bir film bence harika olduğu halde ona sıkıcı gelebilir; o yüzden kime göre olduğunu da söylerim."
+      },
+      "grammar": {
+        "title": "Рецензия с оговорками",
+        "viz": [
+          { "type": "steps", "title": "Как устроена оговорка", "steps": [
+            { "label": "Где", "tr": "Pazar yerinde geçen uzun sahne", "hl": "geçen", "ru": "Длинная сцена на базаре", "note": "Конкретная сцена." },
+            { "label": "Признание", "tr": "güzel çekildiği halde", "hl": "çekildiği halde", "ru": "хотя снята красиво", "note": "-DIğI halde." },
+            { "label": "Проблема", "tr": "hikâyeye bir şey katmıyor;", "hl": "katmıyor", "ru": "ничего не добавляет к истории;", "note": "Почему." },
+            { "label": "Предложение", "tr": "kısalsa daha akıcı olurdu.", "hl": "olurdu", "ru": "если сократить, было бы живее.", "note": "Как лучше." }
+          ] },
+          { "type": "flow", "title": "Какую оговорку сделать?", "start": "q", "nodes": {
+            "q": { "q": "Что тебе не понравилось?", "opts": [{ "label": "Темп", "to": "tempo" }, { "label": "Сцена", "to": "sahne" }, { "label": "Актёр", "to": "oyuncu" }, { "label": "Финал", "to": "final" }] },
+            "tempo": { "tr": "Temposu yavaş olduğu halde ödüllendiriyor.", "ru": "Хотя темп медленный, вознаграждает.", "note": "Оговорка + плюс." },
+            "sahne": { "tr": "Bu sahne güzel olduğu halde gereksiz.", "ru": "Хотя эта сцена красивая, она лишняя.", "note": "Конкретно." },
+            "oyuncu": { "tr": "Muhtarı oynayan oyuncu biraz soğuk.", "ru": "Актёр, который играет старосту, немного холоден.", "note": "Причастие." },
+            "final": { "tr": "Final açık olduğu halde doyurucu.", "ru": "Хотя финал открытый, он насыщенный.", "note": "Оговорка с плюсом." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Söyleşi salonu", "seconds": 60,
+        "situation": "Ты задаёшь вопрос режиссёру со сцены.",
+        "goal": "Поблагодарить, сделать оговорку и задать вопрос без спойлеров.",
+        "steps": ["Поблагодари.", "Скажи, что понравилось.", "Сделай оговорку.", "Задай вопрос."],
+        "model": [
+          ["Moderatör", "Buyurun, sizin sorunuz.", "Пожалуйста, ваш вопрос."],
+          ["Sen", "Öncelikle film için teşekkürler.", "Прежде всего спасибо за фильм."],
+          ["Sen", "Görüntüler ve köyde yaşayan oyuncular çok etkileyiciydi.", "Картинка и актёры из деревни очень впечатлили."],
+          ["Sen", "Film uzun olduğu halde hiç sıkılmadım.", "Хотя фильм длинный, я ни разу не заскучал."],
+          ["Sen", "Sonunu bilerek mi açık bıraktınız?", "Вы намеренно оставили финал открытым?"],
+          ["Aslı Demir", "Aslında çekim sırasında karar verdik.", "На самом деле мы решили это во время съёмок."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Рецензия", "items": [["Öncelikle … teşekkürler", "вопрос режиссёру"], ["… -DIğI halde …", "оговорка"], ["Hangi sahne, neden?", "конкретность"], ["… size göre değil; ama …", "итог"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по словам режиссёра?",
+          "items": [
+            { "id": "1", "statement": "Yönetmen filmin uzun olduğunu kabul ediyor.", "answer": true, "explanation": "«Filmin uzun olduğunu biliyorum.»" },
+            { "id": "2", "statement": "Film yanlışlıkla yavaş oldu.", "answer": false, "explanation": "«Bilerek yavaş çektim.»" },
+            { "id": "3", "statement": "Oyuncuların çoğu profesyonel.", "answer": false, "explanation": "«Oyuncuların çoğu profesyonel değil, köyde yaşayan insanlar.»" },
+            { "id": "4", "statement": "Bazı sahneler belgesel gibi görünüyor.", "answer": true, "explanation": "«…bazı sahneler sanki belgesel gibi görünüyor.»" }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши финальный абзац рецензии на любой фильм (4–5 предложений) с двумя оговорками через -DIğI halde.",
+          "items": [
+            { "id": "1", "task": "Bir filmin eleştirisinin son paragrafını yazın: iki çekince ve bir puan.", "model": "Sonuç olarak bu film, hikâyesi tahmin edilebilir olduğu halde oyunculuğuyla öne çıkıyor. Müzikleri güzel olduğu halde bazı sahnelerde fazla yüksek. Yine de başrolde olan oyuncu için bile izlemeye değer. Puanım: 7/10.", "answer": "Sonuç olarak bu film, hikâyesi tahmin edilebilir olduğu halde oyunculuğuyla öne çıkıyor. Müzikleri güzel olduğu halde bazı sahnelerde fazla yüksek. Yine de başrolde olan oyuncu için bile izlemeye değer. Puanım: 7/10.", "explanation": "Две оговорки, olan, итог и оценка." }
+          ]
+        }
+      ]
+    }
+  ]
+}

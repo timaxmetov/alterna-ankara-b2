@@ -1,0 +1,670 @@
+{
+  "topic": "d.b2.32",
+  "exercises": [
+    {
+      "id": "d.b2.32.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "build_sentence",
+      "instruction": "Собери предложение из слов.",
+      "description": "Cümle kuralım.",
+      "items": [
+        {
+          "id": "1",
+          "translation": "Хотя фильм длинный, я не заскучал.",
+          "words": [
+            "Film",
+            "uzun",
+            "olduğu",
+            "halde",
+            "sıkılmadım."
+          ],
+          "distractors": [
+            "rağmen"
+          ],
+          "explanation": "Film uzun olduğu halde sıkılmadım."
+        },
+        {
+          "id": "2",
+          "translation": "Актриса в главной роли очень убедительна.",
+          "words": [
+            "Başrolde",
+            "olan",
+            "oyuncu",
+            "çok",
+            "inandırıcı."
+          ],
+          "distractors": [
+            "olduğu"
+          ],
+          "explanation": "Başrolde olan oyuncu çok inandırıcı."
+        },
+        {
+          "id": "3",
+          "translation": "Критики назвали фильм сильным.",
+          "words": [
+            "Film",
+            "eleştirmenlerce",
+            "güçlü",
+            "bulundu."
+          ],
+          "distractors": [
+            "eleştirmen"
+          ],
+          "explanation": "Film eleştirmenlerce güçlü bulundu."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.32.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь нужную форму.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Görüntüler güzel ___ halde film biraz uzun geldi.",
+          "answers": [
+            [
+              "olduğu"
+            ]
+          ],
+          "options": [
+            [
+              "olduğu",
+              "olan",
+              "olmasına"
+            ]
+          ],
+          "explanation": "-DIğI halde: olduğu halde."
+        },
+        {
+          "id": "2",
+          "text": "En etkileyici ___ sahne finaldi.",
+          "answers": [
+            [
+              "olan"
+            ]
+          ],
+          "options": [
+            [
+              "olan",
+              "olduğu",
+              "oldu"
+            ]
+          ],
+          "explanation": "Определение из прилагательного: olan."
+        },
+        {
+          "id": "3",
+          "text": "___ final çok güçlü.",
+          "answers": [
+            [
+              "Bence"
+            ]
+          ],
+          "options": [
+            [
+              "Bence",
+              "Benim",
+              "Bana"
+            ]
+          ],
+          "explanation": "Точка зрения: bence."
+        },
+        {
+          "id": "4",
+          "text": "Bu sahneler ___ hatırlanacak.",
+          "answers": [
+            [
+              "yıllarca"
+            ]
+          ],
+          "options": [
+            [
+              "yıllarca",
+              "yıllık",
+              "yılda"
+            ]
+          ],
+          "explanation": "Долгий срок: yıllarca."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.32.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Bence yıllarca hatırlanacak sahneler var.",
+          "options": [
+            "темп",
+            "По-моему, там есть сцены, которые будут помнить годами.",
+            "финал",
+            "Критики назвали его «тихим, но сильным»."
+          ],
+          "answer": 1,
+          "explanation": "Bence yıllarca hatırlanacak sahneler var. — По-моему, там есть сцены, которые будут помнить годами."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "altyazı",
+          "options": [
+            "субтитры",
+            "В основном согласен. Только…",
+            "стоить того",
+            "сцена"
+          ],
+          "answer": 0,
+          "explanation": "altyazı — субтитры"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "inandırıcı",
+          "options": [
+            "убедительный",
+            "И всё же финал того стоил.",
+            "главная роль",
+            "По-моему, там есть сцены, которые будут помнить годами."
+          ],
+          "answer": 0,
+          "explanation": "inandırıcı — убедительный"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Görüntüler güzel olduğu halde film biraz uzun geldi.",
+          "options": [
+            "главная роль",
+            "полнометражный",
+            "Критики назвали его «тихим, но сильным».",
+            "Хотя картинка красивая, фильм показался затянутым."
+          ],
+          "answer": 3,
+          "explanation": "Görüntüler güzel olduğu halde film biraz uzun geldi. — Хотя картинка красивая, фильм показался затянутым."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "eleştirmen",
+          "options": [
+            "Дебют, уже получивший награды.",
+            "критик",
+            "сцена",
+            "сценарий"
+          ],
+          "answer": 1,
+          "explanation": "eleştirmen — критик"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.32.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Türk sineması",
+      "description": "Кинотеатр на Кызылае, фестивальный показ",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "İki saat kırk dakika mı? Mısırı büyük alalım.",
+            "ru": "Два часа сорок минут? Берём большой попкорн."
+          },
+          "options": [
+            {
+              "tr": "Ödül almış olan bir ilk film; eleştirmenlere göre sessiz ama güçlü. Ama uzun olan bir film, sabır isteyecek.",
+              "ru": "Это дебют, уже получивший награды; по мнению критиков, тихий, но сильный. Но фильм длинный — потребуется терпение."
+            },
+            {
+              "tr": "Bir komedi filmi, kısa ve eğlenceli.",
+              "ru": "Это комедия, короткая и весёлая.",
+              "hint": "Перечитай: sessiz ama güçlü, 2 saat 40 dakika — это не короткая комедия, а неторопливая драма."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ödül almış olan bir ilk film; eleştirmenlere göre sessiz ama güçlü. Ama uzun olan bir film, sabır isteyecek. — Это дебют, уже получивший награды; по мнению критиков, тихий, но сильный. Но фильм длинный — потребуется терпение."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Eee, nasıldı? Ama \"güzeldi\" deme, blog için gerçek bir yorum lazım!",
+            "ru": "Ну, как? Только не говори «было хорошо», для блога нужен настоящий отзыв!"
+          },
+          "options": [
+            {
+              "tr": "Görüntüler çok güzel olduğu halde film bana biraz uzun geldi. Ortadaki köy sahneleri tekrar ediyor. Yine de final o kadar güçlü ki her şeye değdi.",
+              "ru": "Хотя картинка очень красивая, фильм показался мне немного затянутым. Деревенские сцены в середине повторяются. И всё же финал такой сильный, что всё того стоило."
+            },
+            {
+              "tr": "Çok güzeldi, her şey mükemmeldi.",
+              "ru": "Очень хорошо, всё было идеально.",
+              "hint": "Эмре закатывает глаза: Ama neden? Добавь оговорку: …olduğu halde biraz uzun geldi."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Görüntüler çok güzel olduğu halde film bana biraz uzun geldi. Ortadaki köy sahneleri tekrar ediyor. Yine de final o kadar güçlü ki her şeye değdi. — Хотя картинка очень красивая, фильм показался мне немного затянутым. Деревенские сцены в середине повторяются. И всё же финал такой сильный, что всё того стоило."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Bence \"Bozkırda Bir Yaz\" yıllarca hatırlanacak sahneler içeriyor. Oyunculuk sade ve inandırıcı. Senaryo ortada dağıldığı halde final her şeyi topluyor. Bir izleyicinin dediği gibi: \"Uzun, ama değdi.\"",
+            "ru": "По-моему, в «Лете в степи» есть сцены, которые будут помнить годами. Игра актёров простая и убедительная. Хотя в середине сценарий рассыпается, финал собирает всё воедино. Как сказал один зритель: «Длинно, но того стоило»."
+          },
+          "options": [
+            {
+              "tr": "Büyük ölçüde katılıyorum. Yalnız bence oyunculuk \"sade\" olduğu kadar biraz da soğuktu; özellikle köy muhtarını oynayan oyuncu.",
+              "ru": "В основном согласен. Только, по-моему, игра была не только «простой», но и немного холодной; особенно у актёра, который играет старосту деревни."
+            },
+            {
+              "tr": "Bilmem, sen yazdın.",
+              "ru": "Не знаю, ты же написал.",
+              "hint": "Эмре ждал твоего мнения. Начни с bence и добавь хотя бы одну оговорку."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Büyük ölçüde katılıyorum. Yalnız bence oyunculuk \"sade\" olduğu kadar biraz da soğuktu; özellikle köy muhtarını oynayan oyuncu. — В основном согласен. Только, по-моему, игра была не только «простой», но и немного холодной; особенно у актёра, который играет старосту деревни."
+        }
+      ],
+      "final": {
+        "tr": "Bence \"Bozkırda Bir Yaz\" yıllarca hatırlanacak sahneler içeriyor. Oyunculuk sade ve inandırıcı. Senaryo ortada dağıldığı halde final her şeyi topluyor. Bir izleyicinin dediği gibi: \"Uzun, ama değdi.\"",
+        "ru": "По-моему, в «Лете в степи» есть сцены, которые будут помнить годами. Игра актёров простая и убедительная. Хотя в середине сценарий рассыпается, финал собирает всё воедино. Как сказал один зритель: «Длинно, но того стоило»."
+      },
+      "character": {
+        "name": "Kızılay Meydanı",
+        "role": "Кинотеатр на Кызылае, фестивальный показ"
+      }
+    },
+    {
+      "id": "d.b2.32.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«senaryo» — это…",
+          "options": [
+            "сценарий",
+            "главная роль",
+            "И всё же финал того стоил.",
+            "убедительный"
+          ],
+          "answer": 0,
+          "explanation": "senaryo — сценарий"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Görüntüler güzel olduğu halde film biraz uzun geldi.» — это…",
+          "options": [
+            "режиссёр",
+            "субтитры",
+            "И всё же финал того стоил.",
+            "Хотя картинка красивая, фильм показался затянутым."
+          ],
+          "answer": 3,
+          "explanation": "Görüntüler güzel olduğu halde film biraz uzun geldi. — Хотя картинка красивая, фильм показался затянутым."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Bence yıllarca hatırlanacak sahneler var.» — это…",
+          "options": [
+            "Хотя картинка красивая, фильм показался затянутым.",
+            "простой, сдержанный",
+            "режиссёр",
+            "По-моему, там есть сцены, которые будут помнить годами."
+          ],
+          "answer": 3,
+          "explanation": "Bence yıllarca hatırlanacak sahneler var. — По-моему, там есть сцены, которые будут помнить годами."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «темп»?",
+          "options": [
+            "sade",
+            "uzun metrajlı",
+            "tempo",
+            "başrol"
+          ],
+          "answer": 2,
+          "explanation": "tempo — темп"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«inandırıcı» — это…",
+          "options": [
+            "В основном согласен. Только…",
+            "убедительный",
+            "По-моему, там есть сцены, которые будут помнить годами.",
+            "актёрская игра"
+          ],
+          "answer": 1,
+          "explanation": "inandırıcı — убедительный"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.32.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по словам режиссёра?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Yönetmen filmin uzun olduğunu kabul ediyor.",
+          "answer": true,
+          "explanation": "«Filmin uzun olduğunu biliyorum.»"
+        },
+        {
+          "id": "2",
+          "statement": "Film yanlışlıkla yavaş oldu.",
+          "answer": false,
+          "explanation": "«Bilerek yavaş çektim.»"
+        },
+        {
+          "id": "3",
+          "statement": "Oyuncuların çoğu profesyonel.",
+          "answer": false,
+          "explanation": "«Oyuncuların çoğu profesyonel değil, köyde yaşayan insanlar.»"
+        },
+        {
+          "id": "4",
+          "statement": "Bazı sahneler belgesel gibi görünüyor.",
+          "answer": true,
+          "explanation": "«…bazı sahneler sanki belgesel gibi görünüyor.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.32.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши финальный абзац рецензии на любой фильм (4–5 предложений) с двумя оговорками через -DIğI halde.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Bir filmin eleştirisinin son paragrafını yazın: iki çekince ve bir puan.",
+          "model": "Sonuç olarak bu film, hikâyesi tahmin edilebilir olduğu halde oyunculuğuyla öne çıkıyor. Müzikleri güzel olduğu halde bazı sahnelerde fazla yüksek. Yine de başrolde olan oyuncu için bile izlemeye değer. Puanım: 7/10.",
+          "answer": "Sonuç olarak bu film, hikâyesi tahmin edilebilir olduğu halde oyunculuğuyla öne çıkıyor. Müzikleri güzel olduğu halde bazı sahnelerde fazla yüksek. Yine de başrolde olan oyuncu için bile izlemeye değer. Puanım: 7/10.",
+          "explanation": "Две оговорки, olan, итог и оценка."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.32.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "kaçırmamak",
+          "options": [
+            "Я снимала медленно намеренно.",
+            "предупреждение о спойлере",
+            "не пропустить",
+            "открытый финал"
+          ],
+          "answer": 2,
+          "explanation": "kaçırmamak — не пропустить"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Sonunu bilerek mi açık bıraktınız?",
+          "options": [
+            "насыщенный",
+            "Вы намеренно оставили финал открытым?",
+            "Прежде всего спасибо за фильм.",
+            "добавлять"
+          ],
+          "answer": 1,
+          "explanation": "Sonunu bilerek mi açık bıraktınız? — Вы намеренно оставили финал открытым?"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Temposu yavaş olduğu halde sabırlı izleyiciyi ödüllendiriyor.",
+          "options": [
+            "Если ищете быстрое кино — это не для вас.",
+            "непрофессиональный",
+            "живой, плавный",
+            "Хотя темп медленный, терпеливого зрителя вознаграждает."
+          ],
+          "answer": 3,
+          "explanation": "Temposu yavaş olduğu halde sabırlı izleyiciyi ödüllendiriyor. — Хотя темп медленный, терпеливого зрителя вознаграждает."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "açık final",
+          "options": [
+            "предупреждение о спойлере",
+            "вознаграждать",
+            "Прежде всего спасибо за фильм.",
+            "открытый финал"
+          ],
+          "answer": 3,
+          "explanation": "açık final — открытый финал"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "amatör",
+          "options": [
+            "непрофессиональный",
+            "Я снимала медленно намеренно.",
+            "оговорка",
+            "документальный фильм"
+          ],
+          "answer": 0,
+          "explanation": "amatör — непрофессиональный"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.32.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Türk sineması",
+      "description": "Кинотеатр на Кызылае, фестивальный показ",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Oyuncuların çoğu profesyonel değil, köyde yaşayan insanlar. Bu yüzden bazı sahneler sanki belgesel gibi görünüyor.",
+            "ru": "Большинство актёров — не профессионалы, а жители деревни. Поэтому некоторые сцены выглядят почти как документальное кино."
+          },
+          "options": [
+            {
+              "tr": "Öncelikle film için teşekkürler. Finalin açık olduğu halde çok doyurucuydu. Sonunu bilerek mi açık bıraktınız, yoksa çekim sırasında mı karar verdiniz?",
+              "ru": "Прежде всего спасибо за фильм. Хотя финал открытый, он очень насыщенный. Вы намеренно оставили конец открытым или решили это уже во время съёмок?"
+            },
+            {
+              "tr": "Sonunda öğretmen köyden gidiyor, neden?",
+              "ru": "В конце учительница уезжает из деревни, почему?",
+              "hint": "Спойлер на весь зал! Спрашивай без пересказа: sonunu bilerek mi açık bıraktınız?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Öncelikle film için teşekkürler. Finalin açık olduğu halde çok doyurucuydu. Sonunu bilerek mi açık bıraktınız, yoksa çekim sırasında mı karar verdiniz? — Прежде всего спасибо за фильм. Хотя финал открытый, он очень насыщенный. Вы намеренно оставили конец открытым или решили это уже во время съёмок?"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Çekince yazarken somut ol. \"Biraz sıkıcı\" yetmez; hangi sahne, neden?",
+            "ru": "Когда пишешь оговорку, будь конкретным. «Немного скучно» — мало; какая сцена, почему?"
+          },
+          "options": [
+            {
+              "tr": "Pazar yerinde geçen uzun sahne güzel çekildiği halde hikâyeye bir şey katmıyor; on dakika kısalsa film daha akıcı olurdu.",
+              "ru": "Хотя длинная сцена на базаре снята красиво, она ничего не добавляет к истории; если бы её сократили на десять минут, фильм шёл бы живее."
+            },
+            {
+              "tr": "Bazı yerler sıkıcıydı.",
+              "ru": "Местами было скучно.",
+              "hint": "Где именно? Назови сцену и причину: … sahne güzel çekildiği halde hikâyeye bir şey katmıyor."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Pazar yerinde geçen uzun sahne güzel çekildiği halde hikâyeye bir şey katmıyor; on dakika kısalsa film daha akıcı olurdu. — Хотя длинная сцена на базаре снята красиво, она ничего не добавляет к истории; если бы её сократили на десять минут, фильм шёл бы живее."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Son paragraf en önemlisi: okur filme gidip gitmeyeceğine orada karar verir.",
+            "ru": "Последний абзац — самый важный: там читатель решает, идти ли ему на фильм."
+          },
+          "options": [
+            {
+              "tr": "Sonuç olarak \"Bozkırda Bir Yaz\", temposu yavaş olduğu halde sabırlı izleyiciyi fazlasıyla ödüllendiren bir film. Hızlı bir akşam filmi arıyorsanız size göre değil; ama bozkırın sessizliğini duymak istiyorsanız kaçırmayın. Puanım: 7/10.",
+              "ru": "В итоге «Лето в степи» — фильм, который, хотя и медленный, щедро вознаграждает терпеливого зрителя. Если ищете быстрое кино на вечер — это не для вас; но если хотите услышать тишину степи — не пропустите. Моя оценка: 7/10."
+            },
+            {
+              "tr": "Herkes gitsin, harika bir film.",
+              "ru": "Пусть все идут, отличный фильм.",
+              "hint": "Без оговорки финал звучит как реклама. Скажи, кому фильм подойдёт: … arıyorsanız size göre değil; ama …"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sonuç olarak \"Bozkırda Bir Yaz\", temposu yavaş olduğu halde sabırlı izleyiciyi fazlasıyla ödüllendiren bir film. Hızlı bir akşam filmi arıyorsanız size göre değil; ama bozkırın sessizliğini duymak istiyorsanız kaçırmayın. Puanım: 7/10. — В итоге «Лето в степи» — фильм, который, хотя и медленный, щедро вознаграждает терпеливого зрителя. Если ищете быстрое кино на вечер — это не для вас; но если хотите услышать тишину степи — не пропустите. Моя оценка: 7/10."
+        }
+      ],
+      "final": {
+        "tr": "Son paragraf en önemlisi: okur filme gidip gitmeyeceğine orada karar verir.",
+        "ru": "Последний абзац — самый важный: там читатель решает, идти ли ему на фильм."
+      },
+      "character": {
+        "name": "Kızılay Meydanı",
+        "role": "Кинотеатр на Кызылае, фестивальный показ"
+      }
+    },
+    {
+      "id": "d.b2.32.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«amatör» — это…",
+          "options": [
+            "непрофессиональный",
+            "насыщенный",
+            "Прежде всего спасибо за фильм.",
+            "Я снимала медленно намеренно."
+          ],
+          "answer": 0,
+          "explanation": "amatör — непрофессиональный"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Temposu yavaş olduğu halde sabırlı izleyiciyi ödüllendiriyor.» — это…",
+          "options": [
+            "Хотя темп медленный, терпеливого зрителя вознаграждает.",
+            "добавлять",
+            "Если ищете быстрое кино — это не для вас.",
+            "конкретный"
+          ],
+          "answer": 0,
+          "explanation": "Temposu yavaş olduğu halde sabırlı izleyiciyi ödüllendiriyor. — Хотя темп медленный, терпеливого зрителя вознаграждает."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«doyurucu» — это…",
+          "options": [
+            "насыщенный",
+            "непрофессиональный",
+            "конкретный",
+            "оговорка"
+          ],
+          "answer": 0,
+          "explanation": "doyurucu — насыщенный"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «встреча-беседа»?",
+          "options": [
+            "söyleşi",
+            "kaçırmamak",
+            "açık final",
+            "akıcı"
+          ],
+          "answer": 0,
+          "explanation": "söyleşi — встреча-беседа"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Hızlı bir film arıyorsanız size göre değil.» — это…",
+          "options": [
+            "открытый финал",
+            "Если ищете быстрое кино — это не для вас.",
+            "Хотя снято красиво, к истории ничего не добавляет.",
+            "оговорка"
+          ],
+          "answer": 1,
+          "explanation": "Hızlı bir film arıyorsanız size göre değil. — Если ищете быстрое кино — это не для вас."
+        }
+      ]
+    }
+  ]
+}
