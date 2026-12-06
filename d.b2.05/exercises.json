@@ -1,0 +1,769 @@
+{
+  "topic": "d.b2.05",
+  "exercises": [
+    {
+      "id": "d.b2.05.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "custom",
+      "instruction": "Ответь на вопросы по сценам одним-двумя предложениями.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Kart neden ve kim tarafından bloke edildi?",
+          "model": "Gece şüpheli işlemler yapılmaya çalışıldığından dolayı kart, bankanın güvenlik birimi tarafından bloke edildi.",
+          "answer": "Gece şüpheli işlemler yapılmaya çalışıldığından dolayı kart, bankanın güvenlik birimi tarafından bloke edildi.",
+          "explanation": "Можно так: Gece şüpheli işlemler yapılmaya çalışıldığından dolayı kart, bankanın güvenlik birimi tarafından bloke edildi."
+        },
+        {
+          "id": "2",
+          "task": "Pasaport olmadan kimlik nasıl doğrulandı?",
+          "model": "Polis tutanağı, kayıtlı telefona gelen kod ve imza örneğiyle doğrulandı.",
+          "answer": "Polis tutanağı, kayıtlı telefona gelen kod ve imza örneğiyle doğrulandı.",
+          "explanation": "Можно так: Polis tutanağı, kayıtlı telefona gelen kod ve imza örneğiyle doğrulandı."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.05.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Выбери форму, которая подходит по смыслу.",
+      "description": "Doğru seçeneği işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Я сам позвонил и попросил заблокировать карту.",
+          "options": [
+            "Kartımı bloke ettim.",
+            "Kartımı bloke ettirdim.",
+            "Kartım bloke edildi.",
+            "Kartım bloke olmuş."
+          ],
+          "answer": 1,
+          "explanation": "Kartımı bloke ettirdim — сделал чужими руками, каузатив."
+        },
+        {
+          "id": "2",
+          "prompt": "Карту заблокировала служба безопасности банка.",
+          "options": [
+            "Kartım güvenlik birimi için bloke edildi.",
+            "Kartım güvenlik birimiyle bloke etti.",
+            "Kartım güvenlik birimi tarafından bloke edildi.",
+            "Güvenlik birimi kartım bloke edildi."
+          ],
+          "answer": 2,
+          "explanation": "Kartım güvenlik birimi tarafından bloke edildi — пассив + tarafından."
+        },
+        {
+          "id": "3",
+          "prompt": "Из-за подозрительных операций карту закрыли.",
+          "options": [
+            "Şüpheli işlemlerden dolayı kart kapatıldı.",
+            "Şüpheli işlemler için kart kapatıldı.",
+            "Şüpheli işlemlere rağmen kart kapatıldı.",
+            "Şüpheli işlemlerle kart kapattı."
+          ],
+          "answer": 0,
+          "explanation": "-dAn dolayı — причина. «için» здесь значило бы «для», а «rağmen» — «несмотря на»."
+        },
+        {
+          "id": "4",
+          "prompt": "Новую карту закажут в печать.",
+          "options": [
+            "Yeni kart basacak.",
+            "Yeni kart basıldı.",
+            "Yeni kart bastırılacak.",
+            "Yeni kartı bastırdım."
+          ],
+          "answer": 2,
+          "explanation": "bas-tır-ıl-acak: каузатив + пассив + будущее."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.05.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "bastırmak",
+          "options": [
+            "заказать печать",
+            "образец подписи",
+            "просить официально, требовать",
+            "заблокировать"
+          ],
+          "answer": 0,
+          "explanation": "bastırmak — заказать печать"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "O işlemleri ben yapmadım. Kartım çalındı.",
+          "options": [
+            "Что ещё нужно, чтобы подтвердить мою личность?",
+            "Эти операции делал не я. Карту украли.",
+            "образец подписи",
+            "служба поддержки"
+          ],
+          "answer": 1,
+          "explanation": "O işlemleri ben yapmadım. Kartım çalındı. — Эти операции делал не я. Карту украли."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Kartımın blokesinin kaldırılmasını talep ediyorum.",
+          "options": [
+            "Прошу снять блокировку с моей карты.",
+            "подозрительная операция",
+            "заблокировать",
+            "зарегистрированный телефон"
+          ],
+          "answer": 0,
+          "explanation": "Kartımın blokesinin kaldırılmasını talep ediyorum. — Прошу снять блокировку с моей карты."
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "talep etmek",
+          "options": [
+            "просить официально, требовать",
+            "Когда вы закажете новую карту?",
+            "заказать печать",
+            "служба безопасности"
+          ],
+          "answer": 0,
+          "explanation": "talep etmek — просить официально, требовать"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "Yeni kartı ne zaman bastırırsınız?",
+          "options": [
+            "по причине, из-за",
+            "Поскольку паспорт украли, у меня временный документ.",
+            "Когда вы закажете новую карту?",
+            "Эти операции делал не я. Карту украли."
+          ],
+          "answer": 2,
+          "explanation": "Yeni kartı ne zaman bastırırsınız? — Когда вы закажете новую карту?"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.05.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Kart bloke",
+      "description": "Отделение банка на Кызылае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Kartınız dün gece güvenlik birimimiz tarafından bloke edildi.",
+            "ru": "Вашу карту вчера ночью заблокировала наша служба безопасности."
+          },
+          "options": [
+            {
+              "tr": "Neden? Ben bloke ettirmedim.",
+              "ru": "Почему? Я не просил блокировать."
+            },
+            {
+              "tr": "Pasaportum çalındığından dolayı sadece konsolosluk tarafından verilen geçici belgem var.",
+              "ru": "Поскольку паспорт украли, у меня есть только временный документ, выданный консульством.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "4-7-1-9. Ama yeni kartın ücretini kartsız nasıl ödeyeceğim?",
+              "ru": "4-7-1-9. Но как я заплачу за новую карту без карты?",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Neden? Ben bloke ettirmedim. — Почему? Я не просил блокировать."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Kartınızla gece iki kez ödeme yapılmaya çalışılmış. Şüpheli işlemlerden dolayı kart kapatıldı.",
+            "ru": "Ночью картой дважды пытались расплатиться. Из-за подозрительных операций карту закрыли."
+          },
+          "options": [
+            {
+              "tr": "O işlemleri ben yapmadım. Kartım dün çantamla birlikte çalındı.",
+              "ru": "Эти операции делал не я. Карту вчера украли вместе с рюкзаком."
+            },
+            {
+              "tr": "Lütfen hemen açın, param lazım.",
+              "ru": "Откройте сейчас же, мне нужны деньги.",
+              "hint": "Kart çalıntıysa açamayız, efendim. Открыть украденную карту — значит отдать деньги вору. Сначала скажи, что карту украли."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: O işlemleri ben yapmadım. Kartım dün çantamla birlikte çalındı. — Эти операции делал не я. Карту вчера украли вместе с рюкзаком."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Hoş geldiniz. Kimlik belgenizi alabilir miyim?",
+            "ru": "Добро пожаловать. Можно ваше удостоверение?"
+          },
+          "options": [
+            {
+              "tr": "4-7-1-9. Ama yeni kartın ücretini kartsız nasıl ödeyeceğim?",
+              "ru": "4-7-1-9. Но как я заплачу за новую карту без карты?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Pasaportum çalındığından dolayı sadece konsolosluk tarafından verilen geçici belgem var.",
+              "ru": "Поскольку паспорт украли, у меня есть только временный документ, выданный консульством."
+            },
+            {
+              "tr": "Neden? Ben bloke ettirmedim.",
+              "ru": "Почему? Я не просил блокировать.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Pasaportum çalındığından dolayı sadece konsolosluk tarafından verilen geçici belgem var. — Поскольку паспорт украли, у меня есть только временный документ, выданный консульством."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Sistem bu belgeyi otomatik tanımıyor. Kimliğinizi başka yolla doğrulatmamız gerekiyor.",
+            "ru": "Система не распознаёт этот документ автоматически. Нам нужно подтвердить вашу личность другим способом."
+          },
+          "options": [
+            {
+              "tr": "Anlıyorum. Kimliğimi doğrulamak için başka ne gerekiyor?",
+              "ru": "Понимаю. Что ещё нужно, чтобы подтвердить мою личность?"
+            },
+            {
+              "tr": "Pasaport yok işte! Ne yapayım?",
+              "ru": "Нет паспорта! Что мне делать?",
+              "hint": "Мурат разводит руками: Sistem böyle. Эмоция не даёт ему инструмента. Спроси, что ещё нужно для проверки — и у него появится вариант."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Anlıyorum. Kimliğimi doğrulamak için başka ne gerekiyor? — Понимаю. Что ещё нужно, чтобы подтвердить мою личность?"
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Kayıtlı numaranıza bir kod gönderildi. Okur musunuz?",
+            "ru": "На ваш зарегистрированный номер отправлен код. Прочитаете?"
+          },
+          "options": [
+            {
+              "tr": "Neden? Ben bloke ettirmedim.",
+              "ru": "Почему? Я не просил блокировать.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Pasaportum çalındığından dolayı sadece konsolosluk tarafından verilen geçici belgem var.",
+              "ru": "Поскольку паспорт украли, у меня есть только временный документ, выданный консульством.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "4-7-1-9. Ama yeni kartın ücretini kartsız nasıl ödeyeceğim?",
+              "ru": "4-7-1-9. Но как я заплачу за новую карту без карты?"
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: 4-7-1-9. Ama yeni kartın ücretini kartsız nasıl ödeyeceğim? — 4-7-1-9. Но как я заплачу за новую карту без карты?"
+        }
+      ],
+      "final": {
+        "tr": "Bugün bastırıyoruz. Üç iş günü içinde şubeye gelir.",
+        "ru": "Заказываем сегодня. В течение трёх рабочих дней придёт в отделение."
+      },
+      "character": {
+        "name": "Banka şubesi, Kızılay",
+        "role": "Отделение банка на Кызылае"
+      }
+    },
+    {
+      "id": "d.b2.05.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«güvenlik birimi» — это…",
+          "options": [
+            "служба безопасности",
+            "Эти операции делал не я. Карту украли.",
+            "по причине, из-за",
+            "Прошу снять блокировку с моей карты."
+          ],
+          "answer": 0,
+          "explanation": "güvenlik birimi — служба безопасности"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Kimliğimi doğrulamak için başka ne gerekiyor?» — это…",
+          "options": [
+            "Что ещё нужно, чтобы подтвердить мою личность?",
+            "просить официально, требовать",
+            "Почему мою карту заблокировали?",
+            "аннулировать"
+          ],
+          "answer": 0,
+          "explanation": "Kimliğimi doğrulamak için başka ne gerekiyor? — Что ещё нужно, чтобы подтвердить мою личность?"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«talep etmek» — это…",
+          "options": [
+            "просить официально, требовать",
+            "аннулировать",
+            "Почему мою карту заблокировали?",
+            "заказать печать"
+          ],
+          "answer": 0,
+          "explanation": "talep etmek — просить официально, требовать"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «служба поддержки»?",
+          "options": [
+            "bastırmak",
+            "müşteri hizmetleri",
+            "Pasaportum çalındığından dolayı geçici belgem var.",
+            "talep etmek"
+          ],
+          "answer": 1,
+          "explanation": "müşteri hizmetleri — служба поддержки"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«imza örneği» — это…",
+          "options": [
+            "заблокировать",
+            "образец подписи",
+            "подтвердить, проверить",
+            "по причине, из-за"
+          ],
+          "answer": 1,
+          "explanation": "imza örneği — образец подписи"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.05.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или неверно по сценам?",
+      "description": "Doğru mu, yanlış mı?",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Veznedar, geçici belgeyle müdür onayı olmadan ödeme yaptı.",
+          "answer": false,
+          "explanation": "Неверно: Bu belgeyle ödeme yapmam için müdür onayı gerekiyor."
+        },
+        {
+          "id": "2",
+          "statement": "Kimlik sabah şube tarafından doğrulanmıştı.",
+          "answer": true,
+          "explanation": "Верно: личность утром подтвердил Мурат по коду и подписи."
+        },
+        {
+          "id": "3",
+          "statement": "Yeni kart eve gönderilecek.",
+          "answer": false,
+          "explanation": "Неверно: карту заберут в отделении с тем же документом."
+        },
+        {
+          "id": "4",
+          "statement": "Geçici şifre SMS ile gönderildi.",
+          "answer": true,
+          "explanation": "Верно: Geçici şifreniz SMS ile gönderildi."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.05.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Заполни пропуски.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Kartım hırsızlıktan ___ iptal edildi.",
+          "answers": [
+            [
+              "dolayı"
+            ]
+          ],
+          "explanation": "Kartım hırsızlıktan dolayı iptal edildi."
+        },
+        {
+          "id": "2",
+          "text": "Kimliğim şubeniz ___ doğrulandı.",
+          "answers": [
+            [
+              "tarafından"
+            ]
+          ],
+          "explanation": "Kimliğim şubeniz tarafından doğrulandı."
+        },
+        {
+          "id": "3",
+          "text": "Yeni kart üç gün içinde ___.",
+          "answers": [
+            [
+              "bastırılacak",
+              "basılacak"
+            ]
+          ],
+          "explanation": "Yeni kart üç gün içinde bastırılacak."
+        },
+        {
+          "id": "4",
+          "text": "Kart geldiğinde bana haber ___ mi?",
+          "answers": [
+            [
+              "verilir",
+              "verilecek"
+            ]
+          ],
+          "explanation": "Kart geldiğinde bana haber verilir mi?"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.05.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "havale",
+          "options": [
+            "заграница",
+            "Поскольку карты нет, хочу снять деньги в кассе.",
+            "перевод",
+            "номер перевода"
+          ],
+          "answer": 2,
+          "explanation": "havale — перевод"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "veznedar",
+          "options": [
+            "Какой документ нужен, чтобы забрать?",
+            "номер перевода",
+            "кассир",
+            "сообщить"
+          ],
+          "answer": 2,
+          "explanation": "veznedar — кассир"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "Kart geldiğinde bana haber verilir mi?",
+          "options": [
+            "Мне сообщат, когда карта придёт?",
+            "Мою личность утром подтвердило ваше отделение.",
+            "исключение",
+            "управляющий отделением"
+          ],
+          "answer": 0,
+          "explanation": "Kart geldiğinde bana haber verilir mi? — Мне сообщат, когда карта придёт?"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "geçici şifre",
+          "options": [
+            "номер перевода",
+            "Мне сообщат, когда карта придёт?",
+            "Карту аннулировали из-за кражи.",
+            "временный пароль"
+          ],
+          "answer": 3,
+          "explanation": "geçici şifre — временный пароль"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "istisna",
+          "options": [
+            "управляющий отделением",
+            "Поскольку карты нет, хочу снять деньги в кассе.",
+            "согласовать, одобрить",
+            "исключение"
+          ],
+          "answer": 3,
+          "explanation": "istisna — исключение"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.05.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Kart bloke",
+      "description": "Отделение банка на Кызылае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Referans numaranızı ve kimliğinizi alabilir miyim?",
+            "ru": "Можно номер перевода и ваше удостоверение?"
+          },
+          "options": [
+            {
+              "tr": "Referans numarası bu. Kimlik olarak konsolosluk tarafından verilen geçici belgem var.",
+              "ru": "Вот номер перевода. В качестве удостоверения у меня временный документ от консульства."
+            },
+            {
+              "tr": "Ailem yurt dışından para gönderdi. Kartım olmadığı için gişeden çekmek istiyorum.",
+              "ru": "Семья прислала деньги из-за границы. Поскольку карты нет, хочу снять их в кассе.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Çok teşekkür ederim. Onay belgeye yazılacak mı?",
+              "ru": "Большое спасибо. Согласие внесут в документ?",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Referans numarası bu. Kimlik olarak konsolosluk tarafından verilen geçici belgem var. — Вот номер перевода. В качестве удостоверения у меня временный документ от консульства."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Normalde bu belgeyle nakit ödeme yapılmıyor.",
+            "ru": "Обычно по такому документу наличные не выдают."
+          },
+          "options": [
+            {
+              "tr": "Anlıyorum. Ama kimliğim bu sabah şubeniz tarafından doğrulandı; kartım da hırsızlıktan dolayı iptal edildi. İstisna yapabilir misiniz?",
+              "ru": "Понимаю. Но мою личность утром подтвердило ваше же отделение, а карту аннулировали из-за кражи. Можете сделать исключение?"
+            },
+            {
+              "tr": "Hırsız yüzünden her şeyi kaybettim, siz de yardım etmiyorsunuz!",
+              "ru": "Из-за вора я всё потерял, а вы ещё и не помогаете!",
+              "hint": "Hırsız yüzünden — упрёк, а не аргумент. Хакан сочувствует, но правило остаётся. Нужны факты: кто и когда уже подтвердил твою личность."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Anlıyorum. Ama kimliğim bu sabah şubeniz tarafından doğrulandı; kartım da hırsızlıktan dolayı iptal edildi. İstisna yapabilir misiniz? — Понимаю. Но мою личность утром подтвердило ваше же отделение, а карту аннулировали из-за кражи. Можете сделать исключение?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Durumunuzdan dolayı onaylıyorum. Ödeme gişede yapılacak.",
+            "ru": "Учитывая вашу ситуацию, я согласовываю. Деньги выдадут в кассе."
+          },
+          "options": [
+            {
+              "tr": "Referans numarası bu. Kimlik olarak konsolosluk tarafından verilen geçici belgem var.",
+              "ru": "Вот номер перевода. В качестве удостоверения у меня временный документ от консульства.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Çok teşekkür ederim. Onay belgeye yazılacak mı?",
+              "ru": "Большое спасибо. Согласие внесут в документ?"
+            },
+            {
+              "tr": "Ailem yurt dışından para gönderdi. Kartım olmadığı için gişeden çekmek istiyorum.",
+              "ru": "Семья прислала деньги из-за границы. Поскольку карты нет, хочу снять их в кассе.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Çok teşekkür ederim. Onay belgeye yazılacak mı? — Большое спасибо. Согласие внесут в документ?"
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Ödemeniz yapıldı. Lütfen sayın ve burayı imzalayın.",
+            "ru": "Выплата произведена. Пожалуйста, пересчитайте и подпишите здесь."
+          },
+          "options": [
+            {
+              "tr": "Tamam, doğru. Yeni kart gelene kadar internet bankacılığını kullanabilir miyim?",
+              "ru": "Да, всё верно. Пока не придёт новая карта, можно пользоваться интернет-банком?"
+            },
+            {
+              "tr": "Ailem yurt dışından para gönderdi. Kartım olmadığı için gişeden çekmek istiyorum.",
+              "ru": "Семья прислала деньги из-за границы. Поскольку карты нет, хочу снять их в кассе.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Referans numarası bu. Kimlik olarak konsolosluk tarafından verilen geçici belgem var.",
+              "ru": "Вот номер перевода. В качестве удостоверения у меня временный документ от консульства.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Tamam, doğru. Yeni kart gelene kadar internet bankacılığını kullanabilir miyim? — Да, всё верно. Пока не придёт новая карта, можно пользоваться интернет-банком?"
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Evet. Geçici şifreniz SMS ile gönderildi; ilk girişte değiştirmeniz istenecek.",
+            "ru": "Да. Временный пароль отправлен в SMS; при первом входе вас попросят его сменить."
+          },
+          "options": [
+            {
+              "tr": "Kart geldiğinde bana haber verilir mi? Teslim almak için hangi belge gerekiyor?",
+              "ru": "Мне сообщат, когда карта придёт? Какой документ нужен, чтобы её забрать?"
+            },
+            {
+              "tr": "Kartı evime gönderin.",
+              "ru": "Отправьте карту мне домой.",
+              "hint": "Квартира съёмная, адрес в банке старый. Карту отправят по старому адресу. Лучше забрать в отделении и уточнить, какой документ нужен."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kart geldiğinde bana haber verilir mi? Teslim almak için hangi belge gerekiyor? — Мне сообщат, когда карта придёт? Какой документ нужен, чтобы её забрать?"
+        }
+      ],
+      "final": {
+        "tr": "Kart geldiğinde SMS ile haber verilir. Aynı belgeyle teslim alabilirsiniz.",
+        "ru": "Когда карта придёт, вам сообщат по SMS. Забрать можно с тем же документом."
+      },
+      "character": {
+        "name": "Banka şubesi, Kızılay",
+        "role": "Отделение банка на Кызылае"
+      }
+    },
+    {
+      "id": "d.b2.05.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«şube müdürü» — это…",
+          "options": [
+            "временный пароль",
+            "Можете сделать исключение?",
+            "управляющий отделением",
+            "номер перевода"
+          ],
+          "answer": 2,
+          "explanation": "şube müdürü — управляющий отделением"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Kartım olmadığı için gişeden çekmek istiyorum.» — это…",
+          "options": [
+            "Мне сообщат, когда карта придёт?",
+            "номер перевода",
+            "кассир",
+            "Поскольку карты нет, хочу снять деньги в кассе."
+          ],
+          "answer": 3,
+          "explanation": "Kartım olmadığı için gişeden çekmek istiyorum. — Поскольку карты нет, хочу снять деньги в кассе."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«haber vermek» — это…",
+          "options": [
+            "временный пароль",
+            "Мне сообщат, когда карта придёт?",
+            "получить на руки",
+            "сообщить"
+          ],
+          "answer": 3,
+          "explanation": "haber vermek — сообщить"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Kart geldiğinde bana haber verilir mi?» — это…",
+          "options": [
+            "Мне сообщат, когда карта придёт?",
+            "из-за (с упрёком)",
+            "Какой документ нужен, чтобы забрать?",
+            "согласовать, одобрить"
+          ],
+          "answer": 0,
+          "explanation": "Kart geldiğinde bana haber verilir mi? — Мне сообщат, когда карта придёт?"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«referans numarası» — это…",
+          "options": [
+            "из-за (с упрёком)",
+            "номер перевода",
+            "исключение",
+            "согласие, одобрение"
+          ],
+          "answer": 1,
+          "explanation": "referans numarası — номер перевода"
+        }
+      ]
+    }
+  ]
+}

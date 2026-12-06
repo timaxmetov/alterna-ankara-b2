@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="alterna:topic" content="d.b2.05">
+<meta name="alterna:version" content="1">
+<meta name="alterna:lesson" content="1">
+<meta name="alterna:kind" content="day">
+<title>День 5. Карта заблокирована · часть 1</title>
+<meta name="description" content="Alterna · B2 · Анкара, день 5. Банкомат пишет «BLOKE». Без паспорта карту не разблокируют, без карты не заплатить за паспорт. Круг размыкается последовательностью.">
+<meta name="theme-color" content="#5b3a96">
+<meta property="og:type" content="article">
+<meta property="og:title" content="День 5. Карта заблокирована · Alterna B2">
+<meta property="og:description" content="Я могу объяснить ситуацию и цель в официальном регистре и добиться решения.">
+<meta property="og:image" content="media/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%235b3a96%22%2F%3E%3Cpath%20d%3D%22M20%2048%2032%2014l12%2034M24.5%2036h15%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../kit/v1/kit.css">
+<link rel="stylesheet" href="../kit/v1/lexicon.css">
+<link rel="stylesheet" href="../kit/v1/day.css">
+<link rel="stylesheet" href="../kit/v1/lexicon-fonts.css">
+<link rel="stylesheet" href="media/design.css">
+</head>
+<body class="lx dy" data-city="ankara" data-lessons="2" data-read="hedef diyalog dilbilgisi sozluk yasiz konusma cheat" data-design="b2-banka">
+<!-- Собрано tools/build.mjs из src/days/d.b2.05.json в вкладочном формате дней платформы (как d.a1.NN). Руками не править. -->
+<header class="lx-app">
+  <span class="lx-app__logo"><span class="lx-app__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /> <path d="M15 5.764v15" /> <path d="M9 3.236v15" /> </svg></span></span>
+  <div class="lx-app__t"><b>Alterna · B2 · день 5</b><small>Отделение банка на Кызылае · <span lang="tr">Banka şubesi, Kızılay</span></small></div>
+  <nav class="lx-lessons" aria-label="Части дня"><a href="index.html" aria-current="page">1</a><a href="lesson-2.html">2</a></nav>
+  <div class="lx-app__prog" title="Пройдено разделов урока"><svg class="lx-ring lx-app__ring" viewBox="0 0 36 36" aria-hidden="true"><circle class="lx-ring__bg" cx="18" cy="18" r="15.9155"/><circle class="lx-ring__fg" cx="18" cy="18" r="15.9155" pathLength="100" stroke-dasharray="0 100"/><text x="18" y="21" text-anchor="middle">0%</text></svg></div>
+</header>
+<main>
+  <section data-section="intro" data-words="19" class="lx-hero">
+      <div class="lx-scene" aria-hidden="true" data-ui><svg viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="720" fill="#e7e3f1"/>
+  <circle class="an-sun" cx="1120" cy="100" r="46" fill="#f6dc8c"/>
+  <g class="an-drift" fill="#ffffff" opacity=".8">
+    <ellipse cx="200" cy="96" rx="74" ry="20"/><ellipse cx="256" cy="84" rx="48" ry="18"/>
+    <ellipse cx="900" cy="130" rx="64" ry="17"/>
+  </g>
+  <rect x="0" y="230" width="1280" height="390" fill="#d6d0e6"/>
+  <rect x="120" y="180" width="1040" height="70" fill="#5b3a96"/>
+  <g fill="#f4f1fa">
+    <rect x="560" y="200" width="160" height="30" rx="6"/>
+  </g>
+  <rect x="140" y="250" width="1000" height="370" fill="#f4f1fa"/>
+  <g fill="#c9c0de">
+    <rect x="180" y="290" width="240" height="230" rx="8"/>
+    <rect x="860" y="290" width="240" height="230" rx="8"/>
+  </g>
+  <g fill="#e2dcef">
+    <rect x="196" y="306" width="208" height="198" rx="4"/>
+    <rect x="876" y="306" width="208" height="198" rx="4"/>
+  </g>
+  <rect x="520" y="300" width="240" height="320" rx="16" fill="#3a3550"/>
+  <rect x="548" y="330" width="184" height="120" rx="8" fill="#1d1a2a"/>
+  <g class="an-pop">
+    <rect x="560" y="342" width="160" height="96" rx="6" fill="#c8323f"/>
+    <text x="640" y="403" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#ffffff">BLOKE</text>
+  </g>
+  <g fill="#5a5470">
+    <rect x="566" y="470" width="34" height="22" rx="4"/><rect x="623" y="470" width="34" height="22" rx="4"/><rect x="680" y="470" width="34" height="22" rx="4"/>
+    <rect x="566" y="502" width="34" height="22" rx="4"/><rect x="623" y="502" width="34" height="22" rx="4"/><rect x="680" y="502" width="34" height="22" rx="4"/>
+  </g>
+  <rect x="580" y="548" width="120" height="10" rx="5" fill="#1d1a2a"/>
+  <g class="an-bob">
+    <rect x="600" y="530" width="80" height="50" rx="6" fill="#f2c46b"/>
+    <rect x="610" y="542" width="18" height="14" rx="2" fill="#c99a3e"/>
+  </g>
+  <rect x="0" y="620" width="1280" height="100" fill="#cbc4de"/>
+  <g class="an-pop">
+    <rect x="960" y="540" width="70" height="120" rx="12" fill="#2a2638"/>
+    <rect x="968" y="552" width="54" height="90" rx="6" fill="#8fd3b0"/>
+    <path d="M982 600 l8 8 16 -18" stroke="#1d5c45" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#3a3550">
+    <circle cx="300" cy="566" r="15"/><path d="M284 584 h32 l6 64 h-44z"/>
+  </g>
+</svg></div>
+      <p class="lx-tag">B2 · Анкара · день 5</p>
+      <h1>Карта заблокирована</h1>
+      <p class="lx-hero__tr" lang="tr">Kart bloke</p>
+      <p class="lx-hero__meta"><span class="lx-hero__pin"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /> </svg></span><span>Отделение банка на Кызылае</span><span class="vz-part">часть 1 из 2</span></p>
+      <p class="lx-hero__intro">Банкомат пишет «BLOKE». Без паспорта карту не разблокируют, без карты не заплатить за паспорт. Круг размыкается последовательностью.</p>
+      <ul class="lx-stats" data-ui>
+        <li><b>6</b><span>минут</span></li><li><b>3</b><span>сцены</span></li><li><b>9</b><span>схем</span></li><li><b>10</b><span>разделов</span></li>
+      </ul>
+  </section>
+
+  <nav class="lx-tabs" data-scrollbar role="tablist" aria-label="Разделы урока">
+    <button type="button" class="lx-tab" role="tab" id="t-hedef" aria-controls="p-hedef" aria-selected="true" tabindex="0" data-tab="hedef"><span class="lx-tab__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /> </svg></span><b lang="tr">Hedef</b><small>цель</small><span class="lx-tab__ok" aria-hidden="true"></span></button>
+    <button type="button" class="lx-tab" role="tab" id="t-diyalog" aria-controls="p-diyalog" aria-selected="false" tabindex="-1" data-tab="diyalog"><span class="lx-tab__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /> <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /> </svg></span><b lang="tr">Diyalog</b><small>сцены</small><span class="lx-tab__ok" aria-hidden="true"></span></button>
+    <button type="button" class="lx-tab" role="tab" id="t-dilbilgisi" aria-controls="p-dilbilgisi" aria-selected="false" tabindex="-1" data-tab="dilbilgisi"><span class="lx-tab__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /> </svg></span><b lang="tr">Dil bilgisi</b><small>схемы</small><span class="lx-tab__ok" aria-hidden="true"></span></button>
+    <button type="button" class="lx-tab" role="tab" id="t-sozluk" aria-controls="p-sozluk" aria-selected="false" tabindex="-1" data-tab="sozluk"><span class="lx-tab__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /> </svg></span><b lang="tr">Sözlük</b><small>слова</small><span class="lx-tab__ok" aria-hidden="true"></span></button>
+    <button type="button" class="lx-tab" role="tab" id="t-yasiz" aria-controls="p-yasiz" aria-selected="false" tabindex="-1" data-tab="yasiz"><span class="lx-tab__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="8" r="5" /> <path d="M20 21a8 8 0 0 0-16 0" /> </svg></span><b lang="tr">Ya siz?</b><small>а у тебя</small><span class="lx-tab__ok" aria-hidden="true"></span></button>
+    <button type="button" class="lx-tab" role="tab" id="t-practice" aria-controls="p-practice" aria-selected="false" tabindex="-1" data-tab="practice"><span class="lx-tab__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z" /> <path d="m2.5 21.5 1.4-1.4" /> <path d="m20.1 3.9 1.4-1.4" /> <path d="M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z" /> <path d="m9.6 14.4 4.8-4.8" /> </svg></span><b lang="tr">Alıştırma</b><small>практика</small><span class="lx-tab__ok" aria-hidden="true"></span></button>
+    <button type="button" class="lx-tab" role="tab" id="t-simulator" aria-controls="p-simulator" aria-selected="false" tabindex="-1" data-tab="simulator"><span class="lx-tab__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <line x1="6" x2="10" y1="11" y2="11" /> <line x1="8" x2="8" y1="9" y2="13" /> <line x1="15" x2="15.01" y1="12" y2="12" /> <line x1="18" x2="18.01" y1="10" y2="10" /> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" /> </svg></span><b lang="tr">Simülatör</b><small>квест</small><span class="lx-tab__ok" aria-hidden="true"></span></button>
+    <button type="button" class="lx-tab" role="tab" id="t-konusma" aria-controls="p-konusma" aria-selected="false" tabindex="-1" data-tab="konusma"><span class="lx-tab__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><b lang="tr">Konuşma</b><small>говорение</small><span class="lx-tab__ok" aria-hidden="true"></span></button>
+    <button type="button" class="lx-tab" role="tab" id="t-check" aria-controls="p-check" aria-selected="false" tabindex="-1" data-tab="check"><span class="lx-tab__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21.801 10A10 10 0 1 1 17 3.335" /> <path d="m9 11 3 3L22 4" /> </svg></span><b lang="tr">Sınav</b><small>тест</small><span class="lx-tab__ok" aria-hidden="true"></span></button>
+    <button type="button" class="lx-tab" role="tab" id="t-cheat" aria-controls="p-cheat" aria-selected="false" tabindex="-1" data-tab="cheat"><span class="lx-tab__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" /> <path d="M2 6h4" /> <path d="M2 10h4" /> <path d="M2 14h4" /> <path d="M2 18h4" /> <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /> </svg></span><b lang="tr">Özet</b><small>итог</small><span class="lx-tab__ok" aria-hidden="true"></span></button>
+    <span class="lx-tabs__line" aria-hidden="true"></span>
+  </nav>
+
+  <section data-section="hedef" data-words="111" id="p-hedef" class="lx-panel" role="tabpanel" aria-labelledby="t-hedef">
+      <div class="lx-ph">
+        <p class="lx-kicker"><span class="lx-kicker__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /> </svg></span><span lang="tr">Hedef</span></p>
+        <h2>Что ты скажешь сегодня</h2>
+        <p class="lx-hint">Я могу выяснить, кто и почему заблокировал карту, и объяснить свою ситуацию официально.</p>
+      </div>
+      <div class="vz vz-open"><div class="vz-open__c" style="--i:0"><p class="vz-open__h"><span lang="tr">BECERİLER</span><small>умения</small></p><ul><li>Выяснить, почему заблокировали карту</li><li>Объяснить ситуацию без паспорта</li><li>Пройти проверку личности</li></ul></div><div class="vz-open__c" style="--i:1"><p class="vz-open__h"><span lang="tr">DİL BİLGİSİ</span><small>грамматика</small></p><ul><li>tarafından bloke edildi</li><li>bloke ettirdim</li><li>-dAn dolayı</li></ul></div><div class="vz-open__c" style="--i:2"><p class="vz-open__h"><span lang="tr">KELİMELER</span><small>слова</small></p><ul><li>карта и операции</li><li>проверка личности</li><li>официальный запрос</li></ul></div></div>
+      <ol class="dy-goal">
+        <li class="dy-goal__i" style="--i:0"><span class="dy-goal__n" data-ui>B1</span><span class="dy-goal__w"><b lang="tr" data-say="Kartım neden bloke edildi?">Kartım neden bloke edildi?</b><span>Почему мою карту заблокировали?</span></span><button type="button" class="lx-say" data-say="Kartım neden bloke edildi?" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></li>
+        <li class="dy-goal__i" style="--i:1"><span class="dy-goal__n" data-ui>B2</span><span class="dy-goal__w"><b lang="tr" data-say="O işlemleri ben yapmadım. Kartım çalındı.">O işlemleri ben yapmadım. Kartım çalındı.</b><span>Эти операции делал не я. Карту украли.</span></span><button type="button" class="lx-say" data-say="O işlemleri ben yapmadım. Kartım çalındı." aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></li>
+        <li class="dy-goal__i" style="--i:2"><span class="dy-goal__n" data-ui>B3</span><span class="dy-goal__w"><b lang="tr" data-say="Pasaportum çalındığından dolayı geçici belgem var.">Pasaportum çalındığından dolayı geçici belgem var.</b><span>Поскольку паспорт украли, у меня временный документ.</span></span><button type="button" class="lx-say" data-say="Pasaportum çalındığından dolayı geçici belgem var." aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></li>
+      </ol>
+      <div class="dy-prep">
+        <p class="dy-prep__h"><span lang="tr">Hazırlık</span> · перед историей</p>
+        <p>Что ты скажешь в банке, если карта не работает? Нажми на знакомые слова.</p>
+        <p class="dy-prep__w" data-ui><button type="button" class="lx-chip lx-chip--tr dy-prep__chip" lang="tr" data-say="kart">kart</button><button type="button" class="lx-chip lx-chip--tr dy-prep__chip" lang="tr" data-say="banka">banka</button><button type="button" class="lx-chip lx-chip--tr dy-prep__chip" lang="tr" data-say="şifre">şifre</button><button type="button" class="lx-chip lx-chip--tr dy-prep__chip" lang="tr" data-say="para">para</button><button type="button" class="lx-chip lx-chip--tr dy-prep__chip" lang="tr" data-say="hesap">hesap</button><button type="button" class="lx-chip lx-chip--tr dy-prep__chip" lang="tr" data-say="telefon">telefon</button></p>
+      </div>
+      <nav class="vz vz-route" aria-label="Маршрут дня">
+        <p class="vz__h">Маршрут дня <span>нажми на остановку, чтобы перейти к главе</span></p>
+        <div class="vz-route__wrap" style="--n:3"><ol class="vz-route__l"><li class="vz-route__i" style="--i:0"><a class="vz-route__s" href="#ch-1" data-route="ch-1"><span class="vz-route__n">1</span><span class="vz-route__t">08:30</span><span class="vz-route__p" lang="tr">ATM</span></a></li><li class="vz-route__i" style="--i:1"><a class="vz-route__s" href="#ch-2" data-route="ch-2"><span class="vz-route__n">2</span><span class="vz-route__t">10:00</span><span class="vz-route__p" lang="tr">Banka şubesi</span></a></li><li class="vz-route__i" style="--i:2"><a class="vz-route__s" href="#ch-3" data-route="ch-3"><span class="vz-route__n">3</span><span class="vz-route__t">10:30</span><span class="vz-route__p" lang="tr">Doğrulama</span></a></li></ol><span class="vz-route__bar" aria-hidden="true"></span></div>
+      </nav>
+
+      <div class="lx-foot" data-ui><button type="button" class="lx-btn lx-foot__next" data-tab-go="diyalog">Дальше: Diyalog (сцены)</button></div>
+  </section>
+
+  <section data-section="diyalog" data-words="492" id="p-diyalog" class="lx-panel" role="tabpanel" aria-labelledby="t-diyalog">
+      <div class="lx-ph">
+        <p class="lx-kicker"><span class="lx-kicker__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /> <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /> </svg></span><span lang="tr">Diyalog</span></p>
+        <h2>Сцены дня</h2>
+        <p class="lx-hint">Реплики появляются по одной. Нажми на турецкую фразу, чтобы услышать её.</p>
+      </div>
+      <div class="vz-scenes" role="group" aria-label="Сцены дня" data-ui><button type="button" class="vz-scenes__b" data-dlg="0" aria-pressed="true"><b>1</b><span>08:30</span></button><button type="button" class="vz-scenes__b" data-dlg="1" aria-pressed="false"><b>2</b><span>10:00</span></button><button type="button" class="vz-scenes__b" data-dlg="2" aria-pressed="false"><b>3</b><span>10:30</span></button></div>
+      <div class="lx-dlg is-on" data-dlg-box="0" id="ch-1">
+        <div class="lx-dlg__head"><h3>Банкомат говорит «нет»</h3><span class="lx-badge">08:30</span></div>
+        <p class="lx-place"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /> </svg></span><span lang="tr">ATM</span></p>
+        <p class="vz-cap">Экран краснеет, карта возвращается. Рядом — номер горячей линии.</p>
+        <div class="lx-chat" data-chat="0">
+          <div class="lx-msg" data-line="0"><span class="lx-msg__ava" aria-hidden="true" data-ui>AT</span><span class="lx-msg__who" lang="tr">ATM</span><p class="lx-msg__tr" lang="tr" data-say="Kartınız bloke edilmiştir. Lütfen bankanızla görüşünüz.">Kartınız bloke edilmiştir. Lütfen bankanızla görüşünüz.</p><p class="lx-msg__ru">Ваша карта заблокирована. Пожалуйста, обратитесь в свой банк.</p></div>
+          <div class="lx-msg" data-line="1"><span class="lx-msg__ava" aria-hidden="true" data-ui>MH</span><span class="lx-msg__who" lang="tr">Müşteri Hizmetleri</span><p class="lx-msg__tr" lang="tr" data-say="Kartınız dün gece güvenlik birimimiz tarafından bloke edildi.">Kartınız dün gece güvenlik birimimiz tarafından bloke edildi.</p><p class="lx-msg__ru">Вашу карту вчера ночью заблокировала наша служба безопасности.</p></div>
+          <div class="lx-msg lx-msg--me" data-line="2"><span class="lx-msg__ava" aria-hidden="true" data-ui>Se</span><span class="lx-msg__who" lang="tr">Sen</span><p class="lx-msg__tr" lang="tr" data-say="Neden? Ben bloke ettirmedim.">Neden? Ben bloke ettirmedim.</p><p class="lx-msg__ru">Почему? Я не просил блокировать.</p></div>
+          <div class="lx-msg" data-line="3"><span class="lx-msg__ava" aria-hidden="true" data-ui>MH</span><span class="lx-msg__who" lang="tr">Müşteri Hizmetleri</span><p class="lx-msg__tr" lang="tr" data-say="Kartınızla gece iki kez ödeme yapılmaya çalışılmış. Şüpheli işlemlerden dolayı kart kapatıldı.">Kartınızla gece iki kez ödeme yapılmaya çalışılmış. Şüpheli işlemlerden dolayı kart kapatıldı.</p><p class="lx-msg__ru">Ночью картой дважды пытались расплатиться. Из-за подозрительных операций карту закрыли.</p></div>
+          <div class="lx-msg" data-line="4"><span class="lx-msg__ava" aria-hidden="true" data-ui>MH</span><span class="lx-msg__who" lang="tr">Müşteri Hizmetleri</span><p class="lx-msg__tr" lang="tr" data-say="Kart iptal edilecek. Yeni kart için şubeye kimliğinizle gelmeniz gerekiyor.">Kart iptal edilecek. Yeni kart için şubeye kimliğinizle gelmeniz gerekiyor.</p><p class="lx-msg__ru">Карту аннулируют. Для новой карты нужно прийти в отделение с удостоверением.</p></div>
+        </div>
+        <div class="lx-chat__ctrl" data-ui><button type="button" class="lx-btn" data-next>Следующая реплика</button><button type="button" class="lx-btn lx-btn--ghost" data-all>Показать всё</button><label class="lx-switch"><input type="checkbox" data-ru checked> Перевод</label></div>
+        <figure class="vz vz-bars" data-viz="bars">
+          <figcaption class="vz__h">Что пытались оплатить ночью <span>всего 27700 TL · нажми на столбик</span></figcaption>
+          <ul class="vz-bars__l"><li class="vz-bars__i" style="--i:0"><span class="vz-bars__lab">Ювелирный 01:12</span><button type="button" class="vz-bars__track" data-note="Отклонено: крупная сумма ночью, чужой район." aria-label="Ювелирный 01:12: 18500 TL"><span class="vz-bars__bar" style="--v:1.000"></span></button><span class="vz-bars__val">18500 TL</span></li><li class="vz-bars__i" style="--i:1"><span class="vz-bars__lab">Электроника 01:40</span><button type="button" class="vz-bars__track" data-note="Отклонено: вторая попытка за полчаса — карту закрыли." aria-label="Электроника 01:40: 9200 TL"><span class="vz-bars__bar" style="--v:0.497"></span></button><span class="vz-bars__val">9200 TL</span></li></ul>
+          <p class="vz-bars__note" aria-live="polite">Обе попытки отклонены: служба безопасности успела раньше вора.</p>
+        </figure>
+        <details class="vz-more"><summary><span class="vz-more__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span>Кстати</summary><p>Турецкие банки сами блокируют карту при странных операциях: ночь, крупная сумма, незнакомый магазин. Приходит SMS, а горячая линия работает круглосуточно.</p></details>
+        <button type="button" class="lx-btn lx-btn--ghost vz-scene-next" data-dlg-go="1">Сцена 2: Паспорта нет</button>
+      </div>
+      <div class="lx-dlg" data-dlg-box="1" id="ch-2">
+        <div class="lx-dlg__head"><h3>Паспорта нет</h3><span class="lx-badge">10:00</span></div>
+        <p class="lx-place"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /> </svg></span><span lang="tr">Banka şubesi</span></p>
+        <p class="vz-cap">Талон, стол клиентского менеджера, монитор с красной строкой.</p>
+        <div class="lx-chat" data-chat="1">
+          <div class="lx-msg" data-line="0"><span class="lx-msg__ava" aria-hidden="true" data-ui>TM</span><span class="lx-msg__who" lang="tr">Temsilci Murat</span><p class="lx-msg__tr" lang="tr" data-say="Hoş geldiniz. Kimlik belgenizi alabilir miyim?">Hoş geldiniz. Kimlik belgenizi alabilir miyim?</p><p class="lx-msg__ru">Добро пожаловать. Можно ваше удостоверение?</p></div>
+          <div class="lx-msg lx-msg--me" data-line="1"><span class="lx-msg__ava" aria-hidden="true" data-ui>Se</span><span class="lx-msg__who" lang="tr">Sen</span><p class="lx-msg__tr" lang="tr" data-say="Pasaportum çalındığından dolayı sadece konsolosluk tarafından verilen geçici belgem var.">Pasaportum çalındığından dolayı sadece konsolosluk tarafından verilen geçici belgem var.</p><p class="lx-msg__ru">Поскольку паспорт украли, у меня есть только временный документ, выданный консульством.</p></div>
+          <div class="lx-msg" data-line="2"><span class="lx-msg__ava" aria-hidden="true" data-ui>TM</span><span class="lx-msg__who" lang="tr">Temsilci Murat</span><p class="lx-msg__tr" lang="tr" data-say="Sistem bu belgeyi otomatik tanımıyor. Kimliğinizi başka yolla doğrulatmamız gerekiyor.">Sistem bu belgeyi otomatik tanımıyor. Kimliğinizi başka yolla doğrulatmamız gerekiyor.</p><p class="lx-msg__ru">Система не распознаёт этот документ автоматически. Нам нужно подтвердить вашу личность другим способом.</p></div>
+          <div class="lx-msg" data-line="3"><span class="lx-msg__ava" aria-hidden="true" data-ui>TM</span><span class="lx-msg__who" lang="tr">Temsilci Murat</span><p class="lx-msg__tr" lang="tr" data-say="Polis tutanağı, kayıtlı telefonunuz ve imza örneğiniz yeterli olur.">Polis tutanağı, kayıtlı telefonunuz ve imza örneğiniz yeterli olur.</p><p class="lx-msg__ru">Хватит протокола полиции, зарегистрированного телефона и образца подписи.</p></div>
+        </div>
+        <div class="lx-chat__ctrl" data-ui><button type="button" class="lx-btn" data-next>Следующая реплика</button><button type="button" class="lx-btn lx-btn--ghost" data-all>Показать всё</button><label class="lx-switch"><input type="checkbox" data-ru checked> Перевод</label></div>
+        <figure class="vz vz-scale" data-viz="scale" data-items="[{&quot;tr&quot;:&quot;Kartım çalışmıyor.&quot;,&quot;ru&quot;:&quot;Карта не работает.&quot;,&quot;pos&quot;:8,&quot;note&quot;:&quot;Так говорят о сломанной карте. Про блокировку непонятно.&quot;},{&quot;tr&quot;:&quot;Kartım bloke olmuş.&quot;,&quot;ru&quot;:&quot;Карта, оказывается, заблокирована.&quot;,&quot;pos&quot;:36,&quot;note&quot;:&quot;-mış: узнал по факту. Нейтрально.&quot;},{&quot;tr&quot;:&quot;Kartım bloke edilmiş, açtırmak istiyorum.&quot;,&quot;ru&quot;:&quot;Карту заблокировали, хочу её открыть.&quot;,&quot;pos&quot;:66,&quot;note&quot;:&quot;Пассив и каузатив: «хочу, чтобы открыли».&quot;},{&quot;tr&quot;:&quot;Kartımın blokesinin kaldırılmasını talep ediyorum.&quot;,&quot;ru&quot;:&quot;Прошу снять блокировку с моей карты.&quot;,&quot;pos&quot;:96,&quot;note&quot;:&quot;Номинализация и talep etmek — язык заявлений.&quot;}]">
+          <figcaption class="vz__h">Как сказать о карте в банке <span>нажми на цифру на шкале</span></figcaption>
+          <div class="vz-scale__track"><span class="vz-scale__fill" style="--x:96%"></span><button type="button" class="vz-scale__m" style="--x:8%;--i:0" data-i="0" aria-pressed="false" aria-label="Вариант 1: Карта не работает.">1</button><button type="button" class="vz-scale__m" style="--x:36%;--i:1" data-i="1" aria-pressed="false" aria-label="Вариант 2: Карта, оказывается, заблокирована.">2</button><button type="button" class="vz-scale__m" style="--x:66%;--i:2" data-i="2" aria-pressed="false" aria-label="Вариант 3: Карту заблокировали, хочу её открыть.">3</button><button type="button" class="vz-scale__m" style="--x:96%;--i:3" data-i="3" aria-pressed="true" aria-label="Вариант 4: Прошу снять блокировку с моей карты.">4</button></div>
+          <p class="vz-scale__ends"><span>разговорно</span><span>официально</span></p>
+          <div class="vz-scale__card" aria-live="polite"><p class="vz-scale__tr"><b lang="tr" data-say="Kartımın blokesinin kaldırılmasını talep ediyorum.">Kartımın blokesinin kaldırılmasını talep ediyorum.</b><button type="button" class="lx-say vz-say" data-say="Kartımın blokesinin kaldırılmasını talep ediyorum." aria-label="Послушать: Kartımın blokesinin kaldırılmasını talep ediyorum." data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></p><p class="vz-scale__ru">Прошу снять блокировку с моей карты.</p><p class="vz-scale__note">Номинализация и talep etmek — язык заявлений.</p></div>
+        </figure>
+        <details class="vz-more"><summary><span class="vz-more__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span>Кстати</summary><p>Иностранцу в турецком банке почти всегда нужен налоговый номер — <em>vergi numarası</em>. Он не меняется вместе с паспортом, поэтому помогает найти тебя в системе.</p></details>
+        <button type="button" class="lx-btn lx-btn--ghost vz-scene-next" data-dlg-go="2">Сцена 3: Замкнутый круг</button>
+      </div>
+      <div class="lx-dlg" data-dlg-box="2" id="ch-3">
+        <div class="lx-dlg__head"><h3>Замкнутый круг</h3><span class="lx-badge">10:30</span></div>
+        <p class="lx-place"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /> </svg></span><span lang="tr">Doğrulama</span></p>
+        <p class="vz-cap">Протокол на столе, телефон в руке, бланк для подписи.</p>
+        <div class="lx-chat" data-chat="2">
+          <div class="lx-msg" data-line="0"><span class="lx-msg__ava" aria-hidden="true" data-ui>TM</span><span class="lx-msg__who" lang="tr">Temsilci Murat</span><p class="lx-msg__tr" lang="tr" data-say="Kayıtlı numaranıza bir kod gönderildi. Okur musunuz?">Kayıtlı numaranıza bir kod gönderildi. Okur musunuz?</p><p class="lx-msg__ru">На ваш зарегистрированный номер отправлен код. Прочитаете?</p></div>
+          <div class="lx-msg lx-msg--me" data-line="1"><span class="lx-msg__ava" aria-hidden="true" data-ui>Se</span><span class="lx-msg__who" lang="tr">Sen</span><p class="lx-msg__tr" lang="tr" data-say="4-7-1-9. Ama yeni kartın ücretini kartsız nasıl ödeyeceğim?">4-7-1-9. Ama yeni kartın ücretini kartsız nasıl ödeyeceğim?</p><p class="lx-msg__ru">4-7-1-9. Но как я заплачу за новую карту без карты?</p></div>
+          <div class="lx-msg" data-line="2"><span class="lx-msg__ava" aria-hidden="true" data-ui>TM</span><span class="lx-msg__who" lang="tr">Temsilci Murat</span><p class="lx-msg__tr" lang="tr" data-say="Ücret hesabınızdan otomatik kesilir. Kartınız yok ama hesabınız açık.">Ücret hesabınızdan otomatik kesilir. Kartınız yok ama hesabınız açık.</p><p class="lx-msg__ru">Плату спишут со счёта автоматически. Карты нет, но счёт открыт.</p></div>
+          <div class="lx-msg" data-line="3"><span class="lx-msg__ava" aria-hidden="true" data-ui>TM</span><span class="lx-msg__who" lang="tr">Temsilci Murat</span><p class="lx-msg__tr" lang="tr" data-say="İmzanız örnekle karşılaştırıldı, kimliğiniz doğrulandı.">İmzanız örnekle karşılaştırıldı, kimliğiniz doğrulandı.</p><p class="lx-msg__ru">Вашу подпись сверили с образцом, личность подтверждена.</p></div>
+          <div class="lx-msg lx-msg--me" data-line="4"><span class="lx-msg__ava" aria-hidden="true" data-ui>Se</span><span class="lx-msg__who" lang="tr">Sen</span><p class="lx-msg__tr" lang="tr" data-say="Yeni kartı ne zaman bastırırsınız?">Yeni kartı ne zaman bastırırsınız?</p><p class="lx-msg__ru">Когда вы закажете печать новой карты?</p></div>
+          <div class="lx-msg" data-line="5"><span class="lx-msg__ava" aria-hidden="true" data-ui>TM</span><span class="lx-msg__who" lang="tr">Temsilci Murat</span><p class="lx-msg__tr" lang="tr" data-say="Bugün bastırıyoruz. Üç iş günü içinde şubeye gelir.">Bugün bastırıyoruz. Üç iş günü içinde şubeye gelir.</p><p class="lx-msg__ru">Заказываем сегодня. В течение трёх рабочих дней придёт в отделение.</p></div>
+        </div>
+        <div class="lx-chat__ctrl" data-ui><button type="button" class="lx-btn" data-next>Следующая реплика</button><button type="button" class="lx-btn lx-btn--ghost" data-all>Показать всё</button><label class="lx-switch"><input type="checkbox" data-ru checked> Перевод</label></div>
+        <details class="vz-more"><summary><span class="vz-more__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span>Кстати</summary><p>Если карту украли, её не «разблокируют», а аннулируют — <em>iptal edilir</em> — и выпускают новую с другим номером. Старый номер больше не работает нигде, даже в приложениях.</p></details>
+        
+      </div>
+
+      <div class="lx-foot" data-ui><button type="button" class="lx-btn lx-foot__next" data-tab-go="dilbilgisi">Дальше: Dil bilgisi (схемы)</button></div>
+  </section>
+
+  <section data-section="dilbilgisi" data-words="277" id="p-dilbilgisi" class="lx-panel" role="tabpanel" aria-labelledby="t-dilbilgisi">
+      <div class="lx-ph">
+        <p class="lx-kicker"><span class="lx-kicker__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /> </svg></span><span lang="tr">Dil bilgisi</span></p>
+        <h2>Кто заблокировал: tarafından и каузатив</h2>
+        <p class="lx-hint">Листай шаги и нажимай на части схем.</p>
+      </div>
+      <figure class="vz vz-steps" data-viz="steps">
+          <figcaption class="vz__h">Один факт — четыре формы <span>шаг за шагом</span></figcaption>
+          <ol class="vz-steps__l">
+          <li class="vz-steps__i" data-i="0" style="--i:0" aria-current="step">
+            <button type="button" class="vz-steps__n" aria-label="Шаг 1">1</button>
+            <div class="vz-steps__b"><p class="vz-steps__k">Актив</p><p class="vz-steps__tr" lang="tr" data-say="Banka kartımı bloke etti.">Banka kartımı <mark>bloke etti</mark>.</p><p class="vz-steps__ru">Банк заблокировал мою карту.</p><p class="vz-steps__note">Есть деятель — банк. Обычный рассказ.</p></div>
+          </li>
+          <li class="vz-steps__i" data-i="1" style="--i:1">
+            <button type="button" class="vz-steps__n" aria-label="Шаг 2">2</button>
+            <div class="vz-steps__b"><p class="vz-steps__k">Пассив</p><p class="vz-steps__tr" lang="tr" data-say="Kartım bloke edildi.">Kartım bloke <mark>edildi</mark>.</p><p class="vz-steps__ru">Мою карту заблокировали.</p><p class="vz-steps__note">Деятеля нет, важна карта. Так говорит банкомат и SMS.</p></div>
+          </li>
+          <li class="vz-steps__i" data-i="2" style="--i:2">
+            <button type="button" class="vz-steps__n" aria-label="Шаг 3">3</button>
+            <div class="vz-steps__b"><p class="vz-steps__k">Пассив + tarafından</p><p class="vz-steps__tr" lang="tr" data-say="Kartım güvenlik birimi tarafından bloke edildi.">Kartım güvenlik birimi <mark>tarafından</mark> bloke edildi.</p><p class="vz-steps__ru">Карту заблокировала служба безопасности.</p><p class="vz-steps__note">Деятель вернулся, но через tarafından: официально и точно.</p></div>
+          </li>
+          <li class="vz-steps__i" data-i="3" style="--i:3">
+            <button type="button" class="vz-steps__n" aria-label="Шаг 4">4</button>
+            <div class="vz-steps__b"><p class="vz-steps__k">Каузатив</p><p class="vz-steps__tr" lang="tr" data-say="Kartımı bloke ettirdim.">Kartımı bloke <mark>ettirdim</mark>.</p><p class="vz-steps__ru">Я попросил заблокировать карту.</p><p class="vz-steps__note">-DIr-: сделал не сам, а через банк. Важно для заявления: ты действовал вовремя.</p></div>
+          </li>
+          </ol>
+          <div class="vz-steps__ctrl" data-ui><button type="button" class="lx-btn lx-btn--ghost" data-step="-1">Назад</button><span class="vz-steps__pos" aria-live="polite">Шаг 1 из 4</span><button type="button" class="lx-btn" data-step="1">Дальше</button></div>
+        </figure>
+      <figure class="vz vz-flow" data-viz="flow" data-nodes="{&quot;q&quot;:{&quot;q&quot;:&quot;Как это случилось?&quot;,&quot;opts&quot;:[{&quot;label&quot;:&quot;Я сам в приложении&quot;,&quot;to&quot;:&quot;self&quot;},{&quot;label&quot;:&quot;Я позвонил и попросил&quot;,&quot;to&quot;:&quot;caus&quot;},{&quot;label&quot;:&quot;Банк сам&quot;,&quot;to&quot;:&quot;pass&quot;},{&quot;label&quot;:&quot;Не знаю, увидел в банкомате&quot;,&quot;to&quot;:&quot;mis&quot;}]},&quot;self&quot;:{&quot;tr&quot;:&quot;Kartımı uygulamadan bloke ettim.&quot;,&quot;ru&quot;:&quot;Я заблокировал карту в приложении.&quot;,&quot;note&quot;:&quot;Сделал сам — простой актив.&quot;},&quot;caus&quot;:{&quot;tr&quot;:&quot;Kartımı bloke ettirdim.&quot;,&quot;ru&quot;:&quot;Я попросил заблокировать карту.&quot;,&quot;note&quot;:&quot;Каузатив: сделал чужими руками.&quot;},&quot;pass&quot;:{&quot;tr&quot;:&quot;Kartım banka tarafından bloke edildi.&quot;,&quot;ru&quot;:&quot;Карту заблокировал банк.&quot;,&quot;note&quot;:&quot;Пассив + tarafından.&quot;},&quot;mis&quot;:{&quot;tr&quot;:&quot;Kartım bloke edilmiş.&quot;,&quot;ru&quot;:&quot;Карта, оказывается, заблокирована.&quot;,&quot;note&quot;:&quot;-mış: узнал по результату, сам не видел.&quot;}}" data-start="q" data-say-icon="&lt;svg aria-hidden=&quot;true&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; &gt; &lt;path d=&quot;M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z&quot; /&gt; &lt;path d=&quot;M16 9a5 5 0 0 1 0 6&quot; /&gt; &lt;path d=&quot;M19.364 18.364a9 9 0 0 0 0-12.728&quot; /&gt; &lt;/svg&gt;">
+          <figcaption class="vz__h">Кто заблокировал карту? <span>отвечай на вопросы — получишь фразу</span></figcaption>
+          <ol class="vz-flow__path" aria-label="Пройденный путь"></ol>
+          <div class="vz-flow__stage" aria-live="polite"></div>
+          <ul class="vz-flow__all"><li><b lang="tr">Kartımı uygulamadan bloke ettim.</b> — Я заблокировал карту в приложении.</li><li><b lang="tr">Kartımı bloke ettirdim.</b> — Я попросил заблокировать карту.</li><li><b lang="tr">Kartım banka tarafından bloke edildi.</b> — Карту заблокировал банк.</li><li><b lang="tr">Kartım bloke edilmiş.</b> — Карта, оказывается, заблокирована.</li></ul>
+        </figure>
+      <figure class="vz vz-anat" data-viz="anat" data-parts="[{&quot;p&quot;:&quot;bas&quot;,&quot;ru&quot;:&quot;печатать&quot;,&quot;role&quot;:&quot;корень&quot;},{&quot;p&quot;:&quot;tır&quot;,&quot;ru&quot;:&quot;чужими руками&quot;,&quot;role&quot;:&quot;каузатив&quot;},{&quot;p&quot;:&quot;ıl&quot;,&quot;ru&quot;:&quot;«быть сделанным»&quot;,&quot;role&quot;:&quot;пассив&quot;},{&quot;p&quot;:&quot;acak&quot;,&quot;ru&quot;:&quot;будет&quot;,&quot;role&quot;:&quot;будущее&quot;}]">
+          <figcaption class="vz__h">Разбор слова <span>нажимай на части по очереди</span></figcaption>
+          <p class="vz-anat__word"><b lang="tr">bastırılacak</b><button type="button" class="lx-say vz-say" data-say="bastırılacak" aria-label="Послушать: bastırılacak" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></p>
+          <p class="vz-anat__ru">будет отдана в печать</p>
+          <div class="vz-anat__parts"><button type="button" class="vz-anat__p is-root" style="--i:0" data-i="0" aria-pressed="false"><span class="vz-anat__m" lang="tr">bas</span><span class="vz-anat__r">корень</span></button><span class="vz-anat__plus" aria-hidden="true">+</span><button type="button" class="vz-anat__p" style="--i:1" data-i="1" aria-pressed="false"><span class="vz-anat__m" lang="tr">tır</span><span class="vz-anat__r">каузатив</span></button><span class="vz-anat__plus" aria-hidden="true">+</span><button type="button" class="vz-anat__p" style="--i:2" data-i="2" aria-pressed="false"><span class="vz-anat__m" lang="tr">ıl</span><span class="vz-anat__r">пассив</span></button><span class="vz-anat__plus" aria-hidden="true">+</span><button type="button" class="vz-anat__p" style="--i:3" data-i="3" aria-pressed="false"><span class="vz-anat__m" lang="tr">acak</span><span class="vz-anat__r">будущее</span></button></div>
+          <p class="vz-anat__info" aria-live="polite">Слово собирается слева направо: каждая часть добавляет смысл.</p>
+        </figure>
+      <article class="vz vz-tip"><p class="vz-tip__h"><span class="vz-tip__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /> </svg></span>Причина официально</p><ul class="vz-tip__ex"><li><b lang="tr" data-say="Şüpheli işlemlerden dolayı kart kapatıldı.">Şüpheli işlemlerden dolayı kart kapatıldı.</b><span>Из-за подозрительных операций карту закрыли.</span></li><li><b lang="tr" data-say="Pasaportum çalındığından dolayı geçici belgem var.">Pasaportum çalındığından dolayı geçici belgem var.</b><span>Поскольку паспорт украли, у меня временный документ.</span></li></ul><details class="vz-more"><summary>Почему так</summary><p><button type="button" class="st-w" data-say="çalındığından dolayı" aria-expanded="false"><span lang="tr">çalındığından dolayı</span><span class="st-w__ru">поскольку украли</span></button>: <em>-dAn dolayı</em> — «по причине». Нейтральнее, чем <em>yüzünden</em>, и официальнее, чем <em>çünkü</em>. Перед ним — существительное или факт на <em>-dığı</em>.</p></details></article>
+      <article class="vz vz-tip"><p class="vz-tip__h"><span class="vz-tip__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /> </svg></span>Сделать чужими руками</p><ul class="vz-tip__ex"><li><b lang="tr" data-say="Kartımı bloke ettirdim.">Kartımı bloke ettirdim.</b><span>Я попросил заблокировать карту.</span></li><li><b lang="tr" data-say="Yeni kart bastırılacak.">Yeni kart bastırılacak.</b><span>Новую карту закажут в печать.</span></li></ul><details class="vz-more"><summary>Почему так</summary><p><button type="button" class="st-w" data-say="bastırmak" aria-expanded="false"><span lang="tr">bastırmak</span><span class="st-w__ru">заказать печать</span></button>: каузатив <em>-DIr-</em> значит «сделать так, чтобы сделал другой». Банк не печатает карту сам — он <em>bastırır</em>. А ты карту не блокировал — ты её <em>bloke ettirdin</em>, попросив банк.</p></details></article>
+      <div class="lx-foot" data-ui><button type="button" class="lx-btn lx-foot__next" data-tab-go="sozluk">Дальше: Sözlük (слова)</button></div>
+  </section>
+
+  <section data-section="sozluk" data-words="299" id="p-sozluk" class="lx-panel" role="tabpanel" aria-labelledby="t-sozluk">
+      <div class="lx-ph">
+        <p class="lx-kicker"><span class="lx-kicker__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /> </svg></span><span lang="tr">Sözlük</span></p>
+        <h2>Слова дня</h2>
+        <p class="lx-hint">Крупнее — чаще звучало. Карточка переворачивается и показывает пример из сцены.</p>
+      </div>
+      <div class="vz vz-cloud"><ul class="vz-cloud__l"><li style="--i:9"><button type="button" class="vz-cloud__w" data-lvl="1" data-say="talep etmek" title="просить официально, требовать · 1×"><span lang="tr">talep etmek</span><small>просить официально, требовать</small></button></li><li style="--i:7"><button type="button" class="vz-cloud__w" data-lvl="1" data-say="kayıtlı telefon" title="зарегистрированный телефон · 1×"><span lang="tr">kayıtlı telefon</span><small>зарегистрированный телефон</small></button></li><li style="--i:4"><button type="button" class="vz-cloud__w" data-lvl="1" data-say="müşteri temsilcisi" title="клиентский менеджер · 1×"><span lang="tr">müşteri temsilcisi</span><small>клиентский менеджер</small></button></li><li style="--i:2"><button type="button" class="vz-cloud__w" data-lvl="1" data-say="güvenlik birimi" title="служба безопасности · 1×"><span lang="tr">güvenlik birimi</span><small>служба безопасности</small></button></li><li style="--i:1"><button type="button" class="vz-cloud__w" data-lvl="2" data-say="şüpheli işlem" title="подозрительная операция · 3×"><span lang="tr">şüpheli işlem</span><small>подозрительная операция</small></button></li><li style="--i:10"><button type="button" class="vz-cloud__w" data-lvl="4" data-say="bastırmak" title="заказать печать · 6×"><span lang="tr">bastırmak</span><small>заказать печать</small></button></li><li style="--i:6"><button type="button" class="vz-cloud__w" data-lvl="3" data-say="doğrulamak" title="подтвердить, проверить · 5×"><span lang="tr">doğrulamak</span><small>подтвердить, проверить</small></button></li><li style="--i:0"><button type="button" class="vz-cloud__w" data-lvl="1" data-say="bloke etmek" title="заблокировать · 1×"><span lang="tr">bloke etmek</span><small>заблокировать</small></button></li><li style="--i:3"><button type="button" class="vz-cloud__w" data-lvl="1" data-say="müşteri hizmetleri" title="служба поддержки · 1×"><span lang="tr">müşteri hizmetleri</span><small>служба поддержки</small></button></li><li style="--i:5"><button type="button" class="vz-cloud__w" data-lvl="1" data-say="iptal etmek" title="аннулировать · 1×"><span lang="tr">iptal etmek</span><small>аннулировать</small></button></li><li style="--i:8"><button type="button" class="vz-cloud__w" data-lvl="1" data-say="imza örneği" title="образец подписи · 1×"><span lang="tr">imza örneği</span><small>образец подписи</small></button></li><li style="--i:11"><button type="button" class="vz-cloud__w" data-lvl="1" data-say="-dAn dolayı" title="по причине, из-за · 1×"><span lang="tr">-dAn dolayı</span><small>по причине, из-за</small></button></li></ul></div>
+      <div class="lx-tools" data-ui><input type="search" class="lx-search" placeholder="Поиск слова или перевода" aria-label="Поиск слова или перевода" autocomplete="off" spellcheck="false"></div>
+      <div class="lx-learn" data-ui><svg class="lx-ring lx-learn__ring" viewBox="0 0 36 36" aria-hidden="true"><circle class="lx-ring__bg" cx="18" cy="18" r="15.9155"/><circle class="lx-ring__fg" cx="18" cy="18" r="15.9155" pathLength="100" stroke-dasharray="0 100"/><text x="18" y="21" text-anchor="middle">0</text></svg><p>Выучено <b data-known>0</b> из <b>12</b></p><label class="lx-switch"><input type="checkbox" data-hide-ru> Скрыть перевод</label></div>
+      <p class="lx-empty" data-ui hidden>Ничего не нашлось</p>
+      <div class="lx-cards" data-g="0">
+        <article class="lx-card" data-word="bloke etmek" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">bloke etmek</b><span class="lx-card__ru">заблокировать</span></div><button type="button" class="lx-say" data-say="bloke etmek" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Kartınız bloke edilmiştir. Lütfen bankanızla görüşünüz.</a-say></p><p class="lx-ex__ru">Ваша карта заблокирована. Пожалуйста, обратитесь в свой банк.</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="şüpheli işlem" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">şüpheli işlem</b><span class="lx-card__ru">подозрительная операция</span></div><button type="button" class="lx-say" data-say="şüpheli işlem" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Kartınızla gece iki kez ödeme yapılmaya çalışılmış. Şüpheli işlemlerden dolayı kart kapatıldı.</a-say></p><p class="lx-ex__ru">Ночью картой дважды пытались расплатиться. Из-за подозрительных операций карту закрыли.</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="güvenlik birimi" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">güvenlik birimi</b><span class="lx-card__ru">служба безопасности</span></div><button type="button" class="lx-say" data-say="güvenlik birimi" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Kartınız dün gece güvenlik birimimiz tarafından bloke edildi.</a-say></p><p class="lx-ex__ru">Вашу карту вчера ночью заблокировала наша служба безопасности.</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="müşteri hizmetleri" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">müşteri hizmetleri</b><span class="lx-card__ru">служба поддержки</span></div><button type="button" class="lx-say" data-say="müşteri hizmetleri" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Kartım neden bloke edildi?</a-say></p><p class="lx-ex__ru">Почему мою карту заблокировали?</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="müşteri temsilcisi" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">müşteri temsilcisi</b><span class="lx-card__ru">клиентский менеджер</span></div><button type="button" class="lx-say" data-say="müşteri temsilcisi" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Kartım neden bloke edildi?</a-say></p><p class="lx-ex__ru">Почему мою карту заблокировали?</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="iptal etmek" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">iptal etmek</b><span class="lx-card__ru">аннулировать</span></div><button type="button" class="lx-say" data-say="iptal etmek" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Kart iptal edilecek. Yeni kart için şubeye kimliğinizle gelmeniz gerekiyor.</a-say></p><p class="lx-ex__ru">Карту аннулируют. Для новой карты нужно прийти в отделение с удостоверением.</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="doğrulamak" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">doğrulamak</b><span class="lx-card__ru">подтвердить, проверить</span></div><button type="button" class="lx-say" data-say="doğrulamak" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Sistem bu belgeyi otomatik tanımıyor. Kimliğinizi başka yolla doğrulatmamız gerekiyor.</a-say></p><p class="lx-ex__ru">Система не распознаёт этот документ автоматически. Нам нужно подтвердить вашу личность другим способом.</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="kayıtlı telefon" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">kayıtlı telefon</b><span class="lx-card__ru">зарегистрированный телефон</span></div><button type="button" class="lx-say" data-say="kayıtlı telefon" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Polis tutanağı, kayıtlı telefonunuz ve imza örneğiniz yeterli olur.</a-say></p><p class="lx-ex__ru">Хватит протокола полиции, зарегистрированного телефона и образца подписи.</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="imza örneği" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">imza örneği</b><span class="lx-card__ru">образец подписи</span></div><button type="button" class="lx-say" data-say="imza örneği" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Polis tutanağı, kayıtlı telefonunuz ve imza örneğiniz yeterli olur.</a-say></p><p class="lx-ex__ru">Хватит протокола полиции, зарегистрированного телефона и образца подписи.</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="talep etmek" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">talep etmek</b><span class="lx-card__ru">просить официально, требовать</span></div><button type="button" class="lx-say" data-say="talep etmek" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Kartım neden bloke edildi?</a-say></p><p class="lx-ex__ru">Почему мою карту заблокировали?</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="bastırmak" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">bastırmak</b><span class="lx-card__ru">заказать печать</span></div><button type="button" class="lx-say" data-say="bastırmak" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Yeni kartı ne zaman bastırırsınız?</a-say></p><p class="lx-ex__ru">Когда вы закажете печать новой карты?</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+        <article class="lx-card" data-word="-dAn dolayı" data-g="0" tabindex="0">
+          <div class="lx-card__face">
+            <div class="lx-card__top"><span class="lx-ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg></span><div class="lx-card__w"><b class="lx-card__tr" lang="tr">-dAn dolayı</b><span class="lx-card__ru">по причине, из-за</span></div><button type="button" class="lx-say" data-say="-dAn dolayı" aria-label="Послушать" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button></div>
+          </div>
+          <div class="lx-card__back">
+            <div class="lx-ex"><p class="lx-ex__tr"><a-say>Kartım neden bloke edildi?</a-say></p><p class="lx-ex__ru">Почему мою карту заблокировали?</p></div>
+          </div>
+          <div class="lx-card__acts" data-ui><button type="button" class="lx-card__flip" aria-expanded="false">Пример</button><button type="button" class="lx-card__know" aria-pressed="false">Знаю</button></div>
+        </article>
+      </div>
+      <div class="lx-foot" data-ui><button type="button" class="lx-btn lx-foot__next" data-tab-go="yasiz">Дальше: Ya siz? (а у тебя)</button></div>
+  </section>
+
+  <section data-section="yasiz" data-words="66" id="p-yasiz" class="lx-panel" role="tabpanel" aria-labelledby="t-yasiz">
+      <div class="lx-ph">
+        <p class="lx-kicker"><span class="lx-kicker__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="8" r="5" /> <path d="M20 21a8 8 0 0 0-16 0" /> </svg></span><span lang="tr">Ya siz?</span></p>
+        <h2>А у тебя?</h2>
+        <p class="lx-hint">Ответь вслух, потом сравни с образцом.</p>
+      </div>
+      <div class="dy-you">
+        <p class="dy-you__q" lang="tr" data-say="Senin ülkende kartın çalınırsa bankayı nasıl ararsın?">Senin ülkende kartın çalınırsa bankayı nasıl ararsın?</p>
+        <p>Если у тебя на родине украдут карту, как ты свяжешься с банком?</p>
+        <button type="button" class="lx-btn lx-btn--ghost dy-you__btn" data-reveal aria-expanded="false">Показать образец</button>
+        <p class="dy-you__model" lang="tr" data-say="Önce uygulamadan kartımı bloke ederim, sonra bankayı arayıp kartın iptal edilmesini talep ederim." hidden>Önce uygulamadan kartımı bloke ederim, sonra bankayı arayıp kartın iptal edilmesini talep ederim.</p>
+      </div>
+      <aside class="dy-culture"><p class="dy-culture__h"><span class="dy-culture__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /> </svg></span><span>Как здесь принято</span></p><p>В банке говорят «talep ediyorum» — «прошу, требую официально». <button type="button" class="st-w" data-say="Kartımın blokesinin kaldırılmasını talep ediyorum" aria-expanded="false"><span lang="tr">Kartımın blokesinin kaldırılmasını talep ediyorum</span><span class="st-w__ru">прошу снять блокировку с карты</span></button> звучит не грубо, а по-деловому: так пишут и в заявлениях.</p></aside>
+
+      <div class="lx-foot" data-ui><button type="button" class="lx-btn lx-foot__next" data-tab-go="practice">Дальше: Alıştırma (практика)</button></div>
+  </section>
+
+  <section data-section="practice" data-words="9" id="p-practice" class="lx-panel" role="tabpanel" aria-labelledby="t-practice">
+      <div class="lx-ph">
+        <p class="lx-kicker"><span class="lx-kicker__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z" /> <path d="m2.5 21.5 1.4-1.4" /> <path d="m20.1 3.9 1.4-1.4" /> <path d="M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z" /> <path d="m9.6 14.4 4.8-4.8" /> </svg></span><span lang="tr">Alıştırma</span></p>
+        <h2>Практика</h2>
+      </div>
+      <div class="dy-task" data-kit="open"><p class="dy-rubric"><span class="dy-no" data-ui>1</span><span lang="tr">Soruları cevaplayalım.</span></p><a-exercise ref="d.b2.05.ex1" data-free></a-exercise></div>
+      <div class="dy-task" data-kit="choice"><p class="dy-rubric"><span class="dy-no" data-ui>2</span><span lang="tr">Doğru seçeneği işaretleyelim.</span></p><a-exercise ref="d.b2.05.ex2"></a-exercise></div>
+      <div class="dy-task" data-kit="dinle"><p class="dy-rubric"><span class="dy-no" data-ui>3</span><span lang="tr">Dinleyelim.</span></p><a-exercise ref="d.b2.05.ex3"></a-exercise></div>
+      <div class="lx-foot" data-ui><button type="button" class="lx-btn lx-foot__next" data-tab-go="simulator">Дальше: Simülatör (квест)</button></div>
+  </section>
+
+  <section data-section="simulator" data-words="8" id="p-simulator" class="lx-panel" role="tabpanel" aria-labelledby="t-simulator">
+      <div class="lx-ph">
+        <p class="lx-kicker"><span class="lx-kicker__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <line x1="6" x2="10" y1="11" y2="11" /> <line x1="8" x2="8" y1="9" y2="13" /> <line x1="15" x2="15.01" y1="12" y2="12" /> <line x1="18" x2="18.01" y1="10" y2="10" /> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" /> </svg></span><span lang="tr">Simülatör</span></p>
+        <h2>Сыграй сцену сам</h2>
+        <p class="lx-hint">Ты на месте героя. Ошибёшься — будет подсказка.</p>
+      </div>
+      <a-exercise ref="d.b2.05.ex4" data-sim></a-exercise>
+      <div class="lx-foot" data-ui><button type="button" class="lx-btn lx-foot__next" data-tab-go="konusma">Дальше: Konuşma (говорение)</button></div>
+  </section>
+
+  <section data-section="konusma" data-words="154" id="p-konusma" class="lx-panel" role="tabpanel" aria-labelledby="t-konusma">
+      <div class="lx-ph">
+        <p class="lx-kicker"><span class="lx-kicker__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /> </svg></span><span lang="tr">Konuşma</span></p>
+        <h2>Говорение</h2>
+        <p class="lx-hint">Закрой текст и проговори сцену за минуту.</p>
+      </div>
+      <figure class="vz vz-speak" data-viz="speak" data-sec="60">
+        <figcaption class="vz__h">Ролевая карточка <span>Müşteri hizmetleri → Banka şubesi</span></figcaption>
+        <div class="vz-speak__card">
+          <p><b>Ситуация.</b> Банкомат не выдал деньги, на горячей линии говорят о подозрительных операциях.</p>
+          <p><b>Твоя цель.</b> Объяснить, что карту украли, и договориться о проверке личности без паспорта.</p>
+        </div>
+        <ol class="vz-speak__steps"><li style="--i:0"><span class="vz-speak__n">1</span><span>Спроси, почему заблокировали карту.</span></li><li style="--i:1"><span class="vz-speak__n">2</span><span>Скажи, что операции делал не ты и карту украли.</span></li><li style="--i:2"><span class="vz-speak__n">3</span><span>В отделении объясни, почему у тебя только временный документ.</span></li><li style="--i:3"><span class="vz-speak__n">4</span><span>Спроси, что ещё нужно для проверки личности.</span></li></ol>
+        <div class="vz-speak__timer">
+          <div class="vz-speak__ring" aria-hidden="true"><svg viewBox="0 0 120 120"><circle class="vz-speak__bg" cx="60" cy="60" r="50"/><circle class="vz-speak__fg" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="100 100"/></svg><b>60</b></div>
+          <div><button type="button" class="lx-btn vz-speak__go">Начать: 60 секунд</button><p class="vz-speak__st" aria-live="polite">Нажми и говори вслух, пока идёт круг.</p></div>
+        </div>
+        <button type="button" class="lx-btn lx-btn--ghost vz-speak__show" aria-expanded="false">Показать образец диалога</button>
+        <ol class="vz-speak__model" hidden><li><b>Sen</b><span lang="tr">Kartım neden bloke edildi?</span><button type="button" class="lx-say vz-say" data-say="Kartım neden bloke edildi?" aria-label="Послушать: Kartım neden bloke edildi?" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button><small>Почему мою карту заблокировали?</small></li><li><b>Müşteri Hizmetleri</b><span lang="tr">Şüpheli işlemlerden dolayı kapatıldı.</span><button type="button" class="lx-say vz-say" data-say="Şüpheli işlemlerden dolayı kapatıldı." aria-label="Послушать: Şüpheli işlemlerden dolayı kapatıldı." data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button><small>Из-за подозрительных операций её закрыли.</small></li><li><b>Sen</b><span lang="tr">O işlemleri ben yapmadım. Kartım dün çalındı.</span><button type="button" class="lx-say vz-say" data-say="O işlemleri ben yapmadım. Kartım dün çalındı." aria-label="Послушать: O işlemleri ben yapmadım. Kartım dün çalındı." data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button><small>Эти операции делал не я. Карту вчера украли.</small></li><li><b>Temsilci Murat</b><span lang="tr">Kimlik belgenizi alabilir miyim?</span><button type="button" class="lx-say vz-say" data-say="Kimlik belgenizi alabilir miyim?" aria-label="Послушать: Kimlik belgenizi alabilir miyim?" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button><small>Можно ваше удостоверение?</small></li><li><b>Sen</b><span lang="tr">Pasaportum çalındığından dolayı sadece geçici belgem var.</span><button type="button" class="lx-say vz-say" data-say="Pasaportum çalındığından dolayı sadece geçici belgem var." aria-label="Послушать: Pasaportum çalındığından dolayı sadece geçici belgem var." data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button><small>Поскольку паспорт украли, у меня только временный документ.</small></li><li><b>Sen</b><span lang="tr">Kimliğimi doğrulamak için başka ne gerekiyor?</span><button type="button" class="lx-say vz-say" data-say="Kimliğimi doğrulamak için başka ne gerekiyor?" aria-label="Послушать: Kimliğimi doğrulamak için başka ne gerekiyor?" data-ui><span class="lx-say__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /> </svg></span></button><small>Что ещё нужно, чтобы подтвердить мою личность?</small></li></ol>
+      </figure>
+      <div class="lx-foot" data-ui><button type="button" class="lx-btn lx-foot__next" data-tab-go="check">Дальше: Sınav (тест)</button></div>
+  </section>
+
+  <section data-section="check" data-words="11" id="p-check" class="lx-panel" role="tabpanel" aria-labelledby="t-check">
+      <div class="lx-ph">
+        <p class="lx-kicker"><span class="lx-kicker__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21.801 10A10 10 0 1 1 17 3.335" /> <path d="m9 11 3 3L22 4" /> </svg></span><span lang="tr">Sınav</span></p>
+        <h2>Тест</h2>
+        <p>Вопросы по фразам и словам дня. Нужно 80%, чтобы урок засчитался.</p>
+      </div>
+      <a-quiz ref="d.b2.05.check1"></a-quiz>
+      <div class="lx-res" data-ui hidden></div>
+      <div class="lx-foot" data-ui><button type="button" class="lx-btn lx-foot__next" data-tab-go="cheat">Дальше: Özet (итог)</button></div>
+  </section>
+
+  <section data-section="cheat" data-words="114" id="p-cheat" class="lx-panel" role="tabpanel" aria-labelledby="t-cheat">
+      <div class="lx-ph">
+        <p class="lx-kicker"><span class="lx-kicker__ico"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" /> <path d="M2 6h4" /> <path d="M2 10h4" /> <path d="M2 14h4" /> <path d="M2 18h4" /> <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /> </svg></span><span lang="tr">Özet</span></p>
+        <h2>Шпаргалка дня</h2>
+        <div class="lx-cheat__ctrl" data-ui><label class="lx-switch"><input type="checkbox" data-hide-ru> Скрыть перевод</label></div>
+      </div>
+      <figure class="vz vz-tasks" data-viz="tasks">
+          <figcaption class="vz__h">Четыре шага в банке <span>отмечай, что уже умеешь сказать</span></figcaption>
+          <div class="vz-tasks__body">
+            <div class="vz-tasks__ring" role="img" aria-label="Готово 0 из 4"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="vz-tasks__bg" cx="60" cy="60" r="50"/><circle class="vz-tasks__fg" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="0 100"/></svg><span><b>0</b>из 4</span></div>
+            <ul class="vz-tasks__l"><li><label class="vz-tasks__i"><input type="checkbox" class="vz-tasks__cb"><span class="vz-tasks__box" aria-hidden="true"></span><span class="vz-tasks__w"><b lang="tr">Kartım neden bloke edildi?</b><small>выяснить причину</small></span></label></li><li><label class="vz-tasks__i"><input type="checkbox" class="vz-tasks__cb"><span class="vz-tasks__box" aria-hidden="true"></span><span class="vz-tasks__w"><b lang="tr">O işlemleri ben yapmadım.</b><small>отказаться от операций</small></span></label></li><li><label class="vz-tasks__i"><input type="checkbox" class="vz-tasks__cb"><span class="vz-tasks__box" aria-hidden="true"></span><span class="vz-tasks__w"><b lang="tr">Pasaportum çalındığından dolayı geçici belgem var.</b><small>объяснить документ</small></span></label></li><li><label class="vz-tasks__i"><input type="checkbox" class="vz-tasks__cb"><span class="vz-tasks__box" aria-hidden="true"></span><span class="vz-tasks__w"><b lang="tr">Kimliğimi doğrulamak için başka ne gerekiyor?</b><small>пройти проверку</small></span></label></li></ul>
+          </div>
+        </figure>
+      <table class="lx-table"><tbody>
+        <tr><td lang="tr" data-say="Kartım neden bloke edildi?">Kartım neden bloke edildi?</td><td>Почему мою карту заблокировали?</td></tr>
+        <tr><td lang="tr" data-say="O işlemleri ben yapmadım. Kartım çalındı.">O işlemleri ben yapmadım. Kartım çalındı.</td><td>Эти операции делал не я. Карту украли.</td></tr>
+        <tr><td lang="tr" data-say="Pasaportum çalındığından dolayı geçici belgem var.">Pasaportum çalındığından dolayı geçici belgem var.</td><td>Поскольку паспорт украли, у меня временный документ.</td></tr>
+        <tr><td lang="tr" data-say="Kimliğimi doğrulamak için başka ne gerekiyor?">Kimliğimi doğrulamak için başka ne gerekiyor?</td><td>Что ещё нужно, чтобы подтвердить мою личность?</td></tr>
+        <tr><td lang="tr" data-say="Kartımın blokesinin kaldırılmasını talep ediyorum.">Kartımın blokesinin kaldırılmasını talep ediyorum.</td><td>Прошу снять блокировку с моей карты.</td></tr>
+        <tr><td lang="tr" data-say="Yeni kartı ne zaman bastırırsınız?">Yeni kartı ne zaman bastırırsınız?</td><td>Когда вы закажете новую карту?</td></tr>
+        <tr><td lang="tr" data-say="bloke etmek">bloke etmek</td><td>заблокировать</td></tr>
+        <tr><td lang="tr" data-say="şüpheli işlem">şüpheli işlem</td><td>подозрительная операция</td></tr>
+        <tr><td lang="tr" data-say="güvenlik birimi">güvenlik birimi</td><td>служба безопасности</td></tr>
+        <tr><td lang="tr" data-say="müşteri hizmetleri">müşteri hizmetleri</td><td>служба поддержки</td></tr>
+        <tr><td lang="tr" data-say="müşteri temsilcisi">müşteri temsilcisi</td><td>клиентский менеджер</td></tr>
+        <tr><td lang="tr" data-say="iptal etmek">iptal etmek</td><td>аннулировать</td></tr>
+        <tr><td lang="tr" data-say="doğrulamak">doğrulamak</td><td>подтвердить, проверить</td></tr>
+        <tr><td lang="tr" data-say="kayıtlı telefon">kayıtlı telefon</td><td>зарегистрированный телефон</td></tr>
+        <tr><td lang="tr" data-say="imza örneği">imza örneği</td><td>образец подписи</td></tr>
+        <tr><td lang="tr" data-say="talep etmek">talep etmek</td><td>просить официально, требовать</td></tr>
+        <tr><td lang="tr" data-say="bastırmak">bastırmak</td><td>заказать печать</td></tr>
+        <tr><td lang="tr" data-say="-dAn dolayı">-dAn dolayı</td><td>по причине, из-за</td></tr>
+      </tbody></table>
+      <a class="lx-next" href="lesson-2.html">Часть 2 →</a>
+  </section>
+</main>
+
+<template data-achievement data-title="День 5 пройден" data-text="Карта заблокирована. Я могу объяснить ситуацию и цель в официальном регистре и добиться решения.">
+  <svg class="lx-stamp" viewBox="0 0 160 160" aria-hidden="true">
+    <defs><path id="lx-ring" d="M80 80m-57 0a57 57 0 1 1 114 0a57 57 0 1 1-114 0"/></defs>
+    <circle cx="80" cy="80" r="74" fill="var(--lx-paper)" stroke="var(--lx-accent)" stroke-width="5"/>
+    <circle cx="80" cy="80" r="45" fill="none" stroke="var(--lx-accent)" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text font-size="12.5" font-weight="800" letter-spacing="2.6" fill="var(--lx-accent)"><textPath href="#lx-ring">ANKARA · B2 · ANKARA · B2 · </textPath></text>
+    <text class="lx-stamp__n" x="80" y="88" text-anchor="middle" font-size="38" font-weight="900" fill="var(--lx-accent)">5</text>
+    <text x="80" y="106" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="2" fill="var(--lx-ink)">GÜN</text>
+  </svg>
+</template>
+
+<script src="../kit/v1/gsap.min.js"></script>
+<script type="module" src="../kit/v1/kit.js"></script>
+<script src="../kit/v1/tracker.js" defer></script>
+<script src="../kit/v1/lexicon.js" defer></script>
+<script src="../kit/v1/day.js" defer></script>
+<script>
+(() => {
+  // сцены: «Сцена N →» и остановки маршрута открывают вкладку Diyalog на нужной сцене
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const toPanel = () => {
+    const p = document.getElementById('p-diyalog');
+    if (p) window.scrollTo({ top: p.getBoundingClientRect().top + scrollY - 70, behavior: RM ? 'auto' : 'smooth' });
+  };
+  const scene = (i) => {
+    const t = document.getElementById('t-diyalog');
+    if (t && t.getAttribute('aria-selected') !== 'true') t.click();
+    setTimeout(() => { const b = document.querySelector('[data-dlg="' + i + '"]'); if (b) b.click(); toPanel(); }, 60);
+  };
+  document.querySelectorAll('[data-dlg-go]').forEach((b) => b.addEventListener('click', () => scene(Number(b.dataset.dlgGo))));
+  document.querySelectorAll('.vz-route [data-route]').forEach((a) => a.addEventListener('click', (e) => {
+    e.preventDefault();
+    scene(Number(a.dataset.route.replace('ch-', '')) - 1);
+  }));
+  // кликабельное слово: перевод раскрывается по нажатию (звук даёт kit по data-say)
+  document.querySelectorAll('.st-w').forEach((w) => w.addEventListener('click', () => w.setAttribute('aria-expanded', String(w.getAttribute('aria-expanded') !== 'true'))));
+  if (RM || !window.gsap) return;
+  const q = (c) => document.querySelectorAll('.lx-scene .' + c);
+  gsap.from(q('an-drive'), { x: -380, duration: 2.2, ease: 'power3.out', delay: 0.2 });
+  gsap.from(q('an-sun'), { y: 40, opacity: 0, duration: 1.6, ease: 'power2.out' });
+  gsap.from(q('an-pop'), { y: 18, opacity: 0, duration: 0.7, ease: 'back.out(2)', stagger: 0.15, delay: 1.2 });
+  gsap.to(q('an-bob'), { y: -4, duration: 1.4, ease: 'sine.inOut', yoyo: true, repeat: -1, stagger: 0.4 });
+  gsap.to(q('an-drift'), { x: 24, duration: 9, ease: 'sine.inOut', yoyo: true, repeat: -1 });
+})();
+</script>
+<script>
+// Поведение визуализаций дня (вставляется в страницу инлайном, как design.js у дней A1).
+(() => {
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = (r, s) => r.querySelector(s), $$ = (r, s) => [...r.querySelectorAll(s)];
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const speak = (tr) => { try { const u = new SpeechSynthesisUtterance(tr); u.lang = 'tr-TR'; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} };
+
+  // появление при прокрутке: блок получает is-in один раз
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { threshold: 0.35 });
+  $$(document, '.vz').forEach((el) => (RM ? el.classList.add('is-in') : io.observe(el)));
+
+  // маршрут дня: текущая глава подсвечивается, полоса прогресса растёт
+  const route = $(document, '.vz-route');
+  if (route) {
+    const links = $$(route, '[data-route]');
+    const bar = $(route, '.vz-route__bar');
+    const seen = new Set();
+    const ro = new IntersectionObserver((es) => {
+      es.forEach((e) => { if (e.isIntersecting) seen.add(e.target.id); });
+      let cur = -1;
+      links.forEach((a, i) => { const on = seen.has(a.dataset.route); a.classList.toggle('is-done', on); if (on) cur = i; });
+      links.forEach((a, i) => a.toggleAttribute('aria-current', i === cur));
+      if (bar) bar.style.setProperty('--p', links.length > 1 ? Math.max(0, cur) / (links.length - 1) : 1);
+    }, { rootMargin: '0px 0px -55% 0px' });
+    links.forEach((a) => { const ch = document.getElementById(a.dataset.route); if (ch) ro.observe(ch); });
+  }
+
+  // схема города: точка → подпись внизу
+  $$(document, '[data-viz="map"]').forEach((fig) => {
+    const pts = JSON.parse(fig.dataset.points);
+    const info = $(fig, '.vz-map__info');
+    const pick = (g) => {
+      const p = pts[g.dataset.pt];
+      $$(fig, '.vz-map__pt').forEach((x) => x.classList.toggle('is-on', x === g));
+      info.innerHTML = `<b lang="tr">${esc(p.tr)}</b><span>${esc(p.note || p.ru)}</span>`;
+      speak(p.tr);
+    };
+    $$(fig, '.vz-map__pt').forEach((g) => {
+      g.addEventListener('click', () => pick(g));
+      g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(g); } });
+    });
+  });
+
+  // разбор слова: части загораются по очереди, под ними — смысл
+  $$(document, '[data-viz="anat"]').forEach((fig) => {
+    const parts = JSON.parse(fig.dataset.parts);
+    const info = $(fig, '.vz-anat__info');
+    const btns = $$(fig, '.vz-anat__p');
+    btns.forEach((b, i) => b.addEventListener('click', () => {
+      btns.forEach((x, k) => { x.classList.toggle('is-lit', k <= i); x.setAttribute('aria-pressed', k === i); });
+      const built = parts.slice(0, i + 1).map((x) => x.p).join('');
+      info.innerHTML = `<b lang="tr">${esc(built)}</b> · <i>${esc(parts[i].p)}</i> — ${esc(parts[i].ru)}`;
+    }));
+  });
+
+  // шкала: цифра → фраза, перевод, пояснение
+  $$(document, '[data-viz="scale"]').forEach((fig) => {
+    const items = JSON.parse(fig.dataset.items);
+    const card = $(fig, '.vz-scale__card'), fill = $(fig, '.vz-scale__fill');
+    $$(fig, '.vz-scale__m').forEach((m, i) => m.addEventListener('click', () => {
+      const it = items[i];
+      $$(fig, '.vz-scale__m').forEach((x) => x.setAttribute('aria-pressed', x === m));
+      fill.style.setProperty('--x', it.pos + '%');
+      $(card, '.vz-scale__tr b').textContent = it.tr;
+      $(card, '.vz-scale__tr b').dataset.say = it.tr;
+      $(card, '.vz-say').dataset.say = it.tr;
+      $(card, '.vz-scale__ru').textContent = it.ru;
+      $(card, '.vz-scale__note').textContent = it.note || '';
+      speak(it.tr);
+    }));
+  });
+
+  // столбики: нажатие показывает пояснение
+  $$(document, '[data-viz="bars"]').forEach((fig) => {
+    const note = $(fig, '.vz-bars__note');
+    $$(fig, '.vz-bars__track').forEach((t) => t.addEventListener('click', () => {
+      $$(fig, '.vz-bars__i').forEach((li) => li.classList.toggle('is-on', li.contains(t)));
+      note.textContent = t.dataset.note;
+    }));
+  });
+
+  // чек-лист: кольцо заполняется
+  $$(document, '[data-viz="tasks"]').forEach((fig) => {
+    const cbs = $$(fig, '.vz-tasks__cb');
+    const fg = $(fig, '.vz-tasks__fg'), num = $(fig, '.vz-tasks__ring b'), ring = $(fig, '.vz-tasks__ring');
+    const upd = () => {
+      const k = cbs.filter((c) => c.checked).length, p = Math.round((k / cbs.length) * 100);
+      fg.setAttribute('stroke-dasharray', `${p} 100`);
+      num.textContent = k;
+      ring.setAttribute('aria-label', `Готово ${k} из ${cbs.length}`);
+      fig.classList.toggle('is-full', k === cbs.length);
+    };
+    cbs.forEach((c) => c.addEventListener('change', () => { upd(); if (c.checked) speak(c.closest('label').querySelector('b').textContent); }));
+  });
+
+  // пары суффиксов: переключатель формы
+  $$(document, '[data-viz="pairs"]').forEach((fig) => {
+    $$(fig, '[data-mode]').forEach((b) => b.addEventListener('click', () => {
+      const m = b.dataset.mode;
+      $$(fig, '[data-mode]').forEach((x) => x.setAttribute('aria-pressed', x === b));
+      fig.classList.toggle('is-b', m === 'b');
+      $$(fig, '[data-a]').forEach((el) => { el.textContent = el.dataset[m]; });
+    }));
+  });
+
+  // пошаговая диаграмма: «Дальше»/«Назад» и клик по номеру шага
+  $$(document, '[data-viz="steps"]').forEach((fig) => {
+    const items = $$(fig, '.vz-steps__i'), pos = $(fig, '.vz-steps__pos');
+    const prev = $(fig, '[data-step="-1"]'), next = $(fig, '[data-step="1"]');
+    let cur = 0;
+    const go = (i, say = true) => {
+      cur = Math.max(0, Math.min(items.length - 1, i));
+      items.forEach((li, k) => {
+        if (k === cur) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current');
+        li.classList.toggle('is-past', k < cur);
+      });
+      pos.textContent = `Шаг ${cur + 1} из ${items.length}`;
+      prev.disabled = cur === 0;
+      next.disabled = cur === items.length - 1;
+      if (say) speak($(items[cur], '.vz-steps__tr').dataset.say);
+    };
+    prev.addEventListener('click', () => go(cur - 1));
+    next.addEventListener('click', () => go(cur + 1));
+    items.forEach((li, k) => $(li, '.vz-steps__n').addEventListener('click', () => go(k)));
+    fig.classList.add('is-js');
+    go(0, false);
+  });
+
+  // дерево выбора: вопрос → вариант → … → готовая фраза
+  $$(document, '[data-viz="flow"]').forEach((fig) => {
+    const nodes = JSON.parse(fig.dataset.nodes), icon = fig.dataset.sayIcon;
+    const path = $(fig, '.vz-flow__path'), stage = $(fig, '.vz-flow__stage');
+    const trail = [];
+    const show = (id, say) => {
+      const n = nodes[id];
+      path.innerHTML = trail.map((t, i) => `<li style="--i:${i}"><span>${esc(t.q)}</span><b>${esc(t.a)}</b></li>`).join('');
+      if (n.tr) {
+        stage.innerHTML = `<div class="vz-flow__res"><p class="vz-flow__k">Твоя фраза</p><p class="vz-flow__tr"><b lang="tr" data-say="${esc(n.tr)}">${esc(n.tr)}</b><button type="button" class="lx-say vz-say" data-say="${esc(n.tr)}" aria-label="Послушать"><span class="lx-say__ico">${icon}</span></button></p><p>${esc(n.ru)}</p><p class="vz-flow__note">${esc(n.note || '')}</p><button type="button" class="lx-btn lx-btn--ghost vz-flow__again">Пройти заново</button></div>`;
+        $(stage, '.vz-flow__again').addEventListener('click', () => { trail.length = 0; show(fig.dataset.start); });
+        if (say) speak(n.tr);
+      } else {
+        stage.innerHTML = `<p class="vz-flow__q">${esc(n.q)}</p><div class="vz-flow__opts">${n.opts.map((o) => `<button type="button" class="vz-flow__o" data-to="${esc(o.to)}">${esc(o.label)}</button>`).join('')}</div>`;
+        $$(stage, '.vz-flow__o').forEach((b) => b.addEventListener('click', () => { trail.push({ q: n.q, a: b.textContent }); show(b.dataset.to, true); }));
+      }
+    };
+    fig.classList.add('is-js');
+    show(fig.dataset.start, false);
+  });
+
+  // карточка говорения: таймер-кольцо и образец диалога
+  $$(document, '[data-viz="speak"]').forEach((fig) => {
+    const total = Number(fig.dataset.sec);
+    const fg = $(fig, '.vz-speak__fg'), num = $(fig, '.vz-speak__ring b'), st = $(fig, '.vz-speak__st'), go = $(fig, '.vz-speak__go');
+    let t = null;
+    const label = (w) => `${w}: ${total} секунд`;
+    go.addEventListener('click', () => {
+      if (t) { clearInterval(t); t = null; go.textContent = label('Начать'); st.textContent = 'Остановлено. Можно начать ещё раз.'; return; }
+      let left = total;
+      go.textContent = 'Стоп';
+      st.textContent = 'Говори! Иди по шагам карточки.';
+      const tick = () => { num.textContent = left; fg.setAttribute('stroke-dasharray', `${(left / total) * 100} 100`); };
+      tick();
+      t = setInterval(() => {
+        left -= 1; tick();
+        if (left <= 0) { clearInterval(t); t = null; go.textContent = label('Ещё раз'); st.textContent = 'Время! Сравни себя с образцом ниже.'; }
+      }, 1000);
+    });
+    const show = $(fig, '.vz-speak__show'), model = $(fig, '.vz-speak__model');
+    show.addEventListener('click', () => {
+      model.hidden = !model.hidden;
+      show.setAttribute('aria-expanded', String(!model.hidden));
+      show.textContent = model.hidden ? 'Показать образец диалога' : 'Скрыть образец';
+    });
+  });
+})();
+</script>
+</body>
+</html>
