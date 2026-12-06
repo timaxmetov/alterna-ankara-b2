@@ -83,7 +83,7 @@ function bars(v) {
   const rows = v.items.map(([lab, val, note], i) =>
     `<li class="vz-bars__i" style="--i:${i}"><span class="vz-bars__lab">${esc(lab)}</span><button type="button" class="vz-bars__track" data-note="${esc(note || '')}" aria-label="${esc(lab)}: ${val} ${esc(v.unit)}"><span class="vz-bars__bar" style="--v:${(val / max).toFixed(3)}"></span></button><span class="vz-bars__val">${val} ${esc(v.unit)}</span></li>`).join('');
   return `<figure class="vz vz-bars" data-viz="bars">
-          <figcaption class="vz__h">${esc(v.title)} <span>всего ${total} ${esc(v.unit)} · нажми на столбик</span></figcaption>
+          <figcaption class="vz__h">${esc(v.title)} <span>${v.total === false ? '' : `всего ${total} ${esc(v.unit)} · `}нажми на столбик</span></figcaption>
           <ul class="vz-bars__l">${rows}</ul>
           <p class="vz-bars__note" aria-live="polite">${esc(v.hint || '')}</p>
         </figure>`;

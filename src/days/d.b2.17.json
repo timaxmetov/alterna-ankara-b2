@@ -1,0 +1,1318 @@
+{
+  "id": "d.b2.17",
+  "day": 17,
+  "title_ru": "Приём: взять слово и не потерять",
+  "title_tr": "Görüşmede söz almak",
+  "place_ru": "Собрание жильцов в Айранджи",
+  "place_tr": "Apartman toplantısı, Ayrancı",
+  "can_do": "Я могу вступать в разговор, перебивать вежливо и подводить итог.",
+  "design": {
+    "name": "b2-toplanti",
+    "accent": "#4a5f27"
+  },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Первая неделя в новом доме — и сразу собрание жильцов: девять человек, 45 минут, три вопроса. Третий — твой: датчики протечки. После потопа ты знаешь, зачем они нужны. Осталось вклиниться в разговор, где все говорят одновременно.",
+      "can_do": "Я могу вежливо вступить в обсуждение и перебить, не обидев.",
+      "opener": {
+        "skills": [
+          "Попросить слово",
+          "Вежливо перебить",
+          "Спорить о применении правила"
+        ],
+        "grammar": [
+          "просьба: ekleyebilir miyim",
+          "-mAsInA rağmen",
+          "sanki: будто"
+        ],
+        "words": [
+          "собрание и повестка",
+          "слово и очередь",
+          "довод и возражение"
+        ]
+      },
+      "prep": {
+        "q": "Что обсуждают на собрании жильцов? Нажми на знакомые слова.",
+        "chips": [
+          "aidat",
+          "asansör",
+          "yönetici",
+          "kapıcı",
+          "su",
+          "masraf"
+        ]
+      },
+      "culture": "На турецком собрании говорят одновременно — это не грубость, а темп. Ждать паузы бесполезно: её не будет. Слово берут готовыми фразами: [[Bir şey ekleyebilir miyim?|можно я добавлю?]], [[Sözünüzü kesiyorum ama…|простите, что перебиваю, но…]]",
+      "chapters": [
+        {
+          "time": "19:00 · Toplantı",
+          "title": "Девять человек, три вопроса",
+          "caption": "Подвал дома, длинный стол, чай в стаканчиках. Управляющий Халил-бей открывает собрание.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Yönetici Halil Bey",
+                "ava": "HB",
+                "tr": "Gündemimizde üç madde var: aidat artışı, asansör tamiri ve su sızıntısı sensörleri.",
+                "ru": "У нас в повестке три пункта: повышение взносов, ремонт лифта и датчики протечки."
+              }
+            },
+            {
+              "b": {
+                "who": "Komşu Erdal",
+                "ava": "KE",
+                "tr": "Aidat zaten yüksek! Geçen yıl da arttı, kimse bize sormadı…",
+                "ru": "Взносы и так высокие! В прошлом году тоже подняли, никто нас не спрашивал…"
+              }
+            },
+            {
+              "choice": {
+                "q": "Ты хочешь сказать, что новый жилец платит с этого месяца. Как вступить?",
+                "opts": [
+                  {
+                    "tr": "Pardon, bir şey ekleyebilir miyim? Ben yeni kiracıyım; aidatın bu aydan itibaren mi değiştiğini sormak istiyorum.",
+                    "ru": "Простите, можно я добавлю? Я новый жилец; хочу спросить, меняются ли взносы с этого месяца.",
+                    "ok": true,
+                    "then": "Халил-бей поднимает руку, Эрдаль замолкает: «Buyurun.» Ты представился и задал короткий вопрос — так в разговор входят новички."
+                  },
+                  {
+                    "tr": "Herkes bir sussun!",
+                    "ru": "Все замолчите!",
+                    "ok": false,
+                    "then": "Новичку такое не простят. Возьми слово готовой фразой: *bir şey ekleyebilir miyim?* — и представься."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "45 минут собрания",
+                "unit": "мин",
+                "hint": "Твой вопрос — последний и самый короткий. Значит, говорить нужно сжато.",
+                "items": [
+                  [
+                    "Взносы",
+                    20,
+                    "Все спорят, все говорят."
+                  ],
+                  [
+                    "Лифт",
+                    15,
+                    "Смета и подрядчик."
+                  ],
+                  [
+                    "Датчики протечки",
+                    10,
+                    "Твой пункт."
+                  ]
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "взять слово",
+                "text": "[[ekleyebilir miyim|можно мне добавить]] — *-Abil + mI + lIm*: просьба о себе. Добавь, кто ты и о чём: *ben yeni kiracıyım; … sormak istiyorum*.",
+                "ex": [
+                  [
+                    "Bir şey ekleyebilir miyim?",
+                    "Можно я добавлю?"
+                  ],
+                  [
+                    "Kısa bir soru sorabilir miyim?",
+                    "Можно короткий вопрос?"
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Gündem* — повестка дня (и «новости дня»). *Gündemde üç madde var* — в повестке три пункта."
+            }
+          ]
+        },
+        {
+          "time": "19:20 · Asansör",
+          "title": "Вежливо перебить",
+          "caption": "Нермин-ханым с пятого этажа рассказывает историю лифта с 1998 года.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Nermin Hanım",
+                "ava": "NH",
+                "tr": "…ve o zaman asansörü yapan usta da demişti ki, bu motor yirmi yıl gider…",
+                "ru": "…и тогда мастер, который ставил лифт, сказал: этот мотор прослужит двадцать лет…"
+              }
+            },
+            {
+              "b": {
+                "who": "Yönetici Halil Bey",
+                "ava": "HB",
+                "tr": "Nermin Hanım, sağ olun… Zamanımız daralıyor.",
+                "ru": "Нермин-ханым, спасибо… Время поджимает."
+              }
+            },
+            {
+              "choice": {
+                "q": "Тебе важно спросить, войдёт ли ремонт лифта во взносы. Как перебить?",
+                "opts": [
+                  {
+                    "tr": "Sözünüzü kesiyorum, kusura bakmayın Nermin Hanım. Kısa bir sorum var: tamir masrafı aidata mı eklenecek?",
+                    "ru": "Простите, что перебиваю, Нермин-ханым. У меня короткий вопрос: расходы на ремонт добавят ко взносам?",
+                    "ok": true,
+                    "then": "Нермин-ханым улыбается: «Tabii, tabii, sorun.» Извинение по имени и слово «коротко» — и перебивание звучит как уважение к времени всех."
+                  },
+                  {
+                    "tr": "Bunlar önemli değil, asıl soru şu…",
+                    "ru": "Это неважно, главный вопрос вот в чём…",
+                    "ok": false,
+                    "then": "Назвать рассказ пожилой соседки «неважным» — обидеть её при всех. Извинись и назови её: *sözünüzü kesiyorum, kusura bakmayın Nermin Hanım*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Как перебить",
+                "left": "грубо",
+                "right": "вежливо",
+                "items": [
+                  {
+                    "tr": "Bir dakika ya!",
+                    "ru": "Да подождите!",
+                    "pos": 5,
+                    "note": "Резко."
+                  },
+                  {
+                    "tr": "Ama…",
+                    "ru": "Но…",
+                    "pos": 30,
+                    "note": "Перебил без извинения."
+                  },
+                  {
+                    "tr": "Pardon, bir şey sorabilir miyim?",
+                    "ru": "Простите, можно спросить?",
+                    "pos": 64,
+                    "note": "Вежливо."
+                  },
+                  {
+                    "tr": "Sözünüzü kesiyorum, kusura bakmayın; kısa bir sorum var.",
+                    "ru": "Простите, что перебиваю; у меня короткий вопрос.",
+                    "pos": 96,
+                    "note": "Извинение и обещание быть кратким."
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "простите, что перебиваю",
+                "text": "[[Sözünüzü kesiyorum|я перебиваю вас]] — честно назвать, что делаешь, уже вежливо. *Kusura bakmayın* — «не обессудьте».",
+                "ex": [
+                  [
+                    "Sözünüzü kesiyorum ama çok kısa bir şey söyleyeceğim.",
+                    "Перебиваю, но скажу очень коротко."
+                  ],
+                  [
+                    "Kusura bakmayın, bir sorum olacak.",
+                    "Простите, у меня будет вопрос."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "Пожилых соседей в Турции называют по имени + *Hanım* / *Bey* или *teyze* / *amca* («тётя», «дядя»). На собрании — *Nermin Hanım*."
+            }
+          ]
+        },
+        {
+          "time": "19:35 · Sensör",
+          "title": "Твой пункт",
+          "caption": "Халил-бей: «Son madde: su sensörleri. Yeni komşumuz önerdi.»",
+          "blocks": [
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Geçen ay eski evimde üst kattan su bastı; eşyalarım zarar gördü. Merdiven altına ve her daireye birer sensör öneriyorum.",
+                "ru": "В прошлом месяце в моей старой квартире нас залило сверху; вещи пострадали. Предлагаю по датчику под лестницей и в каждой квартире."
+              }
+            },
+            {
+              "b": {
+                "who": "Komşu Erdal",
+                "ava": "KE",
+                "tr": "Yönetim planında böyle bir masraf yok. Kurala aykırı.",
+                "ru": "В уставе дома таких расходов нет. Это против правил."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как ответить?",
+                "opts": [
+                  {
+                    "tr": "Yönetim planı ortak alanların korunmasını öngörüyor. Sensör de bu korumanın bir parçası. Masraflı olmasına rağmen bir su baskınından çok daha ucuz.",
+                    "ru": "Устав предусматривает защиту общих помещений. Датчик — часть этой защиты. Хоть он и стоит денег, это гораздо дешевле потопа.",
+                    "ok": true,
+                    "then": "Эрдаль задумывается. Ты не спорил с уставом — ты показал, как его применить. Плюс *rağmen*: признал цену и перевесил её."
+                  },
+                  {
+                    "tr": "Yönetim planı eski, değiştirelim.",
+                    "ru": "Устав устарел, давайте его менять.",
+                    "ok": false,
+                    "then": "Менять устав — долго и бесполезно. Спорь о применении: *yönetim planı ortak alanların korunmasını öngörüyor; sensör de bunun parçası*."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Датчики против потопа",
+                "unit": "TL",
+                "hint": "Девять датчиков стоят меньше пятой части одного потопа.",
+                "items": [
+                  [
+                    "Девять датчиков",
+                    1800,
+                    "200 лир за штуку."
+                  ],
+                  [
+                    "Ущерб от одного потопа",
+                    9500,
+                    "Как у тебя в старой квартире."
+                  ]
+                ],
+                "total": false
+              }
+            },
+            {
+              "note": {
+                "h": "хоть и: -mAsInA rağmen",
+                "text": "[[masraflı olmasına rağmen|хоть это и стоит денег]] — признай довод противника и сразу перевесь его.",
+                "ex": [
+                  [
+                    "Masraflı olmasına rağmen çok daha ucuz.",
+                    "Хоть и стоит денег, гораздо дешевле."
+                  ],
+                  [
+                    "Kuralda yazmamasına rağmen kuralın amacına uygun.",
+                    "Хоть в правилах этого нет, это соответствует их цели."
+                  ]
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "öngörüyor",
+                "ru": "предусматривает",
+                "parts": [
+                  [
+                    "ön",
+                    "перед",
+                    "приставка-корень"
+                  ],
+                  [
+                    "gör",
+                    "видеть",
+                    "корень"
+                  ],
+                  [
+                    "üyor",
+                    "сейчас / вообще",
+                    "настоящее"
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "end": "Три раза взято слово: вопрос новичка, вежливое перебивание, свой пункт с доводом о применении устава. Во второй части — удержать слово и подвести итог перед голосованием.",
+      "goals": [
+        [
+          "Pardon, bir şey ekleyebilir miyim?",
+          "Простите, можно я добавлю?"
+        ],
+        [
+          "Ben yeni kiracıyım; … sormak istiyorum.",
+          "Я новый жилец; хочу спросить…"
+        ],
+        [
+          "Sözünüzü kesiyorum, kusura bakmayın.",
+          "Простите, что перебиваю."
+        ],
+        [
+          "Kısa bir sorum var.",
+          "У меня короткий вопрос."
+        ],
+        [
+          "Yönetim planı ortak alanların korunmasını öngörüyor.",
+          "Устав предусматривает защиту общих помещений."
+        ],
+        [
+          "Masraflı olmasına rağmen çok daha ucuz.",
+          "Хоть и стоит денег, это гораздо дешевле."
+        ]
+      ],
+      "words": [
+        [
+          "toplantı",
+          "собрание"
+        ],
+        [
+          "gündem",
+          "повестка дня"
+        ],
+        [
+          "aidat",
+          "взнос (за дом)"
+        ],
+        [
+          "yönetici",
+          "управляющий"
+        ],
+        [
+          "kiracı",
+          "жилец, арендатор"
+        ],
+        [
+          "söz almak",
+          "взять слово"
+        ],
+        [
+          "sözünü kesmek",
+          "перебить"
+        ],
+        [
+          "kusura bakmayın",
+          "простите, не обессудьте"
+        ],
+        [
+          "yönetim planı",
+          "устав дома"
+        ],
+        [
+          "ortak alan",
+          "общее помещение"
+        ],
+        [
+          "öngörmek",
+          "предусматривать"
+        ],
+        [
+          "aykırı",
+          "противоречащий"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Bir toplantıda söz almakta zorlanır mısın?",
+        "ru": "Тебе трудно взять слово на собрании?",
+        "model": "Eskiden zorlanırdım. Artık hazır cümlelerim var: «Bir şey ekleyebilir miyim?» diyorum ve kısa konuşuyorum."
+      },
+      "grammar": {
+        "title": "Ходы, чтобы войти в разговор",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "От молчания к слову",
+            "steps": [
+              {
+                "label": "Сигнал",
+                "tr": "Pardon…",
+                "hl": "Pardon",
+                "ru": "Простите…",
+                "note": "Привлечь внимание."
+              },
+              {
+                "label": "Просьба",
+                "tr": "Pardon, bir şey ekleyebilir miyim?",
+                "hl": "ekleyebilir miyim",
+                "ru": "Простите, можно я добавлю?",
+                "note": "-Abil + mI: о себе."
+              },
+              {
+                "label": "Кто ты",
+                "tr": "Ben yeni kiracıyım.",
+                "hl": "yeni kiracıyım",
+                "ru": "Я новый жилец.",
+                "note": "Новичку — представиться."
+              },
+              {
+                "label": "Суть",
+                "tr": "Aidatın bu aydan itibaren mi değiştiğini sormak istiyorum.",
+                "hl": "sormak istiyorum",
+                "ru": "Хочу спросить, меняются ли взносы с этого месяца.",
+                "note": "Одна мысль, коротко."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Как войти в разговор?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Что сейчас происходит?",
+                "opts": [
+                  {
+                    "label": "Общий шум",
+                    "to": "ekle"
+                  },
+                  {
+                    "label": "Кто-то говорит долго",
+                    "to": "kes"
+                  },
+                  {
+                    "label": "Председатель ведёт",
+                    "to": "soz"
+                  },
+                  {
+                    "label": "Тебя перебили",
+                    "to": "bitir"
+                  }
+                ]
+              },
+              "ekle": {
+                "tr": "Bir şey ekleyebilir miyim?",
+                "ru": "Можно я добавлю?",
+                "note": "Просьба о себе."
+              },
+              "kes": {
+                "tr": "Sözünüzü kesiyorum, kusura bakmayın.",
+                "ru": "Простите, что перебиваю.",
+                "note": "Назови и извинись."
+              },
+              "soz": {
+                "tr": "Söz alabilir miyim?",
+                "ru": "Можно мне слово?",
+                "note": "Через председателя."
+              },
+              "bitir": {
+                "tr": "Bir saniye, cümlemi bitireyim.",
+                "ru": "Секунду, дайте закончить.",
+                "note": "Удержать слово."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Apartman toplantısı",
+        "seconds": 60,
+        "situation": "Все спорят о взносах, а Нермин-ханым рассказывает про лифт.",
+        "goal": "Дважды взять слово: вопрос о взносах и вежливое перебивание.",
+        "steps": [
+          "Попроси слово и представься.",
+          "Задай вопрос о взносах.",
+          "Вежливо перебей Нермин-ханым.",
+          "Задай короткий вопрос о ремонте лифта."
+        ],
+        "model": [
+          [
+            "Komşu Erdal",
+            "Aidat zaten yüksek!",
+            "Взносы и так высокие!"
+          ],
+          [
+            "Sen",
+            "Pardon, bir şey ekleyebilir miyim? Ben yeni kiracıyım.",
+            "Простите, можно я добавлю? Я новый жилец."
+          ],
+          [
+            "Sen",
+            "Aidat bu aydan itibaren mi değişiyor?",
+            "Взносы меняются с этого месяца?"
+          ],
+          [
+            "Nermin Hanım",
+            "…ve o usta demişti ki…",
+            "…и тот мастер сказал…"
+          ],
+          [
+            "Sen",
+            "Sözünüzü kesiyorum, kusura bakmayın Nermin Hanım.",
+            "Простите, что перебиваю, Нермин-ханым."
+          ],
+          [
+            "Sen",
+            "Kısa bir sorum var: tamir masrafı aidata mı eklenecek?",
+            "Короткий вопрос: расходы на ремонт добавят ко взносам?"
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Взять слово",
+          "items": [
+            [
+              "Bir şey ekleyebilir miyim?",
+              "войти"
+            ],
+            [
+              "Sözünüzü kesiyorum, kusura bakmayın.",
+              "перебить"
+            ],
+            [
+              "… öngörüyor; sensör de bunun parçası.",
+              "спорить о применении"
+            ],
+            [
+              "… olmasına rağmen…",
+              "признать и перевесить"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "gap",
+          "rubric": "Boşlukları dolduralım.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Заполни пропуски.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Pardon, bir şey ___ miyim?",
+              "answers": [
+                [
+                  "ekleyebilir"
+                ]
+              ],
+              "explanation": "ekleyebilir miyim — можно добавить?"
+            },
+            {
+              "id": "2",
+              "text": "Sözünüzü ___, kusura bakmayın.",
+              "answers": [
+                [
+                  "kesiyorum"
+                ]
+              ],
+              "explanation": "Sözünüzü kesiyorum — я перебиваю вас."
+            },
+            {
+              "id": "3",
+              "text": "Masraflı ___ rağmen çok daha ucuz.",
+              "answers": [
+                [
+                  "olmasına"
+                ]
+              ],
+              "explanation": "olmasına rağmen — хоть и."
+            },
+            {
+              "id": "4",
+              "text": "Yönetim planı ortak alanların korunmasını ___.",
+              "answers": [
+                [
+                  "öngörüyor",
+                  "öngörür"
+                ]
+              ],
+              "explanation": "öngörmek — предусматривать."
+            }
+          ]
+        },
+        {
+          "kit": "choose",
+          "rubric": "Sorulara cevap verelim.",
+          "type": "multiple_choice",
+          "difficulty": 2,
+          "instruction": "Выбери верный ответ по истории.",
+          "items": [
+            {
+              "id": "1",
+              "prompt": "Gündemde kaç madde var?",
+              "options": [
+                "Üç",
+                "İki",
+                "Dokuz"
+              ],
+              "answer": 0,
+              "explanation": "Aidat, asansör ve su sensörleri."
+            },
+            {
+              "id": "2",
+              "prompt": "Erdal neden sensöre itiraz ediyor?",
+              "options": [
+                "Yönetim planında böyle bir masraf olmadığı için",
+                "Sensörler çirkin olduğu için",
+                "Kendisi su baskını yaşamadığı için"
+              ],
+              "answer": 0,
+              "explanation": "«Yönetim planında böyle bir masraf yok.»"
+            },
+            {
+              "id": "3",
+              "prompt": "Kahraman nasıl cevap veriyor?",
+              "options": [
+                "Kuralın nasıl uygulanacağını gösteriyor",
+                "Kuralı değiştirmeyi öneriyor",
+                "Toplantıdan çıkıyor"
+              ],
+              "answer": 0,
+              "explanation": "Он спорит о применении устава, а не о самом уставе."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Эрдаль не сдаётся и перебивает тебя на полуслове. Удержи слово, ответь на возражения и подведи итог так, чтобы перейти к голосованию.",
+      "can_do": "Я могу удержать слово, ответить на возражения и подвести итог обсуждения.",
+      "opener": {
+        "skills": [
+          "Удержать слово",
+          "Ответить на возражение",
+          "Подвести итог и перейти к решению"
+        ],
+        "grammar": [
+          "artık: теперь уже",
+          "sanki … gibi",
+          "toparlarsak: подводя итог"
+        ],
+        "words": [
+          "возражения",
+          "итог и голосование",
+          "протокол"
+        ]
+      },
+      "prep": {
+        "q": "Как закончить обсуждение? Нажми на знакомые слова.",
+        "chips": [
+          "oylama",
+          "karar",
+          "evet",
+          "hayır",
+          "özet",
+          "tutanak"
+        ]
+      },
+      "culture": "Итог обсуждения в Турции часто подводит не председатель, а тот, кто хочет решения. Фраза [[Kısaca toparlarsam…|если коротко подытожить…]] — сигнал: пора решать.",
+      "chapters": [
+        {
+          "time": "19:42 · İtirazlar",
+          "title": "Удержать слово",
+          "caption": "Ты начинаешь отвечать — Эрдаль перебивает.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Komşu Erdal",
+                "ava": "KE",
+                "tr": "Ama sensör yanlış alarm verir, sonra gece yarısı herkes…",
+                "ru": "Но датчик даст ложную тревогу, и потом посреди ночи все…"
+              }
+            },
+            {
+              "choice": {
+                "q": "Тебя перебили. Как удержать слово?",
+                "opts": [
+                  {
+                    "tr": "Bir saniye Erdal Bey, cümlemi bitireyim, sonra sizi dinlerim. Yeni sensörler yanlış alarmı telefona bildirim olarak gönderiyor; kimse uyanmıyor.",
+                    "ru": "Секунду, Эрдаль-бей, дайте закончить мысль, потом выслушаю вас. Новые датчики присылают уведомление на телефон; никто не просыпается.",
+                    "ok": true,
+                    "then": "Эрдаль кивает: «Peki.» Ты пообещал выслушать — и закончил мысль, ответив заодно на его возражение."
+                  },
+                  {
+                    "tr": "Siz hep böyle konuşuyorsunuz!",
+                    "ru": "Вы всегда так говорите!",
+                    "ok": false,
+                    "then": "Обобщение превратит спор о датчиках в спор о людях. Удержи слово вежливо: *bir saniye, cümlemi bitireyim, sonra sizi dinlerim*."
+                  }
+                ]
+              }
+            },
+            {
+              "b": {
+                "who": "Nermin Hanım",
+                "ava": "NH",
+                "tr": "Benim dairemde de bir kere su sızmıştı. Bence iyi fikir.",
+                "ru": "У меня в квартире тоже однажды протекло. По-моему, хорошая идея."
+              }
+            },
+            {
+              "b": {
+                "who": "Komşu Erdal",
+                "ava": "KE",
+                "tr": "Sanki herkes karar vermiş gibi konuşuyorsunuz. Ya kiracılar taşınırsa?",
+                "ru": "Вы говорите так, будто все уже решили. А если жильцы съедут?"
+              }
+            },
+            {
+              "b": {
+                "who": "Sen",
+                "tr": "Sensör daireye değil binaya ait olur; kiracı değişse de kalır.",
+                "ru": "Датчик принадлежит дому, а не квартире; даже если жилец сменится, он останется."
+              }
+            },
+            {
+              "viz": {
+                "type": "scale",
+                "title": "Как удержать слово",
+                "left": "проиграть",
+                "right": "удержать",
+                "items": [
+                  {
+                    "tr": "Dinleyin beni!",
+                    "ru": "Слушайте меня!",
+                    "pos": 5,
+                    "note": "Приказ."
+                  },
+                  {
+                    "tr": "Daha bitirmedim!",
+                    "ru": "Я ещё не закончил!",
+                    "pos": 32,
+                    "note": "Правда, но резко."
+                  },
+                  {
+                    "tr": "Bir saniye, cümlemi bitireyim.",
+                    "ru": "Секунду, дайте закончить мысль.",
+                    "pos": 66,
+                    "note": "Вежливо."
+                  },
+                  {
+                    "tr": "Bir saniye, cümlemi bitireyim, sonra sizi dinlerim.",
+                    "ru": "Секунду, закончу мысль и выслушаю вас.",
+                    "pos": 96,
+                    "note": "И обещание выслушать."
+                  }
+                ]
+              }
+            },
+            {
+              "quirk": "*Sonra sizi dinlerim* — «потом выслушаю вас». Обещание отдать слово — лучший способ его удержать."
+            }
+          ]
+        },
+        {
+          "time": "19:50 · Toparlama",
+          "title": "Подвести итог",
+          "caption": "До конца собрания пять минут. Халил-бей смотрит на часы.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Yönetici Halil Bey",
+                "ava": "HB",
+                "tr": "Arkadaşlar, vaktimiz doldu.",
+                "ru": "Друзья, наше время вышло."
+              }
+            },
+            {
+              "choice": {
+                "q": "Как подвести итог и перейти к решению?",
+                "opts": [
+                  {
+                    "tr": "Kısaca toparlarsam: dokuz sensör 1.800 TL, daire başına 200 TL; yanlış alarm telefona gidiyor; sensörler binada kalıyor. Artık oylamaya geçebilir miyiz?",
+                    "ru": "Если коротко подытожить: девять датчиков — 1800 лир, по 200 с квартиры; ложная тревога уходит на телефон; датчики остаются в доме. Может, уже перейдём к голосованию?",
+                    "ok": true,
+                    "then": "Халил-бей: «Güzel özetlediniz. Oylayalım.» Итог собрал три возражения в одну фразу, а *artık* дал сигнал: обсуждение закончено."
+                  },
+                  {
+                    "tr": "Daha konuşacak çok şey var.",
+                    "ru": "Ещё много о чём надо поговорить.",
+                    "ok": false,
+                    "then": "Время вышло — продолжение значит «отложим». Подведи итог: *kısaca toparlarsam: … Artık oylamaya geçebilir miyiz?*"
+                  }
+                ]
+              }
+            },
+            {
+              "note": {
+                "h": "подытожить: toparlarsam",
+                "text": "[[Kısaca toparlarsam|если коротко подытожить]] — условное *-sA* + «я». Потом три коротких пункта и вопрос о решении с *artık*.",
+                "ex": [
+                  [
+                    "Kısaca toparlarsam: maliyet düşük, fayda büyük.",
+                    "Если коротко: затраты малы, польза большая."
+                  ],
+                  [
+                    "Artık oylamaya geçebilir miyiz?",
+                    "Может, уже перейдём к голосованию?"
+                  ]
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "anatomy",
+                "word": "toparlarsam",
+                "ru": "если я подытожу",
+                "parts": [
+                  [
+                    "topar",
+                    "собрать",
+                    "корень"
+                  ],
+                  [
+                    "la",
+                    "делать",
+                    "глагол"
+                  ],
+                  [
+                    "r",
+                    "вообще",
+                    "аорист"
+                  ],
+                  [
+                    "sa",
+                    "если",
+                    "условие"
+                  ],
+                  [
+                    "m",
+                    "я",
+                    "лицо"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "time": "Ertesi gün · Tutanak",
+          "title": "Протокол",
+          "caption": "В подъезде висит протокол собрания.",
+          "blocks": [
+            {
+              "b": {
+                "who": "Tutanak",
+                "ava": "TN",
+                "tr": "Su sızıntısı sensörlerinin takılmasına oy çokluğuyla karar verilmiştir.",
+                "ru": "Большинством голосов принято решение установить датчики протечки."
+              }
+            },
+            {
+              "b": {
+                "who": "Komşu Erdal",
+                "ava": "KE",
+                "tr": "Ben hâlâ ikna olmadım ama karar karardır. Montajda yardım ederim.",
+                "ru": "Я всё ещё не убеждён, но решение есть решение. Помогу с установкой."
+              }
+            },
+            {
+              "choice": {
+                "q": "Что ответить Эрдалю?",
+                "opts": [
+                  {
+                    "tr": "Çok teşekkür ederim Erdal Bey. İtirazlarınız sayesinde yanlış alarm konusunu da çözdük.",
+                    "ru": "Большое спасибо, Эрдаль-бей. Благодаря вашим возражениям мы решили и вопрос с ложной тревогой.",
+                    "ok": true,
+                    "then": "Эрдаль смеётся: «Ben de işe yaradım yani!» Спор закончился, отношения остались — с соседями это важнее голосования."
+                  },
+                  {
+                    "tr": "Gördünüz mü, ben haklıydım.",
+                    "ru": "Видите, я был прав.",
+                    "ok": false,
+                    "then": "С соседом жить годами. Поблагодари за возражения — они правда сделали решение лучше."
+                  }
+                ]
+              }
+            },
+            {
+              "viz": {
+                "type": "bars",
+                "title": "Голосование",
+                "unit": "голосов",
+                "hint": "Девять жильцов: шесть «за» — решение принято.",
+                "items": [
+                  [
+                    "Evet: за",
+                    6,
+                    "Включая Нермин-ханым."
+                  ],
+                  [
+                    "Hayır: против",
+                    2,
+                    "Эрдаль и сосед с первого этажа."
+                  ],
+                  [
+                    "Çekimser: воздержался",
+                    1,
+                    "Хочет сначала увидеть счёт."
+                  ]
+                ]
+              }
+            },
+            {
+              "quirk": "*Oy çokluğuyla* — большинством голосов. *Oy birliğiyle* — единогласно. Оба выражения — из каждого турецкого протокола."
+            }
+          ]
+        }
+      ],
+      "end": "Слово удержано, возражения сняты, итог подведён — и решение принято шестью голосами из девяти. А Эрдаль поможет с установкой.",
+      "goals": [
+        [
+          "Bir saniye, cümlemi bitireyim, sonra sizi dinlerim.",
+          "Секунду, закончу мысль и выслушаю вас."
+        ],
+        [
+          "Sensör binaya ait olur; kiracı değişse de kalır.",
+          "Датчик принадлежит дому; останется, даже если жилец сменится."
+        ],
+        [
+          "Kısaca toparlarsam: …",
+          "Если коротко подытожить: …"
+        ],
+        [
+          "Artık oylamaya geçebilir miyiz?",
+          "Может, уже перейдём к голосованию?"
+        ],
+        [
+          "Oy çokluğuyla karar verilmiştir.",
+          "Решение принято большинством голосов."
+        ],
+        [
+          "İtirazlarınız sayesinde bunu da çözdük.",
+          "Благодаря вашим возражениям мы решили и это."
+        ]
+      ],
+      "words": [
+        [
+          "itiraz",
+          "возражение"
+        ],
+        [
+          "yanlış alarm",
+          "ложная тревога"
+        ],
+        [
+          "bildirim",
+          "уведомление"
+        ],
+        [
+          "cümlemi bitireyim",
+          "дайте закончить мысль"
+        ],
+        [
+          "ait olmak",
+          "принадлежать"
+        ],
+        [
+          "toparlamak",
+          "подытожить, собрать"
+        ],
+        [
+          "oylama",
+          "голосование"
+        ],
+        [
+          "oy çokluğu",
+          "большинство голосов"
+        ],
+        [
+          "oy birliği",
+          "единогласие"
+        ],
+        [
+          "çekimser",
+          "воздержавшийся"
+        ],
+        [
+          "ikna olmak",
+          "убедиться"
+        ],
+        [
+          "sayesinde",
+          "благодаря"
+        ]
+      ],
+      "yasiz": {
+        "tr": "Bir tartışmada karşı tarafı ikna etmek için ne yaparsın?",
+        "ru": "Что ты делаешь, чтобы убедить другую сторону в споре?",
+        "model": "Önce itirazını dinlerim, sonra kısaca cevap veririm. Sanki onun fikrine saygı duymuyormuş gibi görünmek istemem."
+      },
+      "grammar": {
+        "title": "Удержать и закончить",
+        "viz": [
+          {
+            "type": "steps",
+            "title": "Итог за четыре шага",
+            "steps": [
+              {
+                "label": "Сигнал",
+                "tr": "Kısaca toparlarsam:",
+                "hl": "toparlarsam",
+                "ru": "Если коротко подытожить:",
+                "note": "Все понимают: сейчас итог."
+              },
+              {
+                "label": "Цифры",
+                "tr": "dokuz sensör 1.800 TL;",
+                "hl": "1.800 TL",
+                "ru": "девять датчиков — 1800 лир;",
+                "note": "Факт без оценок."
+              },
+              {
+                "label": "Ответы на возражения",
+                "tr": "yanlış alarm telefona gidiyor; sensörler binada kalıyor.",
+                "hl": "kalıyor",
+                "ru": "ложная тревога уходит на телефон; датчики остаются в доме.",
+                "note": "Каждое возражение — одной фразой."
+              },
+              {
+                "label": "Решение",
+                "tr": "Artık oylamaya geçebilir miyiz?",
+                "hl": "Artık",
+                "ru": "Может, уже перейдём к голосованию?",
+                "note": "artık: обсуждение закончено."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "sanki или artık?",
+            "start": "q",
+            "nodes": {
+              "q": {
+                "q": "Что хочешь сказать?",
+                "opts": [
+                  {
+                    "label": "Будто…",
+                    "to": "sanki"
+                  },
+                  {
+                    "label": "Пора, уже",
+                    "to": "artik"
+                  },
+                  {
+                    "label": "Больше не",
+                    "to": "artikdegil"
+                  },
+                  {
+                    "label": "Подытожить",
+                    "to": "toparla"
+                  }
+                ]
+              },
+              "sanki": {
+                "tr": "Sanki herkes karar vermiş gibi.",
+                "ru": "Будто все уже решили.",
+                "note": "sanki … -mIş gibi."
+              },
+              "artik": {
+                "tr": "Artık oylamaya geçelim.",
+                "ru": "Давайте уже голосовать.",
+                "note": "artık: пора."
+              },
+              "artikdegil": {
+                "tr": "Artık tartışmıyoruz, karar verildi.",
+                "ru": "Мы больше не спорим, решение принято.",
+                "note": "artık + отрицание."
+              },
+              "toparla": {
+                "tr": "Kısaca toparlarsam…",
+                "ru": "Если коротко…",
+                "note": "-sA + m."
+              }
+            }
+          }
+        ]
+      },
+      "konusma": {
+        "where": "Apartman toplantısı",
+        "seconds": 90,
+        "situation": "Эрдаль перебивает тебя, время собрания кончается.",
+        "goal": "Удержать слово, ответить на возражение и подвести итог.",
+        "steps": [
+          "Удержи слово вежливо.",
+          "Ответь на возражение о ложной тревоге.",
+          "Подведи итог в трёх пунктах.",
+          "Предложи перейти к голосованию."
+        ],
+        "model": [
+          [
+            "Komşu Erdal",
+            "Ama sensör yanlış alarm verir…",
+            "Но датчик даст ложную тревогу…"
+          ],
+          [
+            "Sen",
+            "Bir saniye Erdal Bey, cümlemi bitireyim, sonra sizi dinlerim.",
+            "Секунду, Эрдаль-бей, закончу мысль и выслушаю вас."
+          ],
+          [
+            "Sen",
+            "Yeni sensörler alarmı telefona bildirim olarak gönderiyor.",
+            "Новые датчики присылают тревогу уведомлением на телефон."
+          ],
+          [
+            "Yönetici Halil Bey",
+            "Vaktimiz doldu.",
+            "Время вышло."
+          ],
+          [
+            "Sen",
+            "Kısaca toparlarsam: 1.800 TL, yanlış alarm yok, sensörler binada kalıyor.",
+            "Если коротко: 1800 лир, ложной тревоги нет, датчики остаются в доме."
+          ],
+          [
+            "Sen",
+            "Artık oylamaya geçebilir miyiz?",
+            "Может, уже перейдём к голосованию?"
+          ]
+        ]
+      },
+      "after_ozet": [
+        {
+          "type": "tasks",
+          "title": "Удержать и подытожить",
+          "items": [
+            [
+              "Cümlemi bitireyim, sonra sizi dinlerim.",
+              "удержать слово"
+            ],
+            [
+              "… binaya ait olur.",
+              "снять возражение"
+            ],
+            [
+              "Kısaca toparlarsam: …",
+              "подвести итог"
+            ],
+            [
+              "Artık oylamaya geçebilir miyiz?",
+              "перейти к решению"
+            ]
+          ]
+        }
+      ],
+      "practice": [
+        {
+          "kit": "bank",
+          "rubric": "Kelime bankasından seçelim.",
+          "type": "gap_fill",
+          "difficulty": 2,
+          "instruction": "Выбери слово из банка.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Bir saniye, cümlemi ___, sonra sizi dinlerim.",
+              "answers": [
+                [
+                  "bitireyim"
+                ]
+              ],
+              "options": [
+                [
+                  "bitireyim",
+                  "bitirdim",
+                  "bitirsin",
+                  "bitiren"
+                ]
+              ],
+              "explanation": "bitireyim — дайте закончу."
+            },
+            {
+              "id": "2",
+              "text": "Kısaca ___: maliyet düşük, fayda büyük.",
+              "answers": [
+                [
+                  "toparlarsam"
+                ]
+              ],
+              "options": [
+                [
+                  "toparlarsam",
+                  "toparladım",
+                  "toparlayan",
+                  "toparlamak"
+                ]
+              ],
+              "explanation": "toparlarsam — если подытожить."
+            },
+            {
+              "id": "3",
+              "text": "___ oylamaya geçebilir miyiz?",
+              "answers": [
+                [
+                  "Artık"
+                ]
+              ],
+              "options": [
+                [
+                  "Artık",
+                  "Sanki",
+                  "Üstelik",
+                  "Oysa"
+                ]
+              ],
+              "explanation": "Artık — пора, уже."
+            },
+            {
+              "id": "4",
+              "text": "___ herkes karar vermiş gibi konuşuyorsunuz.",
+              "answers": [
+                [
+                  "Sanki"
+                ]
+              ],
+              "options": [
+                [
+                  "Sanki",
+                  "Artık",
+                  "Çünkü",
+                  "Ancak"
+                ]
+              ],
+              "explanation": "Sanki … gibi — будто."
+            }
+          ]
+        },
+        {
+          "kit": "complete",
+          "rubric": "Cümleleri tamamlayalım.",
+          "type": "gap_fill",
+          "difficulty": 3,
+          "instruction": "Закончи фразу.",
+          "items": [
+            {
+              "id": "1",
+              "text": "Sensör binaya ___ olur; kiracı değişse de kalır.",
+              "answers": [
+                [
+                  "ait"
+                ]
+              ],
+              "explanation": "ait olmak — принадлежать."
+            },
+            {
+              "id": "2",
+              "text": "Sensörlerin takılmasına oy ___ karar verilmiştir.",
+              "answers": [
+                [
+                  "çokluğuyla"
+                ]
+              ],
+              "explanation": "oy çokluğuyla — большинством голосов."
+            },
+            {
+              "id": "3",
+              "text": "İtirazlarınız ___ yanlış alarm konusunu da çözdük.",
+              "answers": [
+                [
+                  "sayesinde"
+                ]
+              ],
+              "explanation": "sayesinde — благодаря."
+            },
+            {
+              "id": "4",
+              "text": "Ben hâlâ ikna ___ ama karar karardır.",
+              "answers": [
+                [
+                  "olmadım"
+                ]
+              ],
+              "explanation": "ikna olmadım — я не убеждён."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

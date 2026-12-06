@@ -1,0 +1,713 @@
+{
+  "topic": "d.b2.17",
+  "exercises": [
+    {
+      "id": "d.b2.17.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Заполни пропуски.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Pardon, bir şey ___ miyim?",
+          "answers": [
+            [
+              "ekleyebilir"
+            ]
+          ],
+          "explanation": "ekleyebilir miyim — можно добавить?"
+        },
+        {
+          "id": "2",
+          "text": "Sözünüzü ___, kusura bakmayın.",
+          "answers": [
+            [
+              "kesiyorum"
+            ]
+          ],
+          "explanation": "Sözünüzü kesiyorum — я перебиваю вас."
+        },
+        {
+          "id": "3",
+          "text": "Masraflı ___ rağmen çok daha ucuz.",
+          "answers": [
+            [
+              "olmasına"
+            ]
+          ],
+          "explanation": "olmasına rağmen — хоть и."
+        },
+        {
+          "id": "4",
+          "text": "Yönetim planı ortak alanların korunmasını ___.",
+          "answers": [
+            [
+              "öngörüyor",
+              "öngörür"
+            ]
+          ],
+          "explanation": "öngörmek — предусматривать."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.17.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "instruction": "Выбери верный ответ по истории.",
+      "description": "Sorulara cevap verelim.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Gündemde kaç madde var?",
+          "options": [
+            "Üç",
+            "İki",
+            "Dokuz"
+          ],
+          "answer": 0,
+          "explanation": "Aidat, asansör ve su sensörleri."
+        },
+        {
+          "id": "2",
+          "prompt": "Erdal neden sensöre itiraz ediyor?",
+          "options": [
+            "Yönetim planında böyle bir masraf olmadığı için",
+            "Sensörler çirkin olduğu için",
+            "Kendisi su baskını yaşamadığı için"
+          ],
+          "answer": 0,
+          "explanation": "«Yönetim planında böyle bir masraf yok.»"
+        },
+        {
+          "id": "3",
+          "prompt": "Kahraman nasıl cevap veriyor?",
+          "options": [
+            "Kuralın nasıl uygulanacağını gösteriyor",
+            "Kuralı değiştirmeyi öneriyor",
+            "Toplantıdan çıkıyor"
+          ],
+          "answer": 0,
+          "explanation": "Он спорит о применении устава, а не о самом уставе."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.17.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Kısa bir sorum var.",
+          "options": [
+            "простите, не обессудьте",
+            "устав дома",
+            "У меня короткий вопрос.",
+            "Устав предусматривает защиту общих помещений."
+          ],
+          "answer": 2,
+          "explanation": "Kısa bir sorum var. — У меня короткий вопрос."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "kusura bakmayın",
+          "options": [
+            "У меня короткий вопрос.",
+            "Устав предусматривает защиту общих помещений.",
+            "простите, не обессудьте",
+            "Я новый жилец; хочу спросить…"
+          ],
+          "answer": 2,
+          "explanation": "kusura bakmayın — простите, не обессудьте"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "söz almak",
+          "options": [
+            "взять слово",
+            "предусматривать",
+            "общее помещение",
+            "простите, не обессудьте"
+          ],
+          "answer": 0,
+          "explanation": "söz almak — взять слово"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Yönetim planı ortak alanların korunmasını öngörüyor.",
+          "options": [
+            "устав дома",
+            "Устав предусматривает защиту общих помещений.",
+            "простите, не обессудьте",
+            "жилец, арендатор"
+          ],
+          "answer": 1,
+          "explanation": "Yönetim planı ortak alanların korunmasını öngörüyor. — Устав предусматривает защиту общих помещений."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "toplantı",
+          "options": [
+            "Я новый жилец; хочу спросить…",
+            "собрание",
+            "простите, не обессудьте",
+            "управляющий"
+          ],
+          "answer": 1,
+          "explanation": "toplantı — собрание"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.17.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Görüşmede söz almak",
+      "description": "Собрание жильцов в Айранджи",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Aidat zaten yüksek! Geçen yıl da arttı, kimse bize sormadı…",
+            "ru": "Взносы и так высокие! В прошлом году тоже подняли, никто нас не спрашивал…"
+          },
+          "options": [
+            {
+              "tr": "Pardon, bir şey ekleyebilir miyim? Ben yeni kiracıyım; aidatın bu aydan itibaren mi değiştiğini sormak istiyorum.",
+              "ru": "Простите, можно я добавлю? Я новый жилец; хочу спросить, меняются ли взносы с этого месяца."
+            },
+            {
+              "tr": "Herkes bir sussun!",
+              "ru": "Все замолчите!",
+              "hint": "Новичку такое не простят. Возьми слово готовой фразой: bir şey ekleyebilir miyim? — и представься."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Pardon, bir şey ekleyebilir miyim? Ben yeni kiracıyım; aidatın bu aydan itibaren mi değiştiğini sormak istiyorum. — Простите, можно я добавлю? Я новый жилец; хочу спросить, меняются ли взносы с этого месяца."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Nermin Hanım, sağ olun… Zamanımız daralıyor.",
+            "ru": "Нермин-ханым, спасибо… Время поджимает."
+          },
+          "options": [
+            {
+              "tr": "Sözünüzü kesiyorum, kusura bakmayın Nermin Hanım. Kısa bir sorum var: tamir masrafı aidata mı eklenecek?",
+              "ru": "Простите, что перебиваю, Нермин-ханым. У меня короткий вопрос: расходы на ремонт добавят ко взносам?"
+            },
+            {
+              "tr": "Bunlar önemli değil, asıl soru şu…",
+              "ru": "Это неважно, главный вопрос вот в чём…",
+              "hint": "Назвать рассказ пожилой соседки неважным — обидеть её при всех. Извинись и назови её: sözünüzü kesiyorum, kusura bakmayın Nermin Hanım."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sözünüzü kesiyorum, kusura bakmayın Nermin Hanım. Kısa bir sorum var: tamir masrafı aidata mı eklenecek? — Простите, что перебиваю, Нермин-ханым. У меня короткий вопрос: расходы на ремонт добавят ко взносам?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Yönetim planında böyle bir masraf yok. Kurala aykırı.",
+            "ru": "В уставе дома таких расходов нет. Это против правил."
+          },
+          "options": [
+            {
+              "tr": "Yönetim planı ortak alanların korunmasını öngörüyor. Sensör de bu korumanın bir parçası. Masraflı olmasına rağmen bir su baskınından çok daha ucuz.",
+              "ru": "Устав предусматривает защиту общих помещений. Датчик — часть этой защиты. Хоть он и стоит денег, это гораздо дешевле потопа."
+            },
+            {
+              "tr": "Yönetim planı eski, değiştirelim.",
+              "ru": "Устав устарел, давайте его менять.",
+              "hint": "Менять устав — долго и бесполезно. Спорь о применении: yönetim planı ortak alanların korunmasını öngörüyor; sensör de bunun parçası."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Yönetim planı ortak alanların korunmasını öngörüyor. Sensör de bu korumanın bir parçası. Masraflı olmasına rağmen bir su baskınından çok daha ucuz. — Устав предусматривает защиту общих помещений. Датчик — часть этой защиты. Хоть он и стоит денег, это гораздо дешевле потопа."
+        }
+      ],
+      "final": {
+        "tr": "Yönetim planında böyle bir masraf yok. Kurala aykırı.",
+        "ru": "В уставе дома таких расходов нет. Это против правил."
+      },
+      "character": {
+        "name": "Apartman toplantısı, Ayrancı",
+        "role": "Собрание жильцов в Айранджи"
+      }
+    },
+    {
+      "id": "d.b2.17.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Masraflı olmasına rağmen çok daha ucuz.» — это…",
+          "options": [
+            "повестка дня",
+            "общее помещение",
+            "Хоть и стоит денег, это гораздо дешевле.",
+            "собрание"
+          ],
+          "answer": 2,
+          "explanation": "Masraflı olmasına rağmen çok daha ucuz. — Хоть и стоит денег, это гораздо дешевле."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «перебить»?",
+          "options": [
+            "sözünü kesmek",
+            "Pardon, bir şey ekleyebilir miyim?",
+            "yönetici",
+            "Kısa bir sorum var."
+          ],
+          "answer": 0,
+          "explanation": "sözünü kesmek — перебить"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Kısa bir sorum var.» — это…",
+          "options": [
+            "простите, не обессудьте",
+            "общее помещение",
+            "Хоть и стоит денег, это гораздо дешевле.",
+            "У меня короткий вопрос."
+          ],
+          "answer": 3,
+          "explanation": "Kısa bir sorum var. — У меня короткий вопрос."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «общее помещение»?",
+          "options": [
+            "aykırı",
+            "söz almak",
+            "gündem",
+            "ortak alan"
+          ],
+          "answer": 3,
+          "explanation": "ortak alan — общее помещение"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Ben yeni kiracıyım; … sormak istiyorum.» — это…",
+          "options": [
+            "Простите, что перебиваю.",
+            "предусматривать",
+            "Я новый жилец; хочу спросить…",
+            "Хоть и стоит денег, это гораздо дешевле."
+          ],
+          "answer": 2,
+          "explanation": "Ben yeni kiracıyım; … sormak istiyorum. — Я новый жилец; хочу спросить…"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.17.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Выбери слово из банка.",
+      "description": "Kelime bankasından seçelim.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Bir saniye, cümlemi ___, sonra sizi dinlerim.",
+          "answers": [
+            [
+              "bitireyim"
+            ]
+          ],
+          "options": [
+            [
+              "bitireyim",
+              "bitirdim",
+              "bitirsin",
+              "bitiren"
+            ]
+          ],
+          "explanation": "bitireyim — дайте закончу."
+        },
+        {
+          "id": "2",
+          "text": "Kısaca ___: maliyet düşük, fayda büyük.",
+          "answers": [
+            [
+              "toparlarsam"
+            ]
+          ],
+          "options": [
+            [
+              "toparlarsam",
+              "toparladım",
+              "toparlayan",
+              "toparlamak"
+            ]
+          ],
+          "explanation": "toparlarsam — если подытожить."
+        },
+        {
+          "id": "3",
+          "text": "___ oylamaya geçebilir miyiz?",
+          "answers": [
+            [
+              "Artık"
+            ]
+          ],
+          "options": [
+            [
+              "Artık",
+              "Sanki",
+              "Üstelik",
+              "Oysa"
+            ]
+          ],
+          "explanation": "Artık — пора, уже."
+        },
+        {
+          "id": "4",
+          "text": "___ herkes karar vermiş gibi konuşuyorsunuz.",
+          "answers": [
+            [
+              "Sanki"
+            ]
+          ],
+          "options": [
+            [
+              "Sanki",
+              "Artık",
+              "Çünkü",
+              "Ancak"
+            ]
+          ],
+          "explanation": "Sanki … gibi — будто."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.17.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "gap_fill",
+      "instruction": "Закончи фразу.",
+      "description": "Cümleleri tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Sensör binaya ___ olur; kiracı değişse de kalır.",
+          "answers": [
+            [
+              "ait"
+            ]
+          ],
+          "explanation": "ait olmak — принадлежать."
+        },
+        {
+          "id": "2",
+          "text": "Sensörlerin takılmasına oy ___ karar verilmiştir.",
+          "answers": [
+            [
+              "çokluğuyla"
+            ]
+          ],
+          "explanation": "oy çokluğuyla — большинством голосов."
+        },
+        {
+          "id": "3",
+          "text": "İtirazlarınız ___ yanlış alarm konusunu da çözdük.",
+          "answers": [
+            [
+              "sayesinde"
+            ]
+          ],
+          "explanation": "sayesinde — благодаря."
+        },
+        {
+          "id": "4",
+          "text": "Ben hâlâ ikna ___ ama karar karardır.",
+          "answers": [
+            [
+              "olmadım"
+            ]
+          ],
+          "explanation": "ikna olmadım — я не убеждён."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.17.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "ait olmak",
+          "options": [
+            "благодаря",
+            "Решение принято большинством голосов.",
+            "Может, уже перейдём к голосованию?",
+            "принадлежать"
+          ],
+          "answer": 3,
+          "explanation": "ait olmak — принадлежать"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "çekimser",
+          "options": [
+            "уведомление",
+            "голосование",
+            "воздержавшийся",
+            "большинство голосов"
+          ],
+          "answer": 2,
+          "explanation": "çekimser — воздержавшийся"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "yanlış alarm",
+          "options": [
+            "воздержавшийся",
+            "Если коротко подытожить: …",
+            "ложная тревога",
+            "дайте закончить мысль"
+          ],
+          "answer": 2,
+          "explanation": "yanlış alarm — ложная тревога"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "İtirazlarınız sayesinde bunu da çözdük.",
+          "options": [
+            "Датчик принадлежит дому; останется, даже если жилец сменится.",
+            "Благодаря вашим возражениям мы решили и это.",
+            "Если коротко подытожить: …",
+            "возражение"
+          ],
+          "answer": 1,
+          "explanation": "İtirazlarınız sayesinde bunu da çözdük. — Благодаря вашим возражениям мы решили и это."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "ikna olmak",
+          "options": [
+            "Датчик принадлежит дому; останется, даже если жилец сменится.",
+            "Решение принято большинством голосов.",
+            "Секунду, закончу мысль и выслушаю вас.",
+            "убедиться"
+          ],
+          "answer": 3,
+          "explanation": "ikna olmak — убедиться"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.17.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Görüşmede söz almak",
+      "description": "Собрание жильцов в Айранджи",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Ama sensör yanlış alarm verir, sonra gece yarısı herkes…",
+            "ru": "Но датчик даст ложную тревогу, и потом посреди ночи все…"
+          },
+          "options": [
+            {
+              "tr": "Bir saniye Erdal Bey, cümlemi bitireyim, sonra sizi dinlerim. Yeni sensörler yanlış alarmı telefona bildirim olarak gönderiyor; kimse uyanmıyor.",
+              "ru": "Секунду, Эрдаль-бей, дайте закончить мысль, потом выслушаю вас. Новые датчики присылают уведомление на телефон; никто не просыпается."
+            },
+            {
+              "tr": "Siz hep böyle konuşuyorsunuz!",
+              "ru": "Вы всегда так говорите!",
+              "hint": "Обобщение превратит спор о датчиках в спор о людях. Удержи слово вежливо: bir saniye, cümlemi bitireyim, sonra sizi dinlerim."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Bir saniye Erdal Bey, cümlemi bitireyim, sonra sizi dinlerim. Yeni sensörler yanlış alarmı telefona bildirim olarak gönderiyor; kimse uyanmıyor. — Секунду, Эрдаль-бей, дайте закончить мысль, потом выслушаю вас. Новые датчики присылают уведомление на телефон; никто не просыпается."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Arkadaşlar, vaktimiz doldu.",
+            "ru": "Друзья, наше время вышло."
+          },
+          "options": [
+            {
+              "tr": "Kısaca toparlarsam: dokuz sensör 1.800 TL, daire başına 200 TL; yanlış alarm telefona gidiyor; sensörler binada kalıyor. Artık oylamaya geçebilir miyiz?",
+              "ru": "Если коротко подытожить: девять датчиков — 1800 лир, по 200 с квартиры; ложная тревога уходит на телефон; датчики остаются в доме. Может, уже перейдём к голосованию?"
+            },
+            {
+              "tr": "Daha konuşacak çok şey var.",
+              "ru": "Ещё много о чём надо поговорить.",
+              "hint": "Время вышло — продолжение значит отложим. Подведи итог: kısaca toparlarsam: … Artık oylamaya geçebilir miyiz?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kısaca toparlarsam: dokuz sensör 1.800 TL, daire başına 200 TL; yanlış alarm telefona gidiyor; sensörler binada kalıyor. Artık oylamaya geçebilir miyiz? — Если коротко подытожить: девять датчиков — 1800 лир, по 200 с квартиры; ложная тревога уходит на телефон; датчики остаются в доме. Может, уже перейдём к голосованию?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Ben hâlâ ikna olmadım ama karar karardır. Montajda yardım ederim.",
+            "ru": "Я всё ещё не убеждён, но решение есть решение. Помогу с установкой."
+          },
+          "options": [
+            {
+              "tr": "Çok teşekkür ederim Erdal Bey. İtirazlarınız sayesinde yanlış alarm konusunu da çözdük.",
+              "ru": "Большое спасибо, Эрдаль-бей. Благодаря вашим возражениям мы решили и вопрос с ложной тревогой."
+            },
+            {
+              "tr": "Gördünüz mü, ben haklıydım.",
+              "ru": "Видите, я был прав.",
+              "hint": "С соседом жить годами. Поблагодари за возражения — они правда сделали решение лучше."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Çok teşekkür ederim Erdal Bey. İtirazlarınız sayesinde yanlış alarm konusunu da çözdük. — Большое спасибо, Эрдаль-бей. Благодаря вашим возражениям мы решили и вопрос с ложной тревогой."
+        }
+      ],
+      "final": {
+        "tr": "Ben hâlâ ikna olmadım ama karar karardır. Montajda yardım ederim.",
+        "ru": "Я всё ещё не убеждён, но решение есть решение. Помогу с установкой."
+      },
+      "character": {
+        "name": "Apartman toplantısı, Ayrancı",
+        "role": "Собрание жильцов в Айранджи"
+      }
+    },
+    {
+      "id": "d.b2.17.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Bir saniye, cümlemi bitireyim, sonra sizi dinlerim.» — это…",
+          "options": [
+            "Решение принято большинством голосов.",
+            "подытожить, собрать",
+            "большинство голосов",
+            "Секунду, закончу мысль и выслушаю вас."
+          ],
+          "answer": 3,
+          "explanation": "Bir saniye, cümlemi bitireyim, sonra sizi dinlerim. — Секунду, закончу мысль и выслушаю вас."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «голосование»?",
+          "options": [
+            "Bir saniye, cümlemi bitireyim, sonra sizi dinlerim.",
+            "oylama",
+            "cümlemi bitireyim",
+            "itiraz"
+          ],
+          "answer": 1,
+          "explanation": "oylama — голосование"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«cümlemi bitireyim» — это…",
+          "options": [
+            "дайте закончить мысль",
+            "Решение принято большинством голосов.",
+            "Датчик принадлежит дому; останется, даже если жилец сменится.",
+            "воздержавшийся"
+          ],
+          "answer": 0,
+          "explanation": "cümlemi bitireyim — дайте закончить мысль"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "«Artık oylamaya geçebilir miyiz?» — это…",
+          "options": [
+            "Секунду, закончу мысль и выслушаю вас.",
+            "большинство голосов",
+            "Датчик принадлежит дому; останется, даже если жилец сменится.",
+            "Может, уже перейдём к голосованию?"
+          ],
+          "answer": 3,
+          "explanation": "Artık oylamaya geçebilir miyiz? — Может, уже перейдём к голосованию?"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«Kısaca toparlarsam: …» — это…",
+          "options": [
+            "подытожить, собрать",
+            "воздержавшийся",
+            "принадлежать",
+            "Если коротко подытожить: …"
+          ],
+          "answer": 3,
+          "explanation": "Kısaca toparlarsam: … — Если коротко подытожить: …"
+        }
+      ]
+    }
+  ]
+}
