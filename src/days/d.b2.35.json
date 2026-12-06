@@ -1,0 +1,336 @@
+{
+  "id": "d.b2.35",
+  "day": 35,
+  "title_ru": "Фотография города",
+  "title_tr": "Şehrin fotoğrafı",
+  "place_ru": "Улус, старая Анкара",
+  "place_tr": "Ulus",
+  "can_do": "Я могу описать изображение точно и образно.",
+  "design": { "name": "b2-foto", "accent": "#4a5a6a" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Барыш, биолог с озера Эймир, по выходным снимает город. Он зовёт тебя в Улус сразу после дождя: «Islak şehir başka türlü parlar». Камера у него, глаза — у тебя: он просит описывать каждый кадр, прежде чем нажать на спуск.",
+      "can_do": "Я могу описать кадр: что в нём, какой свет и что он значит.",
+      "opener": {
+        "skills": ["Описать кадр", "Дать совет по композиции", "Попросить разрешения снять"],
+        "grammar": ["yansıyan, ıslak: причастия-прилагательные", "-ArAk: делая", "dA: и, тоже, и вот"],
+        "words": ["кадр и свет", "передний и задний план", "старый город"]
+      },
+      "prep": { "q": "Что видно на улице после дождя? Нажми на знакомые слова.", "chips": ["ıslak", "su", "ışık", "gölge", "gökyüzü", "taş"] },
+      "culture": "Улус — сердце старой Анкары. Здесь на одной площади стоят мечеть Хаджи Байрам и стены храма Августа, которому около двух тысяч лет; рядом — здание первого парламента республики, а на холме — крепость с узкими улочками Атпазары.",
+      "chapters": [
+        {
+          "time": "Pazar 16:00 · Ulus Meydanı",
+          "title": "Площадь после дождя",
+          "caption": "Дождь только что кончился, в лужах — небо.",
+          "blocks": [
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Yağmur dindi de ışık birden yumuşadı. Bak, ıslak taşlarda yansıyan heykel! Sen olsan bu kareyi nasıl anlatırsın?", "ru": "Дождь кончился, и свет вдруг стал мягким. Смотри, памятник отражается в мокрых камнях! Как бы ты описал этот кадр?" } },
+            { "choice": {
+                "q": "Как описать кадр точно и образно?",
+                "opts": [
+                  { "tr": "Ön planda ıslak taşlarda yansıyan bir heykel, arka planda dağılan bulutlar var. Işık yumuşak; sanki şehir yeni yıkanmış gibi.", "ru": "На переднем плане — памятник, отражающийся в мокрых камнях, на заднем — расходящиеся облака. Свет мягкий; будто город только что умыли.", "ok": true, "then": "Барыш нажимает на спуск: «Tam olarak bunu gördüm.» Передний план, задний план, свет и образ — описание готово." },
+                  { "tr": "Bir heykel var. Güzel.", "ru": "Там памятник. Красиво.", "ok": false, "then": "Слишком бедно для кадра. Добавь планы и свет: *ön planda yansıyan heykel, arka planda dağılan bulutlar…*" }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "yansıyan", "ru": "отражающийся", "parts": [["yansı", "отражаться", "корень"], ["yan", "который", "причастие настоящего"]] } },
+            { "note": { "h": "причастие как прилагательное", "text": "[[yansıyan heykel|отражающийся памятник]], [[dağılan bulutlar|расходящиеся облака]], [[kırık pencere|разбитое окно]] — причастия описывают предмет через действие. Описание сразу оживает.", "ex": [["Parlayan kaldırımlar kareye ışık katıyor.", "Блестящие тротуары добавляют кадру света."], ["Yıkık bir duvarın önünde bir kedi oturuyor.", "Перед разрушенной стеной сидит кошка."]] } },
+            { "quirk": "*Kare* — и «квадрат», и «кадр» в фотографии: *güzel bir kare yakaladım* — я поймал хороший кадр." }
+          ]
+        },
+        {
+          "time": "16:40 · Hacı Bayram",
+          "title": "Две эпохи в одном кадре",
+          "caption": "Минарет и древние стены стоят рядом.",
+          "blocks": [
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Caminin minaresi ve iki bin yıllık tapınağın duvarı aynı kadrede. Ama nasıl çekmeli ki ikisi de görünsün?", "ru": "Минарет мечети и двухтысячелетняя стена храма в одном кадре. Но как снять, чтобы было видно и то и другое?" } },
+            { "choice": {
+                "q": "Какой совет дать?",
+                "opts": [
+                  { "tr": "Alçaktan çekerek tapınağın duvarını ön plana al; minare de arkada yükselsin. Böylece iki çağ tek karede buluşur.", "ru": "Снимай снизу: стену храма — на передний план, а минарет пусть поднимается сзади. Так две эпохи встретятся в одном кадре.", "ok": true, "then": "Барыш приседает, щёлкает и показывает экран: стена огромна, минарет — тонкая линия в небе. «Bu sergiye girer!»" },
+                  { "tr": "Uzaktan bir fotoğraf çek, yeter.", "ru": "Сними издалека, и хватит.", "ok": false, "then": "Издалека оба объекта станут мелкими. Предложи ракурс: *alçaktan çekerek duvarı ön plana al*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Откуда снимать", "left": "снизу", "right": "сверху",
+                "items": [
+                  { "tr": "Yerden, alçaktan çekerek", "ru": "с земли, снизу", "pos": 6, "note": "Стена кажется огромной." },
+                  { "tr": "Göz hizasından", "ru": "с уровня глаз", "pos": 40, "note": "Как видит прохожий." },
+                  { "tr": "Merdivenin üstünden", "ru": "с верха лестницы", "pos": 70, "note": "Площадь как сцена." },
+                  { "tr": "Kaleden, yukarıdan", "ru": "с крепости, сверху", "pos": 96, "note": "Весь Улус как карта." }
+                ]
+            } },
+            { "note": { "h": "делая: -ArAk и olarak", "text": "[[alçaktan çekerek|снимая снизу]] — *-ArAk* показывает, как выполняется действие. [[siyah beyaz olarak|в чёрно-белом виде]] — *olarak* значит «в качестве, в виде».", "ex": [["Nefesini tutarak deklanşöre bastı.", "Затаив дыхание, он нажал на спуск."], ["Bu kareyi siyah beyaz olarak bastıracağım.", "Этот кадр я напечатаю в чёрно-белом виде."]] } },
+            { "quirk": "*Deklanşör* — спуск затвора, от французского *déclencheur*." }
+          ]
+        },
+        {
+          "time": "17:30 · Atpazarı",
+          "title": "Лестница к крепости",
+          "caption": "У лавки с сушёными фруктами сидит пожилая женщина.",
+          "blocks": [
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Şu teyzenin yüzündeki ışık inanılmaz. Ama izinsiz çekmem.", "ru": "Свет на лице этой тётушки невероятный. Но без разрешения я не снимаю." } },
+            { "choice": {
+                "q": "Как попросить разрешения?",
+                "opts": [
+                  { "tr": "Kolay gelsin teyzeciğim! Arkadaşım fotoğraf çekiyor; tezgâhınızla birlikte bir fotoğrafınızı çekebilir miyiz? İsterseniz size de göndeririz.", "ru": "Бог в помощь, тётушка! Мой друг фотографирует; можно снять вас вместе с прилавком? Если хотите, пришлём и вам.", "ok": true, "then": "Тётушка поправляет платок и улыбается: «Çekin evladım, çekin. Bana da gönderin ama!» Ты поздоровался, объяснил и предложил что-то взамен." },
+                  { "tr": "Teyze, dur, fotoğraf çekiyoruz.", "ru": "Тётя, стойте, мы фотографируем.", "ok": false, "then": "Это не просьба, а команда. Начни с *kolay gelsin* и спроси: *bir fotoğrafınızı çekebilir miyiz?*" }
+                ]
+            } },
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Sordun da kadın gülümsedi; bak, gülümsemesi de kareye girdi. Bugünün en iyisi bu olabilir.", "ru": "Ты спросил — и она улыбнулась; смотри, и улыбка попала в кадр. Это, может быть, лучший снимок дня." } },
+            { "viz": { "type": "bars", "title": "Кадров за прогулку", "unit": "кадр.", "hint": "Из ста сорока пяти кадров Барыш обещает оставить только пять — как раз для подписей.", "items": [["Площадь Улус", 42, "Отражения в лужах."], ["Хаджи Байрам", 30, "Две эпохи."], ["Крепость", 55, "Стены и закат."], ["Атпазары", 18, "Тётушка у прилавка."]] } },
+            { "note": { "h": "три работы частицы dA", "text": "[[gülümsemesi de|и её улыбка тоже]] — «тоже». [[hem ışık hem de kompozisyon|и свет, и композиция]] — «и … и». [[sordun da gülümsedi|ты спросил — и она улыбнулась]] — «и вот, и тогда».", "ex": [["Işık da güzel, kompozisyon da.", "И свет хороший, и композиция."], ["Yağmur dindi de sokaklar parladı.", "Дождь кончился — и улицы заблестели."]] } },
+            { "quirk": "*Teyzeciğim* — ласковое «тётушка»: *-CIk* + *-Im*. Так обращаются к пожилым женщинам на рынке." }
+          ]
+        }
+      ],
+      "end": "Ты описал кадры через причастия-прилагательные, посоветовал ракурс через *-ArAk* и вежливо попросил разрешения снять, а частица *dA* связала действие и результат. Во второй части — игра «угадай кадр» и подписи к пяти снимкам.",
+      "goals": [
+        ["Ön planda ıslak taşlarda yansıyan bir heykel var.", "На переднем плане памятник, отражающийся в мокрых камнях."],
+        ["Işık yumuşak; sanki şehir yeni yıkanmış gibi.", "Свет мягкий, будто город только что умыли."],
+        ["Alçaktan çekerek duvarı ön plana al.", "Снимай снизу, стену — на передний план."],
+        ["Bir fotoğrafınızı çekebilir miyiz?", "Можно вас сфотографировать?"],
+        ["Yağmur dindi de sokaklar parladı.", "Дождь кончился — и улицы заблестели."],
+        ["Işık da güzel, kompozisyon da.", "И свет хороший, и композиция."]
+      ],
+      "words": [
+        ["kare", "кадр"],
+        ["kadraj", "кадрирование"],
+        ["ön plan", "передний план"],
+        ["arka plan", "задний план"],
+        ["yansımak", "отражаться"],
+        ["ıslak", "мокрый"],
+        ["parlamak", "блестеть"],
+        ["dinmek", "утихнуть (о дожде)"],
+        ["alçaktan", "снизу"],
+        ["deklanşör", "спуск затвора"],
+        ["siyah beyaz", "чёрно-белый"],
+        ["tezgâh", "прилавок"],
+        ["izin", "разрешение"],
+        ["yakalamak", "поймать (кадр)"]
+      ],
+      "yasiz": {
+        "tr": "Telefonundaki en sevdiğin fotoğrafı anlat: ne var, ışık nasıl?",
+        "ru": "Опиши любимую фотографию в твоём телефоне: что на ней, какой свет?",
+        "model": "Ön planda denize bakan bir bank, arka planda batan güneş var. Işık turuncu ve sıcak; o akşamı her bakışımda yeniden hatırlıyorum."
+      },
+      "grammar": {
+        "title": "Описание кадра",
+        "viz": [
+          { "type": "steps", "title": "Кадр в четыре слоя", "steps": [
+            { "label": "Передний план", "tr": "Ön planda yansıyan bir heykel var.", "hl": "yansıyan", "ru": "На переднем плане — отражающийся памятник.", "note": "Причастие." },
+            { "label": "Задний план", "tr": "Arka planda dağılan bulutlar görünüyor.", "hl": "dağılan", "ru": "На заднем плане видны расходящиеся облака.", "note": "Причастие." },
+            { "label": "Свет", "tr": "Işık yumuşak ve gümüş rengi.", "hl": "yumuşak", "ru": "Свет мягкий, серебристый.", "note": "Прилагательные." },
+            { "label": "Образ", "tr": "Sanki şehir yeni yıkanmış gibi.", "hl": "Sanki", "ru": "Будто город только что умыли.", "note": "Смысл кадра." }
+          ] },
+          { "type": "flow", "title": "Что ты описываешь?", "start": "q", "nodes": {
+            "q": { "q": "Что в фокусе?", "opts": [{ "label": "Предмет", "to": "nesne" }, { "label": "Как снято", "to": "nasil" }, { "label": "И то и другое", "to": "hem" }, { "label": "Что случилось", "to": "olay" }] },
+            "nesne": { "tr": "Kırık bir pencerenin önünde bir kedi var.", "ru": "Перед разбитым окном — кошка.", "note": "Причастие-прилагательное." },
+            "nasil": { "tr": "Merdivenden aşağı bakarak çektim.", "ru": "Я снимал, глядя вниз с лестницы.", "note": "-ArAk." },
+            "hem": { "tr": "Hem ışık hem de kompozisyon güçlü.", "ru": "И свет, и композиция сильные.", "note": "hem … hem de." },
+            "olay": { "tr": "Güneş çıktı da kubbe parladı.", "ru": "Вышло солнце — и купол заблестел.", "note": "dA: и вот." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Ulus, kale merdivenleri", "seconds": 60,
+        "situation": "Барыш снимает, а ты описываешь кадр вслух.",
+        "goal": "Описать кадр и дать совет по ракурсу.",
+        "steps": ["Назови передний план.", "Назови задний план.", "Опиши свет.", "Посоветуй ракурс."],
+        "model": [
+          ["Barış", "Ne görüyorsun?", "Что ты видишь?"],
+          ["Sen", "Ön planda parlayan ıslak basamaklar var.", "На переднем плане — блестящие мокрые ступени."],
+          ["Sen", "Arka planda kalenin yıkık duvarları yükseliyor.", "На заднем плане поднимаются разрушенные стены крепости."],
+          ["Sen", "Işık yumuşak; bulutlar yeni dağılıyor.", "Свет мягкий; облака только расходятся."],
+          ["Barış", "Nereden çekeyim?", "Откуда снимать?"],
+          ["Sen", "Basamaklara çömelerek alçaktan çek; duvar daha görkemli görünür.", "Присядь на ступеньки и сними снизу: стена будет выглядеть величественнее."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Описываем кадр", "items": [["yansıyan, parlayan, yıkık", "причастия"], ["ön planda / arka planda", "планы"], ["… -ArAk çek", "ракурс"], ["… da …", "и, тоже, и вот"]] }
+      ],
+      "practice": [
+        {
+          "kit": "complete", "rubric": "Cümleyi tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Дополни описание подходящей формой.",
+          "items": [
+            { "id": "1", "text": "Ön planda ıslak taşlarda ___ bir heykel var.", "answers": [["yansıyan"]], "options": [["yansıyan", "yansıdı", "yansıyarak"]], "explanation": "Причастие-прилагательное: yansıyan." },
+            { "id": "2", "text": "Alçaktan ___ duvarı ön plana al.", "answers": [["çekerek"]], "options": [["çekerek", "çeken", "çekti"]], "explanation": "Как снимать: -ArAk." },
+            { "id": "3", "text": "Yağmur dindi ___ sokaklar parladı.", "answers": [["de"]], "options": [["de", "ki", "mi"]], "explanation": "dA: и вот." },
+            { "id": "4", "text": "Bu kareyi siyah beyaz ___ bastıracağım.", "answers": [["olarak"]], "options": [["olarak", "olan", "olup"]], "explanation": "olarak — в виде." }
+          ]
+        },
+        {
+          "kit": "bank", "rubric": "Uygun kelimeleri yerleştirelim.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь слово из банка.",
+          "items": [
+            { "id": "1", "text": "___ planda dağılan bulutlar görünüyor.", "answers": [["Arka"]], "options": [["Arka", "Ön", "Üst"]], "explanation": "Облака — на заднем плане." },
+            { "id": "2", "text": "Güzel bir kare ___.", "answers": [["yakaladım"]], "options": [["yakaladım", "kırdım", "dindim"]], "explanation": "Kare yakalamak — поймать кадр." },
+            { "id": "3", "text": "Yağmur ___ de ışık yumuşadı.", "answers": [["dindi"]], "options": [["dindi", "parladı", "yansıdı"]], "explanation": "Yağmur dinmek — дождь утихает." },
+            { "id": "4", "text": "İzinsiz fotoğraf ___.", "answers": [["çekmem"]], "options": [["çekmem", "yakalamam", "basmam"]], "explanation": "Fotoğraf çekmek — фотографировать." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "В кафе у крепости Барыш раскрывает ноутбук: из ста сорока пяти кадров нужно выбрать пять для фотоконкурса. Он предлагает игру: ты описываешь снимок, Дениз по видеосвязи угадывает, какой. А потом — подписи к пяти финалистам.",
+      "can_do": "Я могу описать снимок так, чтобы его узнали, и написать подпись: композиция, свет, смысл.",
+      "opener": {
+        "skills": ["Описать снимок, чтобы его узнали", "Объяснить свет и композицию", "Написать подпись к снимку"],
+        "grammar": ["причастия в подписи", "-ArAk в описании", "hem … hem de"],
+        "words": ["композиция", "золотой час", "силуэт"]
+      },
+      "prep": { "q": "Какие слова о свете ты знаешь? Нажми на знакомые.", "chips": ["güneş", "gölge", "karanlık", "parlak", "sıcak", "soğuk"] },
+      "culture": "У турецких фотографов в ходу термины *altın saat* — «золотой час» после рассвета и перед закатом, и *mavi saat* — синие сумерки. В Анкаре любимое место для заката — стены крепости: оттуда видно весь город.",
+      "chapters": [
+        {
+          "time": "Pazar 18:30 · Kale kafesi",
+          "title": "Угадай кадр",
+          "caption": "Дениз видит пять похожих миниатюр, ты — один снимок.",
+          "blocks": [
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Beş fotoğraf görüyorum, üçünde kale var! Hangisini anlatıyorsun?", "ru": "Я вижу пять фотографий, на трёх крепость! Какую ты описываешь?" } },
+            { "choice": {
+                "q": "Как описать, чтобы Дениз угадала сразу?",
+                "opts": [
+                  { "tr": "Kalenin olduğu kare, ama güneş batarken çekilmiş: duvarlar siluet olarak görünüyor, gökyüzü turuncu, sol köşede uçan bir kuş var.", "ru": "Кадр с крепостью, но снятый на закате: стены видны силуэтом, небо оранжевое, в левом углу летит птица.", "ok": true, "then": "Дениз: «Üçüncüsü! Kuştan anladım.» Ты назвал не только объект, но и отличие: свет и деталь в углу." },
+                  { "tr": "Kalenin fotoğrafı.", "ru": "Фотография крепости.", "ok": false, "then": "Их три! Назови отличие: свет, время суток, деталь — *siluet olarak, turuncu gökyüzü, uçan bir kuş*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Свет в течение дня", "left": "мягкий", "right": "жёсткий",
+                "items": [
+                  { "tr": "Yağmur sonrası", "ru": "после дождя", "pos": 6, "note": "Рассеянный, без теней." },
+                  { "tr": "Altın saat", "ru": "золотой час", "pos": 24, "note": "Тёплый, длинные тени." },
+                  { "tr": "İkindi", "ru": "после полудня", "pos": 60, "note": "Тени короче." },
+                  { "tr": "Öğle güneşi", "ru": "полуденное солнце", "pos": 96, "note": "Жёсткие тени." }
+                ]
+            } },
+            { "quirk": "*Siluet olarak görünmek* — «быть видным силуэтом». Снова *olarak*: «в виде»." }
+          ]
+        },
+        {
+          "time": "19:00 · Seçim",
+          "title": "Пять финалистов",
+          "caption": "Друзья в общем чате голосуют за лучший снимок.",
+          "blocks": [
+            { "viz": { "type": "bars", "title": "Голоса друзей", "unit": "чел.", "hint": "Тётушка у прилавка лидирует: люди голосуют за лицо и историю, а не только за свет.", "items": [["Тётушка у прилавка", 9, "Улыбка и свет на лице."], ["Мокрая площадь", 7, "Отражение памятника."], ["Две эпохи", 5, "Стена храма и минарет."], ["Мокрые ступени", 4, "Линии ведут взгляд вверх."], ["Крепость на закате", 3, "Силуэт и птица."]] } },
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Ben ıslak meydanı birinci koyardım. Teyze güzel ama biraz klasik.", "ru": "Я бы поставил на первое место мокрую площадь. Тётушка хороша, но немного классика." } },
+            { "choice": {
+                "q": "Ты не согласен. Как возразить?",
+                "opts": [
+                  { "tr": "Islak meydan hem ışık hem de kompozisyon olarak çok güçlü, haklısın. Ama teyzenin fotoğrafında bir hikâye var: izin isteyerek çektik ve gülümsemesi de bunu anlatıyor.", "ru": "Мокрая площадь сильная и по свету, и по композиции, ты прав. Но в снимке с тётушкой есть история: мы снимали, спросив разрешения, и её улыбка тоже об этом говорит.", "ok": true, "then": "Барыш задумывается: «Peki, ikisini de gönderelim.» Ты признал его довод и добавил свой — история против техники." },
+                  { "tr": "Hayır, teyze daha iyi, bitti.", "ru": "Нет, тётушка лучше, и всё.", "ok": false, "then": "Без аргумента спор не выиграть. Признай и объясни: *hem ışık hem de kompozisyon güçlü; ama teyzede bir hikâye var*." }
+                ]
+            } },
+            { "quirk": "*Birinci koymak* — «поставить на первое место». *Sona koymak* — на последнее." }
+          ]
+        },
+        {
+          "time": "Akşam · Fotoğraf altyazıları",
+          "title": "Подписи к снимкам",
+          "caption": "Для конкурса нужна подпись к каждому кадру: композиция, свет, смысл.",
+          "blocks": [
+            { "b": { "who": "Barış", "ava": "BR", "tr": "Her altyazı üç cümle: ne görüyoruz, ışık nasıl, kare ne anlatıyor.", "ru": "Каждая подпись — три предложения: что мы видим, какой свет, о чём кадр." } },
+            { "choice": {
+                "q": "Какая подпись к «Двум эпохам» лучше?",
+                "opts": [
+                  { "tr": "Ön planda iki bin yıllık tapınağın yıpranmış duvarı, arkada göğe uzanan ince bir minare. Bulutların arasından sızan ışık taşları gümüşe boyuyor. Aynı karede buluşan iki çağ, Ankara'nın katman katman tarihini anlatıyor.", "ru": "На переднем плане — потрёпанная временем стена двухтысячелетнего храма, сзади — тонкий минарет, тянущийся к небу. Свет, просачивающийся сквозь облака, красит камни в серебро. Две эпохи, встретившиеся в одном кадре, рассказывают о многослойной истории Анкары.", "ok": true, "then": "Барыш копирует подпись в форму конкурса: «Bunu ben yazamazdım.» Три предложения — композиция, свет, смысл — и в каждом причастие." },
+                  { "tr": "Cami ve eski bir duvar. Hava bulutlu.", "ru": "Мечеть и старая стена. Облачно.", "ok": false, "then": "Это опись, а не подпись. Добавь причастия и смысл: *göğe uzanan minare, sızan ışık, buluşan iki çağ*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "buluşan", "ru": "встретившийся", "parts": [["bul", "находить", "корень"], ["uş", "друг друга", "взаимный залог"], ["an", "который", "причастие"]] } },
+            { "quirk": "*Katman katman* — «слой за слоем», удвоение усиливает: *yavaş yavaş*, *ağır ağır*." }
+          ]
+        }
+      ],
+      "end": "Ты описывал снимки так, что Дениз угадывала их с первого раза, отстоял любимый кадр аргументом и написал подпись из трёх предложений: композиция, свет, смысл.",
+      "goals": [
+        ["Güneş batarken çekilmiş.", "Снято на закате."],
+        ["Duvarlar siluet olarak görünüyor.", "Стены видны силуэтом."],
+        ["Hem ışık hem de kompozisyon güçlü.", "И свет, и композиция сильные."],
+        ["İzin isteyerek çektik.", "Мы снимали, спросив разрешения."],
+        ["Göğe uzanan ince bir minare.", "Тонкий минарет, тянущийся к небу."],
+        ["Aynı karede buluşan iki çağ.", "Две эпохи, встретившиеся в одном кадре."]
+      ],
+      "words": [
+        ["altın saat", "золотой час"],
+        ["siluet", "силуэт"],
+        ["kompozisyon", "композиция"],
+        ["altyazı", "подпись"],
+        ["köşe", "угол"],
+        ["gölge", "тень"],
+        ["sızmak", "просачиваться"],
+        ["uzanmak", "тянуться"],
+        ["yıpranmış", "потрёпанный"],
+        ["katman", "слой"],
+        ["buluşmak", "встречаться"],
+        ["yarışma", "конкурс"],
+        ["birinci koymak", "поставить на первое место"],
+        ["hikâye anlatmak", "рассказывать историю"]
+      ],
+      "yasiz": {
+        "tr": "Yaşadığın şehrin tek bir fotoğrafını çekecek olsan neyi çekerdin?",
+        "ru": "Если бы ты мог сделать только один снимок своего города, что бы ты снял?",
+        "model": "Akşamüstü eve dönen insanlarla dolu bir köprüyü çekerdim. Hem ışık hem de hareket o karede şehrin ritmini anlatırdı."
+      },
+      "grammar": {
+        "title": "Подпись к снимку",
+        "viz": [
+          { "type": "steps", "title": "Подпись в три предложения", "steps": [
+            { "label": "Композиция", "tr": "Ön planda yıpranmış bir duvar, arkada göğe uzanan bir minare.", "hl": "uzanan", "ru": "Впереди потрёпанная стена, сзади тянущийся к небу минарет.", "note": "Причастия." },
+            { "label": "Свет", "tr": "Bulutlardan sızan ışık taşları gümüşe boyuyor.", "hl": "sızan", "ru": "Просачивающийся сквозь облака свет красит камни в серебро.", "note": "Образ." },
+            { "label": "Смысл", "tr": "Buluşan iki çağ şehrin tarihini anlatıyor.", "hl": "Buluşan", "ru": "Встретившиеся эпохи рассказывают историю города.", "note": "О чём кадр." }
+          ] },
+          { "type": "flow", "title": "Чего не хватает в подписи?", "start": "q", "nodes": {
+            "q": { "q": "Что добавить?", "opts": [{ "label": "Где что", "to": "yer" }, { "label": "Свет", "to": "isik" }, { "label": "Как снято", "to": "nasil" }, { "label": "Смысл", "to": "anlam" }] },
+            "yer": { "tr": "Sol köşede uçan bir kuş var.", "ru": "В левом углу летит птица.", "note": "Деталь." },
+            "isik": { "tr": "Altın saatin sıcak ışığı yüzleri aydınlatıyor.", "ru": "Тёплый свет золотого часа освещает лица.", "note": "Свет." },
+            "nasil": { "tr": "Merdivene çömelerek alçaktan çekildi.", "ru": "Снято снизу, присев на ступеньку.", "note": "-ArAk." },
+            "anlam": { "tr": "Kare, eski ve yeninin bir aradalığını anlatıyor.", "ru": "Кадр рассказывает о соседстве старого и нового.", "note": "Смысл." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Kale kafesi", "seconds": 60,
+        "situation": "Дениз по видеосвязи должна угадать снимок по твоему описанию.",
+        "goal": "Описать снимок так, чтобы его узнали.",
+        "steps": ["Назови главный объект.", "Назови свет и время.", "Назови отличающую деталь.", "Скажи, о чём кадр."],
+        "model": [
+          ["Deniz", "Hangisi? Beşi de birbirine benziyor!", "Какая? Все пять похожи!"],
+          ["Sen", "Islak meydanın fotoğrafı, ama alçaktan çekilmiş olanı.", "Фото мокрой площади, но то, что снято снизу."],
+          ["Sen", "Işık yumuşak, yağmur yeni dinmiş.", "Свет мягкий, дождь только что кончился."],
+          ["Sen", "Su birikintisinde yansıyan heykel kareyi ikiye bölüyor.", "Памятник, отражающийся в луже, делит кадр надвое."],
+          ["Deniz", "Buldum, ikincisi!", "Нашла, вторая!"],
+          ["Sen", "Evet; bence şehrin yağmurdan sonraki sessizliğini anlatıyor.", "Да; по-моему, она о тишине города после дождя."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Пять снимков", "items": [["… siluet olarak", "olarak"], ["hem ışık hem de kompozisyon", "hem … hem de"], ["uzanan, sızan, buluşan", "причастия"], ["ne / ışık / anlam", "подпись"]] }
+      ],
+      "practice": [
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини снимок с подходящей подписью.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "Islak meydan", "right": "Taşlarda yansıyan heykel, yeni yıkanmış bir şehir." },
+              { "left": "İki çağ", "right": "Tapınak duvarının arkasında göğe uzanan bir minare." },
+              { "left": "Teyze", "right": "İzin isteyerek çekilmiş sıcak bir gülümseme." },
+              { "left": "Kale", "right": "Güneş batarken siluet olarak görünen duvarlar." }
+            ], "explanation": "Каждая подпись называет деталь, которая отличает снимок." }
+          ]
+        },
+        {
+          "kit": "answer", "rubric": "Soruları cevaplayalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Ответь на вопросы о снимке «Мокрая площадь» 1–2 предложениями.",
+          "items": [
+            { "id": "1", "task": "Ön planda ve arka planda ne var?", "model": "Ön planda ıslak taşlarda yansıyan bir heykel, arka planda dağılan bulutlar var.", "answer": "Ön planda ıslak taşlarda yansıyan bir heykel, arka planda dağılan bulutlar var.", "explanation": "Планы и причастия." },
+            { "id": "2", "task": "Işık nasıl ve neden?", "model": "Işık yumuşak, çünkü yağmur yeni dinmiş; bulutlar güneşi dağıtıyor.", "answer": "Işık yumuşak, çünkü yağmur yeni dinmiş; bulutlar güneşi dağıtıyor.", "explanation": "Свет и причина." },
+            { "id": "3", "task": "Kare ne anlatıyor?", "model": "Bence şehrin yağmurdan sonraki sessizliğini anlatıyor; sanki şehir yeni yıkanmış gibi.", "answer": "Bence şehrin yağmurdan sonraki sessizliğini anlatıyor; sanki şehir yeni yıkanmış gibi.", "explanation": "Смысл и образ." }
+          ]
+        }
+      ]
+    }
+  ]
+}

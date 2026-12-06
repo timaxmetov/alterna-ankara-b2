@@ -1,0 +1,706 @@
+{
+  "topic": "d.b2.35",
+  "exercises": [
+    {
+      "id": "d.b2.35.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Дополни описание подходящей формой.",
+      "description": "Cümleyi tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Ön planda ıslak taşlarda ___ bir heykel var.",
+          "answers": [
+            [
+              "yansıyan"
+            ]
+          ],
+          "options": [
+            [
+              "yansıyan",
+              "yansıdı",
+              "yansıyarak"
+            ]
+          ],
+          "explanation": "Причастие-прилагательное: yansıyan."
+        },
+        {
+          "id": "2",
+          "text": "Alçaktan ___ duvarı ön plana al.",
+          "answers": [
+            [
+              "çekerek"
+            ]
+          ],
+          "options": [
+            [
+              "çekerek",
+              "çeken",
+              "çekti"
+            ]
+          ],
+          "explanation": "Как снимать: -ArAk."
+        },
+        {
+          "id": "3",
+          "text": "Yağmur dindi ___ sokaklar parladı.",
+          "answers": [
+            [
+              "de"
+            ]
+          ],
+          "options": [
+            [
+              "de",
+              "ki",
+              "mi"
+            ]
+          ],
+          "explanation": "dA: и вот."
+        },
+        {
+          "id": "4",
+          "text": "Bu kareyi siyah beyaz ___ bastıracağım.",
+          "answers": [
+            [
+              "olarak"
+            ]
+          ],
+          "options": [
+            [
+              "olarak",
+              "olan",
+              "olup"
+            ]
+          ],
+          "explanation": "olarak — в виде."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.35.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь слово из банка.",
+      "description": "Uygun kelimeleri yerleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "text": "___ planda dağılan bulutlar görünüyor.",
+          "answers": [
+            [
+              "Arka"
+            ]
+          ],
+          "options": [
+            [
+              "Arka",
+              "Ön",
+              "Üst"
+            ]
+          ],
+          "explanation": "Облака — на заднем плане."
+        },
+        {
+          "id": "2",
+          "text": "Güzel bir kare ___.",
+          "answers": [
+            [
+              "yakaladım"
+            ]
+          ],
+          "options": [
+            [
+              "yakaladım",
+              "kırdım",
+              "dindim"
+            ]
+          ],
+          "explanation": "Kare yakalamak — поймать кадр."
+        },
+        {
+          "id": "3",
+          "text": "Yağmur ___ de ışık yumuşadı.",
+          "answers": [
+            [
+              "dindi"
+            ]
+          ],
+          "options": [
+            [
+              "dindi",
+              "parladı",
+              "yansıdı"
+            ]
+          ],
+          "explanation": "Yağmur dinmek — дождь утихает."
+        },
+        {
+          "id": "4",
+          "text": "İzinsiz fotoğraf ___.",
+          "answers": [
+            [
+              "çekmem"
+            ]
+          ],
+          "options": [
+            [
+              "çekmem",
+              "yakalamam",
+              "basmam"
+            ]
+          ],
+          "explanation": "Fotoğraf çekmek — фотографировать."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.35.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Işık yumuşak; sanki şehir yeni yıkanmış gibi.",
+          "options": [
+            "Свет мягкий, будто город только что умыли.",
+            "И свет хороший, и композиция.",
+            "блестеть",
+            "поймать (кадр)"
+          ],
+          "answer": 0,
+          "explanation": "Işık yumuşak; sanki şehir yeni yıkanmış gibi. — Свет мягкий, будто город только что умыли."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "dinmek",
+          "options": [
+            "спуск затвора",
+            "утихнуть (о дожде)",
+            "разрешение",
+            "Можно вас сфотографировать?"
+          ],
+          "answer": 1,
+          "explanation": "dinmek — утихнуть (о дожде)"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "ıslak",
+          "options": [
+            "мокрый",
+            "передний план",
+            "кадр",
+            "задний план"
+          ],
+          "answer": 0,
+          "explanation": "ıslak — мокрый"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Alçaktan çekerek duvarı ön plana al.",
+          "options": [
+            "Снимай снизу, стену — на передний план.",
+            "задний план",
+            "кадр",
+            "чёрно-белый"
+          ],
+          "answer": 0,
+          "explanation": "Alçaktan çekerek duvarı ön plana al. — Снимай снизу, стену — на передний план."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "kare",
+          "options": [
+            "Дождь кончился — и улицы заблестели.",
+            "спуск затвора",
+            "задний план",
+            "кадр"
+          ],
+          "answer": 3,
+          "explanation": "kare — кадр"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.35.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Şehrin fotoğrafı",
+      "description": "Улус, старая Анкара",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Yağmur dindi de ışık birden yumuşadı. Bak, ıslak taşlarda yansıyan heykel! Sen olsan bu kareyi nasıl anlatırsın?",
+            "ru": "Дождь кончился, и свет вдруг стал мягким. Смотри, памятник отражается в мокрых камнях! Как бы ты описал этот кадр?"
+          },
+          "options": [
+            {
+              "tr": "Ön planda ıslak taşlarda yansıyan bir heykel, arka planda dağılan bulutlar var. Işık yumuşak; sanki şehir yeni yıkanmış gibi.",
+              "ru": "На переднем плане — памятник, отражающийся в мокрых камнях, на заднем — расходящиеся облака. Свет мягкий; будто город только что умыли."
+            },
+            {
+              "tr": "Bir heykel var. Güzel.",
+              "ru": "Там памятник. Красиво.",
+              "hint": "Слишком бедно для кадра. Добавь планы и свет: ön planda yansıyan heykel, arka planda dağılan bulutlar…"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ön planda ıslak taşlarda yansıyan bir heykel, arka planda dağılan bulutlar var. Işık yumuşak; sanki şehir yeni yıkanmış gibi. — На переднем плане — памятник, отражающийся в мокрых камнях, на заднем — расходящиеся облака. Свет мягкий; будто город только что умыли."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Caminin minaresi ve iki bin yıllık tapınağın duvarı aynı kadrede. Ama nasıl çekmeli ki ikisi de görünsün?",
+            "ru": "Минарет мечети и двухтысячелетняя стена храма в одном кадре. Но как снять, чтобы было видно и то и другое?"
+          },
+          "options": [
+            {
+              "tr": "Alçaktan çekerek tapınağın duvarını ön plana al; minare de arkada yükselsin. Böylece iki çağ tek karede buluşur.",
+              "ru": "Снимай снизу: стену храма — на передний план, а минарет пусть поднимается сзади. Так две эпохи встретятся в одном кадре."
+            },
+            {
+              "tr": "Uzaktan bir fotoğraf çek, yeter.",
+              "ru": "Сними издалека, и хватит.",
+              "hint": "Издалека оба объекта станут мелкими. Предложи ракурс: alçaktan çekerek duvarı ön plana al."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Alçaktan çekerek tapınağın duvarını ön plana al; minare de arkada yükselsin. Böylece iki çağ tek karede buluşur. — Снимай снизу: стену храма — на передний план, а минарет пусть поднимается сзади. Так две эпохи встретятся в одном кадре."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Şu teyzenin yüzündeki ışık inanılmaz. Ama izinsiz çekmem.",
+            "ru": "Свет на лице этой тётушки невероятный. Но без разрешения я не снимаю."
+          },
+          "options": [
+            {
+              "tr": "Kolay gelsin teyzeciğim! Arkadaşım fotoğraf çekiyor; tezgâhınızla birlikte bir fotoğrafınızı çekebilir miyiz? İsterseniz size de göndeririz.",
+              "ru": "Бог в помощь, тётушка! Мой друг фотографирует; можно снять вас вместе с прилавком? Если хотите, пришлём и вам."
+            },
+            {
+              "tr": "Teyze, dur, fotoğraf çekiyoruz.",
+              "ru": "Тётя, стойте, мы фотографируем.",
+              "hint": "Это не просьба, а команда. Начни с kolay gelsin и спроси: bir fotoğrafınızı çekebilir miyiz?"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kolay gelsin teyzeciğim! Arkadaşım fotoğraf çekiyor; tezgâhınızla birlikte bir fotoğrafınızı çekebilir miyiz? İsterseniz size de göndeririz. — Бог в помощь, тётушка! Мой друг фотографирует; можно снять вас вместе с прилавком? Если хотите, пришлём и вам."
+        }
+      ],
+      "final": {
+        "tr": "Sordun da kadın gülümsedi; bak, gülümsemesi de kareye girdi. Bugünün en iyisi bu olabilir.",
+        "ru": "Ты спросил — и она улыбнулась; смотри, и улыбка попала в кадр. Это, может быть, лучший снимок дня."
+      },
+      "character": {
+        "name": "Ulus",
+        "role": "Улус, старая Анкара"
+      }
+    },
+    {
+      "id": "d.b2.35.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«parlamak» — это…",
+          "options": [
+            "И свет хороший, и композиция.",
+            "блестеть",
+            "утихнуть (о дожде)",
+            "прилавок"
+          ],
+          "answer": 1,
+          "explanation": "parlamak — блестеть"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Işık yumuşak; sanki şehir yeni yıkanmış gibi.» — это…",
+          "options": [
+            "разрешение",
+            "На переднем плане памятник, отражающийся в мокрых камнях.",
+            "Свет мягкий, будто город только что умыли.",
+            "кадрирование"
+          ],
+          "answer": 2,
+          "explanation": "Işık yumuşak; sanki şehir yeni yıkanmış gibi. — Свет мягкий, будто город только что умыли."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«ıslak» — это…",
+          "options": [
+            "На переднем плане памятник, отражающийся в мокрых камнях.",
+            "кадрирование",
+            "мокрый",
+            "передний план"
+          ],
+          "answer": 2,
+          "explanation": "ıslak — мокрый"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «задний план»?",
+          "options": [
+            "Yağmur dindi de sokaklar parladı.",
+            "arka plan",
+            "Işık yumuşak; sanki şehir yeni yıkanmış gibi.",
+            "izin"
+          ],
+          "answer": 1,
+          "explanation": "arka plan — задний план"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«kadraj» — это…",
+          "options": [
+            "спуск затвора",
+            "отражаться",
+            "кадр",
+            "кадрирование"
+          ],
+          "answer": 3,
+          "explanation": "kadraj — кадрирование"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.35.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини снимок с подходящей подписью.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "Islak meydan",
+              "right": "Taşlarda yansıyan heykel, yeni yıkanmış bir şehir."
+            },
+            {
+              "left": "İki çağ",
+              "right": "Tapınak duvarının arkasında göğe uzanan bir minare."
+            },
+            {
+              "left": "Teyze",
+              "right": "İzin isteyerek çekilmiş sıcak bir gülümseme."
+            },
+            {
+              "left": "Kale",
+              "right": "Güneş batarken siluet olarak görünen duvarlar."
+            }
+          ],
+          "explanation": "Каждая подпись называет деталь, которая отличает снимок."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.35.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Ответь на вопросы о снимке «Мокрая площадь» 1–2 предложениями.",
+      "description": "Soruları cevaplayalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Ön planda ve arka planda ne var?",
+          "model": "Ön planda ıslak taşlarda yansıyan bir heykel, arka planda dağılan bulutlar var.",
+          "answer": "Ön planda ıslak taşlarda yansıyan bir heykel, arka planda dağılan bulutlar var.",
+          "explanation": "Планы и причастия."
+        },
+        {
+          "id": "2",
+          "task": "Işık nasıl ve neden?",
+          "model": "Işık yumuşak, çünkü yağmur yeni dinmiş; bulutlar güneşi dağıtıyor.",
+          "answer": "Işık yumuşak, çünkü yağmur yeni dinmiş; bulutlar güneşi dağıtıyor.",
+          "explanation": "Свет и причина."
+        },
+        {
+          "id": "3",
+          "task": "Kare ne anlatıyor?",
+          "model": "Bence şehrin yağmurdan sonraki sessizliğini anlatıyor; sanki şehir yeni yıkanmış gibi.",
+          "answer": "Bence şehrin yağmurdan sonraki sessizliğini anlatıyor; sanki şehir yeni yıkanmış gibi.",
+          "explanation": "Смысл и образ."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.35.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "katman",
+          "options": [
+            "Стены видны силуэтом.",
+            "Две эпохи, встретившиеся в одном кадре.",
+            "слой",
+            "композиция"
+          ],
+          "answer": 2,
+          "explanation": "katman — слой"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "hikâye anlatmak",
+          "options": [
+            "рассказывать историю",
+            "просачиваться",
+            "силуэт",
+            "угол"
+          ],
+          "answer": 0,
+          "explanation": "hikâye anlatmak — рассказывать историю"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "köşe",
+          "options": [
+            "угол",
+            "просачиваться",
+            "встречаться",
+            "тень"
+          ],
+          "answer": 0,
+          "explanation": "köşe — угол"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "yıpranmış",
+          "options": [
+            "угол",
+            "потрёпанный",
+            "силуэт",
+            "Мы снимали, спросив разрешения."
+          ],
+          "answer": 1,
+          "explanation": "yıpranmış — потрёпанный"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "kompozisyon",
+          "options": [
+            "конкурс",
+            "рассказывать историю",
+            "композиция",
+            "Стены видны силуэтом."
+          ],
+          "answer": 2,
+          "explanation": "kompozisyon — композиция"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.35.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Şehrin fotoğrafı",
+      "description": "Улус, старая Анкара",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Beş fotoğraf görüyorum, üçünde kale var! Hangisini anlatıyorsun?",
+            "ru": "Я вижу пять фотографий, на трёх крепость! Какую ты описываешь?"
+          },
+          "options": [
+            {
+              "tr": "Kalenin olduğu kare, ama güneş batarken çekilmiş: duvarlar siluet olarak görünüyor, gökyüzü turuncu, sol köşede uçan bir kuş var.",
+              "ru": "Кадр с крепостью, но снятый на закате: стены видны силуэтом, небо оранжевое, в левом углу летит птица."
+            },
+            {
+              "tr": "Kalenin fotoğrafı.",
+              "ru": "Фотография крепости.",
+              "hint": "Их три! Назови отличие: свет, время суток, деталь — siluet olarak, turuncu gökyüzü, uçan bir kuş."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Kalenin olduğu kare, ama güneş batarken çekilmiş: duvarlar siluet olarak görünüyor, gökyüzü turuncu, sol köşede uçan bir kuş var. — Кадр с крепостью, но снятый на закате: стены видны силуэтом, небо оранжевое, в левом углу летит птица."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Ben ıslak meydanı birinci koyardım. Teyze güzel ama biraz klasik.",
+            "ru": "Я бы поставил на первое место мокрую площадь. Тётушка хороша, но немного классика."
+          },
+          "options": [
+            {
+              "tr": "Islak meydan hem ışık hem de kompozisyon olarak çok güçlü, haklısın. Ama teyzenin fotoğrafında bir hikâye var: izin isteyerek çektik ve gülümsemesi de bunu anlatıyor.",
+              "ru": "Мокрая площадь сильная и по свету, и по композиции, ты прав. Но в снимке с тётушкой есть история: мы снимали, спросив разрешения, и её улыбка тоже об этом говорит."
+            },
+            {
+              "tr": "Hayır, teyze daha iyi, bitti.",
+              "ru": "Нет, тётушка лучше, и всё.",
+              "hint": "Без аргумента спор не выиграть. Признай и объясни: hem ışık hem de kompozisyon güçlü; ama teyzede bir hikâye var."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Islak meydan hem ışık hem de kompozisyon olarak çok güçlü, haklısın. Ama teyzenin fotoğrafında bir hikâye var: izin isteyerek çektik ve gülümsemesi de bunu anlatıyor. — Мокрая площадь сильная и по свету, и по композиции, ты прав. Но в снимке с тётушкой есть история: мы снимали, спросив разрешения, и её улыбка тоже об этом говорит."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Her altyazı üç cümle: ne görüyoruz, ışık nasıl, kare ne anlatıyor.",
+            "ru": "Каждая подпись — три предложения: что мы видим, какой свет, о чём кадр."
+          },
+          "options": [
+            {
+              "tr": "Ön planda iki bin yıllık tapınağın yıpranmış duvarı, arkada göğe uzanan ince bir minare. Bulutların arasından sızan ışık taşları gümüşe boyuyor. Aynı karede buluşan iki çağ, Ankara'nın katman katman tarihini anlatıyor.",
+              "ru": "На переднем плане — потрёпанная временем стена двухтысячелетнего храма, сзади — тонкий минарет, тянущийся к небу. Свет, просачивающийся сквозь облака, красит камни в серебро. Две эпохи, встретившиеся в одном кадре, рассказывают о многослойной истории Анкары."
+            },
+            {
+              "tr": "Cami ve eski bir duvar. Hava bulutlu.",
+              "ru": "Мечеть и старая стена. Облачно.",
+              "hint": "Это опись, а не подпись. Добавь причастия и смысл: göğe uzanan minare, sızan ışık, buluşan iki çağ."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ön planda iki bin yıllık tapınağın yıpranmış duvarı, arkada göğe uzanan ince bir minare. Bulutların arasından sızan ışık taşları gümüşe boyuyor. Aynı karede buluşan iki çağ, Ankara'nın katman katman tarihini anlatıyor. — На переднем плане — потрёпанная временем стена двухтысячелетнего храма, сзади — тонкий минарет, тянущийся к небу. Свет, просачивающийся сквозь облака, красит камни в серебро. Две эпохи, встретившиеся в одном кадре, рассказывают о многослойной истории Анкары."
+        }
+      ],
+      "final": {
+        "tr": "Her altyazı üç cümle: ne görüyoruz, ışık nasıl, kare ne anlatıyor.",
+        "ru": "Каждая подпись — три предложения: что мы видим, какой свет, о чём кадр."
+      },
+      "character": {
+        "name": "Ulus",
+        "role": "Улус, старая Анкара"
+      }
+    },
+    {
+      "id": "d.b2.35.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«sızmak» — это…",
+          "options": [
+            "просачиваться",
+            "рассказывать историю",
+            "тянуться",
+            "Мы снимали, спросив разрешения."
+          ],
+          "answer": 0,
+          "explanation": "sızmak — просачиваться"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Güneş batarken çekilmiş.» — это…",
+          "options": [
+            "Стены видны силуэтом.",
+            "слой",
+            "И свет, и композиция сильные.",
+            "Снято на закате."
+          ],
+          "answer": 3,
+          "explanation": "Güneş batarken çekilmiş. — Снято на закате."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«altyazı» — это…",
+          "options": [
+            "тень",
+            "подпись",
+            "просачиваться",
+            "встречаться"
+          ],
+          "answer": 1,
+          "explanation": "altyazı — подпись"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «конкурс»?",
+          "options": [
+            "Göğe uzanan ince bir minare.",
+            "kompozisyon",
+            "Duvarlar siluet olarak görünüyor.",
+            "yarışma"
+          ],
+          "answer": 3,
+          "explanation": "yarışma — конкурс"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«hikâye anlatmak» — это…",
+          "options": [
+            "Тонкий минарет, тянущийся к небу.",
+            "рассказывать историю",
+            "конкурс",
+            "Снято на закате."
+          ],
+          "answer": 1,
+          "explanation": "hikâye anlatmak — рассказывать историю"
+        }
+      ]
+    }
+  ]
+}
