@@ -1,0 +1,799 @@
+{
+  "topic": "d.b2.06",
+  "exercises": [
+    {
+      "id": "d.b2.06.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Закончи фразу языком сайта.",
+      "description": "Cümleleri tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Başvurular online ___.",
+          "answers": [
+            [
+              "alınmaktadır"
+            ]
+          ],
+          "options": [
+            [
+              "alıyoruz",
+              "alınmaktadır",
+              "alacağız",
+              "aldım"
+            ]
+          ],
+          "explanation": "Başvurular online alınmaktadır."
+        },
+        {
+          "id": "2",
+          "text": "Başvuru sahibinin bizzat gelmesi ___.",
+          "answers": [
+            [
+              "gerekmektedir"
+            ]
+          ],
+          "options": [
+            [
+              "gerekmektedir",
+              "gerekiyorum",
+              "gerekti",
+              "gerekecek mi"
+            ]
+          ],
+          "explanation": "Başvuru sahibinin bizzat gelmesi gerekmektedir."
+        },
+        {
+          "id": "3",
+          "text": "Kimlik belgesinin ibraz edilmesi ___.",
+          "answers": [
+            [
+              "zorunludur"
+            ]
+          ],
+          "options": [
+            [
+              "önerilir",
+              "zorunludur",
+              "yapılabilir",
+              "alınır mı"
+            ]
+          ],
+          "explanation": "Kimlik belgesinin ibraz edilmesi zorunludur."
+        },
+        {
+          "id": "4",
+          "text": "Eski pasaport numarası ___ geçersiz.",
+          "answers": [
+            [
+              "artık"
+            ]
+          ],
+          "options": [
+            [
+              "sanki",
+              "artık",
+              "bizzat",
+              "henüz"
+            ]
+          ],
+          "explanation": "Eski pasaport numarası artık geçersiz."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.06.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Перескажи инструкцию простыми словами (2–3 предложения), как будто объясняешь другу.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "«Kayıp ve çalıntı pasaport başvuruları randevu sistemi üzerinden alınmaktadır. Başvuru sahibinin bizzat gelmesi gerekmektedir.» Bunu bir arkadaşına basitçe anlat.",
+          "model": "Pasaportun kaybolduysa ya da çalındıysa önce internetten randevu alıyorsun. Sonra konsolosluğa kendin gitmen lazım, başkası senin yerine gidemez.",
+          "answer": "Pasaportun kaybolduysa ya da çalındıysa önce internetten randevu alıyorsun. Sonra konsolosluğa kendin gitmen lazım, başkası senin yerine gidemez.",
+          "explanation": "Можно так: Pasaportun kaybolduysa ya da çalındıysa önce internetten randevu alıyorsun. Sonra konsolosluğa kendin gitmen lazım, başkası senin yerine gidemez."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.06.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "şahsen",
+          "options": [
+            "лично, собственной персоной",
+            "Рекомендуется записаться.",
+            "теперь, больше (не)",
+            "То есть мне нужно идти самому."
+          ],
+          "answer": 0,
+          "explanation": "şahsen — лично, собственной персоной"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "değişiklik",
+          "options": [
+            "Старый номер больше недействителен.",
+            "изменение",
+            "уведомить",
+            "теперь, больше (не)"
+          ],
+          "answer": 1,
+          "explanation": "değişiklik — изменение"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "başvuru sahibi",
+          "options": [
+            "Старый номер больше недействителен.",
+            "Заявитель должен явиться лично.",
+            "Заявления принимаются через систему записи.",
+            "заявитель"
+          ],
+          "answer": 3,
+          "explanation": "başvuru sahibi — заявитель"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Eski numara artık geçersiz.",
+          "options": [
+            "Старый номер больше недействителен.",
+            "предъявить",
+            "Заявитель должен явиться лично.",
+            "обязательный"
+          ],
+          "answer": 0,
+          "explanation": "Eski numara artık geçersiz. — Старый номер больше недействителен."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "bildirimde bulunmak",
+          "options": [
+            "Заявления принимаются через систему записи.",
+            "Предъявление удостоверения обязательно.",
+            "уведомить",
+            "система записи"
+          ],
+          "answer": 2,
+          "explanation": "bildirimde bulunmak — уведомить"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.06.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Kurum sitesi: nasıl okunur",
+      "description": "Съёмная квартира в Чанкае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Kayıp ve çalıntı pasaport başvuruları randevu sistemi üzerinden alınmaktadır.",
+            "ru": "Заявления об утерянных и украденных паспортах принимаются через систему записи."
+          },
+          "options": [
+            {
+              "tr": "Deniz, «alınmaktadır» ne demek? Kim alıyor?",
+              "ru": "Дениз, что значит «alınmaktadır»? Кто принимает?"
+            },
+            {
+              "tr": "Bu cümle sanki bir sayfa uzunluğunda.",
+              "ru": "Это предложение как будто длиной в страницу.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Artık her şey yeni pasaport numarasına bağlı, değil mi?",
+              "ru": "Теперь всё завязано на номер нового паспорта, да?",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Deniz, «alınmaktadır» ne demek? Kim alıyor? — Дениз, что значит «alınmaktadır»? Кто принимает?"
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Başvuru sahibinin bizzat gelmesi gerekmektedir.",
+            "ru": "Заявитель должен явиться лично."
+          },
+          "options": [
+            {
+              "tr": "Yani kendim gitmem lazım, arkadaşımı gönderemem.",
+              "ru": "То есть идти нужно самому, друга отправить нельзя."
+            },
+            {
+              "tr": "Yani başvuruyu online yapabilirim.",
+              "ru": "То есть заявление можно подать онлайн.",
+              "hint": "Наоборот: bizzat — лично. Онлайн здесь только запись, а прийти нужно самому."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Yani kendim gitmem lazım, arkadaşımı gönderemem. — То есть идти нужно самому, друга отправить нельзя."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Pasaport bilgilerinizde değişiklik olması hâlinde il göç idaresine bildirimde bulunulması gerekmektedir.",
+            "ru": "В случае изменения паспортных данных необходимо уведомить областную миграционную службу."
+          },
+          "options": [
+            {
+              "tr": "Artık her şey yeni pasaport numarasına bağlı, değil mi?",
+              "ru": "Теперь всё завязано на номер нового паспорта, да?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Bu cümle sanki bir sayfa uzunluğunda.",
+              "ru": "Это предложение как будто длиной в страницу."
+            },
+            {
+              "tr": "Deniz, «alınmaktadır» ne demek? Kim alıyor?",
+              "ru": "Дениз, что значит «alınmaktadır»? Кто принимает?",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 1,
+          "reply": null,
+          "explanation": "Подходит: Bu cümle sanki bir sayfa uzunluğunda. — Это предложение как будто длиной в страницу."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Kısacası: yeni pasaportun çıkınca göç idaresine haber veriyorsun.",
+            "ru": "Короче: когда будет новый паспорт, сообщаешь в миграционную."
+          },
+          "options": [
+            {
+              "tr": "Artık her şey yeni pasaport numarasına bağlı, değil mi?",
+              "ru": "Теперь всё завязано на номер нового паспорта, да?"
+            },
+            {
+              "tr": "Deniz, «alınmaktadır» ne demek? Kim alıyor?",
+              "ru": "Дениз, что значит «alınmaktadır»? Кто принимает?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Bu cümle sanki bir sayfa uzunluğunda.",
+              "ru": "Это предложение как будто длиной в страницу.",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Artık her şey yeni pasaport numarasına bağlı, değil mi? — Теперь всё завязано на номер нового паспорта, да?"
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "e-Devlet şifresi PTT şubelerinden şahsen alınmaktadır. Kimlik belgesinin ibraz edilmesi zorunludur.",
+            "ru": "Пароль e-Devlet получают лично в отделениях PTT. Предъявление удостоверения обязательно."
+          },
+          "options": [
+            {
+              "tr": "Deniz, «alınmaktadır» ne demek? Kim alıyor?",
+              "ru": "Дениз, что значит «alınmaktadır»? Кто принимает?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Bu cümle sanki bir sayfa uzunluğunda.",
+              "ru": "Это предложение как будто длиной в страницу.",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "«İbraz edilmesi zorunludur» — yani göstermek şart mı?",
+              "ru": "«Предъявление обязательно» — то есть показать обязательно?"
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: «İbraz edilmesi zorunludur» — yani göstermek şart mı? — «Предъявление обязательно» — то есть показать обязательно?"
+        }
+      ],
+      "final": {
+        "tr": "Evet, zorunlu. Ama yeni pasaport gelene kadar şifreyi almana gerek yok.",
+        "ru": "Да, обязательно. Но пока нет нового паспорта, пароль брать не нужно."
+      },
+      "character": {
+        "name": "Kiralık daire, Çankaya",
+        "role": "Съёмная квартира в Чанкае"
+      }
+    },
+    {
+      "id": "d.b2.06.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Randevu alınması önerilir.» — это…",
+          "options": [
+            "рекомендовать",
+            "Рекомендуется записаться.",
+            "лично",
+            "лично, собственной персоной"
+          ],
+          "answer": 1,
+          "explanation": "Randevu alınması önerilir. — Рекомендуется записаться."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «изменение»?",
+          "options": [
+            "Başvurular randevu sistemi üzerinden alınmaktadır.",
+            "Başvuru sahibinin bizzat gelmesi gerekmektedir.",
+            "bildirimde bulunmak",
+            "değişiklik"
+          ],
+          "answer": 3,
+          "explanation": "değişiklik — изменение"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«bildirimde bulunmak» — это…",
+          "options": [
+            "предъявить",
+            "уведомить",
+            "То есть мне нужно идти самому.",
+            "рекомендовать"
+          ],
+          "answer": 1,
+          "explanation": "bildirimde bulunmak — уведомить"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «обязательный»?",
+          "options": [
+            "Başvurular randevu sistemi üzerinden alınmaktadır.",
+            "göç idaresi",
+            "Başvuru sahibinin bizzat gelmesi gerekmektedir.",
+            "zorunlu"
+          ],
+          "answer": 3,
+          "explanation": "zorunlu — обязательный"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«şahsen» — это…",
+          "options": [
+            "Заявитель должен явиться лично.",
+            "система записи",
+            "теперь, больше (не)",
+            "лично, собственной персоной"
+          ],
+          "answer": 3,
+          "explanation": "şahsen — лично, собственной персоной"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.06.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "error_hunt",
+      "instruction": "Найди слово, которое не подходит официальному тексту, и выбери исправление.",
+      "description": "Hatayı bulalım.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Нажми на слово, которое звучит как чат.",
+          "tokens": [
+            "Selam,",
+            "pasaportumun",
+            "çalındığını",
+            "bildirmek",
+            "isterim."
+          ],
+          "wrong": 0,
+          "fix": "Sayın yetkili,",
+          "options": [
+            "Sayın yetkili,",
+            "Hey,",
+            "Canım,"
+          ],
+          "explanation": "Sayın yetkili, pasaportumun çalındığını bildirmek isterim."
+        },
+        {
+          "id": "2",
+          "prompt": "Нажми на ошибку в форме глагола.",
+          "tokens": [
+            "Başvurular",
+            "online",
+            "alıyorum."
+          ],
+          "wrong": 2,
+          "fix": "alınmaktadır.",
+          "options": [
+            "alınmaktadır.",
+            "aldım.",
+            "alacağım."
+          ],
+          "explanation": "Başvurular online alınmaktadır — пассив, говорит ведомство."
+        },
+        {
+          "id": "3",
+          "prompt": "Нажми на слово, которое меняет смысл.",
+          "tokens": [
+            "Kimliğin",
+            "ibraz",
+            "edilmesi",
+            "önerilir."
+          ],
+          "wrong": 3,
+          "fix": "zorunludur.",
+          "options": [
+            "zorunludur.",
+            "yapılabilir.",
+            "alınmıştır."
+          ],
+          "explanation": "Kimliğin ibraz edilmesi zorunludur — удостоверение обязательно, а не «рекомендуется»."
+        },
+        {
+          "id": "4",
+          "prompt": "Нажми на неподходящее слово.",
+          "tokens": [
+            "Eski",
+            "numara",
+            "sanki",
+            "geçersiz."
+          ],
+          "wrong": 2,
+          "fix": "artık",
+          "options": [
+            "artık",
+            "bizzat",
+            "henüz"
+          ],
+          "explanation": "Eski numara artık geçersiz — «больше недействителен»."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.06.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши короткую заявку в миграционную службу (3–4 предложения) с обращением и формулой в конце.",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Göç idaresine kısa bir başvuru yazın: pasaportunuz çalındı, yeni pasaport gelince bilgileri güncelleyeceksiniz.",
+          "model": "Sayın yetkili, pasaportumun Kızılay'da çalındığını bildirmek isterim. Konsolosluk tarafından geçici belge verilmiştir. Yeni pasaportum çıkınca bilgilerimi e-İkamet sistemi üzerinden güncelleyeceğim. Gereğinin yapılmasını arz ederim.",
+          "answer": "Sayın yetkili, pasaportumun Kızılay'da çalındığını bildirmek isterim. Konsolosluk tarafından geçici belge verilmiştir. Yeni pasaportum çıkınca bilgilerimi e-İkamet sistemi üzerinden güncelleyeceğim. Gereğinin yapılmasını arz ederim.",
+          "explanation": "Можно так: Sayın yetkili, pasaportumun Kızılay'da çalındığını bildirmek isterim. Konsolosluk tarafından geçici belge verilmiştir. Yeni pasaportum çıkınca bilgilerimi e-İkamet sistemi üzerinden güncelleyeceğim. Gereğinin yapılmasını arz ederim."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.06.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "sayın yetkili",
+          "options": [
+            "Уважаемый сотрудник, хочу сообщить о краже паспорта.",
+            "переводить, передавать",
+            "по очереди",
+            "уважаемый сотрудник"
+          ],
+          "answer": 3,
+          "explanation": "sayın yetkili — уважаемый сотрудник"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "Gereğinin yapılmasını arz ederim.",
+          "options": [
+            "линия",
+            "переводить, передавать",
+            "почтительно представить",
+            "Прошу принять меры."
+          ],
+          "answer": 3,
+          "explanation": "Gereğinin yapılmasını arz ederim. — Прошу принять меры."
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "yoğunluk",
+          "options": [
+            "линия",
+            "как будто",
+            "номер заявления",
+            "нагрузка, загруженность"
+          ],
+          "answer": 3,
+          "explanation": "yoğunluk — нагрузка, загруженность"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "sırayla",
+          "options": [
+            "линия",
+            "по очереди",
+            "почтительно представить",
+            "как будто"
+          ],
+          "answer": 1,
+          "explanation": "sırayla — по очереди"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "incelemek",
+          "options": [
+            "рассматривать",
+            "линия",
+            "То есть в отделение мне больше идти не нужно.",
+            "почтительно представить"
+          ],
+          "answer": 0,
+          "explanation": "incelemek — рассматривать"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.06.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Kurum sitesi: nasıl okunur",
+      "description": "Съёмная квартира в Чанкае",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Hattımızda yoğunluk yaşanmaktadır. Görüşmeniz sırayla operatöre aktarılacaktır.",
+            "ru": "Линия перегружена. Ваш звонок будет переведён на оператора в порядке очереди."
+          },
+          "options": [
+            {
+              "tr": "Beklerim. Sıram gelince operatöre bağlanacağım.",
+              "ru": "Жду. Когда подойдёт очередь, меня соединят с оператором."
+            },
+            {
+              "tr": "Telefonu kapatırım, hat çalışmıyor.",
+              "ru": "Кладу трубку: линия не работает.",
+              "hint": "Линия работает, она просто занята: yoğunluk — нагрузка, а звонок aktarılacaktır — переведут по очереди. Повесишь трубку — очередь пропадёт."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Beklerim. Sıram gelince operatöre bağlanacağım. — Жду. Когда подойдёт очередь, меня соединят с оператором."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Pasaport değişikliği bildirimi e-İkamet sistemi üzerinden yapılmaktadır.",
+            "ru": "Уведомление о смене паспорта подаётся через систему e-İkamet."
+          },
+          "options": [
+            {
+              "tr": "Yazdım: «Merhaba, pasaportum çalındı, yenisi gelince yüklerim, tamam mı?»",
+              "ru": "Я написал: «Привет, паспорт украли, когда придёт новый — загружу, ок?»",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "«İncelenmektedir» — yani şu an bakıyorlar mı?",
+              "ru": "«İncelenmektedir» — то есть сейчас смотрят?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Yani artık şubeye gitmeme gerek yok, online yapıyorum, değil mi?",
+              "ru": "То есть в отделение мне больше идти не нужно, делаю онлайн, да?"
+            }
+          ],
+          "answer": 2,
+          "reply": null,
+          "explanation": "Подходит: Yani artık şubeye gitmeme gerek yok, online yapıyorum, değil mi? — То есть в отделение мне больше идти не нужно, делаю онлайн, да?"
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Sanki arkadaşına mesaj yazmışsın. Resmî bir kuruma böyle yazılmaz.",
+            "ru": "Как будто ты другу сообщение написал. Официальному ведомству так не пишут."
+          },
+          "options": [
+            {
+              "tr": "Sayın yetkili, pasaportumun çalındığını bildirmek isterim.",
+              "ru": "Уважаемый сотрудник, хочу сообщить о краже моего паспорта."
+            },
+            {
+              "tr": "Selam, pasaport yok, ne yapayım?",
+              "ru": "Привет, паспорта нет, что делать?",
+              "hint": "Selam и вопрос без фактов — это чат. Ведомству нужно: обращение, факт и просьба."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sayın yetkili, pasaportumun çalındığını bildirmek isterim. — Уважаемый сотрудник, хочу сообщить о краже моего паспорта."
+        },
+        {
+          "id": "4",
+          "bot": {
+            "tr": "Başvurunuz alınmıştır. Başvuru numaranız: 2026-0457. İşleminiz incelenmektedir.",
+            "ru": "Ваше заявление принято. Номер заявления: 2026-0457. Ваше обращение рассматривается."
+          },
+          "options": [
+            {
+              "tr": "«İncelenmektedir» — yani şu an bakıyorlar mı?",
+              "ru": "«İncelenmektedir» — то есть сейчас смотрят?"
+            },
+            {
+              "tr": "Yani artık şubeye gitmeme gerek yok, online yapıyorum, değil mi?",
+              "ru": "То есть в отделение мне больше идти не нужно, делаю онлайн, да?",
+              "hint": "Эта реплика из другого места разговора"
+            },
+            {
+              "tr": "Yazdım: «Merhaba, pasaportum çalındı, yenisi gelince yüklerim, tamam mı?»",
+              "ru": "Я написал: «Привет, паспорт украли, когда придёт новый — загружу, ок?»",
+              "hint": "Эта реплика из другого места разговора"
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: «İncelenmektedir» — yani şu an bakıyorlar mı? — «İncelenmektedir» — то есть сейчас смотрят?"
+        },
+        {
+          "id": "5",
+          "bot": {
+            "tr": "Evet, inceleme sürüyor. Numarayı sakla, artık her yerde onu soracaklar.",
+            "ru": "Да, идёт проверка. Сохрани номер, теперь его будут спрашивать везде."
+          },
+          "options": [
+            {
+              "tr": "Başvuru alındı ve şu anda inceleniyor.",
+              "ru": "Заявление принято, и сейчас его рассматривают."
+            },
+            {
+              "tr": "Başvuru reddedildi.",
+              "ru": "Заявление отклонили.",
+              "hint": "Нет: отказ звучал бы как reddedilmiştir. Здесь alınmıştır — принято, incelenmektedir — рассматривается."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Başvuru alındı ve şu anda inceleniyor. — Заявление принято, и сейчас его рассматривают."
+        }
+      ],
+      "final": {
+        "tr": "Evet, inceleme sürüyor. Numarayı sakla, artık her yerde onu soracaklar.",
+        "ru": "Да, идёт проверка. Сохрани номер, теперь его будут спрашивать везде."
+      },
+      "character": {
+        "name": "Kiralık daire, Çankaya",
+        "role": "Съёмная квартира в Чанкае"
+      }
+    },
+    {
+      "id": "d.b2.06.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«Hattımızda yoğunluk yaşanmaktadır.» — это…",
+          "options": [
+            "Линия перегружена.",
+            "почтительно представить",
+            "загрузить",
+            "рассматривать"
+          ],
+          "answer": 0,
+          "explanation": "Hattımızda yoğunluk yaşanmaktadır. — Линия перегружена."
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Görüşmeniz operatöre aktarılacaktır.» — это…",
+          "options": [
+            "уважаемый сотрудник",
+            "рассматривать",
+            "Ваше заявление принято и рассматривается.",
+            "Ваш звонок переведут на оператора."
+          ],
+          "answer": 3,
+          "explanation": "Görüşmeniz operatöre aktarılacaktır. — Ваш звонок переведут на оператора."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«Gereğinin yapılmasını arz ederim.» — это…",
+          "options": [
+            "уважаемый сотрудник",
+            "Прошу принять меры.",
+            "переводить, передавать",
+            "как будто"
+          ],
+          "answer": 1,
+          "explanation": "Gereğinin yapılmasını arz ederim. — Прошу принять меры."
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «переводить, передавать»?",
+          "options": [
+            "arz etmek",
+            "Yani artık şubeye gitmeme gerek yok.",
+            "aktarmak",
+            "taranmış"
+          ],
+          "answer": 2,
+          "explanation": "aktarmak — переводить, передавать"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«sanki» — это…",
+          "options": [
+            "пояснение",
+            "уважаемый сотрудник",
+            "загрузить",
+            "как будто"
+          ],
+          "answer": 3,
+          "explanation": "sanki — как будто"
+        }
+      ]
+    }
+  ]
+}

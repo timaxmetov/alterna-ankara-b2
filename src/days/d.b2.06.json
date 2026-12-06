@@ -1,0 +1,341 @@
+{
+  "id": "d.b2.06",
+  "day": 6,
+  "title_ru": "Сайт ведомства: как это читать",
+  "title_tr": "Kurum sitesi: nasıl okunur",
+  "place_ru": "Съёмная квартира в Чанкае",
+  "place_tr": "Kiralık daire, Çankaya",
+  "can_do": "Я могу читать официальные описания процедур и понимать, что от меня требуется.",
+  "design": { "name": "b2-site", "accent": "#3b5ba5" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Вечер, ноутбук, три сайта ведомств. Государство пишет «alınmaktadır» и «gerekmektedir» — пока не умеешь это читать, каждое ведомство кажется закрытым.",
+      "can_do": "Я могу понять инструкцию на сайте ведомства: что делается, что нужно и что обязательно.",
+      "opener": {
+        "skills": ["Прочитать инструкцию с сайта", "Отличить «можно», «нужно» и «обязательно»", "Пересказать процедуру простыми словами"],
+        "grammar": ["-mAktAdIr", "пассив: alınmaktadır", "gerekmektedir · zorunludur"],
+        "words": ["сайт и процедура", "заявка и документы", "обязанность и срок"]
+      },
+      "prep": { "q": "Что обычно написано на сайте ведомства? Нажми на знакомые слова.", "chips": ["başvuru", "randevu", "belge", "online", "şifre", "işlem"] },
+      "culture": "На турецком госсайте почти каждое предложение кончается на *-mAktAdIr* или *-mAsI gerekmektedir*. Это не «научный стиль», а обычный язык ведомств: [[başvurular alınmaktadır|заявления принимаются]] значит просто «подавайте заявления».",
+      "chapters": [
+        {
+          "time": "19:00 · Konsolosluk sitesi",
+          "title": "Язык, на котором пишет государство",
+          "caption": "Раздел «Pasaport İşlemleri», рядом соседка по квартире Дениз с чаем.",
+          "blocks": [
+            { "b": { "who": "Site", "ava": "WW", "tr": "Kayıp ve çalıntı pasaport başvuruları randevu sistemi üzerinden alınmaktadır.", "ru": "Заявления об утерянных и украденных паспортах принимаются через систему записи." } },
+            { "b": { "who": "Sen", "tr": "Deniz, «alınmaktadır» ne demek? Kim alıyor?", "ru": "Дениз, что значит «alınmaktadır»? Кто принимает?" } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Kim olduğu önemli değil. Yani randevu alıp öyle gidiyorsun.", "ru": "Кто — неважно. То есть записываешься и потом идёшь." } },
+            { "b": { "who": "Site", "ava": "WW", "tr": "Başvuru sahibinin bizzat gelmesi gerekmektedir.", "ru": "Заявитель должен явиться лично." } },
+            { "choice": {
+                "q": "Что значит «Başvuru sahibinin bizzat gelmesi gerekmektedir»?",
+                "opts": [
+                  { "tr": "Yani kendim gitmem lazım, arkadaşımı gönderemem.", "ru": "То есть идти нужно самому, друга отправить нельзя.", "ok": true, "then": "Дениз кивает: «Aynen. Bizzat — şahsen, kendin.» *Başvuru sahibi* — это ты, заявитель, а *gerekmektedir* — «нужно»." },
+                  { "tr": "Yani başvuruyu online yapabilirim.", "ru": "То есть заявление можно подать онлайн.", "ok": false, "then": "Наоборот: *bizzat* — «лично». Онлайн здесь только запись, а прийти нужно самому." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Одна мысль — два языка", "left": "как говорят", "right": "как пишет сайт",
+                "items": [
+                  { "tr": "Kendin gitmen lazım.", "ru": "Тебе надо пойти самому.", "pos": 6, "note": "Так скажет Дениз за чаем." },
+                  { "tr": "Şahsen gitmeniz gerekiyor.", "ru": "Вам нужно прийти лично.", "pos": 38, "note": "Вежливо, так скажет сотрудник по телефону." },
+                  { "tr": "Başvuru sahibinin şahsen gelmesi gerekir.", "ru": "Заявителю нужно прийти лично.", "pos": 70, "note": "Безличнее: вместо «вы» — «заявитель»." },
+                  { "tr": "Başvuru sahibinin bizzat gelmesi gerekmektedir.", "ru": "Заявитель должен явиться лично.", "pos": 97, "note": "Язык сайта: номинализация, -mAktAdIr и книжное bizzat." }
+                ]
+            } },
+            { "note": { "h": "-mAktAdIr: так пишет ведомство", "text": "[[alınmaktadır|принимаются]] — пассив *alın-* плюс *-mAktAdIr*. Это настоящее время для объявлений и инструкций: «так происходит, так заведено». Читать его можно как простое *alınıyor*.", "ex": [["Başvurular online alınmaktadır.", "Заявления принимаются онлайн."], ["İşlemler randevu ile yapılmaktadır.", "Операции проводятся по записи."]] } },
+            { "quirk": "*Başvuru sahibi* — «владелец заявления», то есть заявитель. На сайтах так называют тебя почти всегда: личные формы на «вы» там редкость." }
+          ]
+        },
+        {
+          "time": "19:20 · Göç İdaresi",
+          "title": "Сроки, которые идут уже сейчас",
+          "caption": "Сайт миграционной службы: раздел про изменения в данных.",
+          "blocks": [
+            { "b": { "who": "Site", "ava": "WW", "tr": "Pasaport bilgilerinizde değişiklik olması hâlinde il göç idaresine bildirimde bulunulması gerekmektedir.", "ru": "В случае изменения паспортных данных необходимо уведомить областную миграционную службу." } },
+            { "b": { "who": "Sen", "tr": "Bu cümle sanki bir sayfa uzunluğunda.", "ru": "Это предложение как будто длиной в страницу." } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Kısacası: yeni pasaportun çıkınca göç idaresine haber veriyorsun.", "ru": "Короче: когда будет новый паспорт, сообщаешь в миграционную." } },
+            { "b": { "who": "Sen", "tr": "Artık her şey yeni pasaport numarasına bağlı, değil mi?", "ru": "Теперь всё завязано на номер нового паспорта, да?" } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Evet. Eski numara artık geçersiz.", "ru": "Да. Старый номер больше недействителен." } },
+            { "viz": { "type": "bars", "title": "Сроки этой недели", "unit": "дней", "hint": "Самый короткий срок — у страховой. С неё и начни.", "items": [["Страховая: заявление", 5, "Протокол из полиции нужен в течение пяти дней."], ["Новая карта: в отделение", 3, "Три рабочих дня, потом SMS."], ["Временный документ: действует", 10, "Только для дороги домой и только десять дней."]] } },
+            { "note": { "h": "artık: теперь, уже не", "text": "[[artık|теперь, больше (не)]] отмечает перелом: раньше было так, а с этого момента иначе. С отрицанием — «больше не»: *eski numara artık geçersiz*.", "ex": [["Artık yeni numarayı kullanıyorum.", "Теперь я пользуюсь новым номером."], ["Bu kart artık çalışmıyor.", "Эта карта больше не работает."]] } },
+            { "quirk": "*Bildirimde bulunmak* — «сделать уведомление». Как и *ihbarda bulunmak* в полиции: ведомства любят связку существительное + *bulunmak* вместо простого глагола." }
+          ]
+        },
+        {
+          "time": "19:45 · e-Devlet",
+          "title": "Можно, нужно, обязательно",
+          "caption": "Портал госуслуг и вопрос: где взять пароль?",
+          "blocks": [
+            { "b": { "who": "Site", "ava": "WW", "tr": "e-Devlet şifresi PTT şubelerinden şahsen alınmaktadır. Kimlik belgesinin ibraz edilmesi zorunludur.", "ru": "Пароль e-Devlet получают лично в отделениях PTT. Предъявление удостоверения обязательно." } },
+            { "b": { "who": "Sen", "tr": "«İbraz edilmesi zorunludur» — yani göstermek şart mı?", "ru": "«Предъявление обязательно» — то есть показать обязательно?" } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Evet, zorunlu. Ama yeni pasaport gelene kadar şifreyi almana gerek yok.", "ru": "Да, обязательно. Но пока нет нового паспорта, пароль брать не нужно." } },
+            { "choice": {
+                "q": "На сайте: «Online başvuru yapılabilir. Randevu alınması önerilir.» Что из этого обязательно?",
+                "opts": [
+                  { "tr": "Hiçbiri. Online başvuru bir seçenek, randevu sadece öneri.", "ru": "Ничего. Онлайн-заявка — вариант, запись — только совет.", "ok": true, "then": "Верно: *-ebilir* — «можно», *önerilir* — «рекомендуется». Обязательно было бы *zorunludur* или *gerekmektedir*." },
+                  { "tr": "İkisi de zorunlu.", "ru": "Оба обязательны.", "ok": false, "then": "Нет. *Yapılabilir* — «можно сделать», *önerilir* — «рекомендуется». Обязанность звучит иначе: *zorunludur*, *gerekmektedir*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Насколько это обязательно", "left": "можно", "right": "обязательно",
+                "items": [
+                  { "tr": "Online başvuru yapılabilir.", "ru": "Можно подать заявку онлайн.", "pos": 8, "note": "-(y)Abil- — возможность, не обязанность." },
+                  { "tr": "Randevu alınması önerilir.", "ru": "Рекомендуется записаться.", "pos": 38, "note": "önerilir — совет. Без записи могут принять, но ждать дольше." },
+                  { "tr": "Belgelerin ibraz edilmesi gerekmektedir.", "ru": "Необходимо предъявить документы.", "pos": 74, "note": "gerekmektedir — нужно. Без этого процедура не пойдёт." },
+                  { "tr": "Bildirimde bulunulması zorunludur.", "ru": "Уведомление обязательно.", "pos": 97, "note": "zorunludur — строгая обязанность, за нарушение бывают штрафы." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "alınmaktadır", "ru": "принимается, получается", "parts": [["al", "брать", "корень"], ["ın", "«быть взятым»", "пассив"], ["makta", "в процессе, обычно", "длительность"], ["dır", "так установлено", "официальность"]] } },
+            { "quirk": "e-Devlet — единый портал госуслуг Турции. Пароль к нему выдают только лично, в почтовых отделениях PTT, по удостоверению." }
+          ]
+        }
+      ],
+      "end": "Три сайта прочитаны: запись и личный визит в консульство, уведомление в миграционную, пароль e-Devlet — после нового паспорта. Во второй части — горячая линия и своя заявка.",
+      "goals": [
+        ["Başvurular randevu sistemi üzerinden alınmaktadır.", "Заявления принимаются через систему записи."],
+        ["Başvuru sahibinin bizzat gelmesi gerekmektedir.", "Заявитель должен явиться лично."],
+        ["Yani kendim gitmem lazım.", "То есть мне нужно идти самому."],
+        ["Eski numara artık geçersiz.", "Старый номер больше недействителен."],
+        ["Kimlik belgesinin ibraz edilmesi zorunludur.", "Предъявление удостоверения обязательно."],
+        ["Randevu alınması önerilir.", "Рекомендуется записаться."]
+      ],
+      "words": [
+        ["başvuru sahibi", "заявитель"],
+        ["randevu sistemi", "система записи"],
+        ["bizzat", "лично"],
+        ["şahsen", "лично, собственной персоной"],
+        ["değişiklik", "изменение"],
+        ["bildirimde bulunmak", "уведомить"],
+        ["göç idaresi", "миграционная служба"],
+        ["geçersiz", "недействительный"],
+        ["ibraz etmek", "предъявить"],
+        ["zorunlu", "обязательный"],
+        ["önermek", "рекомендовать"],
+        ["artık", "теперь, больше (не)"]
+      ],
+      "yasiz": {
+        "tr": "Senin ülkende devlet siteleri anlaşılır mı?",
+        "ru": "У тебя на родине госсайты понятные?",
+        "model": "Bazıları anlaşılır, ama çoğu sanki avukatlar için yazılmış. Artık çoğu işlemi online yapabiliyoruz."
+      },
+      "grammar": {
+        "title": "Язык сайта: -mAktAdIr",
+        "viz": [
+          { "type": "steps", "title": "От разговора к сайту", "steps": [
+            { "label": "Разговор", "tr": "Başvuruları online alıyoruz.", "hl": "alıyoruz", "ru": "Мы принимаем заявления онлайн.", "note": "Говорит человек от имени ведомства." },
+            { "label": "Пассив", "tr": "Başvurular online alınıyor.", "hl": "alınıyor", "ru": "Заявления принимаются онлайн.", "note": "Ведомство исчезло, осталась процедура." },
+            { "label": "-mAktAdIr", "tr": "Başvurular online alınmaktadır.", "hl": "alınmaktadır", "ru": "Заявления принимаются онлайн.", "note": "Тот же смысл, но язык инструкции: «так заведено»." },
+            { "label": "Требование", "tr": "Başvuruların online yapılması gerekmektedir.", "hl": "yapılması gerekmektedir", "ru": "Заявления необходимо подавать онлайн.", "note": "Номинализация -mAsI + gerekmektedir: из описания — в обязанность." }
+          ] },
+          { "type": "flow", "title": "Как читать конец фразы", "start": "q", "nodes": {
+            "q": { "q": "Чем кончается предложение на сайте?", "opts": [{ "label": "-mAktAdIr", "to": "makta" }, { "label": "-(y)Abilir", "to": "abil" }, { "label": "önerilir", "to": "oner" }, { "label": "gerekmektedir / zorunludur", "to": "zor" }] },
+            "makta": { "tr": "İşlemler randevu ile yapılmaktadır.", "ru": "Операции проводятся по записи.", "note": "Описание порядка. Читай как «так делается»." },
+            "abil": { "tr": "Online başvuru yapılabilir.", "ru": "Можно подать заявку онлайн.", "note": "Возможность. Выбор за тобой." },
+            "oner": { "tr": "Randevu alınması önerilir.", "ru": "Рекомендуется записаться.", "note": "Совет. Не обязательно, но так быстрее." },
+            "zor": { "tr": "Kimliğin ibraz edilmesi zorunludur.", "ru": "Предъявление удостоверения обязательно.", "note": "Обязанность. Без этого не будет процедуры." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Kiralık daire, Çankaya", "seconds": 60,
+        "situation": "Друг из дома спрашивает в голосовом, что нужно сделать по сайтам. Перескажи простыми словами.",
+        "goal": "Пересказать три инструкции без -mAktAdIr: что сделать, что нужно и что обязательно.",
+        "steps": ["Скажи, как подать заявление в консульство.", "Объясни, кому и когда сообщить о новом паспорте.", "Скажи, где взять пароль e-Devlet и что взять с собой.", "Скажи, что из этого только рекомендация."],
+        "model": [
+          ["Sen", "Konsolosluğa önce randevu alıp sonra kendim gitmem lazım.", "В консульство сначала записываюсь, потом иду сам."],
+          ["Sen", "Yeni pasaport çıkınca göç idaresine haber vermem gerekiyor.", "Когда выйдет новый паспорт, нужно сообщить в миграционную."],
+          ["Sen", "e-Devlet şifresini PTT'den alıyorum, kimliğimi göstermek zorunlu.", "Пароль e-Devlet получаю в PTT, показать удостоверение обязательно."],
+          ["Sen", "Randevu sadece öneri, ama alırsam daha hızlı olur.", "Запись — только совет, но с ней быстрее."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Три сайта — три действия", "items": [["Başvurular randevu sistemi üzerinden alınmaktadır.", "записаться в консульство"], ["Bildirimde bulunulması gerekmektedir.", "сообщить в миграционную"], ["İbraz edilmesi zorunludur.", "взять удостоверение в PTT"], ["Randevu alınması önerilir.", "отличить совет от обязанности"]] }
+      ],
+      "practice": [
+        {
+          "kit": "complete", "rubric": "Cümleleri tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Закончи фразу языком сайта.",
+          "items": [
+            { "id": "1", "text": "Başvurular online ___.", "answers": [["alınmaktadır"]], "options": [["alıyoruz", "alınmaktadır", "alacağız", "aldım"]], "explanation": "Başvurular online alınmaktadır." },
+            { "id": "2", "text": "Başvuru sahibinin bizzat gelmesi ___.", "answers": [["gerekmektedir"]], "options": [["gerekmektedir", "gerekiyorum", "gerekti", "gerekecek mi"]], "explanation": "Başvuru sahibinin bizzat gelmesi gerekmektedir." },
+            { "id": "3", "text": "Kimlik belgesinin ibraz edilmesi ___.", "answers": [["zorunludur"]], "options": [["önerilir", "zorunludur", "yapılabilir", "alınır mı"]], "explanation": "Kimlik belgesinin ibraz edilmesi zorunludur." },
+            { "id": "4", "text": "Eski pasaport numarası ___ geçersiz.", "answers": [["artık"]], "options": [["sanki", "artık", "bizzat", "henüz"]], "explanation": "Eski pasaport numarası artık geçersiz." }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Перескажи инструкцию простыми словами (2–3 предложения), как будто объясняешь другу.",
+          "items": [
+            { "id": "1", "task": "«Kayıp ve çalıntı pasaport başvuruları randevu sistemi üzerinden alınmaktadır. Başvuru sahibinin bizzat gelmesi gerekmektedir.» Bunu bir arkadaşına basitçe anlat.", "model": "Pasaportun kaybolduysa ya da çalındıysa önce internetten randevu alıyorsun. Sonra konsolosluğa kendin gitmen lazım, başkası senin yerine gidemez.", "answer": "Pasaportun kaybolduysa ya da çalındıysa önce internetten randevu alıyorsun. Sonra konsolosluğa kendin gitmen lazım, başkası senin yerine gidemez.", "explanation": "Можно так: Pasaportun kaybolduysa ya da çalındıysa önce internetten randevu alıyorsun. Sonra konsolosluğa kendin gitmen lazım, başkası senin yerine gidemez." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Утро: горячая линия для иностранцев и своя первая онлайн-заявка. Автоответчик говорит языком сайта, а заявку нужно написать тем же языком.",
+      "can_do": "Я могу понять автоматическое сообщение и написать короткую заявку в официальном стиле.",
+      "opener": {
+        "skills": ["Понять автоответчик горячей линии", "Исправить заявку из «сообщения» в «заявление»", "Пересказать процедуру своими словами"],
+        "grammar": ["-mAktAdIr на слух", "sanki", "artık"],
+        "words": ["линия и оператор", "форма и поля", "официальное письмо"]
+      },
+      "prep": { "q": "Что говорит автоответчик, когда звонишь в ведомство? Нажми на знакомые слова.", "chips": ["hat", "operatör", "bekleyin", "basınız", "sıra", "görüşme"] },
+      "culture": "Заявку в ведомство начинают с *Sayın yetkili* — «уважаемый ответственный сотрудник» — и заканчивают [[Gereğinin yapılmasını arz ederim|прошу принять меры]]. Без этих рамок текст читается как личное сообщение.",
+      "chapters": [
+        {
+          "time": "09:30 · 157 hattı",
+          "title": "Автоответчик",
+          "caption": "Горячая линия для иностранцев, музыка ожидания.",
+          "blocks": [
+            { "b": { "who": "Otomatik mesaj", "ava": "OM", "tr": "Yabancılar İletişim Merkezine hoş geldiniz. Türkçe için 1'e basınız.", "ru": "Добро пожаловать в контактный центр для иностранцев. Для турецкого языка нажмите 1." } },
+            { "b": { "who": "Otomatik mesaj", "ava": "OM", "tr": "Hattımızda yoğunluk yaşanmaktadır. Görüşmeniz sırayla operatöre aktarılacaktır.", "ru": "Линия перегружена. Ваш звонок будет переведён на оператора в порядке очереди." } },
+            { "choice": {
+                "q": "«Hattımızda yoğunluk yaşanmaktadır» — что делать?",
+                "opts": [
+                  { "tr": "Beklerim. Sıram gelince operatöre bağlanacağım.", "ru": "Жду. Когда подойдёт очередь, меня соединят с оператором.", "ok": true, "then": "Через шесть минут: «Merhaba, nasıl yardımcı olabilirim?» *Yoğunluk yaşanmaktadır* — просто «много звонков», а *aktarılacaktır* — «переведут»." },
+                  { "tr": "Telefonu kapatırım, hat çalışmıyor.", "ru": "Кладу трубку: линия не работает.", "ok": false, "then": "Линия работает, она просто занята: *yoğunluk* — «нагрузка», а звонок *aktarılacaktır* — переведут по очереди. Повесишь трубку — очередь пропадёт." }
+                ]
+            } },
+            { "b": { "who": "Operatör Selma", "ava": "OS", "tr": "Pasaport değişikliği bildirimi e-İkamet sistemi üzerinden yapılmaktadır.", "ru": "Уведомление о смене паспорта подаётся через систему e-İkamet." } },
+            { "b": { "who": "Sen", "tr": "Yani artık şubeye gitmeme gerek yok, online yapıyorum, değil mi?", "ru": "То есть в отделение мне больше идти не нужно, делаю онлайн, да?" } },
+            { "b": { "who": "Operatör Selma", "ava": "OS", "tr": "Doğru. Yeni pasaportunuzun taranmış hâlini yüklemeniz yeterli.", "ru": "Верно. Достаточно загрузить скан нового паспорта." } },
+            { "viz": { "type": "bars", "title": "Сколько ждал на линии", "unit": "мин", "hint": "Утром очередь короче: в 9:30 — шесть минут вместо двадцати днём.", "items": [["09:30", 6, "Утром линия свободнее."], ["13:00", 22, "Обеденный пик."], ["17:00", 15, "Перед концом рабочего дня."]] } },
+            { "quirk": "157 — номер контактного центра для иностранцев YİMER. Там отвечают на вопросы о виде на жительство и документах на нескольких языках." }
+          ]
+        },
+        {
+          "time": "10:00 · Online form",
+          "title": "Сообщение или заявление",
+          "caption": "Поле «Açıklama», 500 знаков. Дениз читает через плечо.",
+          "blocks": [
+            { "b": { "who": "Sen", "tr": "Yazdım: «Merhaba, pasaportum çalındı, yenisi gelince yüklerim, tamam mı?»", "ru": "Я написал: «Привет, паспорт украли, когда придёт новый — загружу, ок?»" } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Sanki arkadaşına mesaj yazmışsın. Resmî bir kuruma böyle yazılmaz.", "ru": "Как будто ты другу сообщение написал. Официальному ведомству так не пишут." } },
+            { "choice": {
+                "q": "Как переписать начало заявки?",
+                "opts": [
+                  { "tr": "Sayın yetkili, pasaportumun çalındığını bildirmek isterim.", "ru": "Уважаемый сотрудник, хочу сообщить о краже моего паспорта.", "ok": true, "then": "Дениз улыбается: «İşte böyle.» Обращение, номинализация *çalındığını* и вежливое *isterim* — уже заявление, а не чат." },
+                  { "tr": "Selam, pasaport yok, ne yapayım?", "ru": "Привет, паспорта нет, что делать?", "ok": false, "then": "«Selam» и вопрос без фактов — это чат. Ведомству нужно: обращение, факт и просьба." }
+                ]
+            } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Sonuna da «Gereğinin yapılmasını arz ederim» yaz. Artık tamamen resmî olur.", "ru": "А в конце напиши «Прошу принять меры». Тогда будет совсем официально." } },
+            { "viz": {
+                "type": "scale", "title": "Из чата — в заявление", "left": "чат", "right": "заявление",
+                "items": [
+                  { "tr": "Selam, pasaport yok.", "ru": "Привет, паспорта нет.", "pos": 5, "note": "Так пишут другу." },
+                  { "tr": "Merhaba, pasaportum çalındı.", "ru": "Здравствуйте, у меня украли паспорт.", "pos": 34, "note": "Вежливо, но всё ещё сообщение." },
+                  { "tr": "Pasaportumun çalındığını bildirmek isterim.", "ru": "Хочу сообщить о краже паспорта.", "pos": 70, "note": "Номинализация и isterim — уже заявление." },
+                  { "tr": "Sayın yetkili, pasaportumun çalındığını bildirir, gereğinin yapılmasını arz ederim.", "ru": "Уважаемый сотрудник, сообщаю о краже паспорта и прошу принять меры.", "pos": 97, "note": "Рамка заявления: обращение и формула в конце." }
+                ]
+            } },
+            { "note": { "h": "sanki: как будто", "text": "[[sanki|как будто]] сравнивает с тем, чего на самом деле нет. Часто с *-mış* или *gibi*: *sanki mesaj yazmışsın* — «как будто ты (будто бы) написал сообщение».", "ex": [["Sanki arkadaşına mesaj yazmışsın.", "Как будто ты другу сообщение написал."], ["Bu site sanki avukatlar için yazılmış.", "Этот сайт как будто написан для юристов."]] } }
+          ]
+        },
+        {
+          "time": "10:30 · Gönder",
+          "title": "Проверить перед отправкой",
+          "caption": "Кнопка «Gönder» и три поля, которые часто путают.",
+          "blocks": [
+            { "b": { "who": "Site", "ava": "WW", "tr": "Başvurunuz alınmıştır. Başvuru numaranız: 2026-0457. İşleminiz incelenmektedir.", "ru": "Ваше заявление принято. Номер заявления: 2026-0457. Ваше обращение рассматривается." } },
+            { "b": { "who": "Sen", "tr": "«İncelenmektedir» — yani şu an bakıyorlar mı?", "ru": "«İncelenmektedir» — то есть сейчас смотрят?" } },
+            { "b": { "who": "Ev arkadaşı Deniz", "ava": "ED", "tr": "Evet, inceleme sürüyor. Numarayı sakla, artık her yerde onu soracaklar.", "ru": "Да, идёт проверка. Сохрани номер, теперь его будут спрашивать везде." } },
+            { "choice": {
+                "q": "Что значат «alınmıştır» и «incelenmektedir»?",
+                "opts": [
+                  { "tr": "Başvuru alındı ve şu anda inceleniyor.", "ru": "Заявление принято, и сейчас его рассматривают.", "ok": true, "then": "Точно: *-mıştır* — уже случилось, *-mAktAdIr* — идёт сейчас. Две формы, которые на сайтах встречаются чаще всего." },
+                  { "tr": "Başvuru reddedildi.", "ru": "Заявление отклонили.", "ok": false, "then": "Нет: отказ звучал бы как *reddedilmiştir*. Здесь *alınmıştır* — принято, *incelenmektedir* — рассматривается." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "incelenmektedir", "ru": "рассматривается", "parts": [["incele", "рассматривать", "корень"], ["n", "«быть рассмотренным»", "пассив"], ["mekte", "сейчас, в процессе", "длительность"], ["dir", "так установлено", "официальность"]] } },
+            { "quirk": "Номер заявления — твоя ссылка на дело. Его спросят на линии 157, в отделении и в письмах: сохрани скриншот." }
+          ]
+        }
+      ],
+      "end": "Звонок понят, заявка переписана языком ведомства и отправлена, номер сохранён. Теперь сайты читаются, а не пугают.",
+      "goals": [
+        ["Hattımızda yoğunluk yaşanmaktadır.", "Линия перегружена."],
+        ["Görüşmeniz operatöre aktarılacaktır.", "Ваш звонок переведут на оператора."],
+        ["Yani artık şubeye gitmeme gerek yok.", "То есть в отделение мне больше идти не нужно."],
+        ["Sayın yetkili, pasaportumun çalındığını bildirmek isterim.", "Уважаемый сотрудник, хочу сообщить о краже паспорта."],
+        ["Gereğinin yapılmasını arz ederim.", "Прошу принять меры."],
+        ["Başvurunuz alınmıştır, incelenmektedir.", "Ваше заявление принято и рассматривается."]
+      ],
+      "words": [
+        ["hat", "линия"],
+        ["yoğunluk", "нагрузка, загруженность"],
+        ["aktarmak", "переводить, передавать"],
+        ["sırayla", "по очереди"],
+        ["taranmış", "отсканированный"],
+        ["yüklemek", "загрузить"],
+        ["açıklama", "пояснение"],
+        ["sayın yetkili", "уважаемый сотрудник"],
+        ["arz etmek", "почтительно представить"],
+        ["incelemek", "рассматривать"],
+        ["başvuru numarası", "номер заявления"],
+        ["sanki", "как будто"]
+      ],
+      "yasiz": {
+        "tr": "Resmî bir kuruma en son ne zaman yazdın? Nasıl başladın?",
+        "ru": "Когда ты последний раз писал в официальную организацию? Как начал письмо?",
+        "model": "Geçen ay bankaya yazdım. «Sayın yetkili» diye başladım ve sorunumu kısaca anlattım."
+      },
+      "grammar": {
+        "title": "artık и sanki",
+        "viz": [
+          { "type": "steps", "title": "Из чата — в заявление", "steps": [
+            { "label": "Чат", "tr": "Pasaportum çalındı, yenisi gelince yüklerim.", "hl": "yüklerim", "ru": "Паспорт украли, придёт новый — загружу.", "note": "Понятно, но это сообщение другу." },
+            { "label": "Обращение", "tr": "Sayın yetkili, pasaportum çalındı.", "hl": "Sayın yetkili", "ru": "Уважаемый сотрудник, у меня украли паспорт.", "note": "Рамка письма: к кому обращаешься." },
+            { "label": "Факт как существительное", "tr": "pasaportumun çalındığını bildirmek isterim", "hl": "çalındığını", "ru": "хочу сообщить о краже паспорта", "note": "-DIğInI делает факт объектом глагола «сообщить»." },
+            { "label": "Формула в конце", "tr": "Gereğinin yapılmasını arz ederim.", "hl": "arz ederim", "ru": "Прошу принять меры.", "note": "Стандартная концовка заявления в Турции." }
+          ] },
+          { "type": "flow", "title": "artık или sanki?", "start": "q", "nodes": {
+            "q": { "q": "Что ты хочешь сказать?", "opts": [{ "label": "Раньше было, а теперь нет", "to": "no" }, { "label": "С этого момента", "to": "now" }, { "label": "Как будто (но это не так)", "to": "as" }, { "label": "Похоже, кажется", "to": "seem" }] },
+            "no": { "tr": "Eski numara artık geçersiz.", "ru": "Старый номер больше недействителен.", "note": "artık + отрицание = «больше не»." },
+            "now": { "tr": "Artık her şeyi online yapıyorum.", "ru": "Теперь я всё делаю онлайн.", "note": "artık — «теперь, отныне»." },
+            "as": { "tr": "Sanki arkadaşına mesaj yazmışsın.", "ru": "Как будто ты написал другу.", "note": "sanki + -mış: сравнение с тем, чего нет." },
+            "seem": { "tr": "Site sanki çalışmıyor.", "ru": "Сайт, похоже, не работает.", "note": "sanki — «кажется», впечатление говорящего." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "157 hattı", "seconds": 60,
+        "situation": "Тебя соединили с оператором горячей линии для иностранцев.",
+        "goal": "Объяснить, что паспорт украли, и уточнить, как подать уведомление о новом паспорте.",
+        "steps": ["Поздоровайся и скажи, что паспорт украли.", "Спроси, как сообщить о новом паспорте.", "Перескажи ответ своими словами, чтобы проверить, что понял.", "Спроси, какой номер сохранить для дела."],
+        "model": [
+          ["Sen", "Merhaba, pasaportum çalındı. Yeni pasaportu nasıl bildirmem gerekiyor?", "Здравствуйте, у меня украли паспорт. Как мне сообщить о новом?"],
+          ["Operatör Selma", "Bildirim e-İkamet sistemi üzerinden yapılmaktadır.", "Уведомление подаётся через e-İkamet."],
+          ["Sen", "Yani artık şubeye gitmeme gerek yok, online yüklüyorum, değil mi?", "То есть в отделение больше не нужно, загружаю онлайн, да?"],
+          ["Operatör Selma", "Doğru. Taranmış pasaportu yüklemeniz yeterli.", "Верно. Достаточно загрузить скан паспорта."],
+          ["Sen", "Başvuru numarasını saklamam gerekiyor mu?", "Номер заявления нужно сохранить?"],
+          ["Operatör Selma", "Evet, her işlemde sorulacaktır.", "Да, его будут спрашивать при каждом обращении."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Линия и заявка", "items": [["Hattımızda yoğunluk yaşanmaktadır.", "понять автоответчик"], ["Yani artık şubeye gitmeme gerek yok.", "переспросить своими словами"], ["Sayın yetkili, … bildirmek isterim.", "начать заявление"], ["Gereğinin yapılmasını arz ederim.", "закончить заявление"]] }
+      ],
+      "practice": [
+        {
+          "kit": "error", "rubric": "Hatayı bulalım.", "type": "error_hunt", "difficulty": 3,
+          "instruction": "Найди слово, которое не подходит официальному тексту, и выбери исправление.",
+          "items": [
+            { "id": "1", "prompt": "Нажми на слово, которое звучит как чат.", "tokens": ["Selam,", "pasaportumun", "çalındığını", "bildirmek", "isterim."], "wrong": 0, "fix": "Sayın yetkili,", "options": ["Sayın yetkili,", "Hey,", "Canım,"], "explanation": "Sayın yetkili, pasaportumun çalındığını bildirmek isterim." },
+            { "id": "2", "prompt": "Нажми на ошибку в форме глагола.", "tokens": ["Başvurular", "online", "alıyorum."], "wrong": 2, "fix": "alınmaktadır.", "options": ["alınmaktadır.", "aldım.", "alacağım."], "explanation": "Başvurular online alınmaktadır — пассив, говорит ведомство." },
+            { "id": "3", "prompt": "Нажми на слово, которое меняет смысл.", "tokens": ["Kimliğin", "ibraz", "edilmesi", "önerilir."], "wrong": 3, "fix": "zorunludur.", "options": ["zorunludur.", "yapılabilir.", "alınmıştır."], "explanation": "Kimliğin ibraz edilmesi zorunludur — удостоверение обязательно, а не «рекомендуется»." },
+            { "id": "4", "prompt": "Нажми на неподходящее слово.", "tokens": ["Eski", "numara", "sanki", "geçersiz."], "wrong": 2, "fix": "artık", "options": ["artık", "bizzat", "henüz"], "explanation": "Eski numara artık geçersiz — «больше недействителен»." }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши короткую заявку в миграционную службу (3–4 предложения) с обращением и формулой в конце.",
+          "items": [
+            { "id": "1", "task": "Göç idaresine kısa bir başvuru yazın: pasaportunuz çalındı, yeni pasaport gelince bilgileri güncelleyeceksiniz.", "model": "Sayın yetkili, pasaportumun Kızılay'da çalındığını bildirmek isterim. Konsolosluk tarafından geçici belge verilmiştir. Yeni pasaportum çıkınca bilgilerimi e-İkamet sistemi üzerinden güncelleyeceğim. Gereğinin yapılmasını arz ederim.", "answer": "Sayın yetkili, pasaportumun Kızılay'da çalındığını bildirmek isterim. Konsolosluk tarafından geçici belge verilmiştir. Yeni pasaportum çıkınca bilgilerimi e-İkamet sistemi üzerinden güncelleyeceğim. Gereğinin yapılmasını arz ederim.", "explanation": "Можно так: Sayın yetkili, pasaportumun Kızılay'da çalındığını bildirmek isterim. Konsolosluk tarafından geçici belge verilmiştir. Yeni pasaportum çıkınca bilgilerimi e-İkamet sistemi üzerinden güncelleyeceğim. Gereğinin yapılmasını arz ederim." }
+          ]
+        }
+      ]
+    }
+  ]
+}
