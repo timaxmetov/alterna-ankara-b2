@@ -1,0 +1,338 @@
+{
+  "id": "d.b2.28",
+  "day": 28,
+  "title_ru": "Землетрясение: что делать",
+  "title_tr": "Deprem: ne yapmalı",
+  "place_ru": "Бахчелиэвлер, подъезд дома родителей Дениз",
+  "place_tr": "Bahçelievler",
+  "can_do": "Я могу понять и передать инструкцию по безопасности.",
+  "design": { "name": "b2-deprem", "accent": "#a3420a" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Воскресный обед у родителей Дениз в Бахчелиэвлер. В подъезде висит плакат AFAD, а у двери квартиры стоит рюкзак. Отец Дениз, Ахмет-бей, инженер на пенсии, спрашивает прямо: «Senin deprem çantan hazır mı?» В Турции это вопрос не из учебника.",
+      "can_do": "Я могу прочитать инструкцию по безопасности и понять, что делать до, во время и после.",
+      "opener": {
+        "skills": ["Прочитать официальную инструкцию", "Понять порядок действий", "Передать чужой совет"],
+        "grammar": ["-(y)AnA kadar: пока не", "-mAlIymIş: говорят, нужно", "kalınız: официальный приказ"],
+        "words": ["толчки и укрытие", "тревожный рюкзак", "место сбора"]
+      },
+      "prep": { "q": "Что нужно на случай землетрясения? Нажми на знакомые слова.", "chips": ["su", "fener", "düdük", "ilk yardım", "battaniye", "belge"] },
+      "culture": "AFAD — турецкое агентство по чрезвычайным ситуациям. Его главная формула при толчках: [[Çök, kapan, tutun|присядь, укройся, держись]]. Во многих домах у двери стоит *deprem çantası*, а свою ближайшую площадку сбора — *toplanma alanı* — можно найти через e-Devlet.",
+      "chapters": [
+        {
+          "time": "Pazar 12:30 · Apartman girişi",
+          "title": "Плакат в подъезде",
+          "caption": "Ты читаешь плакат, пока Дениз ищет ключи.",
+          "blocks": [
+            { "b": { "who": "AFAD afişi", "ava": "AF", "tr": "Deprem anında: ÇÖK, KAPAN, TUTUN. Sarsıntı bitene kadar bulunduğunuz yerde kalınız. Asansör ve merdivenleri kullanmayınız.", "ru": "Во время землетрясения: ПРИСЯДЬ, УКРОЙСЯ, ДЕРЖИСЬ. Оставайтесь на месте, пока не закончатся толчки. Не пользуйтесь лифтом и лестницей." } },
+            { "b": { "who": "Sen", "tr": "Merdivenleri de mi kullanmamalıyız? İlk aklıma gelen dışarı koşmaktı.", "ru": "И лестницей тоже нельзя? Первое, что мне пришло в голову, — выбежать наружу." } },
+            { "b": { "who": "Deniz", "ava": "ED", "tr": "Sarsıntı sırasında merdivende olmak en tehlikelisi. Önce çök, kapan, tutun; sarsıntı geçene kadar bekle.", "ru": "Быть на лестнице во время толчков — самое опасное. Сначала присядь, укройся, держись; жди, пока толчки не пройдут." } },
+            { "choice": {
+                "q": "Как пересказать главное правило своими словами?",
+                "opts": [
+                  { "tr": "Sarsıntı bitene kadar olduğun yerde kal: sağlam bir masanın altına gir, başını koru ve masaya tutun.", "ru": "Пока толчки не кончатся, оставайся на месте: залезь под прочный стол, защити голову и держись за стол.", "ok": true, "then": "Дениз кивает: «Aynen.» Ты превратил три слова плаката в три конкретных действия и сохранил главное — *bitene kadar*." },
+                  { "tr": "Deprem olunca hemen dışarı çık.", "ru": "При землетрясении сразу выходи на улицу.", "ok": false, "then": "Именно этого плакат и просит не делать. Главное — оставаться на месте: *sarsıntı bitene kadar olduğun yerde kal*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Во время толчков", "left": "безопасно", "right": "опасно",
+                "items": [
+                  { "tr": "Masanın altında çök-kapan-tutun", "ru": "под столом: присядь, укройся, держись", "pos": 6, "note": "Рекомендация AFAD." },
+                  { "tr": "İç duvar dibinde başını korumak", "ru": "у внутренней стены, защищая голову", "pos": 30, "note": "Если стола нет." },
+                  { "tr": "Pencere ve dolap yanında durmak", "ru": "стоять у окна или шкафа", "pos": 70, "note": "Стекло и падающие вещи." },
+                  { "tr": "Merdivene ya da asansöre koşmak", "ru": "бежать к лестнице или лифту", "pos": 96, "note": "Самое опасное." }
+                ]
+            } },
+            { "note": { "h": "пока не: -(y)AnA kadar", "text": "[[bitene kadar|пока не закончится]] — причастие на *-(y)An* + дательный + *kadar*. Граница во времени: до какого момента.", "ex": [["Sarsıntı geçene kadar bekleyin.", "Ждите, пока не пройдут толчки."], ["Yardım gelene kadar sakin kalın.", "Сохраняйте спокойствие, пока не придёт помощь."]] } },
+            { "quirk": "*-InIz* в приказах (*kalınız, kullanmayınız*) — официальный, письменный стиль. В разговоре говорят *kalın, kullanmayın*." }
+          ]
+        },
+        {
+          "time": "13:00 · Kapının yanında",
+          "title": "Рюкзак Ахмета-бея",
+          "caption": "Ахмет-бей раскрывает рюкзак на полу прихожей.",
+          "blocks": [
+            { "b": { "who": "Ahmet Bey", "ava": "AB", "tr": "AFAD'a göre çanta en az 72 saat yetecek kadar malzeme içermeli: su, uzun ömürlü yiyecek, el feneri, düdük, ilk yardım seti, ilaçlar, battaniye.", "ru": "По рекомендации AFAD, в рюкзаке должно быть всё, чего хватит минимум на 72 часа: вода, долго хранящаяся еда, фонарик, свисток, аптечка, лекарства, одеяло." } },
+            { "b": { "who": "Ahmet Bey", "ava": "AB", "tr": "Bir de önemli belgelerin fotokopileri, yedek gözlük ve biraz nakit. Pil bitene kadar telefonla değil, fenerle idare edeceksin.", "ru": "А ещё копии важных документов, запасные очки и немного наличных. Пока не сядут батарейки, будешь светить фонариком, а не телефоном." } },
+            { "choice": {
+                "q": "У тебя рюкзака нет. Что ответить?",
+                "opts": [
+                  { "tr": "Henüz yok, itiraf edeyim. Bu hafta listeye göre hazırlayıp size fotoğrafını atarım.", "ru": "Пока нет, признаюсь. На этой неделе соберу по списку и пришлю вам фото.", "ok": true, "then": "Ахмет-бей довольно хлопает тебя по плечу: «Söz mü?» — «Söz.» Честное признание и конкретный срок — разговор закончился планом." },
+                  { "tr": "Ankara'da büyük deprem olmaz, gerek yok.", "ru": "В Анкаре сильных землетрясений не бывает, не нужно.", "ok": false, "then": "Ахмет-бей хмурится: готовиться нужно везде, а рюкзак пригодится и при любой другой беде. Лучше: *henüz yok; bu hafta hazırlarım*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Проверка: 12 вещей из списка", "unit": "предметов", "hint": "Дома у тебя уже есть больше половины — осталось докупить пять.", "items": [["Уже есть дома", 7, "Фонарик, одеяло, вода, аптечка, лекарства, очки, наличные."], ["Нужно докупить", 5, "Свисток, батарейки, еда, копии документов, сам рюкзак."]] } },
+            { "quirk": "*İdare etmek* — обходиться, справляться. *Fenerle idare edeceksin* — «обойдёшься фонариком»." }
+          ]
+        },
+        {
+          "time": "14:00 · Masada",
+          "title": "Место сбора",
+          "caption": "За чаем Ахмет-бей открывает e-Devlet в телефоне.",
+          "blocks": [
+            { "b": { "who": "Ahmet Bey", "ava": "AB", "tr": "En yakın toplanma alanını e-Devlet'ten öğrenebilirsin. Ailece orada buluşmayı önceden kararlaştırmalısınız.", "ru": "Ближайшую площадку сбора можно узнать в e-Devlet. Встречаться там нужно договориться с семьёй заранее." } },
+            { "b": { "who": "Ahmet Bey", "ava": "AB", "tr": "Bir de şehir dışından bir tanıdık belirleyin: herkes ona haber versin. Telefon hatları yoğun olur; arama yerine mesaj atın.", "ru": "И выберите знакомого за пределами города: пусть все сообщают ему. Линии будут перегружены; вместо звонков пишите сообщения." } },
+            { "choice": {
+                "q": "Как пересказать Дениз совет отца?",
+                "opts": [
+                  { "tr": "Babana göre toplanma alanını önceden öğrenmeliymişiz; arama yerine mesaj atmalıymışız.", "ru": "По словам твоего отца, место сбора надо узнать заранее, и вместо звонков надо писать сообщения.", "ok": true, "then": "Дениз смеётся: «Otuz yıldır aynı şeyi söylüyor — ve haklı.» *-mAlIymIş* передало совет как чужой, без потери обязательности." },
+                  { "tr": "Baban telefon kullanmayın dedi.", "ru": "Твой отец сказал не пользоваться телефоном.", "ok": false, "then": "Неточно: он сказал писать, а не звонить. Передай совет полностью: *arama yerine mesaj atmalıymışız*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "atmalıymışız", "ru": "говорят, нам нужно отправлять", "parts": [["at", "бросать, отправлять", "корень"], ["malı", "нужно", "долженствование"], ["ymış", "говорят", "пересказ"], ["ız", "мы", "лицо"]] } },
+            { "note": { "h": "передать совет: -mAlIymIş", "text": "[[öğrenmeliymişiz|говорят, нам нужно узнать]] — долженствование *-mAlI* + пересказ *-mIş*. Ты передаёшь чужое «нужно», не утверждая от себя.", "ex": [["Çanta kapının yanında durmalıymış.", "Говорят, рюкзак должен стоять у двери."], ["Asansör kullanılmamalıymış.", "Говорят, лифтом пользоваться нельзя."]] } },
+            { "quirk": "*Ailece* — всей семьёй. *-CA* снова: *ailece*, *hep birlikte*, *topluca*." }
+          ]
+        }
+      ],
+      "end": "Ты прочитал плакат AFAD и пересказал его своими словами, узнал, что положить в рюкзак на 72 часа, и передал Дениз советы её отца через *-mAlIymIş*. Во второй части — учебная тревога в доме и инструкция в двенадцать шагов для соседей.",
+      "goals": [
+        ["Sarsıntı bitene kadar olduğun yerde kal.", "Оставайся на месте, пока не кончатся толчки."],
+        ["Asansör ve merdivenleri kullanmayınız.", "Не пользуйтесь лифтом и лестницей."],
+        ["Çanta 72 saat yetecek kadar malzeme içermeli.", "В рюкзаке должно быть всё на 72 часа."],
+        ["Bu hafta listeye göre hazırlarım.", "На этой неделе соберу по списку."],
+        ["Toplanma alanını önceden öğrenmeliymişiz.", "Говорят, место сбора нужно узнать заранее."],
+        ["Arama yerine mesaj atın.", "Вместо звонков пишите сообщения."]
+      ],
+      "words": [
+        ["deprem", "землетрясение"],
+        ["sarsıntı", "толчок"],
+        ["çök, kapan, tutun", "присядь, укройся, держись"],
+        ["deprem çantası", "тревожный рюкзак"],
+        ["el feneri", "фонарик"],
+        ["düdük", "свисток"],
+        ["ilk yardım seti", "аптечка"],
+        ["uzun ömürlü", "долго хранящийся"],
+        ["pil", "батарейка"],
+        ["toplanma alanı", "площадка сбора"],
+        ["önceden", "заранее"],
+        ["kararlaştırmak", "договориться"],
+        ["idare etmek", "обходиться"],
+        ["-ana kadar", "пока не"]
+      ],
+      "yasiz": {
+        "tr": "Evinde acil durum için hazırladığın bir şey var mı?",
+        "ru": "Есть ли у тебя дома что-то на случай чрезвычайной ситуации?",
+        "model": "Bir fener ve biraz su var, ama tam bir çanta yok. Bu konuyu okuduktan sonra hafta sonuna kadar hazırlamaya karar verdim."
+      },
+      "grammar": {
+        "title": "Инструкция: время и обязанность",
+        "viz": [
+          { "type": "steps", "title": "Правило в четыре части", "steps": [
+            { "label": "Когда", "tr": "Deprem anında", "hl": "anında", "ru": "Во время землетрясения", "note": "Момент действия." },
+            { "label": "Что делать", "tr": "çök, kapan, tutun.", "hl": "çök, kapan, tutun", "ru": "присядь, укройся, держись.", "note": "Повелительное наклонение." },
+            { "label": "До какого момента", "tr": "Sarsıntı bitene kadar bekleyin.", "hl": "bitene kadar", "ru": "Ждите, пока не кончатся толчки.", "note": "-(y)AnA kadar." },
+            { "label": "Чего нельзя", "tr": "Asansörü kullanmayın.", "hl": "kullanmayın", "ru": "Не пользуйтесь лифтом.", "note": "Отрицательный приказ." }
+          ] },
+          { "type": "flow", "title": "Как сказать «нужно»?", "start": "q", "nodes": {
+            "q": { "q": "Чьё это «нужно»?", "opts": [{ "label": "Моё, сейчас", "to": "mali" }, { "label": "Чужое, пересказ", "to": "malimis" }, { "label": "Официальное", "to": "gerek" }, { "label": "Приказ", "to": "emir" }] },
+            "mali": { "tr": "Çantamı hazırlamalıyım.", "ru": "Мне нужно собрать рюкзак.", "note": "-mAlI." },
+            "malimis": { "tr": "Çanta kapının yanında durmalıymış.", "ru": "Говорят, рюкзак должен стоять у двери.", "note": "-mAlIymIş." },
+            "gerek": { "tr": "Toplanma alanının önceden öğrenilmesi gerekir.", "ru": "Место сбора необходимо узнать заранее.", "note": "-mAsI gerekir." },
+            "emir": { "tr": "Bulunduğunuz yerde kalınız.", "ru": "Оставайтесь на месте.", "note": "-InIz — письменный приказ." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Bahçelievler, salon", "seconds": 60,
+        "situation": "Ахмет-бей проверяет, понял ли ты плакат.",
+        "goal": "Пересказать правила своими словами.",
+        "steps": ["Скажи, что делать во время толчков.", "Скажи, до какого момента.", "Скажи, чего нельзя.", "Назови план с рюкзаком."],
+        "model": [
+          ["Ahmet Bey", "Deprem olursa ne yaparsın?", "Что будешь делать при землетрясении?"],
+          ["Sen", "Sağlam bir masanın altına girip başımı korurum.", "Залезу под прочный стол и защищу голову."],
+          ["Sen", "Sarsıntı bitene kadar olduğum yerde kalırım.", "Останусь на месте, пока не кончатся толчки."],
+          ["Sen", "Asansörü ve merdiveni kullanmam.", "Не буду пользоваться лифтом и лестницей."],
+          ["Ahmet Bey", "Çanta?", "А рюкзак?"],
+          ["Sen", "Bu hafta listeye göre hazırlayıp kapının yanına koyacağım.", "На этой неделе соберу по списку и поставлю у двери."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "До и во время", "items": [["Çök, kapan, tutun.", "правило"], ["… bitene kadar …", "до какого момента"], ["72 saat yetecek kadar", "рюкзак"], ["… -mAlIymIş.", "чужой совет"]] }
+      ],
+      "practice": [
+        {
+          "kit": "complete", "rubric": "Cümleyi tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Дополни инструкцию подходящей формой.",
+          "items": [
+            { "id": "1", "text": "Sarsıntı ___ kadar bulunduğunuz yerde kalınız.", "answers": [["bitene"]], "options": [["bitene", "bittiği", "bitince"]], "explanation": "-(y)AnA kadar: bitene kadar." },
+            { "id": "2", "text": "Asansörü ___.", "answers": [["kullanmayınız"]], "options": [["kullanmayınız", "kullanınız", "kullanmayız"]], "explanation": "Отрицательный официальный приказ." },
+            { "id": "3", "text": "Babana göre toplanma alanını önceden ___.", "answers": [["öğrenmeliymişiz"]], "options": [["öğrenmeliymişiz", "öğrendik", "öğrenelim"]], "explanation": "Пересказ чужого «нужно»: -mAlIymIş." },
+            { "id": "4", "text": "Çanta 72 saat ___ kadar malzeme içermeli.", "answers": [["yetecek"]], "options": [["yetecek", "yeten", "yetti"]], "explanation": "yetecek kadar — в достаточном количестве." }
+          ]
+        },
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши Дениз сообщение: что ты положишь в рюкзак и где он будет стоять (3–4 предложения).",
+          "items": [
+            { "id": "1", "task": "Deniz'e deprem çantanla ilgili kısa bir mesaj yazın.", "model": "Bu hafta deprem çantamı hazırlıyorum. İçine su, uzun ömürlü yiyecek, fener, düdük ve ilk yardım seti koyacağım. Belgelerimin fotokopilerini de ekleyeceğim. Çanta kapının yanında duracak; baban görmeden rahat etmeyecek!", "answer": "Bu hafta deprem çantamı hazırlıyorum. İçine su, uzun ömürlü yiyecek, fener, düdük ve ilk yardım seti koyacağım. Belgelerimin fotokopilerini de ekleyeceğim. Çanta kapının yanında duracak; baban görmeden rahat etmeyecek!", "explanation": "План, содержимое, место." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Управляющий твоего дома в Айранджи Халиль-бей объявил в общем чате учебную тревогу на субботу. А после — попросил тебя о помощи: переписать инструкцию простыми словами для иностранных жильцов, двенадцать шагов.",
+      "can_do": "Я могу понять объявление об учениях, мягко поправить ошибку и переписать инструкцию своими словами.",
+      "opener": {
+        "skills": ["Понять объявление на слух", "Мягко поправить соседа", "Написать инструкцию в 12 шагов"],
+        "grammar": ["yapılacak: безличное будущее", "-mAlIymIş в споре", "-(y)AnA kadar в инструкции"],
+        "words": ["учебная тревога", "эвакуация", "после толчков"]
+      },
+      "prep": { "q": "Что делать после толчков? Нажми на знакомые слова.", "chips": ["gaz", "elektrik", "merdiven", "toplanma alanı", "mesaj", "112"] },
+      "culture": "В турецких школах и многих домах регулярно проводят учебную тревогу — *deprem tatbikatı*. Номер экстренных служб — 112. После толчков AFAD советует перекрыть газ, не пользоваться лифтом и без нужды не звонить: линии нужны спасателям.",
+      "chapters": [
+        {
+          "time": "Cuma akşamı · Apartman grubu",
+          "title": "Объявление Халиля-бея",
+          "caption": "Голосовое сообщение в общем чате дома.",
+          "blocks": [
+            { "b": { "who": "Halil Bey", "ava": "HB", "tr": "Komşular, cumartesi saat 10'da deprem tatbikatı yapılacak. Alarm çaldığında çök-kapan-tutun yapılacak ve alarm susana kadar beklenecek.", "ru": "Соседи, в субботу в 10:00 будет учебная тревога. Когда зазвучит сигнал, присядьте, укройтесь, держитесь и ждите, пока сигнал не смолкнет." } },
+            { "b": { "who": "Halil Bey", "ava": "HB", "tr": "Sonra merdivenden sakin bir şekilde inilecek, asansör kesinlikle kullanılmayacak. Toplanma alanımız karşıdaki okul bahçesi.", "ru": "Потом спокойно спускаемся по лестнице, лифтом не пользуемся ни в коем случае. Наша площадка сбора — двор школы напротив." } },
+            { "choice": {
+                "q": "Как кратко подтвердить в чате, что понял?",
+                "opts": [
+                  { "tr": "Anlaşıldı Halil Bey: alarm susana kadar çök-kapan-tutun, sonra merdivenle okul bahçesine. Ben de katılıyorum.", "ru": "Понятно, Халиль-бей: пока сигнал не смолкнет — присядь, укройся, держись, потом по лестнице во двор школы. Я тоже участвую.", "ok": true, "then": "Халиль-бей ставит сердечко: «Teşekkürler, örnek komşu!» Ты повторил ключевые шаги — заодно напомнив их всем в чате." },
+                  { "tr": "Tamam 👍", "ru": "Ок 👍", "ok": false, "then": "Можно и так, но короткое повторение шагов полезнее для всех: *alarm susana kadar…, sonra merdivenle okul bahçesine*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Учебная тревога по шагам", "left": "начало", "right": "конец",
+                "items": [
+                  { "tr": "Alarm çalar", "ru": "звучит сигнал", "pos": 6, "note": "10:00." },
+                  { "tr": "Çök, kapan, tutun", "ru": "присядь, укройся, держись", "pos": 34, "note": "Пока сигнал не смолкнет." },
+                  { "tr": "Merdivenden iniş", "ru": "спуск по лестнице", "pos": 66, "note": "Спокойно, без лифта." },
+                  { "tr": "Okul bahçesinde yoklama", "ru": "перекличка во дворе школы", "pos": 96, "note": "Все на месте?" }
+                ]
+            } },
+            { "quirk": "*Tatbikat* — учения, учебная тревога. *Yoklama* — перекличка, как в школе: *yoklama almak*." }
+          ]
+        },
+        {
+          "time": "Cumartesi 10:20 · Okul bahçesi",
+          "title": "Сосед с балкона",
+          "caption": "После переклички сосед Эрдал делится своим «планом».",
+          "blocks": [
+            { "b": { "who": "Erdal", "ava": "ER", "tr": "Ben gerçek depremde böyle beklemem; birinci kattayım, hemen balkondan atlarım.", "ru": "Я при настоящем землетрясении так ждать не буду; я на первом этаже, сразу спрыгну с балкона." } },
+            { "choice": {
+                "q": "Как мягко поправить соседа?",
+                "opts": [
+                  { "tr": "Anlıyorum, insan ilk anda kaçmak istiyor. Ama AFAD'a göre sarsıntı sırasında balkondan atlanmamalıymış; düşen parçalar ve kırılan camlar daha tehlikeliymiş.", "ru": "Понимаю, в первый момент хочется убежать. Но по словам AFAD, во время толчков с балкона прыгать нельзя: падающие обломки и битое стекло опаснее.", "ok": true, "then": "Эрдал задумывается: «Hiç öyle düşünmemiştim.» Ты признал его чувство и сослался на источник через *-mIş* — поправка прозвучала без нравоучения." },
+                  { "tr": "Bu çok aptalca bir fikir.", "ru": "Это очень глупая идея.", "ok": false, "then": "Эрдал обидится и не станет слушать. Признай чувство и сошлись на источник: *anlıyorum…; ama AFAD'a göre … atlanmamalıymış*." }
+                ]
+            } },
+            { "b": { "who": "Nermin Hanım", "ava": "NH", "tr": "Peki sarsıntı bittikten sonra ne yapacağız?", "ru": "А что делать после того, как толчки кончатся?" } },
+            { "b": { "who": "Sen", "tr": "Gaz vanası kapatılmalı, elektrik şalteri indirilmeli; sonra merdivenden inip toplanma alanına gidilmeli.", "ru": "Нужно перекрыть газовый кран, отключить электричество; потом спуститься по лестнице и идти на площадку сбора." } },
+            { "viz": { "type": "anatomy", "word": "atlanmamalıymış", "ru": "говорят, прыгать нельзя", "parts": [["atla", "прыгать", "корень"], ["n", "безлично", "страдательный"], ["ma", "не", "отрицание"], ["malı", "нужно", "долженствование"], ["ymış", "говорят", "пересказ"]] } },
+            { "quirk": "*Şalter* — электрический щиток, рубильник. *Şalteri indirmek* — опустить рубильник, обесточить квартиру." }
+          ]
+        },
+        {
+          "time": "Cumartesi akşamı · Yazma",
+          "title": "Инструкция в 12 шагов",
+          "caption": "Ты пишешь простую версию для иностранных жильцов.",
+          "blocks": [
+            { "b": { "who": "Halil Bey", "ava": "HB", "tr": "Kısa cümleler lütfen. Bazı komşular Türkçeyi yeni öğreniyor.", "ru": "Короткие предложения, пожалуйста. Некоторые соседи только учат турецкий." } },
+            { "choice": {
+                "q": "Какой шаг написан лучше для новичков?",
+                "opts": [
+                  { "tr": "5. Sarsıntı bitene kadar masanın altında kal. Başını koru.", "ru": "5. Пока толчки не кончатся, оставайся под столом. Защити голову.", "ok": true, "then": "Два коротких предложения, одно действие в каждом. Халиль-бей: «Mükemmel, herkes anlar.»" },
+                  { "tr": "5. Sarsıntının sona ermesine dek, mevcut konumunuzu muhafaza ediniz.", "ru": "5. До окончания толчков сохраняйте своё текущее местоположение.", "ok": false, "then": "Правильно, но канцелярски — новичок не поймёт. Пиши просто: *sarsıntı bitene kadar masanın altında kal*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "12 шагов инструкции", "unit": "п.", "hint": "Больше всего шагов — до землетрясения: подготовка спасает больше всего.", "items": [["До: рюкзак, место сбора, мебель, контакт", 5, "Шаги 1–5."], ["Во время: присядь, укройся, держись", 3, "Шаги 6–8."], ["После: газ, свет, лестница, сообщение", 4, "Шаги 9–12."]] } },
+            { "quirk": "*Dek* — книжный синоним *kadar*: *sona ermesine dek* = *bitene kadar*. Узнавать — да, писать новичкам — нет." }
+          ]
+        }
+      ],
+      "end": "Ты понял объявление об учебной тревоге, мягко поправил соседа через *-mAlIymIş* и переписал инструкцию в двенадцать коротких шагов: до, во время и после толчков.",
+      "goals": [
+        ["Cumartesi saat 10'da tatbikat yapılacak.", "В субботу в 10:00 будет учебная тревога."],
+        ["Alarm susana kadar beklenecek.", "Ждать, пока сигнал не смолкнет."],
+        ["Asansör kesinlikle kullanılmayacak.", "Лифтом ни в коем случае не пользоваться."],
+        ["AFAD'a göre balkondan atlanmamalıymış.", "По словам AFAD, с балкона прыгать нельзя."],
+        ["Gaz vanası kapatılmalı, şalter indirilmeli.", "Нужно перекрыть газ и отключить электричество."],
+        ["Sarsıntı bitene kadar masanın altında kal.", "Пока толчки не кончатся, оставайся под столом."]
+      ],
+      "words": [
+        ["tatbikat", "учения"],
+        ["alarm", "сигнал тревоги"],
+        ["susmak", "смолкнуть"],
+        ["yoklama", "перекличка"],
+        ["inmek", "спускаться"],
+        ["kesinlikle", "ни в коем случае, обязательно"],
+        ["atlamak", "прыгать"],
+        ["düşen parça", "падающий обломок"],
+        ["gaz vanası", "газовый кран"],
+        ["şalter", "рубильник"],
+        ["acil durum", "чрезвычайная ситуация"],
+        ["sakin", "спокойный"],
+        ["dek", "до (книжн.)"],
+        ["örnek komşu", "образцовый сосед"]
+      ],
+      "yasiz": {
+        "tr": "Okulunda ya da işinde hiç tatbikat yapıldı mı?",
+        "ru": "У тебя в школе или на работе проводили учебную тревогу?",
+        "model": "Evet, okulda yılda bir kez yapılırdı. O zamanlar oyun gibi gelirdi; şimdi ne kadar önemli olduğunu anlıyorum."
+      },
+      "grammar": {
+        "title": "Безличная инструкция",
+        "viz": [
+          { "type": "steps", "title": "От объявления к шагу", "steps": [
+            { "label": "Объявление", "tr": "Alarm susana kadar beklenecek.", "hl": "beklenecek", "ru": "Ждать, пока сигнал не смолкнет.", "note": "Безличное будущее." },
+            { "label": "Обязанность", "tr": "Gaz vanası kapatılmalı.", "hl": "kapatılmalı", "ru": "Газовый кран нужно перекрыть.", "note": "Пассив + -mAlI." },
+            { "label": "Пересказ", "tr": "Balkondan atlanmamalıymış.", "hl": "atlanmamalıymış", "ru": "Говорят, с балкона прыгать нельзя.", "note": "+ -mIş." },
+            { "label": "Для новичка", "tr": "Balkondan atlama.", "hl": "atlama", "ru": "Не прыгай с балкона.", "note": "Просто и коротко." }
+          ] },
+          { "type": "flow", "title": "Что делать после толчков?", "start": "q", "nodes": {
+            "q": { "q": "Что сначала?", "opts": [{ "label": "Дома", "to": "ev" }, { "label": "Выход", "to": "cikis" }, { "label": "Связь", "to": "iletisim" }, { "label": "Помощь", "to": "yardim" }] },
+            "ev": { "tr": "Gazı kapat, şalteri indir.", "ru": "Перекрой газ, отключи электричество.", "note": "Сначала — опасности дома." },
+            "cikis": { "tr": "Merdivenden in, asansöre binme.", "ru": "Спускайся по лестнице, лифтом не пользуйся.", "note": "Спокойно." },
+            "iletisim": { "tr": "Arama yerine mesaj at.", "ru": "Вместо звонка напиши сообщение.", "note": "Линии нужны спасателям." },
+            "yardim": { "tr": "Acil durumda 112'yi ara.", "ru": "В экстренной ситуации звони 112.", "note": "Единый номер." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Okul bahçesi", "seconds": 60,
+        "situation": "После учений соседи спрашивают, что делать после толчков.",
+        "goal": "Объяснить шаги после толчков и мягко поправить ошибку.",
+        "steps": ["Признай чувство соседа.", "Поправь со ссылкой на AFAD.", "Назови шаги после толчков.", "Напомни про место сбора."],
+        "model": [
+          ["Erdal", "Ben balkondan atlarım.", "А я спрыгну с балкона."],
+          ["Sen", "Anlıyorum, insan ilk anda kaçmak istiyor.", "Понимаю, в первый момент хочется убежать."],
+          ["Sen", "Ama AFAD'a göre sarsıntı sırasında balkondan atlanmamalıymış.", "Но по словам AFAD, во время толчков с балкона прыгать нельзя."],
+          ["Nermin Hanım", "Sonra ne yapacağız?", "А потом что делать?"],
+          ["Sen", "Gaz vanası kapatılmalı, şalter indirilmeli.", "Нужно перекрыть газ и отключить электричество."],
+          ["Sen", "Sonra merdivenden inip okul bahçesinde buluşacağız.", "Потом спустимся по лестнице и встретимся во дворе школы."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Учения и инструкция", "items": [["… yapılacak, beklenecek.", "объявление"], ["… atlanmamalıymış.", "поправка"], ["Gazı kapat, şalteri indir.", "после толчков"], ["Kısa cümle, tek eylem.", "инструкция"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по объявлению и разговору?",
+          "items": [
+            { "id": "1", "statement": "Tatbikat pazar günü yapılacak.", "answer": false, "explanation": "В субботу в 10:00." },
+            { "id": "2", "statement": "Tatbikatta asansör kullanılmayacak.", "answer": true, "explanation": "«…asansör kesinlikle kullanılmayacak.»" },
+            { "id": "3", "statement": "Toplanma alanı okul bahçesi.", "answer": true, "explanation": "«Toplanma alanımız karşıdaki okul bahçesi.»" },
+            { "id": "4", "statement": "AFAD'a göre birinci kattaysanız balkondan atlamak doğru.", "answer": false, "explanation": "Прыгать нельзя: падающие обломки и стекло." }
+          ]
+        },
+        {
+          "kit": "fix", "rubric": "Hatayı düzeltelim.", "type": "custom", "difficulty": 2,
+          "instruction": "В каждом предложении одна ошибка. Напиши исправленный вариант.",
+          "items": [
+            { "id": "1", "task": "Sarsıntı biten kadar bekleyin.", "model": "Sarsıntı bitene kadar bekleyin.", "answer": "Sarsıntı bitene kadar bekleyin.", "explanation": "Перед kadar нужен дательный: bitene." },
+            { "id": "2", "task": "Asansör kesinlikle kullanılacak.", "model": "Asansör kesinlikle kullanılmayacak.", "answer": "Asansör kesinlikle kullanılmayacak.", "explanation": "Лифтом нельзя: нужна отрицательная форма." },
+            { "id": "3", "task": "AFAD'a göre çanta kapının yanında durmalıyım.", "model": "AFAD'a göre çanta kapının yanında durmalıymış.", "answer": "AFAD'a göre çanta kapının yanında durmalıymış.", "explanation": "Чужой совет и подлежащее «рюкзак»: durmalıymış." },
+            { "id": "4", "task": "Deprem anında merdivenlere koşunuz.", "model": "Deprem anında merdivenlere koşmayınız.", "answer": "Deprem anında merdivenlere koşmayınız.", "explanation": "Во время толчков к лестнице бежать нельзя." }
+          ]
+        }
+      ]
+    }
+  ]
+}
