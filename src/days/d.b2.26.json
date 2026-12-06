@@ -1,0 +1,335 @@
+{
+  "id": "d.b2.26",
+  "day": 26,
+  "title_ru": "Как читать научную статью",
+  "title_tr": "Bilimsel makale nasıl okunur",
+  "place_ru": "Библиотека ODTÜ",
+  "place_tr": "ODTÜ Kütüphanesi",
+  "can_do": "Я могу вычленить тезис, метод и вывод научного текста.",
+  "design": { "name": "b2-makale", "accent": "#3b5a8a" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Элиф провела тебя в библиотеку ODTÜ и положила на стол статью коллег: двенадцать страниц на турецком о двуязычных детях — прямо твоя будущая тема. «Kırk dakikan var. Sonra bana tezi, yöntemi ve sonucu anlat.» Термины знакомы, синтаксис — нет.",
+      "can_do": "Я могу найти в статье тезис, метод и результаты, не читая её подряд.",
+      "opener": {
+        "skills": ["Читать статью не подряд", "Найти тезис в аннотации", "Отделить результат от толкования"],
+        "grammar": ["araştırmanın gösterdiği üzere", "incelenmiştir: книжный пассив", "olup olmadığı: ли"],
+        "words": ["аннотация и метод", "выборка и участники", "результаты и ограничения"]
+      },
+      "prep": { "q": "Из каких частей состоит статья? Нажми на знакомые слова.", "chips": ["özet", "giriş", "yöntem", "bulgular", "tartışma", "kaynakça"] },
+      "culture": "Турецкий научный текст «сворачивает» действие в имя: не «исследование показало, что…», а [[araştırmanın gösterdiği üzere|как показало исследование]]. Глаголы стоят в книжном пассиве на *-mIştIr*: *incelenmiştir*, *bulunmuştur*. Учёные читают статью не подряд: аннотация, обсуждение, потом метод.",
+      "chapters": [
+        {
+          "time": "Salı 14:00 · Özet",
+          "title": "Тезис за одну минуту",
+          "caption": "Элиф: «Önce özeti oku, sonra tartışmaya atla.»",
+          "blocks": [
+            { "b": { "who": "Özet", "ava": "ÖZ", "tr": "Bu çalışmada, iki dilli çocukların görev değiştirme testlerinde tek dilli akranlarından daha hızlı olup olmadığı incelenmiştir.", "ru": "В этой работе исследовалось, быстрее ли двуязычные дети, чем их одноязычные сверстники, в тестах на переключение между заданиями." } },
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Tez cümlesini bulursan makalenin yarısını anlamış olursun.", "ru": "Найдёшь тезис — поймёшь половину статьи." } },
+            { "choice": {
+                "q": "Как сформулировать тезис своими словами?",
+                "opts": [
+                  { "tr": "Araştırmacılar iki dilli çocukların bir görevden ötekine daha hızlı geçip geçmediğini sınamış.", "ru": "Исследователи проверили, быстрее ли двуязычные дети переключаются с одного задания на другое.", "ok": true, "then": "Элиф кивает: «Tam olarak bu.» Ты превратил книжное *olup olmadığı incelenmiştir* в простое *geçip geçmediğini sınamış* — смысл тот же." },
+                  { "tr": "İki dilli çocuklar daha zeki.", "ru": "Двуязычные дети умнее.", "ok": false, "then": "Статья проверяет узкий вопрос — скорость переключения, — а не «ум». Скажи точно: *daha hızlı geçip geçmediğini sınamış*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Из чего состоят 12 страниц", "unit": "стр.", "hint": "Начни с аннотации и обсуждения — это четверть статьи, но в ней почти весь смысл.", "items": [["Özet: аннотация", 1, "Тезис и главный результат."], ["Giriş: введение", 2, "Зачем это исследовать."], ["Yöntem: метод", 3, "Кто, как, сколько."], ["Bulgular: результаты", 3, "Цифры и таблицы."], ["Tartışma: обсуждение", 2, "Что это значит и ограничения."], ["Kaynakça: литература", 1, "Список источников."]] } },
+            { "note": { "h": "ли: olup olmadığı", "text": "[[daha hızlı olup olmadığı|быстрее ли]] — книжная форма вопроса «ли» внутри предложения. С глаголом: *geçip geçmediği* — «переходит ли».", "ex": [["Farkın anlamlı olup olmadığı test edildi.", "Проверили, значима ли разница."], ["Çocukların daha hızlı tepki verip vermediği ölçüldü.", "Измерили, быстрее ли реагируют дети."]] } },
+            { "quirk": "*Akran* — сверстник. *Akran zorbalığı* — травля среди сверстников, частая тема турецких исследований." }
+          ]
+        },
+        {
+          "time": "14:15 · Yöntem",
+          "title": "Кто и как",
+          "caption": "Ты переходишь к разделу «Метод».",
+          "blocks": [
+            { "b": { "who": "Yöntem", "ava": "YÖ", "tr": "Araştırmaya Ankara'daki üç ilkokuldan 7-9 yaş arası 120 çocuk katılmıştır. Katılımcıların yarısı Türkçe-Rusça iki dilli, diğer yarısı tek dillidir. Çocuklara bilgisayar üzerinden görev değiştirme testi uygulanmıştır.", "ru": "В исследовании участвовали 120 детей 7–9 лет из трёх начальных школ Анкары. Половина участников — двуязычные (турецкий и русский), другая половина — одноязычные. Детям провели компьютерный тест на переключение заданий." } },
+            { "choice": {
+                "q": "Как кратко передать метод?",
+                "opts": [
+                  { "tr": "Üç okuldan 120 çocuk; yarısı iki dilli, yarısı tek dilli. Hepsine aynı bilgisayar testi yapılmış.", "ru": "120 детей из трёх школ; половина двуязычные, половина одноязычные. Всем дали один и тот же компьютерный тест.", "ok": true, "then": "Кто, сколько, как — в двух фразах. Элиф: «Konspekt böyle yazılır: kısa ama eksiksiz.»" },
+                  { "tr": "Çocuklarla bir deney yapılmış.", "ru": "С детьми провели эксперимент.", "ok": false, "then": "Слишком общо: не видно ни выборки, ни групп, ни теста. Добавь: *120 çocuk; yarısı iki dilli; aynı test*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Насколько весомы данные", "left": "слабые", "right": "сильные",
+                "items": [
+                  { "tr": "tek vaka", "ru": "один случай", "pos": 6, "note": "Интересно, но не доказательство." },
+                  { "tr": "küçük örneklem", "ru": "малая выборка", "pos": 36, "note": "120 детей из одного города — здесь." },
+                  { "tr": "geniş örneklem", "ru": "большая выборка", "pos": 68, "note": "Тысячи участников, разные регионы." },
+                  { "tr": "meta-analiz", "ru": "мета-анализ", "pos": 96, "note": "Свод многих исследований." }
+                ]
+            } },
+            { "note": { "h": "книжный пассив: -mIştIr", "text": "[[katılmıştır|приняли участие]], [[uygulanmıştır|был проведён]] — *-mIştIr* в научном тексте значит «установленный факт», без оттенка пересказа.", "ex": [["Veriler istatistiksel olarak analiz edilmiştir.", "Данные проанализированы статистически."], ["Çalışmaya 120 çocuk katılmıştır.", "В работе участвовали 120 детей."]] } },
+            { "quirk": "*Örneklem* — выборка. *Örnek* — пример: от него и образовано слово." }
+          ]
+        },
+        {
+          "time": "14:35 · Bulgular ve tartışma",
+          "title": "Результат и его границы",
+          "caption": "Таблица на седьмой странице и абзац с оговорками.",
+          "blocks": [
+            { "b": { "who": "Bulgular", "ava": "BL", "tr": "Bulguların gösterdiği üzere iki dilli çocuklar görev değiştirmede ortalama 80 milisaniye daha hızlıdır.", "ru": "Как показывают результаты, двуязычные дети в среднем на 80 миллисекунд быстрее переключаются между заданиями." } },
+            { "b": { "who": "Tartışma", "ava": "TR", "tr": "Ancak katılımcıların sosyoekonomik düzeyi kontrol edilmemiştir; örneklemin tek bir şehirden olması da genellemeyi sınırlamaktadır.", "ru": "Однако социально-экономический уровень участников не контролировался; то, что выборка из одного города, тоже ограничивает обобщение." } },
+            { "choice": {
+                "q": "Что из этого ограничение исследования?",
+                "opts": [
+                  { "tr": "Sosyoekonomik düzeyin kontrol edilmemesi ve örneklemin tek bir şehirden olması.", "ru": "То, что социально-экономический уровень не контролировали, и то, что выборка из одного города.", "ok": true, "then": "Ты нашёл оба ограничения — в конспекте это отдельный пункт. «Sınırlılıkları yazmayan konspekt yarımdır», — говорит Элиф." },
+                  { "tr": "İki dilli çocukların 80 milisaniye daha hızlı olması.", "ru": "То, что двуязычные дети на 80 мс быстрее.", "ok": false, "then": "Это результат, а не ограничение. Ограничения — в абзаце после *ancak*: *kontrol edilmemiştir; tek bir şehirden*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Среднее время переключения", "unit": "мс", "total": false, "hint": "Разница — 80 мс, меньше десятой доли секунды. Значимо для науки, незаметно в жизни.", "items": [["Одноязычные дети", 700, "Средний результат группы."], ["Двуязычные дети", 620, "На 80 мс быстрее."]] } },
+            { "viz": { "type": "anatomy", "word": "gösterdiği", "ru": "то, что показал(о)", "parts": [["göster", "показывать", "корень"], ["diğ", "то, что", "причастие -DIk"], ["i", "его", "принадлежность"]] } },
+            { "quirk": "*Ancak* — книжное «однако». В статьях после него почти всегда идут ограничения." }
+          ]
+        }
+      ],
+      "end": "За сорок минут ты нашёл тезис (быстрее ли переключаются двуязычные дети), метод (120 детей, две группы, один тест), результат (на 80 мс быстрее) и два ограничения. Во второй части — семинар с автором, твой вопрос и конспект.",
+      "goals": [
+        ["… daha hızlı olup olmadığı incelenmiştir.", "Исследовалось, быстрее ли…"],
+        ["Araştırmaya 120 çocuk katılmıştır.", "В исследовании участвовали 120 детей."],
+        ["Bulguların gösterdiği üzere…", "Как показывают результаты…"],
+        ["Ortalama 80 milisaniye daha hızlıdır.", "В среднем на 80 мс быстрее."],
+        ["Sosyoekonomik düzey kontrol edilmemiştir.", "Социально-экономический уровень не контролировался."],
+        ["Örneklemin tek bir şehirden olması genellemeyi sınırlıyor.", "Выборка из одного города ограничивает обобщение."]
+      ],
+      "words": [
+        ["özet", "аннотация"],
+        ["yöntem", "метод"],
+        ["bulgular", "результаты"],
+        ["tartışma", "обсуждение"],
+        ["kaynakça", "список литературы"],
+        ["tez cümlesi", "тезис"],
+        ["katılımcı", "участник"],
+        ["örneklem", "выборка"],
+        ["akran", "сверстник"],
+        ["incelemek", "исследовать"],
+        ["ortalama", "в среднем"],
+        ["kontrol etmek", "контролировать"],
+        ["genelleme", "обобщение"],
+        ["sınırlılık", "ограничение"]
+      ],
+      "yasiz": {
+        "tr": "Kendi alanında uzun bir metni nasıl okursun?",
+        "ru": "Как ты читаешь длинный текст по своей специальности?",
+        "model": "Önce özete ve sonuca bakarım. Metnin gerçekten işime yarayıp yaramadığını anladıktan sonra yöntemi okurum."
+      },
+      "grammar": {
+        "title": "Как устроено научное предложение",
+        "viz": [
+          { "type": "steps", "title": "От статьи — к простой фразе", "steps": [
+            { "label": "Статья", "tr": "Daha hızlı olup olmadıkları incelenmiştir.", "hl": "olup olmadıkları", "ru": "Исследовалось, быстрее ли они.", "note": "Книжный пассив + «ли»." },
+            { "label": "Активно", "tr": "Araştırmacılar daha hızlı olup olmadıklarını inceledi.", "hl": "inceledi", "ru": "Исследователи изучили, быстрее ли они.", "note": "Появился субъект." },
+            { "label": "Просто", "tr": "Daha hızlı mı, diye baktılar.", "hl": "diye baktılar", "ru": "Посмотрели, быстрее ли.", "note": "Разговорная версия." },
+            { "label": "В конспекте", "tr": "Soru: iki dilliler daha hızlı mı?", "hl": "Soru", "ru": "Вопрос: быстрее ли двуязычные?", "note": "Сжатая запись." }
+          ] },
+          { "type": "flow", "title": "Где искать в статье?", "start": "q", "nodes": {
+            "q": { "q": "Что нужно найти?", "opts": [{ "label": "Тезис", "to": "tez" }, { "label": "Метод", "to": "yontem" }, { "label": "Результат", "to": "bulgu" }, { "label": "Ограничения", "to": "sinir" }] },
+            "tez": { "tr": "Bu çalışmada … incelenmiştir.", "ru": "В этой работе исследовалось…", "note": "Özet, первая фраза." },
+            "yontem": { "tr": "Araştırmaya … katılmıştır.", "ru": "В исследовании участвовали…", "note": "Yöntem." },
+            "bulgu": { "tr": "Bulguların gösterdiği üzere…", "ru": "Как показывают результаты…", "note": "Bulgular." },
+            "sinir": { "tr": "Ancak … kontrol edilmemiştir.", "ru": "Однако … не контролировалось.", "note": "Tartışma, после ancak." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "ODTÜ Kütüphanesi", "seconds": 60,
+        "situation": "Прошло сорок минут; Элиф просит пересказать статью.",
+        "goal": "Назвать тезис, метод, результат и ограничение.",
+        "steps": ["Назови тезис своими словами.", "Опиши выборку и тест.", "Назови результат с цифрой.", "Назови ограничение."],
+        "model": [
+          ["Elif", "Evet, ne anladın?", "Ну, что понял?"],
+          ["Sen", "Araştırmacılar iki dilli çocukların daha hızlı geçiş yapıp yapmadığını sınamış.", "Исследователи проверили, быстрее ли переключаются двуязычные дети."],
+          ["Sen", "Üç okuldan 120 çocuk katılmış; yarısı iki dilli.", "Участвовали 120 детей из трёх школ; половина двуязычные."],
+          ["Sen", "Bulguların gösterdiği üzere iki dilliler ortalama 80 milisaniye daha hızlı.", "Как показывают результаты, двуязычные в среднем на 80 мс быстрее."],
+          ["Elif", "Peki zayıf noktası?", "А слабое место?"],
+          ["Sen", "Sosyoekonomik düzey kontrol edilmemiş ve örneklem tek bir şehirden.", "Социально-экономический уровень не контролировался, и выборка из одного города."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Чтение статьи", "items": [["… olup olmadığı incelenmiştir.", "тезис"], ["… 120 çocuk katılmıştır.", "метод"], ["Bulguların gösterdiği üzere…", "результат"], ["Ancak … kontrol edilmemiştir.", "ограничение"]] }
+      ],
+      "practice": [
+        {
+          "kit": "write", "rubric": "Yazalım.", "type": "custom", "difficulty": 3,
+          "instruction": "Напиши тезис и метод статьи своими словами (3–4 предложения).",
+          "items": [
+            { "id": "1", "task": "Makalenin tezini ve yöntemini kendi cümlelerinizle yazın.", "model": "Araştırmacılar iki dilli çocukların bir görevden ötekine daha hızlı geçip geçmediğini sınamış. Ankara'daki üç okuldan 7-9 yaş arası 120 çocuk çalışmaya katılmış. Çocukların yarısı Türkçe-Rusça iki dilli, yarısı tek dilli. Hepsine aynı bilgisayar testi uygulanmış.", "answer": "Araştırmacılar iki dilli çocukların bir görevden ötekine daha hızlı geçip geçmediğini sınamış. Ankara'daki üç okuldan 7-9 yaş arası 120 çocuk çalışmaya katılmış. Çocukların yarısı Türkçe-Rusça iki dilli, yarısı tek dilli. Hepsine aynı bilgisayar testi uygulanmış.", "explanation": "Тезис → выборка → группы → тест." }
+          ]
+        },
+        {
+          "kit": "tf", "rubric": "Doğru mu, yanlış mı?", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по статье?",
+          "items": [
+            { "id": "1", "statement": "Araştırmaya 120 çocuk katıldı.", "answer": true, "explanation": "«…120 çocuk katılmıştır.»" },
+            { "id": "2", "statement": "Katılımcıların hepsi iki dilli.", "answer": false, "explanation": "Половина — одноязычные." },
+            { "id": "3", "statement": "İki dilli çocuklar ortalama 80 milisaniye daha hızlı.", "answer": true, "explanation": "«…ortalama 80 milisaniye daha hızlıdır.»" },
+            { "id": "4", "statement": "Sosyoekonomik düzey kontrol edildi.", "answer": false, "explanation": "«…kontrol edilmemiştir.»" }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "В четверг один из авторов статьи, доктор Айдын, выступает на семинаре кафедры. Элиф шепчет: «Bir soru sor, iyi izlenim bırakır.» А вечером — конспект: тезис, метод, вывод, ограничения.",
+      "can_do": "Я могу понять доклад, задать академический вопрос и законспектировать статью.",
+      "opener": {
+        "skills": ["Понять, что результат не доказывает причину", "Задать вопрос на семинаре", "Написать конспект в четыре пункта"],
+        "grammar": ["… anlamına gelmez: не значит", "-mAsI … sınırlamıyor mu?", "-mIştIr в конспекте"],
+        "words": ["корреляция и причина", "семинар и вопросы", "конспект"]
+      },
+      "prep": { "q": "Что спрашивают на семинаре? Нажми на знакомые слова.", "chips": ["neden", "örneklem", "yöntem", "genelleme", "sonuç", "öneri"] },
+      "culture": "На турецких семинарах вопрос докладчику принято начинать с благодарности: *Sunumunuz için teşekkürler, hocam.* Критику формулируют как вопрос, а не как утверждение: «[[… sınırlamıyor mu?|не ограничивает ли …?]]» звучит уважительно и при этом остро.",
+      "chapters": [
+        {
+          "time": "Perşembe 15:00 · Bölüm semineri",
+          "title": "Доклад автора",
+          "caption": "Доктор Айдын показывает график на слайде.",
+          "blocks": [
+            { "b": { "who": "Dr. Aydın", "ava": "DA", "tr": "Bulduğumuz fark istatistiksel olarak anlamlı. Ancak bu, farkın iki dilliliğin bir sonucu olduğu anlamına gelmez.", "ru": "Разница, которую мы нашли, статистически значима. Однако это не значит, что разница — следствие двуязычия." } },
+            { "b": { "who": "Dr. Aydın", "ava": "DA", "tr": "Örneğin iki dilli ailelerin eğitim düzeyi daha yüksek olabilir; bunu ölçmedik.", "ru": "Например, у двуязычных семей может быть выше уровень образования; мы этого не измеряли." } },
+            { "choice": {
+                "q": "Как пересказать его главную мысль?",
+                "opts": [
+                  { "tr": "Fark gerçek, ama iki dillilik yüzünden olduğu kanıtlanmadı; başka bir etken de olabilir.", "ru": "Разница реальная, но не доказано, что она из-за двуязычия; может быть и другой фактор.", "ok": true, "then": "Ты отделил «есть связь» от «есть причина» — это главное умение при чтении любой статьи." },
+                  { "tr": "İki dillilik çocukları daha hızlı yapıyor.", "ru": "Двуязычие делает детей быстрее.", "ok": false, "then": "Именно это автор и просил не говорить. Скажи: *fark gerçek, ama iki dillilik yüzünden olduğu kanıtlanmadı*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Что можно сказать по результату", "left": "осторожно", "right": "слишком смело",
+                "items": [
+                  { "tr": "İki grup arasında fark bulundu.", "ru": "Между группами найдена разница.", "pos": 6, "note": "Факт." },
+                  { "tr": "Fark iki dillilikle ilişkili olabilir.", "ru": "Разница может быть связана с двуязычием.", "pos": 36, "note": "Осторожное толкование." },
+                  { "tr": "İki dillilik muhtemelen etkili.", "ru": "Двуязычие, вероятно, влияет.", "pos": 66, "note": "Уже смело для этих данных." },
+                  { "tr": "İki dillilik zekâyı artırır.", "ru": "Двуязычие повышает интеллект.", "pos": 96, "note": "Заголовок жёлтой прессы." }
+                ]
+            } },
+            { "quirk": "*Anlamlı* — значимый, в статистике «значимый», а в жизни «осмысленный». *İstatistiksel olarak anlamlı* ≠ «важный в жизни»." }
+          ]
+        },
+        {
+          "time": "15:40 · Soru-cevap",
+          "title": "Твой вопрос",
+          "caption": "Модератор: «Sorusu olan?» Элиф толкает тебя локтем.",
+          "blocks": [
+            { "choice": {
+                "q": "Как задать вопрос?",
+                "opts": [
+                  { "tr": "Sunumunuz için teşekkürler, hocam. Örneklemin tek bir şehirden olması, bulguların genellenmesini sınırlamıyor mu? Başka şehirlerde tekrarlamayı planlıyor musunuz?", "ru": "Спасибо за доклад. Не ограничивает ли обобщение результатов то, что выборка из одного города? Планируете ли повторить исследование в других городах?", "ok": true, "then": "Доктор Айдын улыбается: «Çok yerinde bir soru. Evet, İzmir ve Kazan'da tekrarlayacağız.» Благодарность, вопрос-критика, вопрос о планах — и тебя запомнили." },
+                  { "tr": "Örnekleminiz çok küçük, bu çalışma geçersiz.", "ru": "Ваша выборка слишком маленькая, это исследование недействительно.", "ok": false, "then": "Утверждение вместо вопроса и без благодарности звучит как нападение. Начни с *teşekkürler, hocam* и спроси: *… sınırlamıyor mu?*" }
+                ]
+            } },
+            { "b": { "who": "Dr. Aydın", "ava": "DA", "tr": "Ayrıca ailelerin eğitim düzeyini de ölçeceğiz; böylece sonucun neden kaynaklandığını daha iyi anlayabiliriz.", "ru": "Кроме того, мы измерим уровень образования семей; так мы лучше поймём, чем вызван результат." } },
+            { "viz": { "type": "anatomy", "word": "genellenmesini", "ru": "то, что (их) обобщают", "parts": [["genel", "общий", "корень"], ["le", "делать", "глагол из имени"], ["n", "быть", "страдательный"], ["me", "действие", "отглагольное имя"], ["si", "его", "принадлежность"], ["ni", "кого/что", "винительный"]] } },
+            { "note": { "h": "не значит: anlamına gelmez", "text": "[[… olduğu anlamına gelmez|не значит, что …]] — главная фраза научной осторожности. Утвердительная форма — *anlamına gelir*: «означает».", "ex": [["Fark bulunması, nedenin bu olduğu anlamına gelmez.", "То, что разница найдена, не значит, что причина в этом."], ["Bu sonuç, yöntemin işe yaradığı anlamına gelir.", "Этот результат означает, что метод работает."]] } },
+            { "quirk": "*Yerinde bir soru* — «уместный, точный вопрос». Лучший комплимент на семинаре." }
+          ]
+        },
+        {
+          "time": "Perşembe akşamı · Konspekt",
+          "title": "Конспект в четыре пункта",
+          "caption": "Ты открываешь файл «makale-notları».",
+          "blocks": [
+            { "b": { "who": "Elif", "ava": "EL", "tr": "Her başlığa en fazla iki cümle. Kendi yorumunu en sona, ayrı yaz.", "ru": "Под каждым заголовком — не больше двух предложений. Своё мнение — в самом конце, отдельно." } },
+            { "choice": {
+                "q": "Какой пункт «Вывод» точнее?",
+                "opts": [
+                  { "tr": "Sonuç: İki dilli çocuklar görev değiştirmede biraz daha hızlı bulunmuştur; ancak bunun iki dillilikten kaynaklandığı kanıtlanmamıştır.", "ru": "Вывод: двуязычные дети оказались немного быстрее в переключении заданий; однако то, что это из-за двуязычия, не доказано.", "ok": true, "then": "Результат и его граница в двух фразах — ни больше, ни меньше, чем сказано в статье." },
+                  { "tr": "Sonuç: İki dillilik beyni geliştirir.", "ru": "Вывод: двуязычие развивает мозг.", "ok": false, "then": "Этого в статье нет — и автор прямо предостерёг. Запиши то, что найдено, и границу: *… bulunmuştur; ancak … kanıtlanmamıştır*." }
+                ]
+            } },
+            { "viz": { "type": "bars", "title": "Конспект на 120 слов", "unit": "сл.", "hint": "Ограничениям — почти столько же места, сколько результату.", "items": [["Тезис", 25, "Один вопрос исследования."], ["Метод", 35, "Выборка, группы, тест."], ["Результат", 30, "Цифра и её смысл."], ["Ограничения", 30, "Выборка, неучтённые факторы."]] } },
+            { "quirk": "*Kaynaklanmak* — происходить, быть вызванным. *Neden kaynaklanıyor?* — чем это вызвано?" }
+          ]
+        }
+      ],
+      "end": "Ты понял главную оговорку автора (связь ≠ причина), задал на семинаре вопрос, который назвали уместным, и написал конспект в четыре пункта: тезис, метод, результат, ограничения.",
+      "goals": [
+        ["Bu, … sonucu olduğu anlamına gelmez.", "Это не значит, что … следствие."],
+        ["Fark gerçek, ama nedeni kanıtlanmadı.", "Разница реальна, но причина не доказана."],
+        ["Sunumunuz için teşekkürler, hocam.", "Спасибо за доклад."],
+        ["Örneklemin tek bir şehirden olması genellemeyi sınırlamıyor mu?", "Не ограничивает ли обобщение то, что выборка из одного города?"],
+        ["İki dilli çocuklar biraz daha hızlı bulunmuştur.", "Двуязычные дети оказались немного быстрее."],
+        ["Bunun iki dillilikten kaynaklandığı kanıtlanmamıştır.", "То, что это из-за двуязычия, не доказано."]
+      ],
+      "words": [
+        ["seminer", "семинар"],
+        ["sunum", "доклад"],
+        ["istatistiksel olarak anlamlı", "статистически значимый"],
+        ["etken", "фактор"],
+        ["kanıtlamak", "доказывать"],
+        ["ilişkili", "связанный"],
+        ["anlamına gelmek", "означать"],
+        ["ölçmek", "измерять"],
+        ["eğitim düzeyi", "уровень образования"],
+        ["tekrarlamak", "повторять"],
+        ["kaynaklanmak", "быть вызванным"],
+        ["yerinde", "уместный"],
+        ["konspekt", "конспект"],
+        ["yorum", "толкование, мнение"]
+      ],
+      "yasiz": {
+        "tr": "Haberlerde \"bilim insanları kanıtladı\" diye bir başlık görünce ne düşünürsün?",
+        "ru": "Что ты думаешь, когда видишь в новостях заголовок «учёные доказали»?",
+        "model": "Hemen örneklemin ne kadar büyük olduğuna bakarım. Bir farkın bulunması, nedenin bu olduğu anlamına gelmez."
+      },
+      "grammar": {
+        "title": "Осторожность в науке",
+        "viz": [
+          { "type": "steps", "title": "Вопрос-критика на семинаре", "steps": [
+            { "label": "Благодарность", "tr": "Sunumunuz için teşekkürler, hocam.", "hl": "teşekkürler", "ru": "Спасибо за доклад.", "note": "Всегда первым." },
+            { "label": "Факт", "tr": "Örneklem tek bir şehirden.", "hl": "tek bir şehirden", "ru": "Выборка из одного города.", "note": "Что ты заметил." },
+            { "label": "Вопрос-критика", "tr": "Bu, genellemeyi sınırlamıyor mu?", "hl": "sınırlamıyor mu", "ru": "Не ограничивает ли это обобщение?", "note": "Отрицательный вопрос — мягче." },
+            { "label": "Вопрос о плане", "tr": "Tekrarlamayı planlıyor musunuz?", "hl": "planlıyor musunuz", "ru": "Планируете ли повторить?", "note": "Даёт автору выход." }
+          ] },
+          { "type": "flow", "title": "Что можно утверждать?", "start": "q", "nodes": {
+            "q": { "q": "Что показало исследование?", "opts": [{ "label": "Разницу между группами", "to": "fark" }, { "label": "Связь двух вещей", "to": "iliski" }, { "label": "Причину", "to": "neden" }, { "label": "Ничего определённого", "to": "yok" }] },
+            "fark": { "tr": "Gruplar arasında fark bulunmuştur.", "ru": "Между группами найдена разница.", "note": "Только факт." },
+            "iliski": { "tr": "İki değişken arasında ilişki vardır.", "ru": "Между двумя переменными есть связь.", "note": "Связь ≠ причина." },
+            "neden": { "tr": "Deneysel olarak kanıtlanmıştır.", "ru": "Доказано экспериментально.", "note": "Только при эксперименте." },
+            "yok": { "tr": "Anlamlı bir fark bulunamamıştır.", "ru": "Значимой разницы не обнаружено.", "note": "Тоже результат." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Bölüm semineri", "seconds": 60,
+        "situation": "После доклада модератор приглашает задать вопросы.",
+        "goal": "Задать уважительный, но острый вопрос автору.",
+        "steps": ["Поблагодари.", "Назови то, что заметил.", "Задай вопрос-критику.", "Спроси о планах."],
+        "model": [
+          ["Moderatör", "Sorusu olan var mı?", "Есть вопросы?"],
+          ["Sen", "Sunumunuz için teşekkürler, hocam.", "Спасибо за доклад."],
+          ["Sen", "Örneklem tek bir şehirden oluşuyor.", "Выборка состоит из одного города."],
+          ["Sen", "Bu, bulguların genellenmesini sınırlamıyor mu?", "Не ограничивает ли это обобщение результатов?"],
+          ["Dr. Aydın", "Çok yerinde bir soru.", "Очень уместный вопрос."],
+          ["Sen", "Başka şehirlerde tekrarlamayı planlıyor musunuz?", "Планируете ли повторить в других городах?"]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Семинар и конспект", "items": [["… anlamına gelmez.", "осторожность"], ["Teşekkürler, hocam.", "вежливость"], ["… sınırlamıyor mu?", "вопрос-критика"], ["Tez · yöntem · bulgu · sınırlılık", "конспект"]] }
+      ],
+      "practice": [
+        {
+          "kit": "listen", "rubric": "Dinleyelim ve işaretleyelim.", "type": "true_false", "difficulty": 2,
+          "instruction": "Верно или нет по докладу и ответам?",
+          "items": [
+            { "id": "1", "statement": "Dr. Aydın'a göre fark istatistiksel olarak anlamlı.", "answer": true, "explanation": "«Bulduğumuz fark istatistiksel olarak anlamlı.»" },
+            { "id": "2", "statement": "Dr. Aydın farkın iki dillilikten kaynaklandığının kanıtlandığını söylüyor.", "answer": false, "explanation": "«…sonucu olduğu anlamına gelmez.»" },
+            { "id": "3", "statement": "Ailelerin eğitim düzeyi ölçülmedi.", "answer": true, "explanation": "«…bunu ölçmedik.»" },
+            { "id": "4", "statement": "Araştırma başka şehirlerde tekrarlanmayacak.", "answer": false, "explanation": "Повторят в Измире и Казани." }
+          ]
+        },
+        {
+          "kit": "build", "rubric": "Cümle kuralım.", "type": "build_sentence", "difficulty": 3,
+          "instruction": "Собери предложение из слов.",
+          "items": [
+            { "id": "1", "translation": "Это не значит, что причина — двуязычие.", "words": ["Bu,", "nedenin", "iki", "dillilik", "olduğu", "anlamına", "gelmez."], "distractors": ["gelir.", "olan"], "explanation": "… olduğu anlamına gelmez." },
+            { "id": "2", "translation": "Как показывают результаты, разница — 80 миллисекунд.", "words": ["Bulguların", "gösterdiği", "üzere", "fark", "80", "milisaniye."], "distractors": ["gösteren", "için"], "explanation": "-DIğI üzere — как показывает." },
+            { "id": "3", "translation": "Социально-экономический уровень не контролировался.", "words": ["Sosyoekonomik", "düzey", "kontrol", "edilmemiştir."], "distractors": ["etmemiştir.", "edildi"], "explanation": "Книжный пассив с отрицанием." }
+          ]
+        }
+      ]
+    }
+  ]
+}

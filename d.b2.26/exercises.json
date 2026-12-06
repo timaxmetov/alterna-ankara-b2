@@ -1,0 +1,611 @@
+{
+  "topic": "d.b2.26",
+  "exercises": [
+    {
+      "id": "d.b2.26.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "custom",
+      "instruction": "Напиши тезис и метод статьи своими словами (3–4 предложения).",
+      "description": "Yazalım.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Makalenin tezini ve yöntemini kendi cümlelerinizle yazın.",
+          "model": "Araştırmacılar iki dilli çocukların bir görevden ötekine daha hızlı geçip geçmediğini sınamış. Ankara'daki üç okuldan 7-9 yaş arası 120 çocuk çalışmaya katılmış. Çocukların yarısı Türkçe-Rusça iki dilli, yarısı tek dilli. Hepsine aynı bilgisayar testi uygulanmış.",
+          "answer": "Araştırmacılar iki dilli çocukların bir görevden ötekine daha hızlı geçip geçmediğini sınamış. Ankara'daki üç okuldan 7-9 yaş arası 120 çocuk çalışmaya katılmış. Çocukların yarısı Türkçe-Rusça iki dilli, yarısı tek dilli. Hepsine aynı bilgisayar testi uygulanmış.",
+          "explanation": "Тезис → выборка → группы → тест."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.26.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по статье?",
+      "description": "Doğru mu, yanlış mı?",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Araştırmaya 120 çocuk katıldı.",
+          "answer": true,
+          "explanation": "«…120 çocuk katılmıştır.»"
+        },
+        {
+          "id": "2",
+          "statement": "Katılımcıların hepsi iki dilli.",
+          "answer": false,
+          "explanation": "Половина — одноязычные."
+        },
+        {
+          "id": "3",
+          "statement": "İki dilli çocuklar ortalama 80 milisaniye daha hızlı.",
+          "answer": true,
+          "explanation": "«…ortalama 80 milisaniye daha hızlıdır.»"
+        },
+        {
+          "id": "4",
+          "statement": "Sosyoekonomik düzey kontrol edildi.",
+          "answer": false,
+          "explanation": "«…kontrol edilmemiştir.»"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.26.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "Araştırmaya 120 çocuk katılmıştır.",
+          "options": [
+            "В исследовании участвовали 120 детей.",
+            "Выборка из одного города ограничивает обобщение.",
+            "участник",
+            "ограничение"
+          ],
+          "answer": 0,
+          "explanation": "Araştırmaya 120 çocuk katılmıştır. — В исследовании участвовали 120 детей."
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "örneklem",
+          "options": [
+            "исследовать",
+            "выборка",
+            "обобщение",
+            "В среднем на 80 мс быстрее."
+          ],
+          "answer": 1,
+          "explanation": "örneklem — выборка"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "tez cümlesi",
+          "options": [
+            "тезис",
+            "результаты",
+            "аннотация",
+            "обсуждение"
+          ],
+          "answer": 0,
+          "explanation": "tez cümlesi — тезис"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Bulguların gösterdiği üzere…",
+          "options": [
+            "Как показывают результаты…",
+            "обсуждение",
+            "аннотация",
+            "в среднем"
+          ],
+          "answer": 0,
+          "explanation": "Bulguların gösterdiği üzere… — Как показывают результаты…"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "özet",
+          "options": [
+            "Социально-экономический уровень не контролировался.",
+            "исследовать",
+            "обсуждение",
+            "аннотация"
+          ],
+          "answer": 3,
+          "explanation": "özet — аннотация"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.26.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Bilimsel makale nasıl okunur",
+      "description": "Библиотека ODTÜ",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Tez cümlesini bulursan makalenin yarısını anlamış olursun.",
+            "ru": "Найдёшь тезис — поймёшь половину статьи."
+          },
+          "options": [
+            {
+              "tr": "Araştırmacılar iki dilli çocukların bir görevden ötekine daha hızlı geçip geçmediğini sınamış.",
+              "ru": "Исследователи проверили, быстрее ли двуязычные дети переключаются с одного задания на другое."
+            },
+            {
+              "tr": "İki dilli çocuklar daha zeki.",
+              "ru": "Двуязычные дети умнее.",
+              "hint": "Статья проверяет узкий вопрос — скорость переключения, — а не ум. Скажи точно: daha hızlı geçip geçmediğini sınamış."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Araştırmacılar iki dilli çocukların bir görevden ötekine daha hızlı geçip geçmediğini sınamış. — Исследователи проверили, быстрее ли двуязычные дети переключаются с одного задания на другое."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Araştırmaya Ankara'daki üç ilkokuldan 7-9 yaş arası 120 çocuk katılmıştır. Katılımcıların yarısı Türkçe-Rusça iki dilli, diğer yarısı tek dillidir. Çocuklara bilgisayar üzerinden görev değiştirme testi uygulanmıştır.",
+            "ru": "В исследовании участвовали 120 детей 7–9 лет из трёх начальных школ Анкары. Половина участников — двуязычные (турецкий и русский), другая половина — одноязычные. Детям провели компьютерный тест на переключение заданий."
+          },
+          "options": [
+            {
+              "tr": "Üç okuldan 120 çocuk; yarısı iki dilli, yarısı tek dilli. Hepsine aynı bilgisayar testi yapılmış.",
+              "ru": "120 детей из трёх школ; половина двуязычные, половина одноязычные. Всем дали один и тот же компьютерный тест."
+            },
+            {
+              "tr": "Çocuklarla bir deney yapılmış.",
+              "ru": "С детьми провели эксперимент.",
+              "hint": "Слишком общо: не видно ни выборки, ни групп, ни теста. Добавь: 120 çocuk; yarısı iki dilli; aynı test."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Üç okuldan 120 çocuk; yarısı iki dilli, yarısı tek dilli. Hepsine aynı bilgisayar testi yapılmış. — 120 детей из трёх школ; половина двуязычные, половина одноязычные. Всем дали один и тот же компьютерный тест."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Ancak katılımcıların sosyoekonomik düzeyi kontrol edilmemiştir; örneklemin tek bir şehirden olması da genellemeyi sınırlamaktadır.",
+            "ru": "Однако социально-экономический уровень участников не контролировался; то, что выборка из одного города, тоже ограничивает обобщение."
+          },
+          "options": [
+            {
+              "tr": "Sosyoekonomik düzeyin kontrol edilmemesi ve örneklemin tek bir şehirden olması.",
+              "ru": "То, что социально-экономический уровень не контролировали, и то, что выборка из одного города."
+            },
+            {
+              "tr": "İki dilli çocukların 80 milisaniye daha hızlı olması.",
+              "ru": "То, что двуязычные дети на 80 мс быстрее.",
+              "hint": "Это результат, а не ограничение. Ограничения — в абзаце после ancak: kontrol edilmemiştir; tek bir şehirden."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sosyoekonomik düzeyin kontrol edilmemesi ve örneklemin tek bir şehirden olması. — То, что социально-экономический уровень не контролировали, и то, что выборка из одного города."
+        }
+      ],
+      "final": {
+        "tr": "Ancak katılımcıların sosyoekonomik düzeyi kontrol edilmemiştir; örneklemin tek bir şehirden olması da genellemeyi sınırlamaktadır.",
+        "ru": "Однако социально-экономический уровень участников не контролировался; то, что выборка из одного города, тоже ограничивает обобщение."
+      },
+      "character": {
+        "name": "ODTÜ Kütüphanesi",
+        "role": "Библиотека ODTÜ"
+      }
+    },
+    {
+      "id": "d.b2.26.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«katılımcı» — это…",
+          "options": [
+            "Выборка из одного города ограничивает обобщение.",
+            "участник",
+            "выборка",
+            "контролировать"
+          ],
+          "answer": 1,
+          "explanation": "katılımcı — участник"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Araştırmaya 120 çocuk katılmıştır.» — это…",
+          "options": [
+            "обобщение",
+            "Исследовалось, быстрее ли…",
+            "В исследовании участвовали 120 детей.",
+            "метод"
+          ],
+          "answer": 2,
+          "explanation": "Araştırmaya 120 çocuk katılmıştır. — В исследовании участвовали 120 детей."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«tez cümlesi» — это…",
+          "options": [
+            "Исследовалось, быстрее ли…",
+            "метод",
+            "тезис",
+            "результаты"
+          ],
+          "answer": 2,
+          "explanation": "tez cümlesi — тезис"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «обсуждение»?",
+          "options": [
+            "Sosyoekonomik düzey kontrol edilmemiştir.",
+            "tartışma",
+            "Araştırmaya 120 çocuk katılmıştır.",
+            "genelleme"
+          ],
+          "answer": 1,
+          "explanation": "tartışma — обсуждение"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«yöntem» — это…",
+          "options": [
+            "исследовать",
+            "список литературы",
+            "аннотация",
+            "метод"
+          ],
+          "answer": 3,
+          "explanation": "yöntem — метод"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.26.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "true_false",
+      "instruction": "Верно или нет по докладу и ответам?",
+      "description": "Dinleyelim ve işaretleyelim.",
+      "items": [
+        {
+          "id": "1",
+          "statement": "Dr. Aydın'a göre fark istatistiksel olarak anlamlı.",
+          "answer": true,
+          "explanation": "«Bulduğumuz fark istatistiksel olarak anlamlı.»"
+        },
+        {
+          "id": "2",
+          "statement": "Dr. Aydın farkın iki dillilikten kaynaklandığının kanıtlandığını söylüyor.",
+          "answer": false,
+          "explanation": "«…sonucu olduğu anlamına gelmez.»"
+        },
+        {
+          "id": "3",
+          "statement": "Ailelerin eğitim düzeyi ölçülmedi.",
+          "answer": true,
+          "explanation": "«…bunu ölçmedik.»"
+        },
+        {
+          "id": "4",
+          "statement": "Araştırma başka şehirlerde tekrarlanmayacak.",
+          "answer": false,
+          "explanation": "Повторят в Измире и Казани."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.26.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 3,
+      "type": "build_sentence",
+      "instruction": "Собери предложение из слов.",
+      "description": "Cümle kuralım.",
+      "items": [
+        {
+          "id": "1",
+          "translation": "Это не значит, что причина — двуязычие.",
+          "words": [
+            "Bu,",
+            "nedenin",
+            "iki",
+            "dillilik",
+            "olduğu",
+            "anlamına",
+            "gelmez."
+          ],
+          "distractors": [
+            "gelir.",
+            "olan"
+          ],
+          "explanation": "… olduğu anlamına gelmez."
+        },
+        {
+          "id": "2",
+          "translation": "Как показывают результаты, разница — 80 миллисекунд.",
+          "words": [
+            "Bulguların",
+            "gösterdiği",
+            "üzere",
+            "fark",
+            "80",
+            "milisaniye."
+          ],
+          "distractors": [
+            "gösteren",
+            "için"
+          ],
+          "explanation": "-DIğI üzere — как показывает."
+        },
+        {
+          "id": "3",
+          "translation": "Социально-экономический уровень не контролировался.",
+          "words": [
+            "Sosyoekonomik",
+            "düzey",
+            "kontrol",
+            "edilmemiştir."
+          ],
+          "distractors": [
+            "etmemiştir.",
+            "edildi"
+          ],
+          "explanation": "Книжный пассив с отрицанием."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.26.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "tekrarlamak",
+          "options": [
+            "Разница реальна, но причина не доказана.",
+            "То, что это из-за двуязычия, не доказано.",
+            "повторять",
+            "статистически значимый"
+          ],
+          "answer": 2,
+          "explanation": "tekrarlamak — повторять"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "yorum",
+          "options": [
+            "толкование, мнение",
+            "означать",
+            "доклад",
+            "доказывать"
+          ],
+          "answer": 0,
+          "explanation": "yorum — толкование, мнение"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "kanıtlamak",
+          "options": [
+            "доказывать",
+            "означать",
+            "быть вызванным",
+            "связанный"
+          ],
+          "answer": 0,
+          "explanation": "kanıtlamak — доказывать"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "eğitim düzeyi",
+          "options": [
+            "доказывать",
+            "уровень образования",
+            "доклад",
+            "Не ограничивает ли обобщение то, что выборка из одного города?"
+          ],
+          "answer": 1,
+          "explanation": "eğitim düzeyi — уровень образования"
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "istatistiksel olarak anlamlı",
+          "options": [
+            "уместный",
+            "толкование, мнение",
+            "статистически значимый",
+            "Разница реальна, но причина не доказана."
+          ],
+          "answer": 2,
+          "explanation": "istatistiksel olarak anlamlı — статистически значимый"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.26.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Bilimsel makale nasıl okunur",
+      "description": "Библиотека ODTÜ",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Örneğin iki dilli ailelerin eğitim düzeyi daha yüksek olabilir; bunu ölçmedik.",
+            "ru": "Например, у двуязычных семей может быть выше уровень образования; мы этого не измеряли."
+          },
+          "options": [
+            {
+              "tr": "Fark gerçek, ama iki dillilik yüzünden olduğu kanıtlanmadı; başka bir etken de olabilir.",
+              "ru": "Разница реальная, но не доказано, что она из-за двуязычия; может быть и другой фактор."
+            },
+            {
+              "tr": "İki dillilik çocukları daha hızlı yapıyor.",
+              "ru": "Двуязычие делает детей быстрее.",
+              "hint": "Именно это автор и просил не говорить. Скажи: fark gerçek, ama iki dillilik yüzünden olduğu kanıtlanmadı."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Fark gerçek, ama iki dillilik yüzünden olduğu kanıtlanmadı; başka bir etken de olabilir. — Разница реальная, но не доказано, что она из-за двуязычия; может быть и другой фактор."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Her başlığa en fazla iki cümle. Kendi yorumunu en sona, ayrı yaz.",
+            "ru": "Под каждым заголовком — не больше двух предложений. Своё мнение — в самом конце, отдельно."
+          },
+          "options": [
+            {
+              "tr": "Sonuç: İki dilli çocuklar görev değiştirmede biraz daha hızlı bulunmuştur; ancak bunun iki dillilikten kaynaklandığı kanıtlanmamıştır.",
+              "ru": "Вывод: двуязычные дети оказались немного быстрее в переключении заданий; однако то, что это из-за двуязычия, не доказано."
+            },
+            {
+              "tr": "Sonuç: İki dillilik beyni geliştirir.",
+              "ru": "Вывод: двуязычие развивает мозг.",
+              "hint": "Этого в статье нет — и автор прямо предостерёг. Запиши то, что найдено, и границу: … bulunmuştur; ancak … kanıtlanmamıştır."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Sonuç: İki dilli çocuklar görev değiştirmede biraz daha hızlı bulunmuştur; ancak bunun iki dillilikten kaynaklandığı kanıtlanmamıştır. — Вывод: двуязычные дети оказались немного быстрее в переключении заданий; однако то, что это из-за двуязычия, не доказано."
+        }
+      ],
+      "final": {
+        "tr": "Her başlığa en fazla iki cümle. Kendi yorumunu en sona, ayrı yaz.",
+        "ru": "Под каждым заголовком — не больше двух предложений. Своё мнение — в самом конце, отдельно."
+      },
+      "character": {
+        "name": "ODTÜ Kütüphanesi",
+        "role": "Библиотека ODTÜ"
+      }
+    },
+    {
+      "id": "d.b2.26.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«anlamına gelmek» — это…",
+          "options": [
+            "означать",
+            "толкование, мнение",
+            "измерять",
+            "Не ограничивает ли обобщение то, что выборка из одного города?"
+          ],
+          "answer": 0,
+          "explanation": "anlamına gelmek — означать"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Bu, … sonucu olduğu anlamına gelmez.» — это…",
+          "options": [
+            "Разница реальна, но причина не доказана.",
+            "повторять",
+            "Спасибо за доклад.",
+            "Это не значит, что … следствие."
+          ],
+          "answer": 3,
+          "explanation": "Bu, … sonucu olduğu anlamına gelmez. — Это не значит, что … следствие."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«etken» — это…",
+          "options": [
+            "связанный",
+            "фактор",
+            "означать",
+            "быть вызванным"
+          ],
+          "answer": 1,
+          "explanation": "etken — фактор"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «уместный»?",
+          "options": [
+            "İki dilli çocuklar biraz daha hızlı bulunmuştur.",
+            "istatistiksel olarak anlamlı",
+            "Fark gerçek, ama nedeni kanıtlanmadı.",
+            "yerinde"
+          ],
+          "answer": 3,
+          "explanation": "yerinde — уместный"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«yorum» — это…",
+          "options": [
+            "Двуязычные дети оказались немного быстрее.",
+            "толкование, мнение",
+            "уместный",
+            "Это не значит, что … следствие."
+          ],
+          "answer": 1,
+          "explanation": "yorum — толкование, мнение"
+        }
+      ]
+    }
+  ]
+}
