@@ -1,0 +1,339 @@
+{
+  "id": "d.b2.39",
+  "day": 39,
+  "title_ru": "Права потребителя и арбитраж",
+  "title_tr": "Tüketici hakları ve hakem heyeti",
+  "place_ru": "Арбитражная комиссия по делам потребителей",
+  "place_tr": "Tüketici Hakem Heyeti",
+  "can_do": "Я могу составить претензию по правилам жанра.",
+  "design": { "name": "b2-hakem", "accent": "#5a3d8a" },
+  "lessons": [
+    {
+      "minutes": 6,
+      "hook": "Кофемашина из интернет-магазина сломалась через три недели. Сервис написал «ошибка пользователя», продавец молчит. Ты идёшь в общество защиты потребителей к Сибел Ханым, чтобы превратить злость в претензию.",
+      "can_do": "Я могу изложить факты, назвать своё право и сформулировать требование.",
+      "opener": {
+        "skills": ["Изложить факты по порядку", "Назвать своё право", "Сформулировать требование"],
+        "grammar": ["пассив: ürün teslim edildi", "-DIğI: aldığım ürün", "-DAn dolayı: по причине"],
+        "words": ["бракованный товар", "требование", "приложения"]
+      },
+      "prep": { "q": "Какие слова о покупках и жалобах ты знаешь? Нажми на знакомые.", "chips": ["fatura", "garanti", "iade", "arıza", "şikâyet", "satıcı"] },
+      "culture": "В Турции спор с продавцом на небольшую сумму сначала идёт в *Tüketici Hakem Heyeti* — арбитражную комиссию по делам потребителей. Подать заявление можно лично или через *e-Devlet*, это бесплатно. Для турков это обычный бытовой шаг, а не «большой суд».",
+      "chapters": [
+        {
+          "time": "Perşembe 10:00 · Tüketici derneği",
+          "title": "Только факты",
+          "caption": "Ты рассказываешь, что случилось. Сибел Ханым слушает и записывает.",
+          "blocks": [
+            { "b": { "who": "Sibel Hanım", "ava": "SB", "tr": "Anlatın bakalım. Ama önce sırayla: ne zaman aldınız, ne zaman bozuldu?", "ru": "Рассказывайте. Но сначала по порядку: когда купили, когда сломалась?" } },
+            { "b": { "who": "Sen", "ava": "SN", "tr": "Makineyi 3 Mayıs'ta internetten sipariş ettim, 5 Mayıs'ta teslim edildi. Üç hafta sonra su kaçırmaya başladı.", "ru": "Я заказал машину в интернете 3 мая, 5 мая её доставили. Через три недели она начала протекать." } },
+            { "b": { "who": "Sibel Hanım", "ava": "SB", "tr": "Servise gönderildi mi?", "ru": "Её отправили в сервис?" } },
+            { "b": { "who": "Sen", "ava": "SN", "tr": "Evet. Servis \"kullanıcı hatası\" yazdı; oysa kılavuzda belirtildiği gibi kullandım. Satıcıya e-posta attım, on beş gündür cevap yok. İnanılmaz bir şey!", "ru": "Да. Сервис написал «ошибка пользователя», хотя я пользовался так, как указано в инструкции. Я написал продавцу, пятнадцать дней нет ответа. Просто невероятно!" } },
+            { "choice": {
+                "q": "Сибел Ханым: «Dilekçeye hangisini yazarız?»",
+                "opts": [
+                  { "tr": "5 Mayıs 2027'de teslim edilen ürün, 26 Mayıs'ta su kaçırmaya başlamıştır. Servis raporunda \"kullanıcı hatası\" denmiştir; oysa ürün kılavuzda belirtildiği şekilde kullanılmıştır.", "ru": "Товар, доставленный 5 мая 2027 года, 26 мая начал протекать. В отчёте сервиса указано «ошибка пользователя», однако товар использовался так, как указано в инструкции.", "ok": true, "then": "Сибел Ханым кивает: «İşte bu. Tarih, olay, belge.» Даты, пассив и никаких эмоций — так пишется претензия." },
+                  { "tr": "Bu firma rezalet! Bana bozuk makine sattılar ve beni oyalıyorlar!", "ru": "Эта фирма — позор! Мне продали сломанную машину и водят за нос!", "ok": false, "then": "Злость понятна, но комиссия решает по фактам. Нужны даты, события и документы: *teslim edilen ürün… su kaçırmaya başlamıştır*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Как сказать, что товар сломался", "left": "эмоции", "right": "юридически",
+                "items": [
+                  { "tr": "Rezalet bir makine!", "ru": "Позорная машина!", "pos": 4, "note": "Только эмоция." },
+                  { "tr": "Makine bozuldu.", "ru": "Машина сломалась.", "pos": 34, "note": "Разговорно." },
+                  { "tr": "Ürün arızalandı.", "ru": "Товар вышел из строя.", "pos": 66, "note": "Нейтрально-официально." },
+                  { "tr": "Ürün ayıplıdır.", "ru": "Товар имеет недостаток.", "pos": 96, "note": "Юридический термин." }
+                ]
+            } },
+            { "quirk": "*Su kaçırmak* — «протекать», дословно «упускать воду». Так говорят о кранах, машинах и даже о плохих сапогах." }
+          ]
+        },
+        {
+          "time": "10:20 · Haklarınız",
+          "title": "Норма и требование",
+          "caption": "Сибел Ханым показывает закон.",
+          "blocks": [
+            { "b": { "who": "Sibel Hanım", "ava": "SB", "tr": "Ayıplı mal söz konusuysa kanun size dört seçenek veriyor: ürünü iade edip paranızı geri almak, bedelde indirim istemek, ücretsiz onarım ya da ürünün yenisiyle değiştirilmesi. Hangisini seçeceğinize siz karar verirsiniz.", "ru": "Если речь о бракованном товаре, закон даёт вам четыре варианта: вернуть товар и получить деньги, потребовать скидку, бесплатный ремонт или замену на новый. Какой выбрать, решаете вы." } },
+            { "viz": { "type": "bars", "title": "40 дней истории", "unit": "дн.", "hint": "От покупки до заявления — сорок дней. Даты — из твоей истории.", "items": [["От доставки до поломки", 21, "5–26 мая"], ["В сервисе", 4, "до отчёта"], ["Ждём ответ продавца", 15, "письмо без ответа"]] } },
+            { "choice": {
+                "q": "Как сформулировать требование?",
+                "opts": [
+                  { "tr": "Ürünün ayıplı olmasından dolayı ürünün yenisiyle değiştirilmesini talep ediyorum.", "ru": "В связи с тем, что товар имеет недостаток, требую заменить его на новый.", "ok": true, "then": "Сибел Ханым: «Net ve tek bir talep. Güzel.» Причина с *dolayı*, требование — *talep ediyorum*." },
+                  { "tr": "Bir şeyler yapılmasını istiyorum, ne olursa.", "ru": "Хочу, чтобы что-нибудь сделали, всё равно что.", "ok": false, "then": "Размытое требование — комиссия не поймёт, что вы просите. Выберите одно право из четырёх и назовите его." }
+                ]
+            } },
+            { "note": { "h": "-DAn dolayı: по причине", "text": "[[arızadan dolayı|из-за поломки]] — официальное «по причине». С глаголом: [[ayıplı olmasından dolayı|из-за того, что он бракованный]].", "ex": [["Gecikmeden dolayı özür dileriz.", "Приносим извинения за задержку."], ["Cevap verilmemesinden dolayı başvuruyorum.", "Обращаюсь, поскольку ответа не было."]] } },
+            { "quirk": "*Ayıp* в быту — «стыдно!», а в законе *ayıplı mal* — товар с недостатком. Одно слово — два мира." }
+          ]
+        },
+        {
+          "time": "10:40 · Ekler",
+          "title": "Документы, которые прилагаем",
+          "caption": "Вы раскладываете бумаги на столе.",
+          "blocks": [
+            { "b": { "who": "Sibel Hanım", "ava": "SB", "tr": "Fatura, servisin verdiği rapor ve satıcıya gönderdiğiniz e-posta. Üçü de ek olacak.", "ru": "Чек, отчёт, который выдал сервис, и письмо, которое вы отправили продавцу. Все три будут приложениями." } },
+            { "choice": {
+                "q": "Как правильно перечислить приложения?",
+                "opts": [
+                  { "tr": "Ekler: 1. Satın aldığım ürünün faturası. 2. Servisin düzenlediği rapor. 3. Satıcıya gönderdiğim e-posta.", "ru": "Приложения: 1. Чек на купленный мной товар. 2. Отчёт, составленный сервисом. 3. Письмо, отправленное мной продавцу.", "ok": true, "then": "Три причастия на -DIğI — и каждое приложение понятно без пояснений." },
+                  { "tr": "Ekler: fatura, rapor, mail falan.", "ru": "Приложения: чек, отчёт, письмо и всё такое.", "ok": false, "then": "*Falan* — разговорное «и всё такое». В заявлении приложения нумеруют и уточняют: *servisin düzenlediği rapor*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "gönderdiğim", "ru": "(которое) я отправил", "parts": [["gönder", "отправлять", "корень"], ["diğ", "который", "причастие -DIk"], ["im", "мой / я", "принадлежность"]] } },
+            { "note": { "h": "-DIğI: который…", "text": "[[aldığım ürün|товар, который я купил]] — причастие с принадлежностью показывает, кто сделал. [[servisin verdiği rapor|отчёт, который выдал сервис]].", "ex": [["Kılavuzda belirtildiği gibi kullandım.", "Пользовался так, как указано в инструкции."], ["Satıcının gönderdiği ürün arızalıydı.", "Товар, который прислал продавец, был неисправен."]] } },
+            { "quirk": "*Dilekçe* — «заявление», от *dilek* — «желание». Дословно: бумага с просьбой." }
+          ]
+        }
+      ],
+      "end": "Ты изложил факты с датами и пассивом, выбрал одно из четырёх прав потребителя, сформулировал требование с *dolayı* и перечислил приложения через причастия *-DIğI*. Во второй части соберёшь претензию целиком и подашь её.",
+      "goals": [
+        ["Ürün 5 Mayıs'ta teslim edildi.", "Товар доставили 5 мая."],
+        ["Ürün kılavuzda belirtildiği gibi kullanıldı.", "Товар использовали, как указано в инструкции."],
+        ["Kanun dört seçenek veriyor.", "Закон даёт четыре варианта."],
+        ["Ayıplı olmasından dolayı değiştirilmesini talep ediyorum.", "Из-за брака требую замену."],
+        ["Servisin verdiği rapor ekte.", "Отчёт сервиса — в приложении."],
+        ["Satıcıya gönderdiğim e-postaya cevap verilmedi.", "На моё письмо продавцу не ответили."]
+      ],
+      "words": [
+        ["tüketici", "потребитель"],
+        ["hakem heyeti", "арбитражная комиссия"],
+        ["dilekçe", "заявление"],
+        ["ayıplı mal", "бракованный товар"],
+        ["arıza", "поломка"],
+        ["fatura", "чек, счёт"],
+        ["teslim etmek", "доставлять, вручать"],
+        ["kılavuz", "инструкция"],
+        ["iade", "возврат"],
+        ["bedel", "цена, сумма"],
+        ["onarım", "ремонт"],
+        ["talep etmek", "требовать"],
+        ["ek", "приложение"],
+        ["başvuru", "заявление, обращение"]
+      ],
+      "yasiz": {
+        "tr": "Hiç bozuk bir ürün yüzünden şikâyette bulundun mu?",
+        "ru": "Ты когда-нибудь жаловался из-за бракованного товара?",
+        "model": "Bir kez kulaklık aldım, bir hafta sonra bir tarafı çalışmadı. Mağazaya faturayla gittim, tarihleri anlattım ve yenisiyle değiştirilmesini istedim. Sakin ve net olunca sorun çabuk çözüldü."
+      },
+      "grammar": {
+        "title": "Язык претензии",
+        "viz": [
+          { "type": "steps", "title": "Из рассказа — в заявление", "steps": [
+            { "label": "Факт", "tr": "Ürün 5 Mayıs'ta teslim edildi.", "hl": "teslim edildi", "ru": "Товар доставили 5 мая.", "note": "Пассив и дата." },
+            { "label": "Документ", "tr": "Servisin verdiği rapor ektedir.", "hl": "verdiği", "ru": "Отчёт сервиса прилагается.", "note": "-DIğI." },
+            { "label": "Причина", "tr": "Ürünün ayıplı olmasından dolayı…", "hl": "dolayı", "ru": "Из-за брака товара…", "note": "Официальное «из-за»." },
+            { "label": "Требование", "tr": "…yenisiyle değiştirilmesini talep ediyorum.", "hl": "talep ediyorum", "ru": "…требую заменить на новый.", "note": "Одно право." }
+          ] },
+          { "type": "flow", "title": "Какое право выбрать?", "start": "q", "nodes": {
+            "q": { "q": "Чего ты хочешь?", "opts": [{ "label": "Вернуть деньги", "to": "iade" }, { "label": "Новый товар", "to": "degisim" }, { "label": "Ремонт", "to": "onarim" }, { "label": "Оставить, но дешевле", "to": "indirim" }] },
+            "iade": { "tr": "Sözleşmeden dönülmesini ve bedelin iadesini talep ediyorum.", "ru": "Требую расторгнуть договор и вернуть деньги.", "note": "Возврат." },
+            "degisim": { "tr": "Ürünün yenisiyle değiştirilmesini talep ediyorum.", "ru": "Требую замены товара на новый.", "note": "Замена." },
+            "onarim": { "tr": "Ürünün ücretsiz onarılmasını talep ediyorum.", "ru": "Требую бесплатного ремонта.", "note": "Ремонт." },
+            "indirim": { "tr": "Bedelden indirim yapılmasını talep ediyorum.", "ru": "Требую снижения цены.", "note": "Скидка." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Tüketici derneği", "seconds": 60,
+        "situation": "Сибел Ханым просит пересказать дело так, как оно будет звучать в заявлении.",
+        "goal": "Изложить факты, документы и одно требование без эмоций.",
+        "steps": ["Назови даты покупки и поломки.", "Скажи, что написал сервис.", "Перечисли документы.", "Сформулируй требование."],
+        "model": [
+          ["Sibel Hanım", "Dosyayı özetleyin.", "Кратко изложите дело."],
+          ["Sen", "Ürün 5 Mayıs'ta teslim edildi, 26 Mayıs'ta su kaçırmaya başladı.", "Товар доставили 5 мая, 26 мая он начал протекать."],
+          ["Sen", "Servis \"kullanıcı hatası\" dedi; oysa kılavuzda belirtildiği gibi kullandım.", "Сервис написал «ошибка пользователя», хотя я пользовался по инструкции."],
+          ["Sibel Hanım", "Belgeler?", "Документы?"],
+          ["Sen", "Fatura, servisin verdiği rapor ve satıcıya gönderdiğim e-posta.", "Чек, отчёт сервиса и моё письмо продавцу."],
+          ["Sen", "Ayıplı olmasından dolayı ürünün yenisiyle değiştirilmesini talep ediyorum.", "Из-за брака требую заменить товар на новый."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Скелет претензии", "items": [["… teslim edildi", "факт"], ["ayıplı mal", "норма"], ["… dolayı … talep ediyorum", "требование"], ["servisin verdiği rapor", "приложение"]] }
+      ],
+      "practice": [
+        {
+          "kit": "gap", "rubric": "Boşlukları dolduralım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Вставь нужную форму.",
+          "items": [
+            { "id": "1", "text": "Ürün 5 Mayıs'ta teslim ___.", "answers": [["edildi"]], "explanation": "Пассив: teslim edildi." },
+            { "id": "2", "text": "Servisin ver___ rapor ektedir.", "answers": [["diği"]], "explanation": "Причастие с принадлежностью: verdiği." },
+            { "id": "3", "text": "Arıza___ dolayı makineyi kullanamıyorum.", "answers": [["dan"]], "explanation": "dolayı требует исходного падежа: arızadan." },
+            { "id": "4", "text": "Ürünün yenisiyle değiştirilmesini talep ___.", "answers": [["ediyorum"]], "explanation": "Формула требования: talep ediyorum." }
+          ]
+        },
+        {
+          "kit": "match", "rubric": "Eşleştirelim.", "type": "matching", "difficulty": 2,
+          "instruction": "Соедини право и формулировку.",
+          "items": [
+            { "id": "1", "pairs": [
+              { "left": "iade", "right": "Bedelin geri ödenmesini talep ediyorum." },
+              { "left": "değişim", "right": "Ürünün yenisiyle değiştirilmesini talep ediyorum." },
+              { "left": "onarım", "right": "Ürünün ücretsiz onarılmasını talep ediyorum." },
+              { "left": "indirim", "right": "Bedelden indirim yapılmasını talep ediyorum." }
+            ], "explanation": "Четыре права при бракованном товаре." }
+          ]
+        }
+      ]
+    },
+    {
+      "minutes": 5,
+      "hook": "Вечером ты собираешь претензию целиком — около трёхсот слов. Сибел Ханым вычитывает её красной ручкой, а утром ты подаёшь заявление в комиссии при городском управлении торговли.",
+      "can_do": "Я могу собрать претензию по частям, исправить ошибки жанра и подать заявление.",
+      "opener": {
+        "skills": ["Собрать претензию по частям", "Убрать эмоции и размытость", "Подать заявление устно"],
+        "grammar": ["пассив в фактах", "-DIğI в приложениях", "dolayı в причине"],
+        "words": ["правовое основание", "регистрация", "решение"]
+      },
+      "prep": { "q": "Что бывает в официальном заявлении? Нажми на знакомые слова.", "chips": ["ad soyad", "adres", "tarih", "imza", "konu", "ek"] },
+      "culture": "Турецкое заявление традиционно начинается с адресата по центру — например, *Ankara Tüketici Hakem Heyeti Başkanlığına* — и заканчивается фразой *Gereğinin yapılmasını arz ederim* — «прошу принять меры». Это клише, без которого текст выглядит незаконченным.",
+      "chapters": [
+        {
+          "time": "Perşembe 20:00 · Evde",
+          "title": "Собираем по частям",
+          "caption": "У тебя черновик из шести блоков.",
+          "blocks": [
+            { "b": { "who": "Sibel Hanım", "ava": "SB", "tr": "Sıra şu: başvuran, karşı taraf, olaylar, hukuki dayanak, talep, ekler. Olaylar en uzun kısım olsun.", "ru": "Порядок такой: заявитель, другая сторона, обстоятельства, правовое основание, требование, приложения. Обстоятельства пусть будут самой длинной частью." } },
+            { "viz": { "type": "bars", "title": "Претензия на 300 слов", "unit": "сл.", "hint": "Больше всего места — фактам. Требование короткое и одно.", "items": [["Заявитель и продавец", 60, "имена, адреса"], ["Обстоятельства", 120, "даты, события"], ["Правовое основание", 50, "закон № 6502"], ["Требование", 40, "одно право"], ["Приложения", 30, "три документа"]] } },
+            { "choice": {
+                "q": "Что написать в «правовом основании»?",
+                "opts": [
+                  { "tr": "6502 sayılı Tüketicinin Korunması Hakkında Kanun uyarınca ayıplı mal nedeniyle seçimlik haklarımı kullanmak istiyorum.", "ru": "В соответствии с Законом № 6502 о защите прав потребителей я хочу воспользоваться правами выбора в связи с бракованным товаром.", "ok": true, "then": "Сибел Ханым: «Kanunun adı ve numarası, tamam.» Норма названа точно." },
+                  { "tr": "Herkes bilir ki tüketicinin hakları vardır.", "ru": "Все знают, что у потребителя есть права.", "ok": false, "then": "Общая фраза ничего не доказывает. Назовите закон: *6502 sayılı Tüketicinin Korunması Hakkında Kanun*." }
+                ]
+            } },
+            { "quirk": "*Uyarınca* — «в соответствии с»: канцелярское слово, которое в разговоре почти не встретишь." }
+          ]
+        },
+        {
+          "time": "22:00 · Kırmızı kalem",
+          "title": "Вычитка",
+          "caption": "Сибел Ханым присылает фото черновика с пометками.",
+          "blocks": [
+            { "b": { "who": "Sibel Hanım", "ava": "SB", "tr": "Üç yer var. \"Geçen ay\" değil, tarih yazın. \"Rezalet\" kelimesini çıkarın. Ve \"param ya da yeni makine\" demeyin, tek talep seçin.", "ru": "Три места. Не «в прошлом месяце», а дату. Слово «позор» уберите. И не пишите «деньги или новую машину» — выберите одно требование." } },
+            { "choice": {
+                "q": "Какое предложение исправлено правильно?",
+                "opts": [
+                  { "tr": "Satıcıya 30 Mayıs 2027 tarihinde gönderdiğim e-postaya bugüne kadar cevap verilmemiştir.", "ru": "На письмо, отправленное мной продавцу 30 мая 2027 года, до сих пор не дан ответ.", "ok": true, "then": "Сибел Ханым ставит галочку: точная дата, причастие и пассив — и никакого «geçen ay»." },
+                  { "tr": "Geçen ay satıcıya mail attım ama rezalet bir şekilde cevap vermediler.", "ru": "В прошлом месяце я написал продавцу, но они позорно не ответили.", "ok": false, "then": "Тут сразу две ошибки из трёх: нет даты и есть оценка. Нужно: *30 Mayıs 2027 tarihinde gönderdiğim e-postaya cevap verilmemiştir*." }
+                ]
+            } },
+            { "viz": {
+                "type": "scale", "title": "Разговорное → заявление", "left": "разговор", "right": "заявление",
+                "items": [
+                  { "tr": "mail attım", "ru": "кинул письмо", "pos": 8, "note": "Разговорно." },
+                  { "tr": "e-posta gönderdim", "ru": "отправил письмо", "pos": 45, "note": "Нейтрально." },
+                  { "tr": "gönderdiğim e-posta", "ru": "отправленное мной письмо", "pos": 72, "note": "Причастие." },
+                  { "tr": "cevap verilmemiştir", "ru": "ответ не дан", "pos": 95, "note": "Пассив и -mIştIr." }
+                ]
+            } },
+            { "quirk": "*-mIştIr* — окончание официальной констатации: *verilmemiştir*, *kullanılmıştır*. Так звучат протоколы и заявления." }
+          ]
+        },
+        {
+          "time": "Cuma 09:30 · Ticaret Müdürlüğü",
+          "title": "Подаём заявление",
+          "caption": "Окно приёма заявлений.",
+          "blocks": [
+            { "b": { "who": "Memur", "ava": "MM", "tr": "Buyurun. Konu nedir?", "ru": "Слушаю вас. По какому вопросу?" } },
+            { "choice": {
+                "q": "Как кратко изложить дело у окна?",
+                "opts": [
+                  { "tr": "Ayıplı mal başvurusu yapmak istiyorum. İnternetten aldığım kahve makinesi üç hafta sonra arızalandı, satıcı cevap vermiyor. Dilekçem ve ekleri burada.", "ru": "Хочу подать заявление о бракованном товаре. Кофемашина, которую я купил в интернете, сломалась через три недели, продавец не отвечает. Вот моё заявление и приложения.", "ok": true, "then": "Сотрудник ставит печать: «Başvurunuz kayda alındı. Karar size tebliğ edilecek.» Заявление зарегистрировано." },
+                  { "tr": "Makinem bozuk, ne yapmam lazım bilmiyorum.", "ru": "Моя машина сломана, не знаю, что делать.", "ok": false, "then": "У окна ждут суть: тип заявления, коротко — что случилось, и документы. Начните с *ayıplı mal başvurusu yapmak istiyorum*." }
+                ]
+            } },
+            { "viz": { "type": "anatomy", "word": "verilmemiştir", "ru": "не (был) дан", "parts": [["ver", "давать", "корень"], ["il", "быть", "страдательный"], ["me", "не", "отрицание"], ["miş", "", "результат"], ["tir", "", "официальная констатация"]] } },
+            { "quirk": "*Tebliğ etmek* — «официально уведомить». Решение не просто «пришлют», а *tebliğ edilecek*." }
+          ]
+        }
+      ],
+      "end": "Ты собрал претензию из шести частей, назвал закон, убрал «в прошлом месяце» и «позор», выбрал одно требование и подал заявление — оно зарегистрировано, решение пришлют официально.",
+      "goals": [
+        ["Olaylar en uzun kısım olsun.", "Обстоятельства — самая длинная часть."],
+        ["6502 sayılı Kanun uyarınca…", "В соответствии с законом № 6502…"],
+        ["Tarih yazın, \"geçen ay\" değil.", "Пишите дату, а не «в прошлом месяце»."],
+        ["Tek talep seçin.", "Выберите одно требование."],
+        ["E-postaya cevap verilmemiştir.", "На письмо не ответили."],
+        ["Başvurunuz kayda alındı.", "Ваше заявление зарегистрировано."]
+      ],
+      "words": [
+        ["başvuran", "заявитель"],
+        ["karşı taraf", "другая сторона"],
+        ["olaylar", "обстоятельства"],
+        ["hukuki dayanak", "правовое основание"],
+        ["uyarınca", "в соответствии с"],
+        ["seçimlik hak", "право выбора"],
+        ["sözleşmeden dönmek", "расторгнуть договор"],
+        ["arızalanmak", "выйти из строя"],
+        ["kayda almak", "зарегистрировать"],
+        ["tebliğ etmek", "официально уведомить"],
+        ["karar", "решение"],
+        ["imza", "подпись"],
+        ["arz etmek", "почтительно представлять"],
+        ["gereği", "необходимое (действие)"]
+      ],
+      "yasiz": {
+        "tr": "Bir şikâyet yazarken nelere dikkat edersin?",
+        "ru": "На что ты обращаешь внимание, когда пишешь жалобу?",
+        "model": "Önce tarihleri ve belgeleri toplarım. Duygularımı değil, olayları yazarım. Sonunda da tek ve net bir talep belirtirim; böylece karşı taraf ne istediğimi hemen anlar."
+      },
+      "grammar": {
+        "title": "Претензия по частям",
+        "viz": [
+          { "type": "steps", "title": "Шесть блоков", "steps": [
+            { "label": "Стороны", "tr": "Başvuran: … / Karşı taraf: Evim Elektronik", "hl": "Karşı taraf", "ru": "Заявитель: … / Другая сторона: Evim Elektronik", "note": "Кто и против кого." },
+            { "label": "Обстоятельства", "tr": "Ürün 5 Mayıs 2027'de teslim edilmiştir.", "hl": "teslim edilmiştir", "ru": "Товар доставлен 5 мая 2027 г.", "note": "Даты и пассив." },
+            { "label": "Норма", "tr": "6502 sayılı Kanun uyarınca…", "hl": "uyarınca", "ru": "В соответствии с законом № 6502…", "note": "Закон по имени." },
+            { "label": "Требование", "tr": "Gereğinin yapılmasını arz ederim.", "hl": "arz ederim", "ru": "Прошу принять меры.", "note": "Финальная формула." }
+          ] },
+          { "type": "flow", "title": "Что исправить?", "start": "q", "nodes": {
+            "q": { "q": "Что в черновике?", "opts": [{ "label": "«в прошлом месяце»", "to": "tarih" }, { "label": "Оценочное слово", "to": "duygu" }, { "label": "Два требования", "to": "talep" }, { "label": "«кинул письмо»", "to": "uslup" }] },
+            "tarih": { "tr": "30 Mayıs 2027 tarihinde…", "ru": "30 мая 2027 года…", "note": "Точная дата." },
+            "duygu": { "tr": "Cevap verilmemiştir.", "ru": "Ответ не дан.", "note": "Факт без оценки." },
+            "talep": { "tr": "Ürünün yenisiyle değiştirilmesini talep ediyorum.", "ru": "Требую замены на новый.", "note": "Одно право." },
+            "uslup": { "tr": "gönderdiğim e-posta", "ru": "отправленное мной письмо", "note": "Официальный стиль." }
+          } }
+        ]
+      },
+      "konusma": {
+        "where": "Ticaret Müdürlüğü, başvuru gişesi", "seconds": 60,
+        "situation": "Сотрудник у окна задаёт уточняющие вопросы по твоему заявлению.",
+        "goal": "Кратко изложить суть, назвать требование и документы.",
+        "steps": ["Назови тип заявления.", "Коротко — что случилось.", "Назови требование.", "Перечисли приложения."],
+        "model": [
+          ["Memur", "Konu nedir?", "По какому вопросу?"],
+          ["Sen", "Ayıplı mal başvurusu yapmak istiyorum.", "Хочу подать заявление о бракованном товаре."],
+          ["Memur", "Ne oldu?", "Что случилось?"],
+          ["Sen", "İnternetten aldığım makine üç hafta sonra arızalandı; satıcıya gönderdiğim e-postaya cevap verilmedi.", "Машина, купленная в интернете, сломалась через три недели; на моё письмо продавцу не ответили."],
+          ["Memur", "Talebiniz?", "Ваше требование?"],
+          ["Sen", "Ürünün yenisiyle değiştirilmesi. Fatura, servis raporu ve e-posta ekte.", "Замена товара на новый. Чек, отчёт сервиса и письмо — в приложении."]
+        ]
+      },
+      "after_ozet": [
+        { "type": "tasks", "title": "Перед подачей", "items": [["tarih, not \"geçen ay\"", "дата"], ["duygu yok", "без эмоций"], ["tek talep", "одно требование"], ["gereğinin yapılmasını arz ederim", "финал"]] }
+      ],
+      "practice": [
+        {
+          "kit": "fix", "rubric": "Hatayı düzeltelim.", "type": "custom", "difficulty": 2,
+          "instruction": "В каждом предложении одна ошибка. Напиши исправленный вариант.",
+          "items": [
+            { "id": "1", "task": "Servisin verdi rapor ektedir.", "model": "Servisin verdiği rapor ektedir.", "answer": "Servisin verdiği rapor ektedir.", "explanation": "Перед существительным нужно причастие: verdiği." },
+            { "id": "2", "task": "Arıza dolayı makineyi kullanamıyorum.", "model": "Arızadan dolayı makineyi kullanamıyorum.", "answer": "Arızadan dolayı makineyi kullanamıyorum.", "explanation": "dolayı требует исходного падежа: arızadan." },
+            { "id": "3", "task": "Ürün 5 Mayıs'ta teslim etti.", "model": "Ürün 5 Mayıs'ta teslim edildi.", "answer": "Ürün 5 Mayıs'ta teslim edildi.", "explanation": "Товар не доставлял сам — нужен пассив: edildi." },
+            { "id": "4", "task": "Gönderdiğim e-postaya cevap vermemiştir.", "model": "Gönderdiğim e-postaya cevap verilmemiştir.", "answer": "Gönderdiğim e-postaya cevap verilmemiştir.", "explanation": "Кто не ответил, не назван — пассив: verilmemiştir." }
+          ]
+        },
+        {
+          "kit": "complete", "rubric": "Cümleyi tamamlayalım.", "type": "gap_fill", "difficulty": 2,
+          "instruction": "Выбери вариант, который подходит заявлению.",
+          "items": [
+            { "id": "1", "text": "6502 sayılı Kanun ___ seçimlik haklarımı kullanmak istiyorum.", "answers": [["uyarınca"]], "options": [["uyarınca", "gibi", "kadar"]], "explanation": "Uyarınca — «в соответствии с»." },
+            { "id": "2", "text": "Satıcıya ___ e-postaya cevap verilmemiştir.", "answers": [["gönderdiğim"]], "options": [["gönderdiğim", "gönderdim", "göndereyim"]], "explanation": "Причастие перед существительным." },
+            { "id": "3", "text": "Gereğinin yapılmasını arz ___.", "answers": [["ederim"]], "options": [["ederim", "ettim", "edelim"]], "explanation": "Финальная формула: arz ederim." },
+            { "id": "4", "text": "Ürün kılavuzda ___ şekilde kullanılmıştır.", "answers": [["belirtildiği"]], "options": [["belirtildiği", "belirtti", "belirtmek"]], "explanation": "Пассивное причастие: belirtildiği şekilde." }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,685 @@
+{
+  "topic": "d.b2.39",
+  "exercises": [
+    {
+      "id": "d.b2.39.ex1",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Вставь нужную форму.",
+      "description": "Boşlukları dolduralım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "Ürün 5 Mayıs'ta teslim ___.",
+          "answers": [
+            [
+              "edildi"
+            ]
+          ],
+          "explanation": "Пассив: teslim edildi."
+        },
+        {
+          "id": "2",
+          "text": "Servisin ver___ rapor ektedir.",
+          "answers": [
+            [
+              "diği"
+            ]
+          ],
+          "explanation": "Причастие с принадлежностью: verdiği."
+        },
+        {
+          "id": "3",
+          "text": "Arıza___ dolayı makineyi kullanamıyorum.",
+          "answers": [
+            [
+              "dan"
+            ]
+          ],
+          "explanation": "dolayı требует исходного падежа: arızadan."
+        },
+        {
+          "id": "4",
+          "text": "Ürünün yenisiyle değiştirilmesini talep ___.",
+          "answers": [
+            [
+              "ediyorum"
+            ]
+          ],
+          "explanation": "Формула требования: talep ediyorum."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.39.ex2",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "matching",
+      "instruction": "Соедини право и формулировку.",
+      "description": "Eşleştirelim.",
+      "items": [
+        {
+          "id": "1",
+          "pairs": [
+            {
+              "left": "iade",
+              "right": "Bedelin geri ödenmesini talep ediyorum."
+            },
+            {
+              "left": "değişim",
+              "right": "Ürünün yenisiyle değiştirilmesini talep ediyorum."
+            },
+            {
+              "left": "onarım",
+              "right": "Ürünün ücretsiz onarılmasını talep ediyorum."
+            },
+            {
+              "left": "indirim",
+              "right": "Bedelden indirim yapılmasını talep ediyorum."
+            }
+          ],
+          "explanation": "Четыре права при бракованном товаре."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.39.ex3",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "iade",
+          "options": [
+            "ремонт",
+            "доставлять, вручать",
+            "возврат",
+            "Закон даёт четыре варианта."
+          ],
+          "answer": 2,
+          "explanation": "iade — возврат"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "ek",
+          "options": [
+            "На моё письмо продавцу не ответили.",
+            "приложение",
+            "заявление, обращение",
+            "инструкция"
+          ],
+          "answer": 1,
+          "explanation": "ek — приложение"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "dilekçe",
+          "options": [
+            "Из-за брака требую замену.",
+            "приложение",
+            "требовать",
+            "заявление"
+          ],
+          "answer": 3,
+          "explanation": "dilekçe — заявление"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Ürün kılavuzda belirtildiği gibi kullanıldı.",
+          "options": [
+            "На моё письмо продавцу не ответили.",
+            "поломка",
+            "Товар использовали, как указано в инструкции.",
+            "чек, счёт"
+          ],
+          "answer": 2,
+          "explanation": "Ürün kılavuzda belirtildiği gibi kullanıldı. — Товар использовали, как указано в инструкции."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "teslim etmek",
+          "options": [
+            "Закон даёт четыре варианта.",
+            "арбитражная комиссия",
+            "Товар доставили 5 мая.",
+            "доставлять, вручать"
+          ],
+          "answer": 3,
+          "explanation": "teslim etmek — доставлять, вручать"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.39.ex4",
+      "lesson": 1,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Tüketici hakları ve hakem heyeti",
+      "description": "Арбитражная комиссия по делам потребителей",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Servise gönderildi mi?",
+            "ru": "Её отправили в сервис?"
+          },
+          "options": [
+            {
+              "tr": "5 Mayıs 2027'de teslim edilen ürün, 26 Mayıs'ta su kaçırmaya başlamıştır. Servis raporunda \"kullanıcı hatası\" denmiştir; oysa ürün kılavuzda belirtildiği şekilde kullanılmıştır.",
+              "ru": "Товар, доставленный 5 мая 2027 года, 26 мая начал протекать. В отчёте сервиса указано «ошибка пользователя», однако товар использовался так, как указано в инструкции."
+            },
+            {
+              "tr": "Bu firma rezalet! Bana bozuk makine sattılar ve beni oyalıyorlar!",
+              "ru": "Эта фирма — позор! Мне продали сломанную машину и водят за нос!",
+              "hint": "Злость понятна, но комиссия решает по фактам. Нужны даты, события и документы: teslim edilen ürün… su kaçırmaya başlamıştır."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: 5 Mayıs 2027'de teslim edilen ürün, 26 Mayıs'ta su kaçırmaya başlamıştır. Servis raporunda \"kullanıcı hatası\" denmiştir; oysa ürün kılavuzda belirtildiği şekilde kullanılmıştır. — Товар, доставленный 5 мая 2027 года, 26 мая начал протекать. В отчёте сервиса указано «ошибка пользователя», однако товар использовался так, как указано в инструкции."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Ayıplı mal söz konusuysa kanun size dört seçenek veriyor: ürünü iade edip paranızı geri almak, bedelde indirim istemek, ücretsiz onarım ya da ürünün yenisiyle değiştirilmesi. Hangisini seçeceğinize siz karar verirsiniz.",
+            "ru": "Если речь о бракованном товаре, закон даёт вам четыре варианта: вернуть товар и получить деньги, потребовать скидку, бесплатный ремонт или замену на новый. Какой выбрать, решаете вы."
+          },
+          "options": [
+            {
+              "tr": "Ürünün ayıplı olmasından dolayı ürünün yenisiyle değiştirilmesini talep ediyorum.",
+              "ru": "В связи с тем, что товар имеет недостаток, требую заменить его на новый."
+            },
+            {
+              "tr": "Bir şeyler yapılmasını istiyorum, ne olursa.",
+              "ru": "Хочу, чтобы что-нибудь сделали, всё равно что.",
+              "hint": "Размытое требование — комиссия не поймёт, что вы просите. Выберите одно право из четырёх и назовите его."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ürünün ayıplı olmasından dolayı ürünün yenisiyle değiştirilmesini talep ediyorum. — В связи с тем, что товар имеет недостаток, требую заменить его на новый."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Fatura, servisin verdiği rapor ve satıcıya gönderdiğiniz e-posta. Üçü de ek olacak.",
+            "ru": "Чек, отчёт, который выдал сервис, и письмо, которое вы отправили продавцу. Все три будут приложениями."
+          },
+          "options": [
+            {
+              "tr": "Ekler: 1. Satın aldığım ürünün faturası. 2. Servisin düzenlediği rapor. 3. Satıcıya gönderdiğim e-posta.",
+              "ru": "Приложения: 1. Чек на купленный мной товар. 2. Отчёт, составленный сервисом. 3. Письмо, отправленное мной продавцу."
+            },
+            {
+              "tr": "Ekler: fatura, rapor, mail falan.",
+              "ru": "Приложения: чек, отчёт, письмо и всё такое.",
+              "hint": "Falan — разговорное и всё такое. В заявлении приложения нумеруют и уточняют: servisin düzenlediği rapor."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ekler: 1. Satın aldığım ürünün faturası. 2. Servisin düzenlediği rapor. 3. Satıcıya gönderdiğim e-posta. — Приложения: 1. Чек на купленный мной товар. 2. Отчёт, составленный сервисом. 3. Письмо, отправленное мной продавцу."
+        }
+      ],
+      "final": {
+        "tr": "Fatura, servisin verdiği rapor ve satıcıya gönderdiğiniz e-posta. Üçü de ek olacak.",
+        "ru": "Чек, отчёт, который выдал сервис, и письмо, которое вы отправили продавцу. Все три будут приложениями."
+      },
+      "character": {
+        "name": "Tüketici Hakem Heyeti",
+        "role": "Арбитражная комиссия по делам потребителей"
+      }
+    },
+    {
+      "id": "d.b2.39.check1",
+      "lesson": 1,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«hakem heyeti» — это…",
+          "options": [
+            "инструкция",
+            "арбитражная комиссия",
+            "Товар использовали, как указано в инструкции.",
+            "доставлять, вручать"
+          ],
+          "answer": 1,
+          "explanation": "hakem heyeti — арбитражная комиссия"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «чек, счёт»?",
+          "options": [
+            "teslim etmek",
+            "tüketici",
+            "fatura",
+            "Satıcıya gönderdiğim e-postaya cevap verilmedi."
+          ],
+          "answer": 2,
+          "explanation": "fatura — чек, счёт"
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«teslim etmek» — это…",
+          "options": [
+            "арбитражная комиссия",
+            "доставлять, вручать",
+            "инструкция",
+            "бракованный товар"
+          ],
+          "answer": 1,
+          "explanation": "teslim etmek — доставлять, вручать"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «поломка»?",
+          "options": [
+            "arıza",
+            "kılavuz",
+            "hakem heyeti",
+            "Ayıplı olmasından dolayı değiştirilmesini talep ediyorum."
+          ],
+          "answer": 0,
+          "explanation": "arıza — поломка"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«kılavuz» — это…",
+          "options": [
+            "инструкция",
+            "требовать",
+            "Закон даёт четыре варианта.",
+            "потребитель"
+          ],
+          "answer": 0,
+          "explanation": "kılavuz — инструкция"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.39.ex5",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "custom",
+      "instruction": "В каждом предложении одна ошибка. Напиши исправленный вариант.",
+      "description": "Hatayı düzeltelim.",
+      "items": [
+        {
+          "id": "1",
+          "task": "Servisin verdi rapor ektedir.",
+          "model": "Servisin verdiği rapor ektedir.",
+          "answer": "Servisin verdiği rapor ektedir.",
+          "explanation": "Перед существительным нужно причастие: verdiği."
+        },
+        {
+          "id": "2",
+          "task": "Arıza dolayı makineyi kullanamıyorum.",
+          "model": "Arızadan dolayı makineyi kullanamıyorum.",
+          "answer": "Arızadan dolayı makineyi kullanamıyorum.",
+          "explanation": "dolayı требует исходного падежа: arızadan."
+        },
+        {
+          "id": "3",
+          "task": "Ürün 5 Mayıs'ta teslim etti.",
+          "model": "Ürün 5 Mayıs'ta teslim edildi.",
+          "answer": "Ürün 5 Mayıs'ta teslim edildi.",
+          "explanation": "Товар не доставлял сам — нужен пассив: edildi."
+        },
+        {
+          "id": "4",
+          "task": "Gönderdiğim e-postaya cevap vermemiştir.",
+          "model": "Gönderdiğim e-postaya cevap verilmemiştir.",
+          "answer": "Gönderdiğim e-postaya cevap verilmemiştir.",
+          "explanation": "Кто не ответил, не назван — пассив: verilmemiştir."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.39.ex6",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 2,
+      "type": "gap_fill",
+      "instruction": "Выбери вариант, который подходит заявлению.",
+      "description": "Cümleyi tamamlayalım.",
+      "items": [
+        {
+          "id": "1",
+          "text": "6502 sayılı Kanun ___ seçimlik haklarımı kullanmak istiyorum.",
+          "answers": [
+            [
+              "uyarınca"
+            ]
+          ],
+          "options": [
+            [
+              "uyarınca",
+              "gibi",
+              "kadar"
+            ]
+          ],
+          "explanation": "Uyarınca — «в соответствии с»."
+        },
+        {
+          "id": "2",
+          "text": "Satıcıya ___ e-postaya cevap verilmemiştir.",
+          "answers": [
+            [
+              "gönderdiğim"
+            ]
+          ],
+          "options": [
+            [
+              "gönderdiğim",
+              "gönderdim",
+              "göndereyim"
+            ]
+          ],
+          "explanation": "Причастие перед существительным."
+        },
+        {
+          "id": "3",
+          "text": "Gereğinin yapılmasını arz ___.",
+          "answers": [
+            [
+              "ederim"
+            ]
+          ],
+          "options": [
+            [
+              "ederim",
+              "ettim",
+              "edelim"
+            ]
+          ],
+          "explanation": "Финальная формула: arz ederim."
+        },
+        {
+          "id": "4",
+          "text": "Ürün kılavuzda ___ şekilde kullanılmıştır.",
+          "answers": [
+            [
+              "belirtildiği"
+            ]
+          ],
+          "options": [
+            [
+              "belirtildiği",
+              "belirtti",
+              "belirtmek"
+            ]
+          ],
+          "explanation": "Пассивное причастие: belirtildiği şekilde."
+        }
+      ]
+    },
+    {
+      "id": "d.b2.39.ex7",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "instruction": "Послушай и выбери перевод",
+      "description": "Dinleyelim",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Что ты слышишь?",
+          "say": "kayda almak",
+          "options": [
+            "зарегистрировать",
+            "обстоятельства",
+            "выйти из строя",
+            "В соответствии с законом № 6502…"
+          ],
+          "answer": 0,
+          "explanation": "kayda almak — зарегистрировать"
+        },
+        {
+          "id": "2",
+          "prompt": "Что ты слышишь?",
+          "say": "gereği",
+          "options": [
+            "другая сторона",
+            "выйти из строя",
+            "правовое основание",
+            "необходимое (действие)"
+          ],
+          "answer": 3,
+          "explanation": "gereği — необходимое (действие)"
+        },
+        {
+          "id": "3",
+          "prompt": "Что ты слышишь?",
+          "say": "karşı taraf",
+          "options": [
+            "подпись",
+            "право выбора",
+            "в соответствии с",
+            "другая сторона"
+          ],
+          "answer": 3,
+          "explanation": "karşı taraf — другая сторона"
+        },
+        {
+          "id": "4",
+          "prompt": "Что ты слышишь?",
+          "say": "Olaylar en uzun kısım olsun.",
+          "options": [
+            "право выбора",
+            "В соответствии с законом № 6502…",
+            "Обстоятельства — самая длинная часть.",
+            "Пишите дату, а не «в прошлом месяце»."
+          ],
+          "answer": 2,
+          "explanation": "Olaylar en uzun kısım olsun. — Обстоятельства — самая длинная часть."
+        },
+        {
+          "id": "5",
+          "prompt": "Что ты слышишь?",
+          "say": "imza",
+          "options": [
+            "На письмо не ответили.",
+            "обстоятельства",
+            "подпись",
+            "другая сторона"
+          ],
+          "answer": 2,
+          "explanation": "imza — подпись"
+        }
+      ]
+    },
+    {
+      "id": "d.b2.39.ex8",
+      "lesson": 2,
+      "kind": "practice",
+      "skill": "situation",
+      "type": "custom",
+      "difficulty": 3,
+      "instruction": "Tüketici hakları ve hakem heyeti",
+      "description": "Арбитражная комиссия по делам потребителей",
+      "items": [
+        {
+          "id": "1",
+          "bot": {
+            "tr": "Sıra şu: başvuran, karşı taraf, olaylar, hukuki dayanak, talep, ekler. Olaylar en uzun kısım olsun.",
+            "ru": "Порядок такой: заявитель, другая сторона, обстоятельства, правовое основание, требование, приложения. Обстоятельства пусть будут самой длинной частью."
+          },
+          "options": [
+            {
+              "tr": "6502 sayılı Tüketicinin Korunması Hakkında Kanun uyarınca ayıplı mal nedeniyle seçimlik haklarımı kullanmak istiyorum.",
+              "ru": "В соответствии с Законом № 6502 о защите прав потребителей я хочу воспользоваться правами выбора в связи с бракованным товаром."
+            },
+            {
+              "tr": "Herkes bilir ki tüketicinin hakları vardır.",
+              "ru": "Все знают, что у потребителя есть права.",
+              "hint": "Общая фраза ничего не доказывает. Назовите закон: 6502 sayılı Tüketicinin Korunması Hakkında Kanun."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: 6502 sayılı Tüketicinin Korunması Hakkında Kanun uyarınca ayıplı mal nedeniyle seçimlik haklarımı kullanmak istiyorum. — В соответствии с Законом № 6502 о защите прав потребителей я хочу воспользоваться правами выбора в связи с бракованным товаром."
+        },
+        {
+          "id": "2",
+          "bot": {
+            "tr": "Üç yer var. \"Geçen ay\" değil, tarih yazın. \"Rezalet\" kelimesini çıkarın. Ve \"param ya da yeni makine\" demeyin, tek talep seçin.",
+            "ru": "Три места. Не «в прошлом месяце», а дату. Слово «позор» уберите. И не пишите «деньги или новую машину» — выберите одно требование."
+          },
+          "options": [
+            {
+              "tr": "Satıcıya 30 Mayıs 2027 tarihinde gönderdiğim e-postaya bugüne kadar cevap verilmemiştir.",
+              "ru": "На письмо, отправленное мной продавцу 30 мая 2027 года, до сих пор не дан ответ."
+            },
+            {
+              "tr": "Geçen ay satıcıya mail attım ama rezalet bir şekilde cevap vermediler.",
+              "ru": "В прошлом месяце я написал продавцу, но они позорно не ответили.",
+              "hint": "Тут сразу две ошибки из трёх: нет даты и есть оценка. Нужно: 30 Mayıs 2027 tarihinde gönderdiğim e-postaya cevap verilmemiştir."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Satıcıya 30 Mayıs 2027 tarihinde gönderdiğim e-postaya bugüne kadar cevap verilmemiştir. — На письмо, отправленное мной продавцу 30 мая 2027 года, до сих пор не дан ответ."
+        },
+        {
+          "id": "3",
+          "bot": {
+            "tr": "Buyurun. Konu nedir?",
+            "ru": "Слушаю вас. По какому вопросу?"
+          },
+          "options": [
+            {
+              "tr": "Ayıplı mal başvurusu yapmak istiyorum. İnternetten aldığım kahve makinesi üç hafta sonra arızalandı, satıcı cevap vermiyor. Dilekçem ve ekleri burada.",
+              "ru": "Хочу подать заявление о бракованном товаре. Кофемашина, которую я купил в интернете, сломалась через три недели, продавец не отвечает. Вот моё заявление и приложения."
+            },
+            {
+              "tr": "Makinem bozuk, ne yapmam lazım bilmiyorum.",
+              "ru": "Моя машина сломана, не знаю, что делать.",
+              "hint": "У окна ждут суть: тип заявления, коротко — что случилось, и документы. Начните с ayıplı mal başvurusu yapmak istiyorum."
+            }
+          ],
+          "answer": 0,
+          "reply": null,
+          "explanation": "Подходит: Ayıplı mal başvurusu yapmak istiyorum. İnternetten aldığım kahve makinesi üç hafta sonra arızalandı, satıcı cevap vermiyor. Dilekçem ve ekleri burada. — Хочу подать заявление о бракованном товаре. Кофемашина, которую я купил в интернете, сломалась через три недели, продавец не отвечает. Вот моё заявление и приложения."
+        }
+      ],
+      "final": {
+        "tr": "Buyurun. Konu nedir?",
+        "ru": "Слушаю вас. По какому вопросу?"
+      },
+      "character": {
+        "name": "Tüketici Hakem Heyeti",
+        "role": "Арбитражная комиссия по делам потребителей"
+      }
+    },
+    {
+      "id": "d.b2.39.check2",
+      "lesson": 2,
+      "kind": "check",
+      "skill": "situation",
+      "type": "mixed",
+      "difficulty": 2,
+      "instruction": "Sınav — проверь себя",
+      "passPercent": 80,
+      "items": [
+        {
+          "id": "1",
+          "type": "multiple_choice",
+          "prompt": "«sözleşmeden dönmek» — это…",
+          "options": [
+            "другая сторона",
+            "Обстоятельства — самая длинная часть.",
+            "право выбора",
+            "расторгнуть договор"
+          ],
+          "answer": 3,
+          "explanation": "sözleşmeden dönmek — расторгнуть договор"
+        },
+        {
+          "id": "2",
+          "type": "multiple_choice",
+          "prompt": "«Tek talep seçin.» — это…",
+          "options": [
+            "в соответствии с",
+            "Выберите одно требование.",
+            "На письмо не ответили.",
+            "решение"
+          ],
+          "answer": 1,
+          "explanation": "Tek talep seçin. — Выберите одно требование."
+        },
+        {
+          "id": "3",
+          "type": "multiple_choice",
+          "prompt": "«uyarınca» — это…",
+          "options": [
+            "необходимое (действие)",
+            "в соответствии с",
+            "другая сторона",
+            "Пишите дату, а не «в прошлом месяце»."
+          ],
+          "answer": 1,
+          "explanation": "uyarınca — в соответствии с"
+        },
+        {
+          "id": "4",
+          "type": "multiple_choice",
+          "prompt": "Как сказать по-турецки: «правовое основание»?",
+          "options": [
+            "karar",
+            "hukuki dayanak",
+            "kayda almak",
+            "olaylar"
+          ],
+          "answer": 1,
+          "explanation": "hukuki dayanak — правовое основание"
+        },
+        {
+          "id": "5",
+          "type": "multiple_choice",
+          "prompt": "«seçimlik hak» — это…",
+          "options": [
+            "зарегистрировать",
+            "необходимое (действие)",
+            "заявитель",
+            "право выбора"
+          ],
+          "answer": 3,
+          "explanation": "seçimlik hak — право выбора"
+        }
+      ]
+    }
+  ]
+}
